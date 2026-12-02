@@ -1,0 +1,77 @@
+﻿n,category,repo,url,purpose,license_status,repository_status,source_code_copied
+1,"Mã nguồn quản lý tổng thể cấp xã, phường",vuducgioihtn-png/he-thong-quan-ly-xa,https://github.com/vuducgioihtn-png/he-thong-quan-ly-xa,Hệ thống quản lý xã,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+2,"Mã nguồn quản lý tổng thể cấp xã, phường",ngominhson060606-bot/phan-mem-quan-ly-phuong,https://github.com/ngominhson060606-bot/phan-mem-quan-ly-phuong,Phần mềm quản lý phường,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+3,"Mã nguồn quản lý tổng thể cấp xã, phường",DucNgoc-work/XaSo,https://github.com/DucNgoc-work/XaSo,Xã số,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+4,"Mã nguồn quản lý tổng thể cấp xã, phường",TWORMdos/cdsxavnptit,https://github.com/TWORMdos/cdsxavnptit,Chuyển đổi số cấp xã,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+5,"Mã nguồn quản lý tổng thể cấp xã, phường",NamKhanhIT/UBNDXaCatNgan,https://github.com/NamKhanhIT/UBNDXaCatNgan,Ứng dụng UBND xã,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+6,"Mã nguồn quản lý tổng thể cấp xã, phường",tuancuong17121995-droid/UBNDPHUONGTAYTHANH,https://github.com/tuancuong17121995-droid/UBNDPHUONGTAYTHANH,Ứng dụng UBND phường,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+7,"Mã nguồn quản lý tổng thể cấp xã, phường",luythoangduy/UBNDAI,https://github.com/luythoangduy/UBNDAI,Nghiên cứu AI trong công tác UBND,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+8,"Mã nguồn quản lý tổng thể cấp xã, phường",jamebone10072025-ecabinet/chitieucapxa,https://github.com/jamebone10072025-ecabinet/chitieucapxa,Quản lý chỉ tiêu cấp xã,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+9,"Mã nguồn quản lý tổng thể cấp xã, phường",LeDucThanhh/vtvl-xa-phuong-auditor,https://github.com/LeDucThanhh/vtvl-xa-phuong-auditor,"Rà soát vị trí việc làm xã, phường",Chưa kiểm tra,Chưa xác minh trực tiếp,False
+10,"Mã nguồn quản lý tổng thể cấp xã, phường",longngoptit-lab/So_hoa_giay_to_ubnd,https://github.com/longngoptit-lab/So_hoa_giay_to_ubnd,Số hóa giấy tờ UBND,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+11,"Mã nguồn hành chính công, một cửa",xuanson2000/hanhchinhcongthanhtri,https://github.com/xuanson2000/hanhchinhcongthanhtri,Hành chính công,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+12,"Mã nguồn hành chính công, một cửa",kiennt1988/TTHCC,https://github.com/kiennt1988/TTHCC,Trung tâm hành chính công,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+13,"Mã nguồn hành chính công, một cửa",LouisTruong0220/Nova-HCC,https://github.com/LouisTruong0220/Nova-HCC,Ứng dụng hành chính,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+14,"Mã nguồn hành chính công, một cửa",kiennt1988/trungtam-hanhchinh,https://github.com/kiennt1988/trungtam-hanhchinh,Quản lý trung tâm hành chính,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+15,"Mã nguồn hành chính công, một cửa",ttpvhcc-taynt/ttpvhcc-phuong-tay-nha-trang,https://github.com/ttpvhcc-taynt/ttpvhcc-phuong-tay-nha-trang,Trung tâm phục vụ hành chính công cấp phường,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+16,"Mã nguồn hành chính công, một cửa",mvminvestor86-manh/kinhmon-portal,https://github.com/mvminvestor86-manh/kinhmon-portal,Cổng thông tin địa phương,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+17,"Mã nguồn hành chính công, một cửa",tienichcongvu/tienichcongvu.github.io,https://github.com/tienichcongvu/tienichcongvu.github.io,Tiện ích công vụ,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+18,"Mã nguồn hành chính công, một cửa",sinh2206/Chatbot_law_vn,https://github.com/sinh2206/Chatbot_law_vn,Trợ lý tra cứu pháp luật,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+19,"Quản lý văn bản, văn phòng điện tử",ThanhSonITNIC/qlvbdh,https://github.com/ThanhSonITNIC/qlvbdh,Quản lý văn bản điều hành,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+20,"Quản lý văn bản, văn phòng điện tử",nukeviet/module-laws,https://github.com/nukeviet/module-laws,Quản lý văn bản pháp luật,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+21,"Quản lý văn bản, văn phòng điện tử",duycoder/d-office,https://github.com/duycoder/d-office,Văn phòng điện tử,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+22,"Quản lý văn bản, văn phòng điện tử",Toanduck123/E_office,https://github.com/Toanduck123/E_office,Văn phòng điện tử,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+23,"Quản lý văn bản, văn phòng điện tử",letrantien/angular-qlvb,https://github.com/letrantien/angular-qlvb,Quản lý văn bản,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+24,"Quản lý văn bản, văn phòng điện tử",trungkz/QLVB,https://github.com/trungkz/QLVB,Quản lý văn bản,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+25,"Quản lý văn bản, văn phòng điện tử",Ngoalong/Quanlyvanban,https://github.com/Ngoalong/Quanlyvanban,Quản lý văn bản,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+26,"Quản lý văn bản, văn phòng điện tử",hoaquynhtim99/work-schedules,https://github.com/hoaquynhtim99/work-schedules,Lịch công tác,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+27,"Quản lý văn bản, văn phòng điện tử",lich-cong-tac/lich-cong-tac,https://github.com/lich-cong-tac/lich-cong-tac,Lịch công tác,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+28,"Quản lý văn bản, văn phòng điện tử",webvangvn/nv4_module_lichct,https://github.com/webvangvn/nv4_module_lichct,Mô-đun lịch công tác,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+29,"Quản lý văn bản, văn phòng điện tử",HienE27/scheduling-management-system,https://github.com/HienE27/scheduling-management-system,Quản lý lịch làm việc,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+30,"Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",tthctracau/tiepdan-xulydon,https://github.com/tthctracau/tiepdan-xulydon,Tiếp dân và xử lý đơn,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+31,"Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",tthctracau/donthu,https://github.com/tthctracau/donthu,Quản lý đơn thư,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+32,"Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",tthctracau/tcd,https://github.com/tthctracau/tcd,Tiếp công dân,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+33,"Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",tthctracau/xulydon,https://github.com/tthctracau/xulydon,Xử lý đơn,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+34,"Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",phanthuyhang662-hash/Lich-tiep-dan,https://github.com/phanthuyhang662-hash/Lich-tiep-dan,Lịch tiếp công dân,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+35,"Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",banapanson-prog/phan-anh-kien-nghi,https://github.com/banapanson-prog/phan-anh-kien-nghi,Phản ánh kiến nghị,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+36,"Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",huynhtannha22050201/DongThap-Helpdesk,https://github.com/huynhtannha22050201/DongThap-Helpdesk,"Hệ thống hỗ trợ, tiếp nhận yêu cầu",Chưa kiểm tra,Chưa xác minh trực tiếp,False
+37,"Quản lý địa bàn, dữ liệu hành chính, bản đồ",kenzouno1/DiaGioiHanhChinhVN,https://github.com/kenzouno1/DiaGioiHanhChinhVN,Dữ liệu địa giới hành chính,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+38,"Quản lý địa bàn, dữ liệu hành chính, bản đồ",puleeno/diagioihanhchinh,https://github.com/puleeno/diagioihanhchinh,Địa giới hành chính,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+39,"Quản lý địa bàn, dữ liệu hành chính, bản đồ",tamphamdev/DiagioihanhchinhVN,https://github.com/tamphamdev/DiagioihanhchinhVN,Danh mục hành chính Việt Nam,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+40,"Quản lý địa bàn, dữ liệu hành chính, bản đồ",jayki-chan/vn-geo,https://github.com/jayki-chan/vn-geo,Dữ liệu địa lý,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+41,"Quản lý địa bàn, dữ liệu hành chính, bản đồ",kdgp-p5t/bandohanhchinh-capxa,https://github.com/kdgp-p5t/bandohanhchinh-capxa,Bản đồ hành chính cấp xã,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+42,"Quản lý địa bàn, dữ liệu hành chính, bản đồ",hoanghuynh246-star/hanhchinh,https://github.com/hoanghuynh246-star/hanhchinh,Dữ liệu hành chính,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+43,"Quản lý địa bàn, dữ liệu hành chính, bản đồ",gtvtdungkhtc-bit/QL-Duong-xa,https://github.com/gtvtdungkhtc-bit/QL-Duong-xa,Quản lý đường xã,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+44,"Quản lý tài sản, tài chính và an sinh xã hội",MaiHuong158/assetManagement,https://github.com/MaiHuong158/assetManagement,Quản lý tài sản,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+45,"Quản lý tài sản, tài chính và an sinh xã hội",noc2-itdev/asset_mgn_dev,https://github.com/noc2-itdev/asset_mgn_dev,Quản lý tài sản,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+46,"Quản lý tài sản, tài chính và an sinh xã hội",ngocanhdz/assets_manager,https://github.com/ngocanhdz/assets_manager,Quản lý tài sản,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+47,"Quản lý tài sản, tài chính và an sinh xã hội",phmvnh/dut-equip,https://github.com/phmvnh/dut-equip,Quản lý trang thiết bị,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+48,"Quản lý tài sản, tài chính và an sinh xã hội",tranght2908/du-toan-ngan-sach-cap-xa,https://github.com/tranght2908/du-toan-ngan-sach-cap-xa,Dự toán ngân sách cấp xã,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+49,"Quản lý tài sản, tài chính và an sinh xã hội",phamthihongngoc/CDS-He_thong_tro_cap_xa_hoi,https://github.com/phamthihongngoc/CDS-He_thong_tro_cap_xa_hoi,Hệ thống trợ cấp xã hội,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+50,"Quản lý tài sản, tài chính và an sinh xã hội",ngocphungg/QuanLyBaoTroXaHoi,https://github.com/ngocphungg/QuanLyBaoTroXaHoi,Quản lý bảo trợ xã hội,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+51,"Truyền thanh, tuyên truyền, chuyển đổi giọng nói",daivietpda/AudioBoxReceiver,https://github.com/daivietpda/AudioBoxReceiver,Tiếp nhận âm thanh,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+52,"Truyền thanh, tuyên truyền, chuyển đổi giọng nói",truongjsctdc-beep/Radio_Ip_Project,https://github.com/truongjsctdc-beep/Radio_Ip_Project,Radio qua mạng IP,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+53,"Truyền thanh, tuyên truyền, chuyển đổi giọng nói",laihophiep/AudioBoxReceiver,https://github.com/laihophiep/AudioBoxReceiver,Thiết bị nhận âm thanh,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+54,"Truyền thanh, tuyên truyền, chuyển đổi giọng nói",tramleit/story2audio,https://github.com/tramleit/story2audio,Chuyển nội dung thành âm thanh,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+55,"Truyền thanh, tuyên truyền, chuyển đổi giọng nói",anhduc88vn/story2audio,https://github.com/anhduc88vn/story2audio,Tạo âm thanh từ văn bản,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+56,"Truyền thanh, tuyên truyền, chuyển đổi giọng nói",duongvh86vn/stop-motion-pipeline-studio,https://github.com/duongvh86vn/stop-motion-pipeline-studio,Quy trình sản xuất nội dung truyền thông,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+57,Quản lý dân cư và hộ gia đình,vuloi05/Household-Registration-Management-System,https://github.com/vuloi05/Household-Registration-Management-System,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+58,Quản lý dân cư và hộ gia đình,nguyenoanh97/quanlydancu,https://github.com/nguyenoanh97/quanlydancu,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+59,Quản lý dân cư và hộ gia đình,letuan003273-svg/ql-dan-cu,https://github.com/letuan003273-svg/ql-dan-cu,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+60,Quản lý dân cư và hộ gia đình,hoancchanh-cyber/hethongdancu,https://github.com/hoancchanh-cyber/hethongdancu,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+61,Quản lý dân cư và hộ gia đình,vqlong/HouseholdManager_WinForms,https://github.com/vqlong/HouseholdManager_WinForms,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+62,Quản lý dân cư và hộ gia đình,TestNguyen/qldc,https://github.com/TestNguyen/qldc,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+63,Quản lý dân cư và hộ gia đình,hoangdangit/QuanLyDanCu,https://github.com/hoangdangit/QuanLyDanCu,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+64,Quản lý dân cư và hộ gia đình,kreazyme/ResidentManage,https://github.com/kreazyme/ResidentManage,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+65,Công tác Đảng,chihieuvo43/QuanLyDangVien,https://github.com/chihieuvo43/QuanLyDangVien,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+66,Công tác Đảng,dienlucbinhduong/webdangvien,https://github.com/dienlucbinhduong/webdangvien,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+67,Công tác Đảng,Thanhkiu1982/Quanlydangvien,https://github.com/Thanhkiu1982/Quanlydangvien,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+68,Công tác Đảng,yenduc14/Quanlydangvien,https://github.com/yenduc14/Quanlydangvien,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+69,Công tác Đảng,chibokhcb/quan-ly-dang-vien-khcb,https://github.com/chibokhcb/quan-ly-dang-vien-khcb,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+70,Công tác Đảng,qlvbxdbd-maker/dangvien-app,https://github.com/qlvbxdbd-maker/dangvien-app,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+71,Công tác Đảng,joker-bilo/dangvien-dashboard,https://github.com/joker-bilo/dangvien-dashboard,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+72,Phần mềm tham khảo về hành chính nghĩa vụ quân sự,nguyenthanhson170684-lang/NVQS,https://github.com/nguyenthanhson170684-lang/NVQS,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+73,Phần mềm tham khảo về hành chính nghĩa vụ quân sự,asherpham/quan-ly-nghia-vu-quan-su,https://github.com/asherpham/quan-ly-nghia-vu-quan-su,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+74,Phần mềm tham khảo về hành chính nghĩa vụ quân sự,nghiavuquansu/awesome-nghia-vu-quan-su,https://github.com/nghiavuquansu/awesome-nghia-vu-quan-su,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+75,Phần mềm tham khảo về hành chính nghĩa vụ quân sự,asherpham/YMSA_management_system,https://github.com/asherpham/YMSA_management_system,,Chưa kiểm tra,Chưa xác minh trực tiếp,False
+76,Phần mềm tham khảo về hành chính nghĩa vụ quân sự,nguyenquocanhz/SoTuyenNghiaVu,https://github.com/nguyenquocanhz/SoTuyenNghiaVu,,Chưa kiểm tra,Chưa xác minh trực tiếp,False

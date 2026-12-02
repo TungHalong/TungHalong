@@ -1,0 +1,762 @@
+[
+  {
+    "n": 1,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "vuducgioihtn-png/he-thong-quan-ly-xa",
+    "url": "https://github.com/vuducgioihtn-png/he-thong-quan-ly-xa",
+    "purpose": "Hệ thống quản lý xã",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 2,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "ngominhson060606-bot/phan-mem-quan-ly-phuong",
+    "url": "https://github.com/ngominhson060606-bot/phan-mem-quan-ly-phuong",
+    "purpose": "Phần mềm quản lý phường",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 3,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "DucNgoc-work/XaSo",
+    "url": "https://github.com/DucNgoc-work/XaSo",
+    "purpose": "Xã số",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 4,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "TWORMdos/cdsxavnptit",
+    "url": "https://github.com/TWORMdos/cdsxavnptit",
+    "purpose": "Chuyển đổi số cấp xã",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 5,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "NamKhanhIT/UBNDXaCatNgan",
+    "url": "https://github.com/NamKhanhIT/UBNDXaCatNgan",
+    "purpose": "Ứng dụng UBND xã",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 6,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "tuancuong17121995-droid/UBNDPHUONGTAYTHANH",
+    "url": "https://github.com/tuancuong17121995-droid/UBNDPHUONGTAYTHANH",
+    "purpose": "Ứng dụng UBND phường",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 7,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "luythoangduy/UBNDAI",
+    "url": "https://github.com/luythoangduy/UBNDAI",
+    "purpose": "Nghiên cứu AI trong công tác UBND",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 8,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "jamebone10072025-ecabinet/chitieucapxa",
+    "url": "https://github.com/jamebone10072025-ecabinet/chitieucapxa",
+    "purpose": "Quản lý chỉ tiêu cấp xã",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 9,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "LeDucThanhh/vtvl-xa-phuong-auditor",
+    "url": "https://github.com/LeDucThanhh/vtvl-xa-phuong-auditor",
+    "purpose": "Rà soát vị trí việc làm xã, phường",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 10,
+    "category": "Mã nguồn quản lý tổng thể cấp xã, phường",
+    "repo": "longngoptit-lab/So_hoa_giay_to_ubnd",
+    "url": "https://github.com/longngoptit-lab/So_hoa_giay_to_ubnd",
+    "purpose": "Số hóa giấy tờ UBND",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 11,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "xuanson2000/hanhchinhcongthanhtri",
+    "url": "https://github.com/xuanson2000/hanhchinhcongthanhtri",
+    "purpose": "Hành chính công",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 12,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "kiennt1988/TTHCC",
+    "url": "https://github.com/kiennt1988/TTHCC",
+    "purpose": "Trung tâm hành chính công",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 13,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "LouisTruong0220/Nova-HCC",
+    "url": "https://github.com/LouisTruong0220/Nova-HCC",
+    "purpose": "Ứng dụng hành chính",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 14,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "kiennt1988/trungtam-hanhchinh",
+    "url": "https://github.com/kiennt1988/trungtam-hanhchinh",
+    "purpose": "Quản lý trung tâm hành chính",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 15,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "ttpvhcc-taynt/ttpvhcc-phuong-tay-nha-trang",
+    "url": "https://github.com/ttpvhcc-taynt/ttpvhcc-phuong-tay-nha-trang",
+    "purpose": "Trung tâm phục vụ hành chính công cấp phường",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 16,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "mvminvestor86-manh/kinhmon-portal",
+    "url": "https://github.com/mvminvestor86-manh/kinhmon-portal",
+    "purpose": "Cổng thông tin địa phương",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 17,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "tienichcongvu/tienichcongvu.github.io",
+    "url": "https://github.com/tienichcongvu/tienichcongvu.github.io",
+    "purpose": "Tiện ích công vụ",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 18,
+    "category": "Mã nguồn hành chính công, một cửa",
+    "repo": "sinh2206/Chatbot_law_vn",
+    "url": "https://github.com/sinh2206/Chatbot_law_vn",
+    "purpose": "Trợ lý tra cứu pháp luật",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 19,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "ThanhSonITNIC/qlvbdh",
+    "url": "https://github.com/ThanhSonITNIC/qlvbdh",
+    "purpose": "Quản lý văn bản điều hành",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 20,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "nukeviet/module-laws",
+    "url": "https://github.com/nukeviet/module-laws",
+    "purpose": "Quản lý văn bản pháp luật",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 21,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "duycoder/d-office",
+    "url": "https://github.com/duycoder/d-office",
+    "purpose": "Văn phòng điện tử",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 22,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "Toanduck123/E_office",
+    "url": "https://github.com/Toanduck123/E_office",
+    "purpose": "Văn phòng điện tử",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 23,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "letrantien/angular-qlvb",
+    "url": "https://github.com/letrantien/angular-qlvb",
+    "purpose": "Quản lý văn bản",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 24,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "trungkz/QLVB",
+    "url": "https://github.com/trungkz/QLVB",
+    "purpose": "Quản lý văn bản",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 25,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "Ngoalong/Quanlyvanban",
+    "url": "https://github.com/Ngoalong/Quanlyvanban",
+    "purpose": "Quản lý văn bản",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 26,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "hoaquynhtim99/work-schedules",
+    "url": "https://github.com/hoaquynhtim99/work-schedules",
+    "purpose": "Lịch công tác",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 27,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "lich-cong-tac/lich-cong-tac",
+    "url": "https://github.com/lich-cong-tac/lich-cong-tac",
+    "purpose": "Lịch công tác",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 28,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "webvangvn/nv4_module_lichct",
+    "url": "https://github.com/webvangvn/nv4_module_lichct",
+    "purpose": "Mô-đun lịch công tác",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 29,
+    "category": "Quản lý văn bản, văn phòng điện tử",
+    "repo": "HienE27/scheduling-management-system",
+    "url": "https://github.com/HienE27/scheduling-management-system",
+    "purpose": "Quản lý lịch làm việc",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 30,
+    "category": "Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",
+    "repo": "tthctracau/tiepdan-xulydon",
+    "url": "https://github.com/tthctracau/tiepdan-xulydon",
+    "purpose": "Tiếp dân và xử lý đơn",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 31,
+    "category": "Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",
+    "repo": "tthctracau/donthu",
+    "url": "https://github.com/tthctracau/donthu",
+    "purpose": "Quản lý đơn thư",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 32,
+    "category": "Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",
+    "repo": "tthctracau/tcd",
+    "url": "https://github.com/tthctracau/tcd",
+    "purpose": "Tiếp công dân",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 33,
+    "category": "Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",
+    "repo": "tthctracau/xulydon",
+    "url": "https://github.com/tthctracau/xulydon",
+    "purpose": "Xử lý đơn",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 34,
+    "category": "Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",
+    "repo": "phanthuyhang662-hash/Lich-tiep-dan",
+    "url": "https://github.com/phanthuyhang662-hash/Lich-tiep-dan",
+    "purpose": "Lịch tiếp công dân",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 35,
+    "category": "Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",
+    "repo": "banapanson-prog/phan-anh-kien-nghi",
+    "url": "https://github.com/banapanson-prog/phan-anh-kien-nghi",
+    "purpose": "Phản ánh kiến nghị",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 36,
+    "category": "Tiếp công dân, xử lý đơn thư, phản ánh kiến nghị",
+    "repo": "huynhtannha22050201/DongThap-Helpdesk",
+    "url": "https://github.com/huynhtannha22050201/DongThap-Helpdesk",
+    "purpose": "Hệ thống hỗ trợ, tiếp nhận yêu cầu",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 37,
+    "category": "Quản lý địa bàn, dữ liệu hành chính, bản đồ",
+    "repo": "kenzouno1/DiaGioiHanhChinhVN",
+    "url": "https://github.com/kenzouno1/DiaGioiHanhChinhVN",
+    "purpose": "Dữ liệu địa giới hành chính",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 38,
+    "category": "Quản lý địa bàn, dữ liệu hành chính, bản đồ",
+    "repo": "puleeno/diagioihanhchinh",
+    "url": "https://github.com/puleeno/diagioihanhchinh",
+    "purpose": "Địa giới hành chính",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 39,
+    "category": "Quản lý địa bàn, dữ liệu hành chính, bản đồ",
+    "repo": "tamphamdev/DiagioihanhchinhVN",
+    "url": "https://github.com/tamphamdev/DiagioihanhchinhVN",
+    "purpose": "Danh mục hành chính Việt Nam",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 40,
+    "category": "Quản lý địa bàn, dữ liệu hành chính, bản đồ",
+    "repo": "jayki-chan/vn-geo",
+    "url": "https://github.com/jayki-chan/vn-geo",
+    "purpose": "Dữ liệu địa lý",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 41,
+    "category": "Quản lý địa bàn, dữ liệu hành chính, bản đồ",
+    "repo": "kdgp-p5t/bandohanhchinh-capxa",
+    "url": "https://github.com/kdgp-p5t/bandohanhchinh-capxa",
+    "purpose": "Bản đồ hành chính cấp xã",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 42,
+    "category": "Quản lý địa bàn, dữ liệu hành chính, bản đồ",
+    "repo": "hoanghuynh246-star/hanhchinh",
+    "url": "https://github.com/hoanghuynh246-star/hanhchinh",
+    "purpose": "Dữ liệu hành chính",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 43,
+    "category": "Quản lý địa bàn, dữ liệu hành chính, bản đồ",
+    "repo": "gtvtdungkhtc-bit/QL-Duong-xa",
+    "url": "https://github.com/gtvtdungkhtc-bit/QL-Duong-xa",
+    "purpose": "Quản lý đường xã",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 44,
+    "category": "Quản lý tài sản, tài chính và an sinh xã hội",
+    "repo": "MaiHuong158/assetManagement",
+    "url": "https://github.com/MaiHuong158/assetManagement",
+    "purpose": "Quản lý tài sản",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 45,
+    "category": "Quản lý tài sản, tài chính và an sinh xã hội",
+    "repo": "noc2-itdev/asset_mgn_dev",
+    "url": "https://github.com/noc2-itdev/asset_mgn_dev",
+    "purpose": "Quản lý tài sản",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 46,
+    "category": "Quản lý tài sản, tài chính và an sinh xã hội",
+    "repo": "ngocanhdz/assets_manager",
+    "url": "https://github.com/ngocanhdz/assets_manager",
+    "purpose": "Quản lý tài sản",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 47,
+    "category": "Quản lý tài sản, tài chính và an sinh xã hội",
+    "repo": "phmvnh/dut-equip",
+    "url": "https://github.com/phmvnh/dut-equip",
+    "purpose": "Quản lý trang thiết bị",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 48,
+    "category": "Quản lý tài sản, tài chính và an sinh xã hội",
+    "repo": "tranght2908/du-toan-ngan-sach-cap-xa",
+    "url": "https://github.com/tranght2908/du-toan-ngan-sach-cap-xa",
+    "purpose": "Dự toán ngân sách cấp xã",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 49,
+    "category": "Quản lý tài sản, tài chính và an sinh xã hội",
+    "repo": "phamthihongngoc/CDS-He_thong_tro_cap_xa_hoi",
+    "url": "https://github.com/phamthihongngoc/CDS-He_thong_tro_cap_xa_hoi",
+    "purpose": "Hệ thống trợ cấp xã hội",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 50,
+    "category": "Quản lý tài sản, tài chính và an sinh xã hội",
+    "repo": "ngocphungg/QuanLyBaoTroXaHoi",
+    "url": "https://github.com/ngocphungg/QuanLyBaoTroXaHoi",
+    "purpose": "Quản lý bảo trợ xã hội",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 51,
+    "category": "Truyền thanh, tuyên truyền, chuyển đổi giọng nói",
+    "repo": "daivietpda/AudioBoxReceiver",
+    "url": "https://github.com/daivietpda/AudioBoxReceiver",
+    "purpose": "Tiếp nhận âm thanh",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 52,
+    "category": "Truyền thanh, tuyên truyền, chuyển đổi giọng nói",
+    "repo": "truongjsctdc-beep/Radio_Ip_Project",
+    "url": "https://github.com/truongjsctdc-beep/Radio_Ip_Project",
+    "purpose": "Radio qua mạng IP",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 53,
+    "category": "Truyền thanh, tuyên truyền, chuyển đổi giọng nói",
+    "repo": "laihophiep/AudioBoxReceiver",
+    "url": "https://github.com/laihophiep/AudioBoxReceiver",
+    "purpose": "Thiết bị nhận âm thanh",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 54,
+    "category": "Truyền thanh, tuyên truyền, chuyển đổi giọng nói",
+    "repo": "tramleit/story2audio",
+    "url": "https://github.com/tramleit/story2audio",
+    "purpose": "Chuyển nội dung thành âm thanh",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 55,
+    "category": "Truyền thanh, tuyên truyền, chuyển đổi giọng nói",
+    "repo": "anhduc88vn/story2audio",
+    "url": "https://github.com/anhduc88vn/story2audio",
+    "purpose": "Tạo âm thanh từ văn bản",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 56,
+    "category": "Truyền thanh, tuyên truyền, chuyển đổi giọng nói",
+    "repo": "duongvh86vn/stop-motion-pipeline-studio",
+    "url": "https://github.com/duongvh86vn/stop-motion-pipeline-studio",
+    "purpose": "Quy trình sản xuất nội dung truyền thông",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 57,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "vuloi05/Household-Registration-Management-System",
+    "url": "https://github.com/vuloi05/Household-Registration-Management-System",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 58,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "nguyenoanh97/quanlydancu",
+    "url": "https://github.com/nguyenoanh97/quanlydancu",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 59,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "letuan003273-svg/ql-dan-cu",
+    "url": "https://github.com/letuan003273-svg/ql-dan-cu",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 60,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "hoancchanh-cyber/hethongdancu",
+    "url": "https://github.com/hoancchanh-cyber/hethongdancu",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 61,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "vqlong/HouseholdManager_WinForms",
+    "url": "https://github.com/vqlong/HouseholdManager_WinForms",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 62,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "TestNguyen/qldc",
+    "url": "https://github.com/TestNguyen/qldc",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 63,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "hoangdangit/QuanLyDanCu",
+    "url": "https://github.com/hoangdangit/QuanLyDanCu",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 64,
+    "category": "Quản lý dân cư và hộ gia đình",
+    "repo": "kreazyme/ResidentManage",
+    "url": "https://github.com/kreazyme/ResidentManage",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 65,
+    "category": "Công tác Đảng",
+    "repo": "chihieuvo43/QuanLyDangVien",
+    "url": "https://github.com/chihieuvo43/QuanLyDangVien",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 66,
+    "category": "Công tác Đảng",
+    "repo": "dienlucbinhduong/webdangvien",
+    "url": "https://github.com/dienlucbinhduong/webdangvien",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 67,
+    "category": "Công tác Đảng",
+    "repo": "Thanhkiu1982/Quanlydangvien",
+    "url": "https://github.com/Thanhkiu1982/Quanlydangvien",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 68,
+    "category": "Công tác Đảng",
+    "repo": "yenduc14/Quanlydangvien",
+    "url": "https://github.com/yenduc14/Quanlydangvien",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 69,
+    "category": "Công tác Đảng",
+    "repo": "chibokhcb/quan-ly-dang-vien-khcb",
+    "url": "https://github.com/chibokhcb/quan-ly-dang-vien-khcb",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 70,
+    "category": "Công tác Đảng",
+    "repo": "qlvbxdbd-maker/dangvien-app",
+    "url": "https://github.com/qlvbxdbd-maker/dangvien-app",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 71,
+    "category": "Công tác Đảng",
+    "repo": "joker-bilo/dangvien-dashboard",
+    "url": "https://github.com/joker-bilo/dangvien-dashboard",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 72,
+    "category": "Phần mềm tham khảo về hành chính nghĩa vụ quân sự",
+    "repo": "nguyenthanhson170684-lang/NVQS",
+    "url": "https://github.com/nguyenthanhson170684-lang/NVQS",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 73,
+    "category": "Phần mềm tham khảo về hành chính nghĩa vụ quân sự",
+    "repo": "asherpham/quan-ly-nghia-vu-quan-su",
+    "url": "https://github.com/asherpham/quan-ly-nghia-vu-quan-su",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 74,
+    "category": "Phần mềm tham khảo về hành chính nghĩa vụ quân sự",
+    "repo": "nghiavuquansu/awesome-nghia-vu-quan-su",
+    "url": "https://github.com/nghiavuquansu/awesome-nghia-vu-quan-su",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 75,
+    "category": "Phần mềm tham khảo về hành chính nghĩa vụ quân sự",
+    "repo": "asherpham/YMSA_management_system",
+    "url": "https://github.com/asherpham/YMSA_management_system",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  },
+  {
+    "n": 76,
+    "category": "Phần mềm tham khảo về hành chính nghĩa vụ quân sự",
+    "repo": "nguyenquocanhz/SoTuyenNghiaVu",
+    "url": "https://github.com/nguyenquocanhz/SoTuyenNghiaVu",
+    "purpose": "",
+    "license_status": "Chưa kiểm tra",
+    "repository_status": "Chưa xác minh trực tiếp",
+    "source_code_copied": false
+  }
+]
