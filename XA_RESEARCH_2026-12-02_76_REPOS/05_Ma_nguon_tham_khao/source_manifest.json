@@ -1,0 +1,83 @@
+[
+  {
+    "repo": "nukeviet/module-laws",
+    "source_commit": "033db257bad49ef6eef466b107f3705bebf67801",
+    "license": "GPL-2.0 (kiểm tra điều khoản cụ thể khi tái sử dụng)",
+    "license_url": "https://github.com/nukeviet/module-laws/blob/master/LICENSE",
+    "archive": "nukeviet__module-laws__033db257bad4.tar.gz",
+    "archive_sha256": "77ff2a7898ece2b3b6265da3ac5d77354dbf3bddb1cc101fcaf5386193ac3f1f",
+    "archive_bytes": 106044
+  },
+  {
+    "repo": "hoaquynhtim99/work-schedules",
+    "source_commit": "a9e0fe0574bbad776b94f96fda893ae383f9a99b",
+    "license": "GPL-3.0 (kiểm tra điều khoản cụ thể khi tái sử dụng)",
+    "license_url": "https://github.com/hoaquynhtim99/work-schedules/blob/master/LICENSE",
+    "archive": "hoaquynhtim99__work-schedules__a9e0fe0574bb.tar.gz",
+    "archive_sha256": "e4c01205d1a2dd4f91f22fdf62973acb0e9bcde105aae1532f2979277aaf9ce8",
+    "archive_bytes": 62620
+  },
+  {
+    "repo": "puleeno/diagioihanhchinh",
+    "source_commit": "d5a354fe48f1810b77c08b0e7aba16b2ae0add14",
+    "license": "MIT",
+    "license_url": "https://github.com/puleeno/diagioihanhchinh/blob/master/LICENSE",
+    "archive": "puleeno__diagioihanhchinh__d5a354fe48f1.tar.gz",
+    "archive_sha256": "54fd2bc378c1f832d03b84b103ee261c81e668c69820a516ea71a15547f11b62",
+    "archive_bytes": 41421640
+  },
+  {
+    "repo": "daivietpda/AudioBoxReceiver",
+    "source_commit": "fe1a4fa1adadd240ef2a02b87d88098246f52e08",
+    "license": "GPL-3.0 (kiểm tra điều khoản cụ thể khi tái sử dụng)",
+    "license_url": "https://github.com/daivietpda/AudioBoxReceiver/blob/main/LICENSE",
+    "archive": "daivietpda__AudioBoxReceiver__fe1a4fa1adad.tar.gz",
+    "archive_sha256": "f940ae5af6fa279f586479df2711f21438e57a262ab501af49f96795f93fc368",
+    "archive_bytes": 425544
+  },
+  {
+    "repo": "laihophiep/AudioBoxReceiver",
+    "source_commit": "a20fa26a9d423cebfefe261fc2871fc589584c4c",
+    "license": "GPL-3.0 (kiểm tra điều khoản cụ thể khi tái sử dụng)",
+    "license_url": "https://github.com/laihophiep/AudioBoxReceiver/blob/main/LICENSE",
+    "archive": "laihophiep__AudioBoxReceiver__a20fa26a9d42.tar.gz",
+    "archive_sha256": "c3e90e3653c26be28fa9cd0854c35fc4e0b466083561dd2db3eb8f844d558c68",
+    "archive_bytes": 422185
+  },
+  {
+    "repo": "tramleit/story2audio",
+    "source_commit": "386b97011d0c6c2bce6af175964fb606a4a20557",
+    "license": "MIT",
+    "license_url": "https://github.com/tramleit/story2audio/blob/main/LICENSE",
+    "archive": "tramleit__story2audio__386b97011d0c.tar.gz",
+    "archive_sha256": "3b856c8303800e04261698fede9f4a3ef53fbc673024428b249c9b46eba82ba4",
+    "archive_bytes": 93644
+  },
+  {
+    "repo": "anhduc88vn/story2audio",
+    "source_commit": "386b97011d0c6c2bce6af175964fb606a4a20557",
+    "license": "MIT",
+    "license_url": "https://github.com/anhduc88vn/story2audio/blob/main/LICENSE",
+    "archive": "anhduc88vn__story2audio__386b97011d0c.tar.gz",
+    "archive_sha256": "75542a452e346fafb30c47b90d0bd63f43c1beb14cc2f56357dd920b378952ec",
+    "archive_bytes": 93662
+  },
+  {
+    "repo": "nghiavuquansu/awesome-nghia-vu-quan-su",
+    "source_commit": "2b4a57deee0804dd14a5a2675a066470dfa02cd5",
+    "license": "Unlicense/public domain",
+    "license_url": "https://github.com/nghiavuquansu/awesome-nghia-vu-quan-su/blob/main/LICENSE",
+    "archive": "nghiavuquansu__awesome-nghia-vu-quan-su__2b4a57deee08.tar.gz",
+    "archive_sha256": "652d1552d0ff35987dfc40966079df48b307125bc2b2809abdfb35f63f6ee775",
+    "archive_bytes": 1123
+  },
+  {
+    "repo": "nguyenquocanhz/SoTuyenNghiaVu",
+    "source_commit": "3da221df88ea8757c6e4d1592b16ee45efd1c8b2",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/nguyenquocanhz/SoTuyenNghiaVu/blob/main/LICENSE",
+    "archive": "nguyenquocanhz__SoTuyenNghiaVu__3da221df88ea.tar.gz",
+    "archive_sha256": "be8a07614b325f6953294f0aba5c04f3a4d59141da9503311705f00b33806961",
+    "archive_bytes": 496049
+  }
+]
