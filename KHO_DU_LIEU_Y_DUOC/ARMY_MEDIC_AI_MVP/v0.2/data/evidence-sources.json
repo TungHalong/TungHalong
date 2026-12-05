@@ -1,0 +1,172 @@
+{
+  "sources": [
+    {
+      "id": "VN-GHE-103",
+      "title": "Tạp chí Y Dược học Quân sự, nghiên cứu 188 hạ sĩ quan chiến sĩ mắc ghẻ tại BVQY 103 (2023–2024), số 3/2025",
+      "url": "https://jmpm.vn/index.php/jmpm/article/view/1198",
+      "scope": "observational; sample of treated patients, not incidence",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "WHO-GHE",
+      "title": "WHO Scabies",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/scabies",
+      "scope": "clinical overview/public health",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "WHO-GHE-2026",
+      "title": "WHO Control of scabies: a guide for national programme managers, 28/05/2026",
+      "url": "https://www.who.int/publications/i/item/9789240119505",
+      "scope": "publication landing page verified, full guide not extracted",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-GHE",
+      "title": "CDC Scabies outbreak in institutional settings, 18/12/2025",
+      "url": "https://www.cdc.gov/scabies/php/public-health-strategy/",
+      "scope": "public health",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-NAM",
+      "title": "CDC Ringworm symptoms",
+      "url": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+      "scope": "clinical overview",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-NAM-TX",
+      "title": "CDC Treatment of Ringworm",
+      "url": "https://www.cdc.gov/ringworm/treatment/",
+      "scope": "antifungal class and steroid warning; not a Vietnam regimen",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-NAM-PREV",
+      "title": "CDC Ringworm Prevention",
+      "url": "https://www.cdc.gov/ringworm/aboutemergingringworm/",
+      "scope": "prevention",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-MRSA",
+      "title": "CDC Athletes: MRSA Prevention and Control",
+      "url": "https://www.cdc.gov/mrsa/prevention/athletes.html",
+      "scope": "analogous shared environment",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "US-MIL-SSTI",
+      "title": "CDC EID 2024 skin soft tissue infections in special warfare trainees",
+      "url": "https://wwwnc.cdc.gov/eid/article/30/1/23-0890_article",
+      "scope": "observational foreign setting; no antibiotic prophylaxis recommendation",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "US-MIL-ARI",
+      "title": "Health.mil 01/07/2025 adenovirus outbreak report",
+      "url": "https://health.mil/News/Articles/2025/07/01/MSMR-Adenovirus-Outbreak",
+      "scope": "foreign military context",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-CONG",
+      "title": "CDC Field Epi Manual, Community Congregate Settings",
+      "url": "https://www.cdc.gov/field-epi-manual/php/chapters/community-settings.html",
+      "scope": "public health",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-NORO",
+      "title": "CDC Norovirus prevention",
+      "url": "https://www.cdc.gov/norovirus/prevention/index.html",
+      "scope": "prevention",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "WHO-DENGUE",
+      "title": "WHO Dengue",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+      "scope": "clinical safety",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-MEN",
+      "title": "CDC Meningococcal disease symptoms",
+      "url": "https://www.cdc.gov/meningococcal/symptoms/",
+      "scope": "urgent assessment",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "CDC-CK",
+      "title": "CDC Rhabdomyolysis and Work",
+      "url": "https://www.cdc.gov/niosh/rhabdo/about/",
+      "scope": "heat/exertion risk",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "WHO-BEC",
+      "title": "WHO-ICRC Basic Emergency Care",
+      "url": "https://www.who.int/publications/i/item/9789241513081",
+      "scope": "publication landing page verified, full manual not extracted",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "NLM-LAB",
+      "title": "MedlinePlus Understanding Lab Results",
+      "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+      "scope": "reference range limitations",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "NLM-CBC",
+      "title": "MedlinePlus CBC",
+      "url": "https://www.medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+      "scope": "test overview",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "NLM-CMP",
+      "title": "MedlinePlus CMP",
+      "url": "https://medlineplus.gov/lab-tests/comprehensive-metabolic-panel-cmp/",
+      "scope": "test overview",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "NLM-UA",
+      "title": "MedlinePlus Urinalysis",
+      "url": "https://medlineplus.gov/urinalysis.html",
+      "scope": "test overview",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    },
+    {
+      "id": "FHIR-R4",
+      "title": "HL7 FHIR R4 Observation",
+      "url": "https://www.hl7.org/fhir/R4/observation.html",
+      "scope": "data model; verify license before reuse",
+      "checked": "2026-12-05",
+      "review_status": "research_source_not_locally_approved"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "scope": "JavaScript function logic executed in Code Mode with synthetic inputs; no real OCR, Node/browser, clinical validation",
+  "passed": 34,
+  "total": 34,
+  "results": [
+    {
+      "name": "decimal_comma",
+      "pass": true
+    },
+    {
+      "name": "decimal_dot",
+      "pass": true
+    },
+    {
+      "name": "ambiguous_thousands",
+      "pass": true
+    },
+    {
+      "name": "inequality_unsupported",
+      "pass": true
+    },
+    {
+      "name": "blank",
+      "pass": true
+    },
+    {
+      "name": "ocr_letter",
+      "pass": true
+    },
+    {
+      "name": "nan",
+      "pass": true
+    },
+    {
+      "name": "within",
+      "pass": true
+    },
+    {
+      "name": "high",
+      "pass": true
+    },
+    {
+      "name": "low",
+      "pass": true
+    },
+    {
+      "name": "equal_bound",
+      "pass": true
+    },
+    {
+      "name": "missing_unit",
+      "pass": true
+    },
+    {
+      "name": "wrong_unit",
+      "pass": true
+    },
+    {
+      "name": "missing_reference",
+      "pass": true
+    },
+    {
+      "name": "foreign_reference",
+      "pass": true
+    },
+    {
+      "name": "inapplicable_reference",
+      "pass": true
+    },
+    {
+      "name": "reversed_range",
+      "pass": true
+    },
+    {
+      "name": "ocr_unconfirmed",
+      "pass": true
+    },
+    {
+      "name": "patient_mismatch",
+      "pass": true
+    },
+    {
+      "name": "preliminary",
+      "pass": true
+    },
+    {
+      "name": "report_disagreement",
+      "pass": true
+    },
+    {
+      "name": "critical_verified",
+      "pass": true
+    },
+    {
+      "name": "critical_persists_without_reference",
+      "pass": true
+    },
+    {
+      "name": "critical_unverified",
+      "pass": true
+    },
+    {
+      "name": "qual_expected",
+      "pass": true
+    },
+    {
+      "name": "qual_abnormal",
+      "pass": true
+    },
+    {
+      "name": "qual_unknown",
+      "pass": true
+    },
+    {
+      "name": "qual_missing_allowed",
+      "pass": true
+    },
+    {
+      "name": "trend_same_context",
+      "pass": true
+    },
+    {
+      "name": "trend_different_lab",
+      "pass": true
+    },
+    {
+      "name": "trend_different_person",
+      "pass": true
+    },
+    {
+      "name": "trend_method",
+      "pass": true
+    },
+    {
+      "name": "trend_no_time_order",
+      "pass": true
+    },
+    {
+      "name": "trend_unreviewed",
+      "pass": true
+    }
+  ]
+}
