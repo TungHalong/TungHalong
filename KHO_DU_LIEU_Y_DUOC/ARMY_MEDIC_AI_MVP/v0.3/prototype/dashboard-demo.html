@@ -1,0 +1,169 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ARMY MEDIC AI – Dashboard thử nghiệm</title><style>body{font:15px system-ui,sans-serif;background:#f4f7f7;color:#17332f;margin:0}main{max-width:1050px;margin:auto;padding:24px}header{border-bottom:1px solid #ccdcd8;margin-bottom:20px}h1{font-size:24px}small{color:#506762}.warning{border-left:4px solid #a76818;background:#fff6e7;padding:12px}.filters,.cards{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.tile,.panel{background:white;border:1px solid #dce7e3;border-radius:12px;padding:16px}.tile{flex:1;min-width:120px}.num{font-size:30px;font-weight:bold;color:#136b61}.panel{margin-bottom:16px}.bar{height:12px;border-radius:6px;background:#19796d;margin:5px 0 12px}input,select{font:inherit;padding:8px;border:1px solid #b9ceca;border-radius:6px;max-width:100%}label{display:grid;gap:4px}#status{color:#a53c20}h2{font-size:18px}</style><main><header><h1>ARMY MEDIC AI · Sổ khám bệnh</h1><p><small>Dashboard V0.3 · Dữ liệu hoàn toàn giả lập</small></p></header><p class="warning">BẢN THỬ NGHIỆM – KHÔNG NHẬP DỮ LIỆU THẬT. Không phải phần mềm khám chữa bệnh đã nghiệm thu.</p><div class="filters"><label>Từ ngày<input type="date" id="from" value="2026-12-05"></label><label>Đến ngày<input type="date" id="to" value="2026-12-05"></label><label>Đơn vị giả lập<select id="unit"><option value="">Toàn phạm vi</option><option value="C1">Đại đội mẫu 1</option><option value="C2">Đại đội mẫu 2</option><option value="B1">Trung đội mẫu 1</option><option value="B2">Trung đội mẫu 2</option></select></label></div><div id="status" role="status"></div><div class="cards" id="cards"></div><section class="panel"><h2>Lượt khám theo ngày</h2><div id="days"></div></section><section class="panel"><h2>Lượt khám theo nhóm bệnh chính</h2><div id="groups"></div></section><p><small>Không tính hồ sơ nháp/hủy vào lượt khám. Không suy quân số ốm từ lượt khám. Xuất chính thức bị khóa vì chưa có mẫu chuyên ngành xác minh.</small></p></main><script>function validDay(d){
+ if(typeof d!=="string"||! /^\d{4}-\d{2}-\d{2}$/.test(d))return false;
+ const t=Date.parse(d+"T00:00:00Z");
+ return Number.isFinite(t)&&new Date(t).toISOString().slice(0,10)===d;
+}
+function dayOf(iso){
+ if(typeof iso!=="string"||! /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?(?:Z|[+-]\d{2}:\d{2})$/.test(iso)||!validDay(iso.slice(0,10)))return null;
+ const t=Date.parse(iso);
+ if(!Number.isFinite(t))return null;
+ return new Date(t+7*3600000).toISOString().slice(0,10);
+}
+function summarizeVisits(rows,filter,scope){
+ const empty=(state)=>({state,visits:0,uniquePatients:0,newVisits:0,followUps:0,unknownVisitType:0,referrals:0,emergencyReferrals:0,unitCare:0,byDay:{},byGroup:{},drafts:0});
+ if(!scope||scope.role!=="synthetic_dashboard_reviewer"||!Array.isArray(scope.unitIds)||!scope.unitIds.length)return empty("DENIED");
+ if(!Array.isArray(rows)||!filter||!validDay(filter.from)||!validDay(filter.to)||filter.from>filter.to)return empty("INVALID_FILTER");
+ if(filter.unitId&&!scope.unitIds.includes(filter.unitId))return empty("DENIED");
+ const allowed=new Set(scope.unitIds),seen=new Map(),people=new Set(),out=empty("OK");
+ const statuses=new Set(["approved","draft","void"]);
+ const validText=x=>typeof x==="string"&&x.trim().length>0;
+ for(const r of rows){
+  if(!r||!validText(r.id)||!Number.isInteger(r.revision)||r.revision<1||!statuses.has(r.status))return empty("INVALID_ROW");
+  const last=seen.get(r.id);
+  if(last&&r.revision===last.revision)return empty("DUPLICATE_REVISION");
+  if(!last||r.revision>last.revision)seen.set(r.id,r);
+ }
+ for(const r of seen.values()){
+  if(r.status==="void")continue;
+  if(!Array.isArray(r.unitPath)||!r.unitPath.length||r.unitPath.some(x=>!validText(x)))return empty("INVALID_UNIT");
+  if(!r.unitPath.some(x=>allowed.has(x)))continue;
+  if(filter.unitId&&!r.unitPath.includes(filter.unitId))continue;
+  const d=dayOf(r.visitedAt);
+  if(!d)return empty("INVALID_DATE");
+  if(d<filter.from||d>filter.to)continue;
+  if(r.status==="draft"){out.drafts++;continue}
+  if(!validText(r.patientKey)||!validText(r.group)||!["new","follow_up","unknown"].includes(r.visitType)||!["unit_care","advice","referral","emergency_referral","other"].includes(r.disposition))return empty("INVALID_APPROVED_ROW");
+  if(!/^[A-Z][A-Z0-9_]{0,39}$/.test(r.group))return empty("INVALID_GROUP");
+  out.visits++;people.add(r.patientKey);
+  out.byDay[d]=(out.byDay[d]||0)+1;
+  out.byGroup[r.group]=(out.byGroup[r.group]||0)+1;
+  if(r.visitType==="new")out.newVisits++;else if(r.visitType==="follow_up")out.followUps++;else out.unknownVisitType++;
+  if(r.disposition==="referral"||r.disposition==="emergency_referral")out.referrals++;
+  if(r.disposition==="emergency_referral")out.emergencyReferrals++;
+  if(r.disposition==="unit_care")out.unitCare++;
+ }
+ out.uniquePatients=people.size;
+ return out;
+}
+function exportStatus(template,requestedMode){
+ if(requestedMode==="official")return {state:"BLOCKED_OFFICIAL_EXPORT",reason:"Prototype has no authenticated approved template, renderer, signature or verification"};
+ if(requestedMode==="preview"&&template&&typeof template.internal_id==="string")return {state:"DEMO_PREVIEW_ONLY",watermark:"MẪU THỬ NGHIỆM – KHÔNG CÓ GIÁ TRỊ SỬ DỤNG"};
+ return {state:"DENIED"};
+}
+function measurementStatus(m){
+ if(!m||!["measured","not_measured"].includes(m.status))return "REVIEW";
+ if(m.status==="not_measured")return m.value===null&&typeof m.reason==="string"&&m.reason.trim()?"NOT_MEASURED":"REVIEW";
+ if(typeof m.value!=="number"||!Number.isFinite(m.value)||typeof m.unit!=="string"||!m.unit.trim()||!dayOf(m.measuredAt)||typeof m.method!=="string"||!m.method.trim())return "REVIEW";
+ return "RECORDED_NOT_CLINICALLY_INTERPRETED";
+}
+const fixtures=[
+  {
+    "id": "V1",
+    "revision": 1,
+    "status": "approved",
+    "patientKey": "DEMO-A",
+    "unitPath": [
+      "D1",
+      "C1",
+      "B1"
+    ],
+    "visitedAt": "2026-12-04T18:00:00Z",
+    "group": "DERM",
+    "visitType": "new",
+    "disposition": "unit_care"
+  },
+  {
+    "id": "V2",
+    "revision": 1,
+    "status": "approved",
+    "patientKey": "DEMO-A",
+    "unitPath": [
+      "D1",
+      "C1",
+      "B1"
+    ],
+    "visitedAt": "2026-12-05T09:00:00+07:00",
+    "group": "DERM",
+    "visitType": "follow_up",
+    "disposition": "advice"
+  },
+  {
+    "id": "V3",
+    "revision": 1,
+    "status": "approved",
+    "patientKey": "DEMO-B",
+    "unitPath": [
+      "D1",
+      "C2",
+      "B2"
+    ],
+    "visitedAt": "2026-12-05T11:00:00+07:00",
+    "group": "RESP",
+    "visitType": "new",
+    "disposition": "referral"
+  },
+  {
+    "id": "V4",
+    "revision": 1,
+    "status": "draft",
+    "unitPath": [
+      "D1",
+      "C2",
+      "B2"
+    ],
+    "visitedAt": "2026-12-05T11:00:00+07:00"
+  },
+  {
+    "id": "V5",
+    "revision": 1,
+    "status": "approved",
+    "patientKey": "DEMO-C",
+    "unitPath": [
+      "D1",
+      "C1",
+      "B1"
+    ],
+    "visitedAt": "2026-12-05T12:00:00+07:00",
+    "group": "GI",
+    "visitType": "new",
+    "disposition": "unit_care"
+  },
+  {
+    "id": "V5",
+    "revision": 2,
+    "status": "void"
+  },
+  {
+    "id": "V6",
+    "revision": 1,
+    "status": "approved",
+    "patientKey": "DEMO-D",
+    "unitPath": [
+      "D2",
+      "C3"
+    ],
+    "visitedAt": "2026-12-05T12:00:00+07:00",
+    "group": "GI",
+    "visitType": "new",
+    "disposition": "emergency_referral"
+  },
+  {
+    "id": "V7",
+    "revision": 1,
+    "status": "approved",
+    "patientKey": "DEMO-E",
+    "unitPath": [
+      "D1",
+      "C2",
+      "B2"
+    ],
+    "visitedAt": "2026-12-06T00:00:00+07:00",
+    "group": "GI",
+    "visitType": "new",
+    "disposition": "unit_care"
+  }
+]
+;const scope={role:"synthetic_dashboard_reviewer",unitIds:["D1","C1","C2","B1","B2"]};
+const $=id=>document.getElementById(id);const labels={DERM:"Da liễu",RESP:"Hô hấp",GI:"Tiêu hóa"};
+function render(){const s=summarizeVisits(fixtures,{from:$("from").value,to:$("to").value,unitId:$("unit").value},scope);$("status").textContent=s.state==="OK"?"":"Bộ lọc hoặc dữ liệu chưa hợp lệ.";const cards=$("cards");cards.replaceChildren();if(s.state!=="OK"){$("days").replaceChildren();$("groups").replaceChildren();return}for(const [name,n] of [["Lượt khám",s.visits],["Người khám",s.uniquePatients],["Khám mới",s.newVisits],["Tái khám",s.followUps],["Chuyển tuyến",s.referrals],["Xử trí tại đơn vị",s.unitCare],["Nháp",s.drafts]]){const el=document.createElement("div");el.className="tile";const label=document.createElement("div");label.textContent=name;const num=document.createElement("div");num.className="num";num.textContent=n;el.append(label,num);cards.append(el)}for(const [id,counts] of [["days",s.byDay],["groups",s.byGroup]]){const el=$(id);el.replaceChildren();for(const [k,v] of Object.entries(counts).sort()){const label=document.createElement("div");label.textContent=(labels[k]||k)+": "+v;const bar=document.createElement("div");bar.className="bar";bar.style.width=(100*v/Math.max(1,s.visits))+"%";el.append(label,bar)}if(!el.childNodes.length)el.textContent="Không có lượt khám xác nhận trong kỳ."}}
+for(const id of ["from","to","unit"])$(id).addEventListener("change",render);render();</script></html>

@@ -1,0 +1,122 @@
+{
+  "notice": "No official template verified; all exports blocked",
+  "forms": [
+    {
+      "internal_id": "F01",
+      "title": "Sổ theo dõi khám bệnh, chữa bệnh hằng ngày",
+      "kind": "specialized",
+      "verification": "Cục Quân y/quân y cấp trên xác nhận bản đang áp dụng",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F02",
+      "title": "Phiếu khám bệnh/phiếu theo dõi khám bệnh",
+      "kind": "specialized",
+      "verification": "Xác nhận có mẫu riêng và phạm vi áp dụng",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F03",
+      "title": "Đơn thuốc ngoại trú",
+      "kind": "prescription",
+      "verification": "Đối chiếu Thông tư 26/2025/TT-BYT, phạm vi hành nghề và mẫu quân y áp dụng",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F04",
+      "title": "Phiếu/sổ cấp phát thuốc",
+      "kind": "specialized",
+      "verification": "Mẫu chuyên ngành và nghiệp vụ kho",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F05",
+      "title": "Phiếu theo dõi điều trị/tái khám",
+      "kind": "specialized",
+      "verification": "Xác nhận mẫu và đối tượng",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F06",
+      "title": "Giấy giới thiệu hoặc phiếu chuyển cơ sở khám chữa bệnh",
+      "kind": "specialized",
+      "verification": "Đối chiếu TT21/2025/TT-BQP, TT63/2025/TT-BQP, thẩm quyền",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F07",
+      "title": "Báo cáo tình hình khám, bệnh tật và quân số ốm",
+      "kind": "administrative_or_specialized",
+      "verification": "Xác định báo cáo thống kê chuyên ngành thực tế; không gán mã chính thức",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F08",
+      "title": "Báo cáo cấp phát thuốc, chăm sóc sức khỏe ban đầu",
+      "kind": "administrative_or_specialized",
+      "verification": "Xác định mẫu chuyên ngành và căn cứ tài chính BHYT",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    },
+    {
+      "internal_id": "F09",
+      "title": "Báo cáo cụm ca bệnh nghi lây lan",
+      "kind": "administrative_or_specialized",
+      "verification": "Xác nhận quy trình và mẫu báo cáo chuyên môn",
+      "official_code": null,
+      "issuing_document": null,
+      "version": null,
+      "template_sha256": null,
+      "original_file": null,
+      "status": "pending_original_and_review",
+      "official_export_enabled": false
+    }
+  ]
+}

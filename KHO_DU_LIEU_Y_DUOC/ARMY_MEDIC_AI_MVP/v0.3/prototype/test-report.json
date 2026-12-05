@@ -1,0 +1,135 @@
+{
+  "scope": "Functions executed in Code Mode with synthetic fixtures; HTML not browser tested; no clinical or legal validation",
+  "passed": 32,
+  "total": 32,
+  "results": [
+    {
+      "name": "timezone_day",
+      "pass": true
+    },
+    {
+      "name": "invalid_calendar",
+      "pass": true
+    },
+    {
+      "name": "missing_offset",
+      "pass": true
+    },
+    {
+      "name": "visit_count",
+      "pass": true
+    },
+    {
+      "name": "unique_patient_count",
+      "pass": true
+    },
+    {
+      "name": "new_followup",
+      "pass": true
+    },
+    {
+      "name": "draft_excluded",
+      "pass": true
+    },
+    {
+      "name": "void_excluded",
+      "pass": true
+    },
+    {
+      "name": "referral",
+      "pass": true
+    },
+    {
+      "name": "unit_care",
+      "pass": true
+    },
+    {
+      "name": "group_counts",
+      "pass": true
+    },
+    {
+      "name": "day_count",
+      "pass": true
+    },
+    {
+      "name": "scope_exclusion",
+      "pass": true
+    },
+    {
+      "name": "no_scope",
+      "pass": true
+    },
+    {
+      "name": "company_filter",
+      "pass": true
+    },
+    {
+      "name": "platoon_filter",
+      "pass": true
+    },
+    {
+      "name": "period_filter",
+      "pass": true
+    },
+    {
+      "name": "reverse_dates",
+      "pass": true
+    },
+    {
+      "name": "invalid_date_range",
+      "pass": true
+    },
+    {
+      "name": "duplicate_revision",
+      "pass": true
+    },
+    {
+      "name": "revision_replaces",
+      "pass": true
+    },
+    {
+      "name": "invalid_group",
+      "pass": true
+    },
+    {
+      "name": "missing_patient",
+      "pass": true
+    },
+    {
+      "name": "no_identity_in_output",
+      "pass": true
+    },
+    {
+      "name": "official_export_blocked",
+      "pass": true
+    },
+    {
+      "name": "fake_approved_still_blocked",
+      "pass": true
+    },
+    {
+      "name": "preview_watermarked",
+      "pass": true
+    },
+    {
+      "name": "measured",
+      "pass": true
+    },
+    {
+      "name": "not_measured",
+      "pass": true
+    },
+    {
+      "name": "no_fake_zero",
+      "pass": true
+    },
+    {
+      "name": "missing_measurement_unit",
+      "pass": true
+    },
+    {
+      "name": "missing_method",
+      "pass": true
+    }
+  ]
+}

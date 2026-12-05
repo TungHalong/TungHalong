@@ -1,0 +1,286 @@
+{
+  "count": 40,
+  "scope": "Internal field specification, not official forms",
+  "fields": [
+    {
+      "section": "identity",
+      "key": "patient_id",
+      "label": "Mã người bệnh nội bộ",
+      "requirement": "required",
+      "note": "immutable local ID; no personal data in repository"
+    },
+    {
+      "section": "identity",
+      "key": "full_name",
+      "label": "Họ và tên",
+      "requirement": "required",
+      "note": "store encrypted in private database"
+    },
+    {
+      "section": "identity",
+      "key": "birth_date",
+      "label": "Ngày tháng năm sinh",
+      "requirement": "conditional",
+      "note": "needed for age-appropriate care"
+    },
+    {
+      "section": "identity",
+      "key": "sex",
+      "label": "Giới tính liên quan khám",
+      "requirement": "conditional",
+      "note": "when needed clinically"
+    },
+    {
+      "section": "identity",
+      "key": "population",
+      "label": "Đối tượng quân nhân/nhân dân",
+      "requirement": "required",
+      "note": "military/civilian"
+    },
+    {
+      "section": "identity",
+      "key": "rank",
+      "label": "Cấp bậc",
+      "requirement": "military",
+      "note": "snapshot at encounter"
+    },
+    {
+      "section": "identity",
+      "key": "position",
+      "label": "Chức vụ",
+      "requirement": "military",
+      "note": "snapshot at encounter"
+    },
+    {
+      "section": "identity",
+      "key": "unit_path",
+      "label": "Đơn vị",
+      "requirement": "military",
+      "note": "stable IDs and snapshots: trung đội/đại đội/tiểu đoàn/cấp trên; allow equivalent structure"
+    },
+    {
+      "section": "identity",
+      "key": "insurance_id",
+      "label": "Số/mã thẻ BHYT",
+      "requirement": "conditional",
+      "note": "string, not number; preserve zeros; status unknown/missing/verified; no care delay in emergency"
+    },
+    {
+      "section": "identity",
+      "key": "insurance_verified_at",
+      "label": "Ngày xác minh BHYT",
+      "requirement": "conditional",
+      "note": "never infer coverage from ID"
+    },
+    {
+      "section": "visit",
+      "key": "encounter_id",
+      "label": "Mã lượt khám",
+      "requirement": "required",
+      "note": "unique; not patient ID"
+    },
+    {
+      "section": "visit",
+      "key": "episode_id",
+      "label": "Mã đợt bệnh",
+      "requirement": "optional",
+      "note": "link follow-up if clinician confirms"
+    },
+    {
+      "section": "visit",
+      "key": "visited_at",
+      "label": "Giờ phút ngày tháng năm khám",
+      "requirement": "required",
+      "note": "ISO instant with offset; reporting Asia/Ho_Chi_Minh"
+    },
+    {
+      "section": "visit",
+      "key": "visit_type",
+      "label": "Khám mới/tái khám",
+      "requirement": "required",
+      "note": "new/follow-up/unknown"
+    },
+    {
+      "section": "visit",
+      "key": "symptom_report",
+      "label": "Biểu hiện quân nhân tự ghi nhận",
+      "requirement": "required",
+      "note": "verbatim patient report separated from clinician findings"
+    },
+    {
+      "section": "visit",
+      "key": "onset",
+      "label": "Thời gian khởi phát",
+      "requirement": "conditional",
+      "note": "unknown explicit"
+    },
+    {
+      "section": "visit",
+      "key": "history",
+      "label": "Tiền sử bệnh, dị ứng, thuốc đã dùng",
+      "requirement": "conditional",
+      "note": "explicit missing/unknown, not normal"
+    },
+    {
+      "section": "exam",
+      "key": "temperature",
+      "label": "Nhiệt độ",
+      "requirement": "conditional",
+      "note": "Celsius; measurement site/method/time; if not measured record reason; never infer from photo"
+    },
+    {
+      "section": "exam",
+      "key": "blood_pressure",
+      "label": "Huyết áp tâm thu/tâm trương",
+      "requirement": "conditional",
+      "note": "mmHg; cuff/position/time; repeated reading"
+    },
+    {
+      "section": "exam",
+      "key": "pulse",
+      "label": "Mạch",
+      "requirement": "conditional",
+      "note": "beats/min, method/time"
+    },
+    {
+      "section": "exam",
+      "key": "respiratory_rate",
+      "label": "Nhịp thở",
+      "requirement": "conditional",
+      "note": "manual count, breaths/min"
+    },
+    {
+      "section": "exam",
+      "key": "general",
+      "label": "Toàn trạng, ý thức, dấu hiệu nguy hiểm",
+      "requirement": "required_for_review",
+      "note": "clinician observation, not algorithmic diagnosis"
+    },
+    {
+      "section": "exam",
+      "key": "auscultation",
+      "label": "Nghe tim phổi",
+      "requirement": "conditional",
+      "note": "findings or not examined; not autofill normal"
+    },
+    {
+      "section": "exam",
+      "key": "exam_notes",
+      "label": "Khám, nhìn, sờ và các dấu hiệu thực thể",
+      "requirement": "conditional",
+      "note": "within scope and training"
+    },
+    {
+      "section": "exam",
+      "key": "skin_description",
+      "label": "Vị trí, kích thước, đặc điểm tổn thương",
+      "requirement": "conditional",
+      "note": "appearance, onset, spread, pain/itch, scale, vesicles, purulence"
+    },
+    {
+      "section": "exam",
+      "key": "image_ref",
+      "label": "Ảnh tổn thương",
+      "requirement": "optional",
+      "note": "local encrypted, permitted access, consent/legal basis; no face/ID in search query"
+    },
+    {
+      "section": "exam",
+      "key": "image_review",
+      "label": "Đối chiếu ảnh tham khảo",
+      "requirement": "optional",
+      "note": "descriptive similarity and sources only; clinician records findings; no diagnostic probabilities"
+    },
+    {
+      "section": "exam",
+      "key": "lab_report_ref",
+      "label": "Phiếu xét nghiệm tuyến trên",
+      "requirement": "optional",
+      "note": "verified original and v0.2 output; separate source"
+    },
+    {
+      "section": "conclusion",
+      "key": "clinical_conclusion",
+      "label": "Kết luận quân y",
+      "requirement": "required_for_review",
+      "note": "human clinician within licensed scope"
+    },
+    {
+      "section": "conclusion",
+      "key": "diagnosis_status",
+      "label": "Tình trạng kết luận",
+      "requirement": "required_for_review",
+      "note": "symptom_only/suspected/confirmed/undetermined; no AI final diagnosis"
+    },
+    {
+      "section": "conclusion",
+      "key": "group",
+      "label": "Nhóm bệnh chính đã ghi nhận",
+      "requirement": "required_for_review",
+      "note": "one primary group or unknown; secondary groups separate"
+    },
+    {
+      "section": "conclusion",
+      "key": "disposition",
+      "label": "Hướng xử trí",
+      "requirement": "required_for_review",
+      "note": "unit care, advice, referral, emergency referral, other"
+    },
+    {
+      "section": "conclusion",
+      "key": "follow_up",
+      "label": "Hẹn khám lại, theo dõi",
+      "requirement": "conditional",
+      "note": "record human decision"
+    },
+    {
+      "section": "conclusion",
+      "key": "work_status",
+      "label": "Tình trạng nghỉ/hoạt động",
+      "requirement": "conditional",
+      "note": "only authorized decision; separate from encounter statistics"
+    },
+    {
+      "section": "conclusion",
+      "key": "clinician_id",
+      "label": "Người thăm khám và kết luận",
+      "requirement": "required_for_review",
+      "note": "verified identity, authority, scope"
+    },
+    {
+      "section": "conclusion",
+      "key": "approved_at",
+      "label": "Thời điểm xác nhận",
+      "requirement": "required_for_review",
+      "note": "immutable revision with audit"
+    },
+    {
+      "section": "medication",
+      "key": "prescription_ref",
+      "label": "Đơn thuốc hoặc chỉ định",
+      "requirement": "conditional",
+      "note": "clinician-authorized; no prescription if not indicated or not authorized"
+    },
+    {
+      "section": "medication",
+      "key": "dispense_ref",
+      "label": "Phiếu cấp thuốc thực tế",
+      "requirement": "conditional",
+      "note": "separate stock transactions; no automatic dispense"
+    },
+    {
+      "section": "medication",
+      "key": "external_rx_ref",
+      "label": "Đơn ngoài hoặc đề xuất bổ sung",
+      "requirement": "conditional",
+      "note": "distinguish authorized prescription vs supply request"
+    },
+    {
+      "section": "audit",
+      "key": "revision",
+      "label": "Phiên bản hồ sơ",
+      "requirement": "required",
+      "note": "append-only correction; void reason and actor"
+    }
+  ]
+}

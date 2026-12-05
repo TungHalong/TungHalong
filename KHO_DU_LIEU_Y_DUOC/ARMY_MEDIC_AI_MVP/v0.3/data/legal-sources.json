@@ -1,0 +1,74 @@
+{
+  "sources": [
+    {
+      "id": "ND30",
+      "number": "30/2020/NĐ-CP",
+      "date": "05/03/2020",
+      "scope": "Văn thư; hồ sơ thể thức văn bản hành chính",
+      "url": "https://vanban.chinhphu.vn/?docid=199378&pageid=27160",
+      "status": "identified",
+      "checked_at": "2026-12-05",
+      "requires_current_applicability_review": true
+    },
+    {
+      "id": "TT68",
+      "number": "68/2023/TT-BQP",
+      "date": "25/09/2023",
+      "scope": "Quy chế văn thư BQP; cần bản đầy đủ và phụ lục được phép khai thác",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/van-phong-bo-quoc-phong-quan-triet-mot-so-van-ban-ve-cong-tac-van-thu-bao-mat-luu-tru-753305",
+      "status": "identity_verified_full_text_pending",
+      "checked_at": "2026-12-05",
+      "requires_current_applicability_review": true
+    },
+    {
+      "id": "TT63",
+      "number": "63/2025/TT-BQP",
+      "date": "01/07/2025",
+      "scope": "BHYT trong BQP; không phải bộ mẫu sổ khám bệnh hằng ngày",
+      "url": "https://vbpl.moj.gov.vn/boquocphong/Pages/vbpq-toanvan.aspx?ItemID=179772",
+      "status": "identified",
+      "checked_at": "2026-12-05",
+      "requires_current_applicability_review": true
+    },
+    {
+      "id": "TT21",
+      "number": "21/2025/TT-BQP",
+      "date": "14/04/2025",
+      "scope": "Phạm vi kỹ thuật; cơ sở cấp ban đầu có/không có bác sĩ; chuyển người bệnh",
+      "url": "https://vbpl.moj.gov.vn/bonoivu/Pages/vbpq-toanvan.aspx?ItemID=177730",
+      "status": "identified",
+      "checked_at": "2026-12-05",
+      "requires_current_applicability_review": true
+    },
+    {
+      "id": "TT26",
+      "number": "26/2025/TT-BYT",
+      "date": "30/06/2025",
+      "scope": "Đơn thuốc ngoại trú; xác định mẫu và thẩm quyền áp dụng",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=214386&orggroupid=4&pageid=27160",
+      "status": "identified",
+      "checked_at": "2026-12-05",
+      "requires_current_applicability_review": true
+    },
+    {
+      "id": "L15",
+      "number": "15/2023/QH15",
+      "date": "09/01/2023",
+      "scope": "Luật Khám bệnh, chữa bệnh",
+      "url": "https://vanban.chinhphu.vn/default.aspx?classid=1&docid=207396&orggroupid=1&pageid=27160",
+      "status": "identified",
+      "checked_at": "2026-12-05",
+      "requires_current_applicability_review": true
+    },
+    {
+      "id": "L91",
+      "number": "91/2025/QH15",
+      "date": "26/06/2025",
+      "scope": "Bảo vệ dữ liệu cá nhân; hiệu lực 01/01/2026",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=214590&pageid=27160&typegroupid=",
+      "status": "identified",
+      "checked_at": "2026-12-05",
+      "requires_current_applicability_review": true
+    }
+  ]
+}
