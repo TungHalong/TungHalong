@@ -1,0 +1,83 @@
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/openemr__openemr"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/openemr__openemr
+	url = https://github.com/openemr/openemr.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/openmrs__openmrs-core"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/openmrs__openmrs-core
+	url = https://github.com/openmrs/openmrs-core.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/Bahmni__bahmni-core"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/Bahmni__bahmni-core
+	url = https://github.com/Bahmni/bahmni-core.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/banda-health__openmrs-module-openhmis.pharmacy"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/banda-health__openmrs-module-openhmis.pharmacy
+	url = https://github.com/banda-health/openmrs-module-openhmis.pharmacy.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/msupply-foundation__open-msupply"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/msupply-foundation__open-msupply
+	url = https://github.com/msupply-foundation/open-msupply.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/openboxes__openboxes"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/openboxes__openboxes
+	url = https://github.com/openboxes/openboxes.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/dhis2__dhis2-core"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/dhis2__dhis2-core
+	url = https://github.com/dhis2/dhis2-core.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/SORMAS-Foundation__SORMAS-Project"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/SORMAS-Foundation__SORMAS-Project
+	url = https://github.com/SORMAS-Foundation/SORMAS-Project.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/medic__cht-core"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/medic__cht-core
+	url = https://github.com/medic/cht-core.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/WorldHealthOrganization__smart-immunizations"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/WorldHealthOrganization__smart-immunizations
+	url = https://github.com/WorldHealthOrganization/smart-immunizations.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/HL7__fhir"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/HL7__fhir
+	url = https://github.com/HL7/fhir.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/WorldHealthOrganization__godata"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/WorldHealthOrganization__godata
+	url = https://github.com/WorldHealthOrganization/godata.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/WorldHealthOrganization__GoDataSource-MobileApp"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/WorldHealthOrganization__GoDataSource-MobileApp
+	url = https://github.com/WorldHealthOrganization/GoDataSource-MobileApp.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/opensrp__fhircore"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/opensrp__fhircore
+	url = https://github.com/opensrp/fhircore.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/norwegianredcross__first-aid"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/norwegianredcross__first-aid
+	url = https://github.com/norwegianredcross/first-aid.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/amida-tech__rxnorm-js"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/amida-tech__rxnorm-js
+	url = https://github.com/amida-tech/rxnorm-js.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/upstream/ikmdev__rxnorm-data"]
+	path = KHO_DU_LIEU_Y_DUOC/upstream/ikmdev__rxnorm-data
+	url = https://github.com/ikmdev/rxnorm-data.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource-API"]
+	path = KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource-API
+	url = https://github.com/WorldHealthOrganization/GoDataSource-API.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource-FrontEnd"]
+	path = KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource-FrontEnd
+	url = https://github.com/WorldHealthOrganization/GoDataSource-FrontEnd.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource-Installers"]
+	path = KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource-Installers
+	url = https://github.com/WorldHealthOrganization/GoDataSource-Installers.git
+
+[submodule "KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource_PushNotificationServer"]
+	path = KHO_DU_LIEU_Y_DUOC/companion/WorldHealthOrganization__GoDataSource_PushNotificationServer
+	url = https://github.com/WorldHealthOrganization/GoDataSource_PushNotificationServer.git
