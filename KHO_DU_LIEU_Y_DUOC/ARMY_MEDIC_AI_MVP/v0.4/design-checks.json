@@ -1,0 +1,39 @@
+{
+  "scope": "Static checks executed against authored configuration only; not software or clinical validation",
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "name": "single_deployment_target",
+      "pass": true
+    },
+    {
+      "name": "ward_disabled",
+      "pass": true
+    },
+    {
+      "name": "modules_preserved",
+      "pass": true
+    },
+    {
+      "name": "unique_module_ids",
+      "pass": true
+    },
+    {
+      "name": "clinical_review_only",
+      "pass": true
+    },
+    {
+      "name": "official_exports_blocked",
+      "pass": true
+    },
+    {
+      "name": "private_data_guard",
+      "pass": true
+    },
+    {
+      "name": "external_lab_only",
+      "pass": true
+    }
+  ]
+}

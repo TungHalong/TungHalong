@@ -1,0 +1,146 @@
+{
+  "version": "0.4.0",
+  "status": "design_only",
+  "effective_design_date": "2026-12-05",
+  "deployment_target": "battalion_medical_service",
+  "deployment_modes": {
+    "battalion": true,
+    "company": false,
+    "platoon": false,
+    "ward": false,
+    "regimental_hospital": false
+  },
+  "population": [
+    "military_personnel",
+    "civilian_assistance_within_authorized_scope"
+  ],
+  "organization": {
+    "care_site_level": "battalion",
+    "patient_unit_hierarchy": [
+      "platoon",
+      "company",
+      "battalion"
+    ],
+    "higher_level": "referral_and_authorized_reports_only",
+    "equivalent_unit": "not_enabled_by_default"
+  },
+  "modules": [
+    {
+      "id": "M01",
+      "name": "Dashboard",
+      "scope": "Aggregate encounter and treatment status; counts by day and organizational level; no identities by default"
+    },
+    {
+      "id": "M02",
+      "name": "Sổ khám bệnh",
+      "scope": "Daily encounter, patient statements, examination findings, human conclusions, follow-up, referral"
+    },
+    {
+      "id": "M03",
+      "name": "Bệnh học",
+      "scope": "Sourced clinical reference, dermatology images for comparison, priority symptoms and danger signs"
+    },
+    {
+      "id": "M04",
+      "name": "Dược phẩm",
+      "scope": "Active ingredients, local market product labels, vetted references; medication review only"
+    },
+    {
+      "id": "M05",
+      "name": "Tủ thuốc và vật tư quân y",
+      "scope": "Approved stock, batch, expiry, quality, usage, and reviewed needs; reference standard distinct from actual inventory"
+    },
+    {
+      "id": "M06",
+      "name": "Đọc xét nghiệm",
+      "scope": "Review external laboratory reports only; verified report-relative comparison, no onsite laboratory assumption"
+    },
+    {
+      "id": "M07",
+      "name": "Phòng bệnh và sơ cứu",
+      "scope": "Health education, suspected clusters for review, basic first aid and referral"
+    },
+    {
+      "id": "M08",
+      "name": "Sổ sách và báo cáo",
+      "scope": "Approved specialized templates and administrative format; official exports blocked until verified"
+    }
+  ],
+  "capability_profile": {
+    "assumed_basic_equipment": [
+      "thermometer",
+      "blood_pressure_monitor",
+      "stethoscope"
+    ],
+    "manual_observations": [
+      "pulse",
+      "respiratory_rate",
+      "general_appearance",
+      "skin_observation"
+    ],
+    "camera": "optional_local_only_with_appropriate_legal_basis",
+    "other_equipment": "disabled_until_confirmed_available_and_usable",
+    "technical_scope": "requires_verified_facility_profile_and_approved_scope",
+    "professional_scope": "requires_verified_personnel_credentials_and_authorization",
+    "prescribing": "disabled_by_default; only human authorized professional within scope",
+    "clinical_ai": "reference_and_draft_only",
+    "official_export": "blocked_until_approved_original_forms"
+  },
+  "roles": [
+    {
+      "id": "medical_staff",
+      "scope": "Authorized record entry and permitted care only"
+    },
+    {
+      "id": "authorized_clinician",
+      "scope": "Human professional decision and signature only within verified scope"
+    },
+    {
+      "id": "medical_stock_manager",
+      "scope": "Authorized stock registration and transactions"
+    },
+    {
+      "id": "commander",
+      "scope": "Aggregate authorized reporting; no default personal medical record access"
+    },
+    {
+      "id": "administrator",
+      "scope": "System administration; no default personal medical record access"
+    }
+  ],
+  "legal_references": [
+    {
+      "id": "02/2026/NĐ-CP",
+      "purpose": "Hậu cần; full applicable lists pending verification",
+      "source": "https://dangcongsan.vn/boquocphong/tin-tuc-hoat-dong/thong-tu-ve-tieu-chuan-thuoc-hoa-chat-vat-tu-y-te-va-trang-bi-dung-cu-y-te-trong-quan-doi.html"
+    },
+    {
+      "id": "45/2026/TT-BQP",
+      "purpose": "Article 8, Annex II battalion baseline; not actual stock or authorization for procedures",
+      "source": "https://thuvienphapluat.vn/van-ban/Tai-chinh-nha-nuoc/Thong-tu-45-2026-TT-BQP-huong-dan-Nghi-dinh-02-2026-ND-CP-dinh-muc-vat-chat-hau-can-707089.aspx"
+    },
+    {
+      "id": "21/2025/TT-BQP",
+      "purpose": "Article 8, Annex I and II technical scope for initial care with and without physician",
+      "source": "https://vbpl.moj.gov.vn/bonoivu/Pages/vbpq-toanvan.aspx?ItemID=177730"
+    },
+    {
+      "id": "68/2026/TT-BQP",
+      "purpose": "Medical supplies management; Articles 16–18 registration and records",
+      "source": "https://thuvienphapluat.vn/van-ban/Tai-chinh-nha-nuoc/Thong-tu-68-2026-TT-BQP-quan-ly-su-dung-vat-tu-quan-y-trong-Bo-Quoc-phong-710301.aspx"
+    },
+    {
+      "id": "30/2020/NĐ-CP",
+      "purpose": "Administrative format; v0.3 reference"
+    },
+    {
+      "id": "68/2023/TT-BQP",
+      "purpose": "Military records and document procedures; full text and annexes pending"
+    }
+  ],
+  "privacy": {
+    "public_repo": "code_and_synthetic_data_only",
+    "clinical_records": "authorized encrypted private local environment",
+    "live_deployment": false
+  }
+}
