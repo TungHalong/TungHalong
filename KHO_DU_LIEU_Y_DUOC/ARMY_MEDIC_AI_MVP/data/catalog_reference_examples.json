@@ -1,0 +1,89 @@
+{
+  "notice": "Manufacturer information examples only. Not approved for prescribing or stock. No verified Vietnam registration, image rights or market status. Images not downloaded.",
+  "checked_on": "2026-12-05",
+  "ingredients": [
+    {
+      "id": "paracetamol",
+      "name": "Paracetamol",
+      "aliases": [
+        "Acetaminophen",
+        "APAP"
+      ]
+    },
+    {
+      "id": "caffeine",
+      "name": "Caffeine",
+      "aliases": [
+        "Cafein"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "ref-panadol-tablet",
+      "name": "Panadol",
+      "components": [
+        {
+          "id": "paracetamol",
+          "amount": 500,
+          "unit": "mg",
+          "basis": "tablet"
+        }
+      ],
+      "form": "tablet",
+      "source_url": "https://www.panadol.com/content/cf-consumer-healthcare/wellness-panadol/vi_vn/home/san-pham/san-pham-nguoi-lon/giam-dau-va-ha-sot/panadol-.html",
+      "registration_number": null,
+      "marketStatus": "unknown",
+      "catalogStatus": "manufacturer_reference_only",
+      "image": null,
+      "release": null,
+      "route": null
+    },
+    {
+      "id": "ref-panadol-extra",
+      "name": "Panadol Extra",
+      "components": [
+        {
+          "id": "paracetamol",
+          "amount": 500,
+          "unit": "mg",
+          "basis": "tablet"
+        },
+        {
+          "id": "caffeine",
+          "amount": 65,
+          "unit": "mg",
+          "basis": "tablet"
+        }
+      ],
+      "form": "tablet",
+      "source_url": "https://www.panadol.com/content/cf-consumer-healthcare/wellness-panadol/vi_vn/home.html",
+      "registration_number": null,
+      "marketStatus": "unknown",
+      "catalogStatus": "manufacturer_reference_only",
+      "image": null,
+      "release": null,
+      "route": null
+    },
+    {
+      "id": "ref-panadol-effervescent",
+      "name": "Panadol Viên Sủi",
+      "components": [
+        {
+          "id": "paracetamol",
+          "amount": 500,
+          "unit": "mg",
+          "basis": "tablet"
+        }
+      ],
+      "form": "effervescent tablet",
+      "source_url": "https://www.panadol.com/content/cf-consumer-healthcare/wellness-panadol/vi_vn/home/san-pham/san-pham-nguoi-lon/giam-dau-va-ha-sot/panadol-vien-sui.html",
+      "registration_number": null,
+      "marketStatus": "unknown",
+      "catalogStatus": "manufacturer_reference_only",
+      "image": null,
+      "release": null,
+      "route": null
+    }
+  ]
+}

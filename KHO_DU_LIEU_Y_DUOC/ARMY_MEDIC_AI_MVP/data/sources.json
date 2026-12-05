@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-12-05",
+  "entries": [
+    {
+      "purpose": "Vietnam registration and labels; original registration records, reconcile amendments and recalls",
+      "url": "https://dichvucong.dav.gov.vn/congbothuoc/index"
+    },
+    {
+      "purpose": "Vietnam outpatient prescribing regulation; check amendments and military applicability",
+      "url": "https://vanban.chinhphu.vn/?classid=0&docid=214386&pageid=27160"
+    },
+    {
+      "purpose": "RxNorm related product lookup; not Vietnam market status",
+      "url": "https://lhncbc.nlm.nih.gov/RxNav/APIs/api-RxNorm.getDrugs.html"
+    },
+    {
+      "purpose": "DailyMed labels, media and packaging; not Vietnam label",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/app-support-web-services.cfm"
+    },
+    {
+      "purpose": "Acetaminophen duplicate ingredient safety",
+      "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/acetaminophen"
+    },
+    {
+      "purpose": "Manufacturer examples; check DAV registration separately",
+      "url": "https://www.panadol.com/content/cf-consumer-healthcare/wellness-panadol/vi_vn/home.html"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "scope": "Same JS functions executed in Code Mode with synthetic fixtures; not Node/browser or clinical validation",
+  "passed": 20,
+  "total": 20,
+  "results": [
+    {
+      "name": "alias_search",
+      "pass": true
+    },
+    {
+      "name": "vietnamese_accent_search",
+      "pass": true
+    },
+    {
+      "name": "empty_query",
+      "pass": true
+    },
+    {
+      "name": "exact_composition_only",
+      "pass": true
+    },
+    {
+      "name": "expired_lot_excluded",
+      "pass": true
+    },
+    {
+      "name": "quarantine_excluded",
+      "pass": true
+    },
+    {
+      "name": "combination_not_equivalent",
+      "pass": true
+    },
+    {
+      "name": "modified_release_not_equivalent",
+      "pass": true
+    },
+    {
+      "name": "unverified_excluded",
+      "pass": true
+    },
+    {
+      "name": "shortage",
+      "pass": true
+    },
+    {
+      "name": "invalid_quantity",
+      "pass": true
+    },
+    {
+      "name": "duplicate_across_brands",
+      "pass": true
+    },
+    {
+      "name": "duplicate_existing_medication",
+      "pass": true
+    },
+    {
+      "name": "unknown_composition",
+      "pass": true
+    },
+    {
+      "name": "urgent_gate",
+      "pass": true
+    },
+    {
+      "name": "missing_history_gate",
+      "pass": true
+    },
+    {
+      "name": "unapproved_template_gate",
+      "pass": true
+    },
+    {
+      "name": "duplicate_gate",
+      "pass": true
+    },
+    {
+      "name": "unverified_gate",
+      "pass": true
+    },
+    {
+      "name": "manual_review_only",
+      "pass": true
+    }
+  ]
+}
