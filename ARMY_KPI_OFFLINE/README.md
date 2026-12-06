@@ -1,4 +1,4 @@
-# ARMY KPI Offline V0.1 — bản thử nghiệm
+# ARMY KPI Offline V0.2 — bản thử nghiệm
 Ứng dụng quản trị công việc hành chính trên một máy, tiếng Việt. Python 3.10+ (stdlib), trình duyệt hiện đại; không tải CDN, không gửi dữ liệu ra ngoài. Chỉ dùng dữ liệu giả lập. **Không dùng hồ sơ nội bộ hoặc dữ liệu cá nhân thực tế.**
 
 ## Chạy
@@ -23,3 +23,12 @@ node tests.mjs
 
 ## Giới hạn cần xử lý trước khi sử dụng
 Bản mẫu lưu snapshot toàn trạng thái, kiểm tra quy tắc ở client; không phải cơ sở dữ liệu quan hệ có kiểm soát bất biến từ server. Chưa có xác thực, phân quyền, mã hóa, phục hồi, chữ ký, chứng thực minh chứng hoặc chống sửa file trực tiếp; đồng hồ máy có thể sai. Không lưu hồ sơ thật. Chưa có thông báo nền, xuất DOCX/XLSX/PDF, AI, quản lý công văn chuyên sâu, catalog sản phẩm được duyệt, báo cáo quý/năm, điều chỉnh kết quả đã khóa, hay bộ quy tắc được cấp có thẩm quyền phê duyệt. Chốt tuần là snapshot tại ngày hiện tại, không tái tạo lịch sử. Hệ số chỉ thử nghiệm. Phần mềm không tự xác định lỗi hoặc xếp loại cán bộ. Xem SOURCES.md.
+
+## V0.2 – Biểu mẫu và luồng liên kết
+- Form Designer: tạo mẫu, thêm/sửa/xóa/sắp xếp trường; nhóm mục/tiểu mục bằng tên; sáu kiểu dữ liệu, bắt buộc và danh sách chọn. Mỗi lần lưu tạo phiên bản mới. Trường lõi nhiệm vụ được bảo vệ.
+- Flow Designer: ánh xạ trường có kiểm tra kiểu và trường bắt buộc; cho phép dây chuyền nhiều mẫu, cấm vòng; không ghi ngược vào nhiệm vụ; mỗi cặp luồng–bản ghi nguồn chỉ sinh một bản ghi đích. Mẫu mặc định nối đăng ký → đôn đốc, kể cả nháp nhưng nháp chưa kích hoạt cảnh báo. Sửa hạn/chuyển đầu mối đồng bộ tự động, ghi chú riêng không bị ghi đè.
+- Bản ghi cũ giữ phiên bản mẫu và phiên bản ánh xạ; bản ghi không tương thích phiên bản được bỏ qua và báo số lượng. Muốn thay trường bắt buộc đang nối, tắt luồng, tạo phiên bản mẫu phù hợp rồi lưu ánh xạ mới; không tự di trú dữ liệu cũ.
+- Chốt tuần/tháng lưu thêm snapshot biểu mẫu; tháng khóa không chỉnh sửa bản ghi. Có nút đồng bộ thủ công.
+- Chạy kiểm thử: `node tests-forms.mjs`. 28 ca kiểm thử engine đã chạy với bộ mô phỏng giao diện lõi (contract adapter), chưa xác nhận tích hợp thực tế với Node/trình duyệt/Python. Chưa có kéo thả bố cục in, nhóm lặp, công thức tùy ý, điều kiện kích hoạt nâng cao, xuất Word/Excel/PDF theo mẫu, xác thực, mã hóa hoặc bảo mật đủ chuẩn. Không dùng dữ liệu thật.
+
+Đã kiểm tra thêm 28/28 ca bằng chính mã lõi V0.1 và engine V0.2 trong môi trường JavaScript Code Mode; không phải kiểm thử trình duyệt.

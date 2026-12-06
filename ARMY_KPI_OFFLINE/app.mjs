@@ -1,17 +1,20 @@
 import {core} from './core.mjs';
+import {forms} from './forms.mjs';
+import {mountDesigner} from './forms-ui.mjs';
 const $=id=>document.getElementById(id);
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Ho_Chi_Minh',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-let state=core.blank(), revision=0, selected=null, busy=false, loaded=false;
+let state=forms.init(core.blank()), revision=0, selected=null, busy=false, loaded=false;
 const show=(msg)=>{$('message').textContent=msg};
 const text=(tag,value,cls)=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;return e};
 const day=()=>today();
 const month=()=>$('month').value;
+const designer=mountDesigner({getState:()=>state,getMonth:month,mutate,show});
 $('day').value=day();$('month').value=day().slice(0,7);
-async function load(){try{const r=await fetch('/api/state');if(!r.ok)throw Error('Không tải được dữ liệu');const j=await r.json();state=j.state||core.blank();revision=j.revision;loaded=true;render();show('Dữ liệu cục bộ đã tải.')}catch(e){loaded=false;show(e.message)}}
+async function load(){try{const r=await fetch('/api/state');if(!r.ok)throw Error('Không tải được dữ liệu');const j=await r.json();state=forms.init(j.state||core.blank());revision=j.revision;loaded=true;render();show('Dữ liệu cục bộ đã tải.');const projected=forms.integrate(state,{type:'form_sync'},day(),core);if(projected.result.created||projected.result.updated)await mutate({type:'form_sync'})}catch(e){loaded=false;show(e.message)}}
 async function mutate(command){
-  if(busy||!loaded){show('Chưa sẵn sàng hoặc đang lưu');return}busy=true;
-  try{const next=core.apply(state,command,day());const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;render();show('Đã lưu thao tác.')}
-  catch(e){show('Không lưu: '+e.message)}finally{busy=false}
+  if(busy||!loaded){show('Chưa sẵn sàng hoặc đang lưu');return false}busy=true;
+  try{const {state:next,result}=forms.integrate(state,command,day(),core);const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;render();show('Đã lưu thao tác. Luồng: '+result.created+' mới, '+result.updated+' cập nhật, '+result.skipped+' không tương thích phiên bản.');return true}
+  catch(e){show('Không lưu: '+e.message);return false}finally{busy=false}
 }
 function render(){
  const r=core.report(state,month(),day());$('day').value=day();
@@ -32,11 +35,12 @@ function render(){
  $('register').querySelector('button').disabled=state.closed.includes(month());
  $('snapshots').replaceChildren(...state.snapshots.filter(x=>x.month===month()).map(x=>text('div',x.label+' · '+x.day+' · KH '+fmt(x.data.planPct)+' · TH '+fmt(x.data.actualPct)+' · '+x.ref,'entry')));
  $('events').replaceChildren(...state.events.slice(-50).reverse().map(e=>text('div',e.day+' · '+e.type+' · '+(e.task||'Kỳ')+' · '+JSON.stringify(e.details),'entry')));
+ designer.render(selected);
 }
 function fmt(v){return v==null?'—':v+'%'}
 $('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));try{
  const lines=f.milestones.trim().split('\n').filter(x=>x.trim());const ms=lines.length?lines.map(x=>{const p=x.split('|').map(y=>y.trim());if(p.length!==3)throw Error('Mỗi dòng mốc cần đúng 3 trường');return {title:p[0],due:p[1],weight:Number(p[2])}}):[{title:'Sản phẩm cuối',due:f.due,weight:100}];
- mutate({...f,type:'register',month:month(),quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:ms});
+ mutate({...f,type:'register',month:month(),quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:ms,formValues:designer.registrationValues()});
  }catch(err){show(err.message)}};
 $('action').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));if(selected)mutate({...f,id:selected,moveLast:f.moveLast==='on'})};
 $('snapshot').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));mutate({...f,type:e.submitter?.value||'snapshot',month:month()})};
