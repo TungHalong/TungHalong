@@ -1,0 +1,127 @@
+{
+  "environment": "Code Mode JS; same serialized functions; independent Node/browser/ARM64 not run",
+  "passed": 30,
+  "total": 30,
+  "results": [
+    {
+      "name": "01 validate",
+      "pass": true
+    },
+    {
+      "name": "02 nine Roman headings",
+      "pass": true
+    },
+    {
+      "name": "03 nested numbering",
+      "pass": true
+    },
+    {
+      "name": "04 remove to 7 sections",
+      "pass": true
+    },
+    {
+      "name": "05 add to 12 sections",
+      "pass": true
+    },
+    {
+      "name": "06 move reindexes stable ID",
+      "pass": true
+    },
+    {
+      "name": "07 rename retains binding",
+      "pass": true
+    },
+    {
+      "name": "08 move into own descendant rejected",
+      "pass": true
+    },
+    {
+      "name": "09 duplicate block rejected",
+      "pass": true
+    },
+    {
+      "name": "10 grouped 1 with 28",
+      "pass": true
+    },
+    {
+      "name": "11 individual 28 with 1 each",
+      "pass": true
+    },
+    {
+      "name": "12 C grouped",
+      "pass": true
+    },
+    {
+      "name": "13 C per row",
+      "pass": true
+    },
+    {
+      "name": "14 true branch",
+      "pass": true
+    },
+    {
+      "name": "15 false branch",
+      "pass": true
+    },
+    {
+      "name": "16 unknown not opens no branch",
+      "pass": true
+    },
+    {
+      "name": "17 duplicate rows rejected",
+      "pass": true
+    },
+    {
+      "name": "18 wrong row value rejected",
+      "pass": true
+    },
+    {
+      "name": "19 missing field rejected",
+      "pass": true
+    },
+    {
+      "name": "20 preview substitution/table",
+      "pass": true
+    },
+    {
+      "name": "21 provenance row key",
+      "pass": true
+    },
+    {
+      "name": "22 repeat deterministic identities",
+      "pass": true
+    },
+    {
+      "name": "23 project fork isolated",
+      "pass": true
+    },
+    {
+      "name": "24 invalid field block rejected",
+      "pass": true
+    },
+    {
+      "name": "25 unknown mapping rejected",
+      "pass": true
+    },
+    {
+      "name": "26 cycle rejected",
+      "pass": true
+    },
+    {
+      "name": "27 invalid profile rejected",
+      "pass": true
+    },
+    {
+      "name": "28 0 rows yields no per-row children",
+      "pass": true
+    },
+    {
+      "name": "29 no mutation after edits",
+      "pass": true
+    },
+    {
+      "name": "30 bad placeholder rejected",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# ARMY WORKFLOW — Studio + Runtime (0.2 prototype)
+Tên hiển thị ARMY WORKFLOW; đường dẫn GitHub Workflow. Chỉ chứa dữ liệu tài liệu hành chính giả lập, không có biểu mẫu nội bộ, tên cá nhân hoặc tài liệu thật.
+## Mục tiêu
+Ứng dụng mẹ thiết kế nhiều ứng dụng con. Mỗi ứng dụng con có manifest (ID bất biến, tên tùy đặt, phiên bản, icon/theme/menu về sau), thư viện template, từ điển trường và đồ thị quy tắc, tách khỏi dữ liệu hồ sơ. Có thể nhân bản cấu hình sang ID mới. Runtime độc lập phải tách cơ sở dữ liệu, quyền, sao lưu và vòng đời từng dự án; app shell hoặc binary riêng là giai đoạn sau, chưa có ở prototype.
+## Cấu trúc
+- Template có các group (cụm), section (mục có số tự động), paragraph (văn bản và placeholder), field (giá trị), table (danh sách). Group/section lồng đệ quy; giới hạn prototype 32 tầng/3000 khối. Số La Mã, số thập phân, chữ cái, gạch ngang và không số. Mã block cố định khi đổi tên hoặc di chuyển. Mã field độc lập với số mục. Thêm/xóa/đổi tên/di chuyển bằng editor và JSON.
+- Field định nghĩa kiểu text, number, boolean, list; list có cột và khóa dòng ổn định. Mỗi văn bản có dữ liệu riêng. Ánh xạ từ mã trường, không từ vị trí hiển thị. Điều kiện AND/OR/NOT, so sánh typed, unknown không kích hoạt nhánh.
+- Luồng DAG: A->B->C, A->D; một edge có nhiều phương án, chọn khi chạy. Một phiếu có toàn bộ danh sách (single) hoặc mỗi dòng một phiếu (each), khóa ổn định chống trùng trong lần tính. Có phép copy/count/row/rowList/one; provenance document/field/op/rowKey. Prototype tính lại từ đầu, không tự lưu dữ liệu và không phát hành. Nhiều cạnh vào cùng mẫu hiện sinh các bản riêng theo nguồn; chưa hợp nhất thành một bản.
+- Thiết kế target: tách cây layout, field schema, bảng ánh xạ, flow graph, application package và case data. Khối lặp, điều kiện ẩn/hiện, định dạng Word, header/footer, page breaks, phụ lục, bảng gộp ô, numbering OOXML cần lớp render chuyên biệt. Nhập Word offline bằng content control/bookmark/placeholder hoặc người dùng chọn vùng; xác nhận mapping trước khi dùng. Mẫu thật lưu cục bộ, không đồng bộ GitHub.
+- Lưu local mục tiêu: SQLite với project/template/workflow revisions, case/document/value/provenance/approval/audit, transaction, migration, backup encrypted, immutable snapshot. Bản đã duyệt không ghi đè, khi nguồn sửa chỉ tính lại nháp. Không tải thư viện qua CDN. Phân biệt gói cấu hình (không hồ sơ) và backup dữ liệu (được bảo vệ). Không có cơ chế bảo mật sản xuất ở prototype; không nhập dữ liệu thật.
+## Chạy bản thử nghiệm
+Từ Workflow/studio-v0.2: python3 -m http.server 8765 --bind 127.0.0.1 ; mở http://127.0.0.1:8765. Dùng node test.mjs để chạy kiểm thử logic. Không phụ thuộc npm.
+Bộ kiểm thử trong phiên thiết kế chạy trực tiếp các hàm JS cùng mã nguồn được serialize: 30/30. Chưa chạy độc lập Node/browser hoặc Mac M1. Xem test-results.json.
+UI minh họa cây nội dung, thao tác thêm/xóa/đổi tên/di chuyển, nhập JSON và chọn phương án sinh, xem trước, xuất cấu hình/nhân bản tên. Không phải trình Word WYSIWYG hoặc app đã đóng gói.
+## Giai đoạn kế tiếp
+P0 trình thiết kế kéo thả khối, field/edge builder; P1 SQLite + version + phê duyệt; P2 DOCX import/preview/export + phụ lục + đánh số đúng mẫu; P3 fan-in chính sách hợp nhất, bảng lặp, số hiệu và phiên bản; P4 Tauri ARM64/Windows, workspace isolation, security review, kiểm thử offline. Không ghi đè nhánh main.

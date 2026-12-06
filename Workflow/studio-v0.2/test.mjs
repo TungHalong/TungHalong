@@ -1,0 +1,37 @@
+import {core} from "./core.mjs";
+import {sample,demo} from "./sample.mjs";
+function checkAll(core,sample,demo){
+ const cp=x=>JSON.parse(JSON.stringify(x)),results=[];const check=(name,f)=>{try{if(!f())throw Error("assertion false");results.push({name,pass:true})}catch(e){results.push({name,pass:false,error:e.message})}};const rejects=(f,s)=>{try{f();return false}catch(e){return e.message.includes(s)}};const run=(profile="grouped",input=demo,w=sample)=>core.run(w,{root:"A",data:input,choices:{AB:profile}});const docs=(r,t)=>r.documents.filter(d=>d.template===t);
+ check("01 validate",()=>core.validate(sample).order.length===4);
+ check("02 nine Roman headings",()=>core.outline(sample.templates[0]).filter(x=>x.prefix.match(/^[IVX]+\./)).length===9);
+ check("03 nested numbering",()=>core.outline(sample.templates[0]).find(x=>x.id==="P3Aa").prefix==="a) ");
+ check("04 remove to 7 sections",()=>{let w=core.edit(sample,"A",{kind:"remove",id:"P8"});w=core.edit(w,"A",{kind:"remove",id:"P9"});return w.templates[0].blocks.find(x=>x.id==="body").children.length===7});
+ check("05 add to 12 sections",()=>{let w=sample;for(let i=10;i<=12;i++)w=core.edit(w,"A",{kind:"add",parent:"body",block:{id:"P"+i,kind:"section",title:"New",numbering:"roman",children:[]}});return core.outline(w.templates[0]).find(x=>x.id==="P12").prefix==="XII. "});
+ check("06 move reindexes stable ID",()=>{const w=core.edit(sample,"A",{kind:"move",id:"P3",parent:"body",index:0});return core.outline(w.templates[0]).find(x=>x.id==="P3").prefix==="I. "&&docs(run("grouped",demo,w),"B")[0].data.total===28});
+ check("07 rename retains binding",()=>{const w=core.edit(sample,"A",{kind:"rename",id:"P3",title:"Đổi tên"});return docs(run("grouped",demo,w),"B")[0].data.total===28});
+ check("08 move into own descendant rejected",()=>rejects(()=>core.edit(sample,"A",{kind:"move",id:"P3",parent:"P3A"}),"chính nó"));
+ check("09 duplicate block rejected",()=>rejects(()=>core.edit(sample,"A",{kind:"add",parent:"body",block:{id:"P3",kind:"section",title:"x",children:[]}}),"trùng"));
+ check("10 grouped 1 with 28",()=>{const b=docs(run(),"B");return b.length===1&&b[0].data.rows.length===28&&b[0].data.total===28});
+ check("11 individual 28 with 1 each",()=>{const b=docs(run("individual"),"B");return b.length===28&&b.every(d=>d.data.rows.length===1&&d.data.total===1)&&new Set(b.map(d=>d.id)).size===28});
+ check("12 C grouped",()=>docs(run(),"C").length===1&&docs(run(),"C")[0].data.qty===28);
+ check("13 C per row",()=>docs(run("individual"),"C").length===28&&docs(run("individual"),"C").every(d=>d.data.qty===1));
+ check("14 true branch",()=>docs(run("grouped",{...demo,priority:"urgent"}),"D").length===1);
+ check("15 false branch",()=>docs(run(),"D").length===0);
+ check("16 unknown not opens no branch",()=>core.condition({not:{field:"x",op:"eq",value:1}},{})===null);
+ check("17 duplicate rows rejected",()=>rejects(()=>run("grouped",{...demo,items:[demo.items[0],demo.items[0]]}),"trùng"));
+ check("18 wrong row value rejected",()=>rejects(()=>run("grouped",{...demo,items:[{key:"x",name:3}]}),"Sai kiểu"));
+ check("19 missing field rejected",()=>rejects(()=>run("grouped",{...demo,subject:""}),"Thiếu trường"));
+ check("20 preview substitution/table",()=>{const b=docs(run(),"B")[0],p=core.preview(sample,"B",b.data);return p[1].text.includes("28")&&p[2].rows.length===28});
+ check("21 provenance row key",()=>docs(run("individual"),"B")[0].provenance.rows.rowKey==="T01");
+ check("22 repeat deterministic identities",()=>JSON.stringify(run("individual").documents.map(x=>x.id))===JSON.stringify(run("individual").documents.map(x=>x.id)));
+ check("23 project fork isolated",()=>{const f=core.fork(sample,"Other","Ứng dụng khác");f.templates[0].name="Other";return sample.templates[0].name!==f.templates[0].name&&f.id!==sample.id&&!Object.hasOwn(f,"data")});
+ check("24 invalid field block rejected",()=>rejects(()=>core.edit(sample,"A",{kind:"add",parent:"body",block:{id:"BAD",kind:"field",field:"missing"}}),"sai trường"));
+ check("25 unknown mapping rejected",()=>{const w=cp(sample);w.rules[0].profiles[0].mappings[0].src="bad";return rejects(()=>core.validate(w),"sai kiểu")});
+ check("26 cycle rejected",()=>{const w=cp(sample);w.rules.push({id:"CA",from:"C",to:"A",defaultProfile:"d",profiles:[{id:"d",label:"d",mode:"single",mappings:[{op:"copy",src:"detail",dst:"subject"}]}]});return rejects(()=>core.validate(w),"vòng lặp")});
+ check("27 invalid profile rejected",()=>rejects(()=>run("missing"),"Phương án"));
+ check("28 0 rows yields no per-row children",()=>docs(run("individual",{...demo,items:[]}),"B").length===0);
+ check("29 no mutation after edits",()=>sample.templates[0].blocks.find(x=>x.id==="body").children.length===9);
+ check("30 bad placeholder rejected",()=>rejects(()=>core.edit(sample,"A",{kind:"add",parent:"body",block:{id:"X",kind:"paragraph",text:"{{missing}}"}}),"Biến văn bản"));
+ return results;
+}
+const results=checkAll(core,sample,demo); console.table(results); if(results.some(x=>!x.pass))process.exitCode=1;
