@@ -1,0 +1,33 @@
+{
+  "status": "design-example-only",
+  "schemaVersion": 1,
+  "workspaceId": "demo-library",
+  "baseRevision": 1,
+  "id": "proposal-demo-1",
+  "state": "draft",
+  "sourceMode": "local-ai",
+  "kind": "field-mapping",
+  "sourceRefs": [
+    {
+      "sourceId": "synthetic-source",
+      "revision": 1,
+      "locator": "section-2",
+      "verified": false
+    }
+  ],
+  "changes": [
+    {
+      "operation": "suggest-mapping",
+      "sourceFieldId": "itemTitle",
+      "targetFieldId": "subject",
+      "reason": "Hai trường trong ví dụ giả lập cùng mô tả tên tài liệu"
+    }
+  ],
+  "assumptions": [
+    "Cần người dùng xác nhận ý nghĩa tương đương của hai trường"
+  ],
+  "requiresReview": true,
+  "approvedBy": null,
+  "appliedAt": null,
+  "mayPublish": false
+}
