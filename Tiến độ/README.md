@@ -1,9 +1,9 @@
-# ARMY KPI Offline V0.2 — bản thử nghiệm
+# Tiến độ V0.2 — bản thử nghiệm
 Ứng dụng quản trị công việc hành chính trên một máy, tiếng Việt. Python 3.10+ (stdlib), trình duyệt hiện đại; không tải CDN, không gửi dữ liệu ra ngoài. Chỉ dùng dữ liệu giả lập. **Không dùng hồ sơ nội bộ hoặc dữ liệu cá nhân thực tế.**
 
 ## Chạy
 ```sh
-cd ARMY_KPI_OFFLINE
+cd "Tiến độ"
 python3 server.py
 ```
 Mở http://127.0.0.1:8765. Dừng bằng Ctrl+C. Cơ sở dữ liệu snapshot SQLite ở data/demo.sqlite3. Chỉ sao chép DB khi đã dừng server; bản JSON xuất chỉ dùng kiểm tra/đối chiếu, chưa có nhập phục hồi.

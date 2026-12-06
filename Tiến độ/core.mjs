@@ -1,4 +1,4 @@
-// ARMY KPI prototype - original implementation, no upstream code copied.
+// Tien do prototype - original implementation, no upstream code copied.
 export const core = (function createCore(){
   const copy=x=>JSON.parse(JSON.stringify(x));
   const req=(ok,msg)=>{if(!ok)throw Error(msg)};
