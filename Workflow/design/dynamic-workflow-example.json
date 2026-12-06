@@ -1,0 +1,246 @@
+{
+  "status": "design-example-not-executable",
+  "schemaVersion": 1,
+  "product": "ARMY WORKFLOW",
+  "caseId": "DEMO-001",
+  "templates": [
+    {
+      "id": "A",
+      "label": "Phiếu đăng ký công việc",
+      "sections": [
+        {
+          "id": "S1",
+          "label": "Thông tin chung",
+          "fields": [
+            {
+              "id": "task",
+              "type": "string",
+              "alias": "Nội dung",
+              "required": true
+            },
+            {
+              "id": "priority",
+              "type": "enum",
+              "values": [
+                "normal",
+                "urgent"
+              ],
+              "alias": "Mức độ",
+              "required": true
+            },
+            {
+              "id": "items",
+              "type": "array",
+              "itemSchema": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": "string"
+                  },
+                  "quantity": {
+                    "type": "number"
+                  }
+                },
+                "required": [
+                  "id",
+                  "name",
+                  "quantity"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "label": "Phiếu phân công",
+      "fields": [
+        {
+          "id": "subject",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "label": "Phiếu theo dõi",
+      "fields": [
+        {
+          "id": "detail",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "label": "Phiếu ưu tiên",
+      "fields": [
+        {
+          "id": "task",
+          "type": "string"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "label": "Phiếu chi tiết từng dòng",
+      "fields": [
+        {
+          "id": "name",
+          "type": "string"
+        },
+        {
+          "id": "quantity",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "label": "Bảng tổng hợp",
+      "fields": [
+        {
+          "id": "detail",
+          "type": "string"
+        },
+        {
+          "id": "total",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "AB",
+      "from": "A",
+      "to": "B",
+      "mappings": [
+        {
+          "src": "task",
+          "dst": "subject"
+        }
+      ]
+    },
+    {
+      "id": "BC",
+      "from": "B",
+      "to": "C",
+      "mappings": [
+        {
+          "src": "subject",
+          "dst": "detail"
+        }
+      ]
+    },
+    {
+      "id": "AD",
+      "from": "A",
+      "to": "D",
+      "when": {
+        "eq": [
+          {
+            "field": "A.priority"
+          },
+          "urgent"
+        ]
+      },
+      "mappings": [
+        {
+          "src": "task",
+          "dst": "task"
+        }
+      ]
+    },
+    {
+      "id": "AF",
+      "from": "A",
+      "to": "F",
+      "foreach": "A.items",
+      "rowKey": "id",
+      "mappings": [
+        {
+          "src": "item.name",
+          "dst": "name"
+        },
+        {
+          "src": "item.quantity",
+          "dst": "quantity"
+        }
+      ]
+    },
+    {
+      "id": "CE",
+      "from": "C",
+      "to": "E",
+      "mappings": [
+        {
+          "src": "detail",
+          "dst": "detail"
+        }
+      ]
+    },
+    {
+      "id": "FE",
+      "from": "F",
+      "to": "E",
+      "mappings": [
+        {
+          "src": "quantity",
+          "dst": "total",
+          "aggregate": "SUM",
+          "scope": "same-case-active-rows"
+        }
+      ]
+    }
+  ],
+  "sampleInput": {
+    "A": {
+      "task": "Sắp xếp tài liệu mẫu",
+      "priority": "urgent",
+      "items": [
+        {
+          "id": "I1",
+          "name": "Tập A",
+          "quantity": 2
+        },
+        {
+          "id": "I2",
+          "name": "Tập B",
+          "quantity": 3
+        }
+      ]
+    }
+  },
+  "expected": {
+    "B": {
+      "subject": "Sắp xếp tài liệu mẫu"
+    },
+    "C": {
+      "detail": "Sắp xếp tài liệu mẫu"
+    },
+    "D": {
+      "task": "Sắp xếp tài liệu mẫu"
+    },
+    "F": [
+      {
+        "rowKey": "I1",
+        "name": "Tập A",
+        "quantity": 2
+      },
+      {
+        "rowKey": "I2",
+        "name": "Tập B",
+        "quantity": 3
+      }
+    ],
+    "E": {
+      "detail": "Sắp xếp tài liệu mẫu",
+      "total": 5
+    }
+  }
+}
