@@ -1,0 +1,103 @@
+{
+  "environment": "Code Mode JavaScript; same functions serialized; mock trusted adapter; Node/browser/tablet not run",
+  "passed": 24,
+  "total": 24,
+  "results": [
+    {
+      "name": "01 acceptance pass",
+      "pass": true
+    },
+    {
+      "name": "02 wrong expected fails",
+      "pass": true
+    },
+    {
+      "name": "03 explicit confirmation",
+      "pass": true
+    },
+    {
+      "name": "04 failed review rejected",
+      "pass": true
+    },
+    {
+      "name": "05 changed config rejected",
+      "pass": true
+    },
+    {
+      "name": "06 changed test rejected",
+      "pass": true
+    },
+    {
+      "name": "07 reruns acceptance",
+      "pass": true
+    },
+    {
+      "name": "08 release frozen recursively",
+      "pass": true
+    },
+    {
+      "name": "09 original config changes not reflected",
+      "pass": true
+    },
+    {
+      "name": "10 package excludes test input",
+      "pass": true
+    },
+    {
+      "name": "11 package declared no case data",
+      "pass": true
+    },
+    {
+      "name": "12 runtime no editor",
+      "pass": true
+    },
+    {
+      "name": "13 new revision leaves release unchanged",
+      "pass": true
+    },
+    {
+      "name": "14 invalid app rejected",
+      "pass": true
+    },
+    {
+      "name": "15 empty acceptance rejected",
+      "pass": true
+    },
+    {
+      "name": "16 duplicate test ID rejected",
+      "pass": true
+    },
+    {
+      "name": "17 invalid release state",
+      "pass": true
+    },
+    {
+      "name": "18 invalid release policy",
+      "pass": true
+    },
+    {
+      "name": "19 extra case-data field rejected",
+      "pass": true
+    },
+    {
+      "name": "20 forbidden keys rejected",
+      "pass": true
+    },
+    {
+      "name": "21 invalid evidence rejected",
+      "pass": true
+    },
+    {
+      "name": "22 run does not retain case data",
+      "pass": true
+    },
+    {
+      "name": "23 canonical key order independent",
+      "pass": true
+    },
+    {
+      "name": "24 cyclic data rejected",
+      "pass": true
+    }
+  ]
+}

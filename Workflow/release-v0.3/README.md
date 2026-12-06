@@ -1,0 +1,12 @@
+# ARMY WORKFLOW – release gate prototype v0.3
+This is a generic administrative document-bundle release-gate prototype. Synthetic library inventory examples only. No real documents, personal records, or classified data.
+## Goal
+Studio -> define templates/sources/rules -> run acceptance tests -> explicit local confirmation -> publish locked configuration -> runtime opens published app only. Later revisions are separate drafts; published configuration is immutable in memory. Application name/ID/revision separate from case data. Config can be reused across many cases. Tablet UI should be simplified for single operator; Studio is a separate mode.
+## Actual implementation
+release-gate.mjs validates JSON and configuration via a trusted adapter, executes acceptance fixtures, compares exact canonical snapshots of configuration/suite, requires explicit confirmation, reruns checks, creates frozen published configuration, excludes fixture inputs from package, opens runtime without edit method, provides next revision. The caller must ensure the definition contains configuration only; top-level key checks do not detect sensitive material nested inside. Runtime input is not stored by the prototype.
+Test adapter is a synthetic two-source count, not the studio-v0.2 DAG. Tests verify gate behavior; multi-source production DAG/fan-in remains unimplemented. In-memory freeze and format validation are NOT cryptographic signing, identity verification, OS sandboxing, or tamper protection. Untrusted release files could be forged; do not use with real records.
+## Run
+node test.mjs
+24/24 logic checks passed by executing the same JS functions in Code Mode before serializing them; independent Node/browser/tablet build not run.
+## Next implementation gates
+Integrate with actual template/graph validation and actual multi-source/fan-in executor; expand acceptance tests to all paths and outputs, then local persistent package versioning, trusted release integrity/authenticity, explicit approval and recovery, immutable document snapshots, Office rendering, tablet runtime and authorized device assessment. No claim of compliance with any military or classified handling standard. Use of restricted information must be determined by the competent authority and only on approved equipment/environment. Keep all real templates, AI model inputs, files, configurations, and records off public GitHub and external AI. Offline alone is not authorization.

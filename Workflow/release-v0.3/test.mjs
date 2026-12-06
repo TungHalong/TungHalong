@@ -1,0 +1,34 @@
+import {releaseGate} from "./release-gate.mjs";
+const cfg={"id":"Library","name":"Ứng dụng danh mục minh họa","revision":1,"definition":{"templates":["A","B"],"sources":["S1","S2"],"operation":"count"}};
+const fixtures=[{"id":"T1","input":{"S1":["a"],"S2":["b","c"]},"expected":{"B":3}},{"id":"T2","input":{"S1":[],"S2":[]},"expected":{"B":0}}];
+function testGate(gate,cfg,fixtures){
+ const adapters={validate:c=>c.definition.operation==="count"&&Array.isArray(c.definition.sources),execute:(c,i)=>({B:c.definition.sources.reduce((s,k)=>s+i[k].length,0)})};
+ const copy=x=>JSON.parse(JSON.stringify(x)),results=[];const check=(name,f)=>{try{if(!f())throw Error("assertion failed");results.push({name,pass:true})}catch(e){results.push({name,pass:false,error:e.message})}};const rejects=(f,s)=>{try{f();return false}catch(e){return e.message.includes(s)}};
+ const rev=()=>gate.prepare(cfg,fixtures,adapters),pub=()=>gate.publish(cfg,fixtures,rev(),true,adapters);
+ check("01 acceptance pass",()=>rev().status==="READY");
+ check("02 wrong expected fails",()=>{const f=copy(fixtures);f[0].expected.B=9;return gate.prepare(cfg,f,adapters).status==="FAILED"});
+ check("03 explicit confirmation",()=>rejects(()=>gate.publish(cfg,fixtures,rev(),false,adapters),"confirmation"));
+ check("04 failed review rejected",()=>{const f=copy(fixtures);f[0].expected.B=9;return rejects(()=>gate.publish(cfg,f,gate.prepare(cfg,f,adapters),true,adapters),"not passed")});
+ check("05 changed config rejected",()=>{const c=copy(cfg);c.name="New";return rejects(()=>gate.publish(c,fixtures,rev(),true,adapters),"changed")});
+ check("06 changed test rejected",()=>{const f=copy(fixtures);f[0].expected.B=4;return rejects(()=>gate.publish(cfg,f,rev(),true,adapters),"changed")});
+ check("07 reruns acceptance",()=>rejects(()=>gate.publish(cfg,fixtures,rev(),true,{...adapters,execute:()=>({B:99})}),"recheck"));
+ check("08 release frozen recursively",()=>Object.isFrozen(pub().application.definition.sources));
+ check("09 original config changes not reflected",()=>{const c=copy(cfg),p=gate.publish(c,fixtures,gate.prepare(c,fixtures,adapters),true,adapters);c.definition.sources.push("S3");return p.application.definition.sources.length===2});
+ check("10 package excludes test input",()=>{const p=pub();return !Object.hasOwn(p,"fixtures")&&!Object.hasOwn(p,"input")&&p.acceptance.every(x=>Object.keys(x).length===2)});
+ check("11 package declared no case data",()=>pub().policy.caseDataIncluded===false);
+ check("12 runtime no editor",()=>{const r=gate.open(pub(),adapters);return !Object.hasOwn(r,"edit")&&r.run({S1:["x"],S2:["y"]}).B===2});
+ check("13 new revision leaves release unchanged",()=>{const p=pub(),n=gate.nextRevision(p);n.definition.sources.push("S3");return n.revision===2&&p.application.revision===1&&p.application.definition.sources.length===2});
+ check("14 invalid app rejected",()=>{const c=copy(cfg);c.definition.operation="unknown";return rejects(()=>gate.prepare(c,fixtures,adapters),"Invalid application")});
+ check("15 empty acceptance rejected",()=>rejects(()=>gate.prepare(cfg,[],adapters),"suite required"));
+ check("16 duplicate test ID rejected",()=>rejects(()=>gate.prepare(cfg,[fixtures[0],fixtures[0]],adapters),"Duplicate"));
+ check("17 invalid release state",()=>{const p=copy(pub());p.state="DRAFT";return rejects(()=>gate.open(p,adapters),"state invalid")});
+ check("18 invalid release policy",()=>{const p=copy(pub());p.policy.editing=true;return rejects(()=>gate.open(p,adapters),"policy invalid")});
+ check("19 extra case-data field rejected",()=>rejects(()=>gate.prepare({...cfg,caseData:{}},fixtures,adapters),"Unexpected config"));
+ check("20 forbidden keys rejected",()=>rejects(()=>gate.canonical(JSON.parse('{"__proto__":{}}')),"Forbidden key"));
+ check("21 invalid evidence rejected",()=>{const p=copy(pub());p.acceptance[0].pass=false;return rejects(()=>gate.open(p,adapters),"evidence invalid")});
+ check("22 run does not retain case data",()=>{const r=gate.open(pub(),adapters);return r.run({S1:["a"],S2:[]}).B===1&&r.run({S1:[],S2:[]}).B===0});
+ check("23 canonical key order independent",()=>gate.canonical({b:1,a:2})===gate.canonical({a:2,b:1}));
+ check("24 cyclic data rejected",()=>{const c={};c.self=c;return rejects(()=>gate.canonical(c),"Cyclic JSON")});
+ return results;
+}
+const results=testGate(releaseGate,cfg,fixtures); console.table(results); if(results.some(x=>!x.pass))process.exitCode=1;
