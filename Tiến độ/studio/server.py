@@ -55,7 +55,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.path=="/api/models":
             try:return self.reply(200,{"models":installed()})
             except Exception:return self.reply(503,{"error":"Không kết nối được Ollama cục bộ"})
-        assets={"/":("index.html","text/html"),"/ui.mjs":("ui.mjs","text/javascript"),"/engine.mjs":("engine.mjs","text/javascript"),"/demo.mjs":("demo.mjs","text/javascript"),"/style.css":("style.css","text/css")}
+        assets={"/":("index.html","text/html"),"/ui.mjs":("ui.mjs","text/javascript"),"/engine.mjs":("engine.mjs","text/javascript"),"/demo.mjs":("demo.mjs","text/javascript"),"/style.css":("style.css","text/css"),"/designer.mjs":("designer.mjs","text/javascript"),"/package.mjs":("package.mjs","text/javascript"),"/visual-ui.mjs":("visual-ui.mjs","text/javascript")}
         if self.path not in assets:return self.reply(404,{"error":"Không tìm thấy"})
         name,kind=assets[self.path];return self.reply(200,(ROOT/name).read_bytes(),kind+"; charset=utf-8")
     def do_POST(self):

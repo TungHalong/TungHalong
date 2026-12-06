@@ -10,3 +10,10 @@ Mở http://127.0.0.1:8766. Có ví dụ A–D, chỉnh JSON, xem chuỗi phụ 
 Mục tiêu thử Qwen3.5 9B Q4, dự phòng 4B hoặc Qwen3 8B. Cài driver và Ollama, kiểm tra tên tag trong thư viện trước khi pull. Chỉ cho phép endpoint 127.0.0.1:11434; không có fallback cloud. Cần cấu hình Ollama no-cloud, tắt mạng khi thử nghiệm. API /api/tags và /api/chat, schema JSON, một yêu cầu cùng lúc, keep_alive=0. Chưa đo Vulkan/VRAM hoặc gọi mô hình thật. Chưa có embedding, OCR, nhập Word, xác thực, mã hóa, ký số, bảo vệ chống sửa file. Không đưa tài liệu mật vào môi trường.
 ## Test
 node tests.mjs — 38 ca engine thực tế đã chạy trong môi trường JS Code Mode. Server/UI/HTML export chưa được chạy end-to-end. Gói thử nghiệm không có dữ liệu mẫu, nhưng cấu hình do người dùng nhập có thể chứa nội dung nhạy cảm nên chỉ dùng dữ liệu giả lập.
+
+## V0.3.1 — thao tác trực quan và thành phẩm
+- Tạo/xóa văn bản; thêm/sửa/xóa/sắp xếp trường; mục/tiểu mục; cấu hình cột bảng; chèn từ khóa vào thân văn bản. Mã trường/văn bản đã tạo không đổi. Chặn xóa nguồn đang dùng và chặn sửa kiểu gây lỗi.
+- Chọn nguồn–đích hoặc kéo mã nguồn lên dòng đích để soạn công thức LAY. Chỉ lưu khi nhấn Lưu quy tắc; thay quy tắc phải xác nhận. Có danh sách các cạnh phụ thuộc, không phải canvas kéo thả vị trí node.
+- Lưu/mở dự án JSON, tạo dự án mới. Nhập TXT đã đánh dấu từ khóa {{MA_TRUONG}}; tất cả trường nhập mặc định là text. Chưa đọc DOCX/XLSX/PDF hoặc tự nhận dạng cấu trúc bằng AI.
+- Packager tách riêng, kiểm thử đầy đủ trước khi xuất; runtime HTML có bảng nhập theo dòng, tự tính lại, in và lưu/mở dữ liệu JSON đúng mã phiên bản. Fingerprint chỉ là mã nhận diện phiên bản không phải chữ ký hay kiểm chứng chống sửa. Thành phẩm không gọi AI và không có kết nối mạng.
+- Chạy node tests.mjs và node tests-designer.mjs. Xem V031_TESTS.md: 38 hồi quy + 34 ca mới đã chạy trong môi trường JS Code Mode, chưa kiểm thử trình duyệt/Windows, Ollama/GPU, Python HTTP hoặc file thật. Không dùng dữ liệu nội bộ.
