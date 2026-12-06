@@ -1,0 +1,37 @@
+{
+  "status": "design-only",
+  "format": "workflow-app-manifest",
+  "schemaVersion": 1,
+  "application": {
+    "id": null,
+    "displayName": "",
+    "icon": null,
+    "description": "",
+    "revision": 0,
+    "state": "EMPTY"
+  },
+  "configuration": {
+    "modules": [],
+    "navigation": [],
+    "templates": [],
+    "fields": [],
+    "datasets": [],
+    "workflows": [],
+    "rules": [],
+    "roles": [],
+    "exportProfiles": []
+  },
+  "storage": {
+    "mode": "local",
+    "workspaceId": null,
+    "caseDataIncluded": false
+  },
+  "runtime": {
+    "minimumVersion": null,
+    "network": "disabled-by-default"
+  },
+  "publication": {
+    "validated": false,
+    "publishedAt": null
+  }
+}
