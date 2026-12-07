@@ -1,0 +1,4 @@
+# V0.4 — Office template prototype / 07-12-2026
+18/18 Python unittest tests passed in local Linux container, using lxml 6.1.1, python-docx 1.2.0, openpyxl 3.1.5. Two tests generated and reopened real DOCX and XLSX using libraries. 16 additional tests covered split-run markers, repeat fields, Word formatting, XLSX shared/inline strings, merges, formulas, XML safety, unsupported values, and fingerprint checks.
+Run from studio: python -m unittest -v test_office_templates
+No Microsoft Word/Excel rendering comparison, no Windows/GPU test. XLSX placeholders become text (existing formulas preserved but not recalculated). Supported markers only in plain DOCX paragraphs/table cells/header/footer; XLSX inline/shared strings. Not a complete Office compatibility or security assessment. No PDF or OCR. Only synthetic content.
