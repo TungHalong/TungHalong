@@ -1,0 +1,4730 @@
+{
+  "schema": "tien-do.detail-proposal.v1",
+  "version": "0.7.1-deep-catalog",
+  "date": "2026-12-07",
+  "status": "draft",
+  "baseCatalog": "0.7-expanded-proposal",
+  "baseCatalogCommit": "2e6d46a2b94389f74d804ae2495c122bf655c87b",
+  "baseCount": 560,
+  "groups": [
+    {
+      "id": "QN01",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chấm cơm và điều chỉnh đăng ký ăn",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S05"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN02",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Phân công và chấm công lao động",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S10"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN03",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lập thực đơn và duyệt thực đơn",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S04"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN04",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kế hoạch thực phẩm và hồ sơ giá",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S03"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN05",
+      "parentGroup": "HC05",
+      "domain": "Bảo đảm ăn",
+      "stage": "Tiếp nhận, kiểm tra thực phẩm",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S06"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN07",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sơ chế, chế biến, phục vụ bữa ăn",
+      "roleSuggestions": [
+        "CV10",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S04"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN08",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kiểm thực ba bước",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN09",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lưu mẫu thức ăn",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN11",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Công khai tài chính nhà ăn",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN12",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chốt tháng, bàn giao chứng từ",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S09"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN13",
+      "parentGroup": "HC12",
+      "domain": "Quản lý dụng cụ cấp dưỡng",
+      "stage": "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S08"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN14",
+      "parentGroup": "HC07",
+      "domain": "Tăng gia sản xuất",
+      "stage": "Hồ sơ hoạt động tăng gia phục vụ sinh hoạt",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S09"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN15",
+      "parentGroup": "HC08",
+      "domain": "Nhà ăn nhà bếp",
+      "stage": "Nề nếp và bảng biểu công khai",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S08",
+        "QN-S10"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "QN16",
+      "parentGroup": "HC02",
+      "domain": "Quân trang – thủ tục hành chính",
+      "stage": "Hồ sơ quyền lợi và bàn giao theo thẩm quyền",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S05",
+        "QN-S08"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "VT01D",
+      "parentGroup": "VT01",
+      "domain": "Văn thư",
+      "stage": "Tiếp nhận văn bản",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "VT02D",
+      "parentGroup": "VT02",
+      "domain": "Văn thư",
+      "stage": "Giao việc, chuyển và bàn giao",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "VT03D",
+      "parentGroup": "VT03",
+      "domain": "Văn thư",
+      "stage": "Đôn đốc và chốt công việc",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "VT06D",
+      "parentGroup": "VT06",
+      "domain": "Văn thư",
+      "stage": "Lập và kết thúc hồ sơ",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "TC03D",
+      "parentGroup": "TC03",
+      "domain": "Tài chính",
+      "stage": "Tiếp nhận, kiểm tra chứng từ",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "TC04D",
+      "parentGroup": "TC04",
+      "domain": "Tài chính",
+      "stage": "Hồ sơ thanh toán và quyết toán",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "CT02D",
+      "parentGroup": "CT02",
+      "domain": "Công tác Đảng",
+      "stage": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D01",
+        "D03",
+        "L15"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "CT07D",
+      "parentGroup": "CT07",
+      "domain": "Công tác chính trị",
+      "stage": "Chuẩn bị giáo án và hồ sơ tổ chức",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "R07",
+        "L15"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "CS02D",
+      "parentGroup": "CS02",
+      "domain": "Chính sách",
+      "stage": "Tiếp nhận và luân chuyển hồ sơ",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "L18",
+        "L15"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    },
+    {
+      "id": "PL02D",
+      "parentGroup": "PL02",
+      "domain": "Pháp chế",
+      "stage": "Cập nhật văn bản và mẫu biểu",
+      "roleSuggestions": [
+        "CV12",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D02",
+        "L01"
+      ],
+      "approved": false,
+      "policy": "Phân rã tham khảo; không cộng trực tiếp vào danh mục cha."
+    }
+  ],
+  "entries": [
+    {
+      "id": "QN01_01",
+      "group": "QN01",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chấm cơm và điều chỉnh đăng ký ăn",
+      "name": "Sổ chấm cơm",
+      "product": "Sổ chấm cơm",
+      "unit": "ngày ghi sổ",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Đã cập nhật, có xác nhận theo mẫu đang áp dụng",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S05"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN01_02",
+      "group": "QN01",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chấm cơm và điều chỉnh đăng ký ăn",
+      "name": "Phiếu báo ăn",
+      "product": "Phiếu báo ăn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Ghi nhận đúng thời điểm, đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S05"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN01_03",
+      "group": "QN01",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chấm cơm và điều chỉnh đăng ký ăn",
+      "name": "Phiếu báo cắt ăn hoặc điều chỉnh ăn",
+      "product": "Phiếu báo cắt ăn hoặc điều chỉnh ăn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có căn cứ điều chỉnh và xác nhận",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S05"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN01_04",
+      "group": "QN01",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chấm cơm và điều chỉnh đăng ký ăn",
+      "name": "Bảng đối chiếu đăng ký ăn",
+      "product": "Bảng đối chiếu đăng ký ăn",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Đã đối chiếu với hồ sơ nguồn được phép",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S05"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN01_05",
+      "group": "QN01",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chấm cơm và điều chỉnh đăng ký ăn",
+      "name": "Bảng tổng hợp tiền ăn không ăn",
+      "product": "Bảng tổng hợp tiền ăn không ăn",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có căn cứ, đối chiếu và trình người có thẩm quyền",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S05"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN01_06",
+      "group": "QN01",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chấm cơm và điều chỉnh đăng ký ăn",
+      "name": "Phiếu kiểm tra sai lệch chấm cơm",
+      "product": "Phiếu kiểm tra sai lệch chấm cơm",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Sai lệch được giải trình và xác nhận",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S05"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN02_01",
+      "group": "QN02",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Phân công và chấm công lao động",
+      "name": "Bảng phân công lao động nhà bếp",
+      "product": "Bảng phân công lao động nhà bếp",
+      "unit": "bảng",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Có phân công được xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN02_02",
+      "group": "QN02",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Phân công và chấm công lao động",
+      "name": "Bảng chấm công nhân viên bếp",
+      "product": "Bảng chấm công nhân viên bếp",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có đối chiếu và xác nhận, không thay sổ chấm cơm",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN02_03",
+      "group": "QN02",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Phân công và chấm công lao động",
+      "name": "Phiếu bàn giao công việc bếp",
+      "product": "Phiếu bàn giao công việc bếp",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đủ thông tin công việc cần bàn giao",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN02_04",
+      "group": "QN02",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Phân công và chấm công lao động",
+      "name": "Phiếu xác nhận hoàn thành công việc nấu ăn",
+      "product": "Phiếu xác nhận hoàn thành công việc nấu ăn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Có xác nhận thực hiện",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN02_05",
+      "group": "QN02",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Phân công và chấm công lao động",
+      "name": "Bảng theo dõi việc thay ca",
+      "product": "Bảng theo dõi việc thay ca",
+      "unit": "bảng",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có căn cứ và được xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN03_01",
+      "group": "QN03",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lập thực đơn và duyệt thực đơn",
+      "name": "Sổ thực đơn",
+      "product": "Sổ thực đơn",
+      "unit": "tuần ghi sổ",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Có thực đơn được duyệt và lưu đúng phiên bản",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S04"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN03_02",
+      "group": "QN03",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lập thực đơn và duyệt thực đơn",
+      "name": "Bảng thực đơn công khai tuần",
+      "product": "Bảng thực đơn công khai tuần",
+      "unit": "bảng",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Phù hợp thực đơn đã duyệt",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S04"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN03_03",
+      "group": "QN03",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lập thực đơn và duyệt thực đơn",
+      "name": "Bảng đối chiếu tiêu chuẩn bữa ăn",
+      "product": "Bảng đối chiếu tiêu chuẩn bữa ăn",
+      "unit": "bảng",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Đối chiếu theo tiêu chuẩn được phép và xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN03_04",
+      "group": "QN03",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lập thực đơn và duyệt thực đơn",
+      "name": "Phiếu đề nghị thay đổi thực đơn",
+      "product": "Phiếu đề nghị thay đổi thực đơn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Nêu lý do, có xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN03_05",
+      "group": "QN03",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lập thực đơn và duyệt thực đơn",
+      "name": "Sổ theo dõi thực đơn thực hiện",
+      "product": "Sổ theo dõi thực đơn thực hiện",
+      "unit": "ngày ghi sổ",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Đối chiếu thực tế và thực đơn đã duyệt",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN03_06",
+      "group": "QN03",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lập thực đơn và duyệt thực đơn",
+      "name": "Phiếu góp ý chất lượng thực đơn",
+      "product": "Phiếu góp ý chất lượng thực đơn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có nội dung và kết quả tiếp nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN04_01",
+      "group": "QN04",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kế hoạch thực phẩm và hồ sơ giá",
+      "name": "Kế hoạch bảo đảm thực phẩm tuần",
+      "product": "Kế hoạch bảo đảm thực phẩm tuần",
+      "unit": "kế hoạch",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Trình duyệt theo phạm vi công việc được giao",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S03"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN04_02",
+      "group": "QN04",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kế hoạch thực phẩm và hồ sơ giá",
+      "name": "Bảng khảo sát giá thực phẩm",
+      "product": "Bảng khảo sát giá thực phẩm",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Nguồn giá, thời điểm và xác nhận rõ ràng",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S03"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN04_03",
+      "group": "QN04",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kế hoạch thực phẩm và hồ sơ giá",
+      "name": "Bảng tổng hợp giá trình duyệt",
+      "product": "Bảng tổng hợp giá trình duyệt",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Khớp căn cứ khảo sát, có xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S03"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN04_04",
+      "group": "QN04",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kế hoạch thực phẩm và hồ sơ giá",
+      "name": "Biên bản họp hội đồng giá nếu được giao",
+      "product": "Biên bản họp hội đồng giá nếu được giao",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Đúng thẩm quyền, có xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S03"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN04_05",
+      "group": "QN04",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kế hoạch thực phẩm và hồ sơ giá",
+      "name": "Danh mục hồ sơ nhà cung cấp thực phẩm",
+      "product": "Danh mục hồ sơ nhà cung cấp thực phẩm",
+      "unit": "danh mục",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Hồ sơ pháp lý và chứng từ được đối chiếu",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S03"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN04_06",
+      "group": "QN04",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kế hoạch thực phẩm và hồ sơ giá",
+      "name": "Phiếu kiểm tra điều kiện nhà cung cấp",
+      "product": "Phiếu kiểm tra điều kiện nhà cung cấp",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Theo tiêu chí đã được phê duyệt",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S03"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN05_01",
+      "group": "QN05",
+      "parentGroup": "HC05",
+      "domain": "Bảo đảm ăn",
+      "stage": "Tiếp nhận, kiểm tra thực phẩm",
+      "name": "Phiếu giao nhận thực phẩm",
+      "product": "Phiếu giao nhận thực phẩm",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận giao nhận theo quy định",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S06"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN05_02",
+      "group": "QN05",
+      "parentGroup": "HC05",
+      "domain": "Bảo đảm ăn",
+      "stage": "Tiếp nhận, kiểm tra thực phẩm",
+      "name": "Biên bản cân đong tay ba",
+      "product": "Biên bản cân đong tay ba",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận các bên theo chế độ được áp dụng",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S06"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN05_03",
+      "group": "QN05",
+      "parentGroup": "HC05",
+      "domain": "Bảo đảm ăn",
+      "stage": "Tiếp nhận, kiểm tra thực phẩm",
+      "name": "Phiếu kiểm tra nguồn gốc thực phẩm",
+      "product": "Phiếu kiểm tra nguồn gốc thực phẩm",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có tài liệu truy xuất và kết quả kiểm tra",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S06"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN05_04",
+      "group": "QN05",
+      "parentGroup": "HC05",
+      "domain": "Bảo đảm ăn",
+      "stage": "Tiếp nhận, kiểm tra thực phẩm",
+      "name": "Phiếu kiểm tra chất lượng khi tiếp nhận",
+      "product": "Phiếu kiểm tra chất lượng khi tiếp nhận",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có kết quả kiểm tra, ghi nhận bất thường",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S06"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN05_05",
+      "group": "QN05",
+      "parentGroup": "HC05",
+      "domain": "Bảo đảm ăn",
+      "stage": "Tiếp nhận, kiểm tra thực phẩm",
+      "name": "Biên bản từ chối thực phẩm không đạt",
+      "product": "Biên bản từ chối thực phẩm không đạt",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có lý do và xử lý theo thẩm quyền",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S06"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN05_06",
+      "group": "QN05",
+      "parentGroup": "HC05",
+      "domain": "Bảo đảm ăn",
+      "stage": "Tiếp nhận, kiểm tra thực phẩm",
+      "name": "Biên bản giao nhận chứng từ thực phẩm",
+      "product": "Biên bản giao nhận chứng từ thực phẩm",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đối chiếu chứng từ kèm theo",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S06"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_01",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Sổ nhập xuất lương thực thực phẩm chất đốt",
+      "product": "Sổ nhập xuất lương thực thực phẩm chất đốt",
+      "unit": "ngày ghi sổ",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Ghi đúng chứng từ, có đối chiếu và xác nhận",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_02",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Phiếu nhập kho",
+      "product": "Phiếu nhập kho",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Theo mẫu và quy trình duyệt áp dụng",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_03",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Phiếu xuất kho",
+      "product": "Phiếu xuất kho",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Theo mẫu và quy trình duyệt áp dụng",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_04",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Thẻ kho vật tư sinh hoạt",
+      "product": "Thẻ kho vật tư sinh hoạt",
+      "unit": "thẻ",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Đối chiếu chứng từ trong phạm vi được phép",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_05",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Phiếu điều chỉnh sai sót chứng từ",
+      "product": "Phiếu điều chỉnh sai sót chứng từ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Không xóa lịch sử, có căn cứ hiệu chỉnh",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_06",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Biên bản kiểm kê thực phẩm sinh hoạt",
+      "product": "Biên bản kiểm kê thực phẩm sinh hoạt",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có xác nhận kiểm kê và xử lý chênh lệch",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_07",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Bảng đối chiếu nhập xuất với chứng từ",
+      "product": "Bảng đối chiếu nhập xuất với chứng từ",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Chênh lệch có giải trình",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN06_08",
+      "group": "QN06",
+      "parentGroup": "HC06",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+      "name": "Phiếu bàn giao sổ kho",
+      "product": "Phiếu bàn giao sổ kho",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận giao nhận hồ sơ",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN07_01",
+      "group": "QN07",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sơ chế, chế biến, phục vụ bữa ăn",
+      "name": "Phiếu kiểm tra sơ chế",
+      "product": "Phiếu kiểm tra sơ chế",
+      "unit": "phiếu",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Có xác nhận vệ sinh theo quy định",
+      "roleSuggestions": [
+        "CV10",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN07_02",
+      "group": "QN07",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sơ chế, chế biến, phục vụ bữa ăn",
+      "name": "Phiếu xác nhận công việc chế biến",
+      "product": "Phiếu xác nhận công việc chế biến",
+      "unit": "phiếu",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Đối chiếu yêu cầu đã duyệt",
+      "roleSuggestions": [
+        "CV10",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN07_03",
+      "group": "QN07",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sơ chế, chế biến, phục vụ bữa ăn",
+      "name": "Biên bản hoặc phiếu xác nhận nấu đối chứng",
+      "product": "Biên bản hoặc phiếu xác nhận nấu đối chứng",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có xác nhận theo chế độ chuyên ngành",
+      "roleSuggestions": [
+        "CV10",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN07_04",
+      "group": "QN07",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sơ chế, chế biến, phục vụ bữa ăn",
+      "name": "Phiếu kiểm tra công việc chia ăn",
+      "product": "Phiếu kiểm tra công việc chia ăn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Có xác nhận theo tiêu chuẩn được phép",
+      "roleSuggestions": [
+        "CV10",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN07_05",
+      "group": "QN07",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sơ chế, chế biến, phục vụ bữa ăn",
+      "name": "Xác nhận hoàn thành phục vụ bữa ăn",
+      "product": "Xác nhận hoàn thành phục vụ bữa ăn",
+      "unit": "bữa",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Đủ kiểm tra chất lượng và an toàn",
+      "roleSuggestions": [
+        "CV10",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN07_06",
+      "group": "QN07",
+      "parentGroup": "HC03",
+      "domain": "Bảo đảm ăn",
+      "stage": "Sơ chế, chế biến, phục vụ bữa ăn",
+      "name": "Phiếu xử lý phản ánh về bữa ăn",
+      "product": "Phiếu xử lý phản ánh về bữa ăn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có kết quả tiếp nhận và xử lý",
+      "roleSuggestions": [
+        "CV10",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S04"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN08_01",
+      "group": "QN08",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kiểm thực ba bước",
+      "name": "Sổ kiểm thực bước 1 trước chế biến",
+      "product": "Sổ kiểm thực bước 1 trước chế biến",
+      "unit": "bữa ghi sổ",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Ghi đầy đủ theo mẫu được áp dụng",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN08_02",
+      "group": "QN08",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kiểm thực ba bước",
+      "name": "Sổ kiểm thực bước 2 trong chế biến",
+      "product": "Sổ kiểm thực bước 2 trong chế biến",
+      "unit": "bữa ghi sổ",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Ghi đầy đủ theo mẫu được áp dụng",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN08_03",
+      "group": "QN08",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kiểm thực ba bước",
+      "name": "Sổ kiểm thực bước 3 trước khi ăn",
+      "product": "Sổ kiểm thực bước 3 trước khi ăn",
+      "unit": "bữa ghi sổ",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Ghi đầy đủ theo mẫu được áp dụng",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN08_04",
+      "group": "QN08",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kiểm thực ba bước",
+      "name": "Hồ sơ kiểm thực ba bước hoàn chỉnh",
+      "product": "Hồ sơ kiểm thực ba bước hoàn chỉnh",
+      "unit": "bữa",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Đủ ba bước và xác nhận, không đếm lại từng bước",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN08_05",
+      "group": "QN08",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kiểm thực ba bước",
+      "name": "Phiếu ghi nhận bất thường an toàn thực phẩm",
+      "product": "Phiếu ghi nhận bất thường an toàn thực phẩm",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có kết quả xử lý theo thẩm quyền",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN08_06",
+      "group": "QN08",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Kiểm thực ba bước",
+      "name": "Biên bản khắc phục tồn tại kiểm thực",
+      "product": "Biên bản khắc phục tồn tại kiểm thực",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận việc khắc phục",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN09_01",
+      "group": "QN09",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lưu mẫu thức ăn",
+      "name": "Sổ lưu mẫu thức ăn",
+      "product": "Sổ lưu mẫu thức ăn",
+      "unit": "bữa ghi sổ",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Ghi đúng mẫu và điều kiện chuyên ngành",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN09_02",
+      "group": "QN09",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lưu mẫu thức ăn",
+      "name": "Nhãn nhận diện mẫu thức ăn",
+      "product": "Nhãn nhận diện mẫu thức ăn",
+      "unit": "nhãn",
+      "cadenceSuggestion": "bữa được giao",
+      "acceptance": "Khớp mẫu và sổ theo dõi",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN09_03",
+      "group": "QN09",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lưu mẫu thức ăn",
+      "name": "Phiếu kiểm tra tủ lưu mẫu",
+      "product": "Phiếu kiểm tra tủ lưu mẫu",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có xác nhận điều kiện bảo quản",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN09_04",
+      "group": "QN09",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lưu mẫu thức ăn",
+      "name": "Phiếu ghi nhận hủy mẫu theo quy định",
+      "product": "Phiếu ghi nhận hủy mẫu theo quy định",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đúng thời hạn, có xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN09_05",
+      "group": "QN09",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Lưu mẫu thức ăn",
+      "name": "Biên bản xử lý bất thường lưu mẫu",
+      "product": "Biên bản xử lý bất thường lưu mẫu",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có căn cứ, không sửa xóa hồ sơ",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN10_01",
+      "group": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "name": "Bảng phân công vệ sinh nhà bếp",
+      "product": "Bảng phân công vệ sinh nhà bếp",
+      "unit": "bảng",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Có giao việc và xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN10_02",
+      "group": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "name": "Phiếu kiểm tra vệ sinh nhà ăn",
+      "product": "Phiếu kiểm tra vệ sinh nhà ăn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Đủ nội dung kiểm tra theo mẫu",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN10_03",
+      "group": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "name": "Phiếu kiểm tra vệ sinh dụng cụ",
+      "product": "Phiếu kiểm tra vệ sinh dụng cụ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Có xác nhận và xử lý bất thường",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN10_04",
+      "group": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "name": "Phiếu kiểm tra vệ sinh khu chế biến",
+      "product": "Phiếu kiểm tra vệ sinh khu chế biến",
+      "unit": "phiếu",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Có xác nhận theo quy định",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN10_05",
+      "group": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "name": "Hồ sơ kiểm tra an toàn thực phẩm",
+      "product": "Hồ sơ kiểm tra an toàn thực phẩm",
+      "unit": "hồ sơ",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có biên bản và kết quả xử lý",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN10_06",
+      "group": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "name": "Hồ sơ phổ biến kiến thức ATTP",
+      "product": "Hồ sơ phổ biến kiến thức ATTP",
+      "unit": "hồ sơ",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Tài liệu được duyệt, xác nhận tổ chức",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN10_07",
+      "group": "QN10",
+      "parentGroup": "HC04",
+      "domain": "Bảo đảm ăn",
+      "stage": "Vệ sinh và an toàn nhà ăn nhà bếp",
+      "name": "Biên bản xử lý thực phẩm không an toàn",
+      "product": "Biên bản xử lý thực phẩm không an toàn",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Theo quy định và thẩm quyền",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S06",
+        "QN-S07"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN11_01",
+      "group": "QN11",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Công khai tài chính nhà ăn",
+      "name": "Bảng công khai tài chính nhà ăn",
+      "product": "Bảng công khai tài chính nhà ăn",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Đối chiếu chứng từ, có xác nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN11_02",
+      "group": "QN11",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Công khai tài chính nhà ăn",
+      "name": "Bảng đối chiếu chứng từ tiền ăn",
+      "product": "Bảng đối chiếu chứng từ tiền ăn",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Số liệu khớp hồ sơ được phép",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN11_03",
+      "group": "QN11",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Công khai tài chính nhà ăn",
+      "name": "Bảng tổng hợp điều chỉnh tiền ăn",
+      "product": "Bảng tổng hợp điều chỉnh tiền ăn",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có căn cứ điều chỉnh",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN11_04",
+      "group": "QN11",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Công khai tài chính nhà ăn",
+      "name": "Phiếu tiếp nhận ý kiến công khai",
+      "product": "Phiếu tiếp nhận ý kiến công khai",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có kết quả tiếp nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN11_05",
+      "group": "QN11",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Công khai tài chính nhà ăn",
+      "name": "Biên bản kiểm tra công khai tài chính",
+      "product": "Biên bản kiểm tra công khai tài chính",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có xác nhận và kiến nghị khắc phục",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S02",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN12_01",
+      "group": "QN12",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chốt tháng, bàn giao chứng từ",
+      "name": "Bảng đối chiếu sổ sách cuối tháng",
+      "product": "Bảng đối chiếu sổ sách cuối tháng",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Sổ và chứng từ đã đối chiếu",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN12_02",
+      "group": "QN12",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chốt tháng, bàn giao chứng từ",
+      "name": "Hồ sơ kiểm kê chốt tháng",
+      "product": "Hồ sơ kiểm kê chốt tháng",
+      "unit": "hồ sơ",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có xác nhận và giải trình chênh lệch",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN12_03",
+      "group": "QN12",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chốt tháng, bàn giao chứng từ",
+      "name": "Bộ chứng từ tiền ăn trình thanh quyết toán",
+      "product": "Bộ chứng từ tiền ăn trình thanh quyết toán",
+      "unit": "bộ",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Đủ thành phần, được tiếp nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN12_04",
+      "group": "QN12",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chốt tháng, bàn giao chứng từ",
+      "name": "Bảng theo dõi chứng từ thiếu",
+      "product": "Bảng theo dõi chứng từ thiếu",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Ghi rõ tình trạng xử lý",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN12_05",
+      "group": "QN12",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chốt tháng, bàn giao chứng từ",
+      "name": "Biên bản bàn giao chứng từ quân nhu cho tài chính",
+      "product": "Biên bản bàn giao chứng từ quân nhu cho tài chính",
+      "unit": "biên bản",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có xác nhận bàn giao",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN12_06",
+      "group": "QN12",
+      "parentGroup": "HC02",
+      "domain": "Bảo đảm ăn",
+      "stage": "Chốt tháng, bàn giao chứng từ",
+      "name": "Báo cáo kết quả công việc bảo đảm ăn",
+      "product": "Báo cáo kết quả công việc bảo đảm ăn",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Đúng kỳ, có xác nhận; không chứa số liệu nhạy cảm",
+      "roleSuggestions": [
+        "CV08",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S01",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN13_01",
+      "group": "QN13",
+      "parentGroup": "HC12",
+      "domain": "Quản lý dụng cụ cấp dưỡng",
+      "stage": "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+      "name": "Sổ theo dõi dụng cụ cấp dưỡng dân dụng",
+      "product": "Sổ theo dõi dụng cụ cấp dưỡng dân dụng",
+      "unit": "sổ",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Cập nhật đúng chứng từ được phép",
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN13_02",
+      "group": "QN13",
+      "parentGroup": "HC12",
+      "domain": "Quản lý dụng cụ cấp dưỡng",
+      "stage": "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+      "name": "Biên bản bàn giao dụng cụ nhà bếp",
+      "product": "Biên bản bàn giao dụng cụ nhà bếp",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đủ xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN13_03",
+      "group": "QN13",
+      "parentGroup": "HC12",
+      "domain": "Quản lý dụng cụ cấp dưỡng",
+      "stage": "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+      "name": "Phiếu kiểm tra dụng cụ nhà bếp",
+      "product": "Phiếu kiểm tra dụng cụ nhà bếp",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có kết quả kiểm tra và kiến nghị",
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN13_04",
+      "group": "QN13",
+      "parentGroup": "HC12",
+      "domain": "Quản lý dụng cụ cấp dưỡng",
+      "stage": "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+      "name": "Phiếu đề nghị sửa chữa thiết bị bếp dân dụng",
+      "product": "Phiếu đề nghị sửa chữa thiết bị bếp dân dụng",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có căn cứ đề xuất và trình duyệt",
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN13_05",
+      "group": "QN13",
+      "parentGroup": "HC12",
+      "domain": "Quản lý dụng cụ cấp dưỡng",
+      "stage": "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+      "name": "Biên bản nghiệm thu sửa chữa thiết bị bếp",
+      "product": "Biên bản nghiệm thu sửa chữa thiết bị bếp",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận hoàn thành",
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN13_06",
+      "group": "QN13",
+      "parentGroup": "HC12",
+      "domain": "Quản lý dụng cụ cấp dưỡng",
+      "stage": "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+      "name": "Hồ sơ kiểm kê dụng cụ cấp dưỡng",
+      "product": "Hồ sơ kiểm kê dụng cụ cấp dưỡng",
+      "unit": "hồ sơ",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có biên bản, đối chiếu chứng từ",
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN14_01",
+      "group": "QN14",
+      "parentGroup": "HC07",
+      "domain": "Tăng gia sản xuất",
+      "stage": "Hồ sơ hoạt động tăng gia phục vụ sinh hoạt",
+      "name": "Sổ theo dõi công việc tăng gia",
+      "product": "Sổ theo dõi công việc tăng gia",
+      "unit": "sổ",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Có xác nhận công việc được giao",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN14_02",
+      "group": "QN14",
+      "parentGroup": "HC07",
+      "domain": "Tăng gia sản xuất",
+      "stage": "Hồ sơ hoạt động tăng gia phục vụ sinh hoạt",
+      "name": "Phiếu giao nhận sản phẩm tăng gia phục vụ bữa ăn",
+      "product": "Phiếu giao nhận sản phẩm tăng gia phục vụ bữa ăn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có đối chiếu chất lượng và chứng từ",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN14_03",
+      "group": "QN14",
+      "parentGroup": "HC07",
+      "domain": "Tăng gia sản xuất",
+      "stage": "Hồ sơ hoạt động tăng gia phục vụ sinh hoạt",
+      "name": "Bảng đối chiếu chứng từ tăng gia",
+      "product": "Bảng đối chiếu chứng từ tăng gia",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Đã kiểm tra căn cứ được phép",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN14_04",
+      "group": "QN14",
+      "parentGroup": "HC07",
+      "domain": "Tăng gia sản xuất",
+      "stage": "Hồ sơ hoạt động tăng gia phục vụ sinh hoạt",
+      "name": "Báo cáo kết quả công việc tăng gia",
+      "product": "Báo cáo kết quả công việc tăng gia",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có xác nhận, không chứa số liệu dự trữ quân sự",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN14_05",
+      "group": "QN14",
+      "parentGroup": "HC07",
+      "domain": "Tăng gia sản xuất",
+      "stage": "Hồ sơ hoạt động tăng gia phục vụ sinh hoạt",
+      "name": "Biên bản kiểm tra vệ sinh khu tăng gia",
+      "product": "Biên bản kiểm tra vệ sinh khu tăng gia",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có ghi nhận và khắc phục tồn tại",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S04",
+        "QN-S09"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN15_01",
+      "group": "QN15",
+      "parentGroup": "HC08",
+      "domain": "Nhà ăn nhà bếp",
+      "stage": "Nề nếp và bảng biểu công khai",
+      "name": "Nội quy nhà ăn nhà bếp",
+      "product": "Nội quy nhà ăn nhà bếp",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Có duyệt trước khi niêm yết",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S08",
+        "QN-S10"
+      ],
+      "sourceStatus": "name_in_public_source_original_template_not_verified",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN15_02",
+      "group": "QN15",
+      "parentGroup": "HC08",
+      "domain": "Nhà ăn nhà bếp",
+      "stage": "Nề nếp và bảng biểu công khai",
+      "name": "Bảng biển nhà ăn nhà bếp đã rà soát",
+      "product": "Bảng biển nhà ăn nhà bếp đã rà soát",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Đúng mẫu được phổ biến",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S08",
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN15_03",
+      "group": "QN15",
+      "parentGroup": "HC08",
+      "domain": "Nhà ăn nhà bếp",
+      "stage": "Nề nếp và bảng biểu công khai",
+      "name": "Phiếu kiểm tra việc niêm yết bảng biểu",
+      "product": "Phiếu kiểm tra việc niêm yết bảng biểu",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có kết quả đối chiếu",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S08",
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN15_04",
+      "group": "QN15",
+      "parentGroup": "HC08",
+      "domain": "Nhà ăn nhà bếp",
+      "stage": "Nề nếp và bảng biểu công khai",
+      "name": "Biên bản kiểm tra nề nếp nhà ăn",
+      "product": "Biên bản kiểm tra nề nếp nhà ăn",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có kết quả và kiến nghị",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S08",
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN15_05",
+      "group": "QN15",
+      "parentGroup": "HC08",
+      "domain": "Nhà ăn nhà bếp",
+      "stage": "Nề nếp và bảng biểu công khai",
+      "name": "Bảng theo dõi khắc phục tồn tại nhà bếp",
+      "product": "Bảng theo dõi khắc phục tồn tại nhà bếp",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo hạn",
+      "acceptance": "Có xác nhận hoàn thành",
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "QN-S08",
+        "QN-S10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN16_01",
+      "group": "QN16",
+      "parentGroup": "HC02",
+      "domain": "Quân trang – thủ tục hành chính",
+      "stage": "Hồ sơ quyền lợi và bàn giao theo thẩm quyền",
+      "name": "Tài liệu hướng dẫn thủ tục chế độ quân trang",
+      "product": "Tài liệu hướng dẫn thủ tục chế độ quân trang",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Nguồn và căn cứ được duyệt",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S05",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN16_02",
+      "group": "QN16",
+      "parentGroup": "HC02",
+      "domain": "Quân trang – thủ tục hành chính",
+      "stage": "Hồ sơ quyền lợi và bàn giao theo thẩm quyền",
+      "name": "Phiếu tiếp nhận đề nghị về chế độ",
+      "product": "Phiếu tiếp nhận đề nghị về chế độ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đúng thẩm quyền, không lưu dữ liệu cá nhân thật",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S05",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN16_03",
+      "group": "QN16",
+      "parentGroup": "HC02",
+      "domain": "Quân trang – thủ tục hành chính",
+      "stage": "Hồ sơ quyền lợi và bàn giao theo thẩm quyền",
+      "name": "Phiếu kiểm tra thành phần chứng từ quân trang",
+      "product": "Phiếu kiểm tra thành phần chứng từ quân trang",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đủ căn cứ theo mẫu chuyên ngành",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S05",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN16_04",
+      "group": "QN16",
+      "parentGroup": "HC02",
+      "domain": "Quân trang – thủ tục hành chính",
+      "stage": "Hồ sơ quyền lợi và bàn giao theo thẩm quyền",
+      "name": "Xác nhận hoàn thành thủ tục bàn giao hồ sơ quân trang",
+      "product": "Xác nhận hoàn thành thủ tục bàn giao hồ sơ quân trang",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận theo chế độ riêng",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S05",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "QN16_05",
+      "group": "QN16",
+      "parentGroup": "HC02",
+      "domain": "Quân trang – thủ tục hành chính",
+      "stage": "Hồ sơ quyền lợi và bàn giao theo thẩm quyền",
+      "name": "Báo cáo công việc hành chính về chế độ quân trang",
+      "product": "Báo cáo công việc hành chính về chế độ quân trang",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Chỉ báo cáo công việc được phép ghi nhận",
+      "roleSuggestions": [
+        "CV08"
+      ],
+      "sourceRefs": [
+        "QN-S02",
+        "QN-S05",
+        "QN-S08"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT01D_01",
+      "group": "VT01D",
+      "parentGroup": "VT01",
+      "domain": "Văn thư",
+      "stage": "Tiếp nhận văn bản",
+      "name": "Bản ghi tiếp nhận văn bản đến",
+      "product": "Bản ghi tiếp nhận văn bản đến",
+      "unit": "bản ghi",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có ký hiệu được phép và thời điểm tiếp nhận",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT01D_02",
+      "group": "VT01D",
+      "parentGroup": "VT01",
+      "domain": "Văn thư",
+      "stage": "Tiếp nhận văn bản",
+      "name": "Phiếu kiểm tra văn bản đến thiếu thành phần",
+      "product": "Phiếu kiểm tra văn bản đến thiếu thành phần",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có kết quả kiểm tra",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT01D_03",
+      "group": "VT01D",
+      "parentGroup": "VT01",
+      "domain": "Văn thư",
+      "stage": "Tiếp nhận văn bản",
+      "name": "Phiếu chuyển trình văn bản",
+      "product": "Phiếu chuyển trình văn bản",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận người trình và thời điểm",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT01D_04",
+      "group": "VT01D",
+      "parentGroup": "VT01",
+      "domain": "Văn thư",
+      "stage": "Tiếp nhận văn bản",
+      "name": "Sổ văn bản đến hành chính",
+      "product": "Sổ văn bản đến hành chính",
+      "unit": "ngày ghi sổ",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Đối chiếu bản ghi và xác nhận",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT01D_05",
+      "group": "VT01D",
+      "parentGroup": "VT01",
+      "domain": "Văn thư",
+      "stage": "Tiếp nhận văn bản",
+      "name": "Bảng văn bản chờ trình",
+      "product": "Bảng văn bản chờ trình",
+      "unit": "bảng",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Có trạng thái được cập nhật",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT02D_01",
+      "group": "VT02D",
+      "parentGroup": "VT02",
+      "domain": "Văn thư",
+      "stage": "Giao việc, chuyển và bàn giao",
+      "name": "Phiếu ghi nhận ý kiến chỉ đạo",
+      "product": "Phiếu ghi nhận ý kiến chỉ đạo",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Trích yếu hành chính được phép và căn cứ",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT02D_02",
+      "group": "VT02D",
+      "parentGroup": "VT02",
+      "domain": "Văn thư",
+      "stage": "Giao việc, chuyển và bàn giao",
+      "name": "Phiếu chuyển văn bản cho đầu mối",
+      "product": "Phiếu chuyển văn bản cho đầu mối",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT02D_03",
+      "group": "VT02D",
+      "parentGroup": "VT02",
+      "domain": "Văn thư",
+      "stage": "Giao việc, chuyển và bàn giao",
+      "name": "Bản ghi thời điểm nhận việc",
+      "product": "Bản ghi thời điểm nhận việc",
+      "unit": "bản ghi",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có dấu thời gian",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT02D_04",
+      "group": "VT02D",
+      "parentGroup": "VT02",
+      "domain": "Văn thư",
+      "stage": "Giao việc, chuyển và bàn giao",
+      "name": "Phiếu bổ sung hoặc điều chỉnh hạn",
+      "product": "Phiếu bổ sung hoặc điều chỉnh hạn",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có căn cứ được duyệt",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT02D_05",
+      "group": "VT02D",
+      "parentGroup": "VT02",
+      "domain": "Văn thư",
+      "stage": "Giao việc, chuyển và bàn giao",
+      "name": "Biên bản bàn giao công việc",
+      "product": "Biên bản bàn giao công việc",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận hai bên",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT03D_01",
+      "group": "VT03D",
+      "parentGroup": "VT03",
+      "domain": "Văn thư",
+      "stage": "Đôn đốc và chốt công việc",
+      "name": "Sổ ghi nhận đôn đốc công văn",
+      "product": "Sổ ghi nhận đôn đốc công văn",
+      "unit": "ngày ghi sổ",
+      "cadenceSuggestion": "ngày",
+      "acceptance": "Không tính trùng lần nhắc, có căn cứ",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT03D_02",
+      "group": "VT03D",
+      "parentGroup": "VT03",
+      "domain": "Văn thư",
+      "stage": "Đôn đốc và chốt công việc",
+      "name": "Phiếu nhắc hạn công việc",
+      "product": "Phiếu nhắc hạn công việc",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đúng nhiệm vụ và đầu mối",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT03D_03",
+      "group": "VT03D",
+      "parentGroup": "VT03",
+      "domain": "Văn thư",
+      "stage": "Đôn đốc và chốt công việc",
+      "name": "Phiếu tiếp nhận sản phẩm xử lý",
+      "product": "Phiếu tiếp nhận sản phẩm xử lý",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có thời điểm tiếp nhận",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT03D_04",
+      "group": "VT03D",
+      "parentGroup": "VT03",
+      "domain": "Văn thư",
+      "stage": "Đôn đốc và chốt công việc",
+      "name": "Bảng tổng hợp công việc tồn",
+      "product": "Bảng tổng hợp công việc tồn",
+      "unit": "bảng",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Phân biệt quá hạn thực hiện và chờ kiểm tra",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT03D_05",
+      "group": "VT03D",
+      "parentGroup": "VT03",
+      "domain": "Văn thư",
+      "stage": "Đôn đốc và chốt công việc",
+      "name": "Báo cáo kết quả xử lý văn bản",
+      "product": "Báo cáo kết quả xử lý văn bản",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Đối chiếu trạng thái đã chốt",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT06D_01",
+      "group": "VT06D",
+      "parentGroup": "VT06",
+      "domain": "Văn thư",
+      "stage": "Lập và kết thúc hồ sơ",
+      "name": "Danh mục hồ sơ công việc",
+      "product": "Danh mục hồ sơ công việc",
+      "unit": "danh mục",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Đủ mã và tên hồ sơ được phép",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT06D_02",
+      "group": "VT06D",
+      "parentGroup": "VT06",
+      "domain": "Văn thư",
+      "stage": "Lập và kết thúc hồ sơ",
+      "name": "Phiếu kiểm tra thành phần hồ sơ",
+      "product": "Phiếu kiểm tra thành phần hồ sơ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có kết quả đối chiếu",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT06D_03",
+      "group": "VT06D",
+      "parentGroup": "VT06",
+      "domain": "Văn thư",
+      "stage": "Lập và kết thúc hồ sơ",
+      "name": "Mục lục hồ sơ hành chính",
+      "product": "Mục lục hồ sơ hành chính",
+      "unit": "mục lục",
+      "cadenceSuggestion": "theo hồ sơ",
+      "acceptance": "Khớp bộ hồ sơ",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT06D_04",
+      "group": "VT06D",
+      "parentGroup": "VT06",
+      "domain": "Văn thư",
+      "stage": "Lập và kết thúc hồ sơ",
+      "name": "Bộ hồ sơ công việc kết thúc",
+      "product": "Bộ hồ sơ công việc kết thúc",
+      "unit": "bộ",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đầy đủ thành phần được xác nhận",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "VT06D_05",
+      "group": "VT06D",
+      "parentGroup": "VT06",
+      "domain": "Văn thư",
+      "stage": "Lập và kết thúc hồ sơ",
+      "name": "Biên bản giao nộp hồ sơ lưu trữ",
+      "product": "Biên bản giao nộp hồ sơ lưu trữ",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo lịch",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "Q09",
+        "L10"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC03D_01",
+      "group": "TC03D",
+      "parentGroup": "TC03",
+      "domain": "Tài chính",
+      "stage": "Tiếp nhận, kiểm tra chứng từ",
+      "name": "Phiếu tiếp nhận chứng từ hành chính",
+      "product": "Phiếu tiếp nhận chứng từ hành chính",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đủ thời điểm và người giao nhận",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC03D_02",
+      "group": "TC03D",
+      "parentGroup": "TC03",
+      "domain": "Tài chính",
+      "stage": "Tiếp nhận, kiểm tra chứng từ",
+      "name": "Phiếu kiểm tra tính đầy đủ chứng từ",
+      "product": "Phiếu kiểm tra tính đầy đủ chứng từ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Theo bảng kiểm được duyệt",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC03D_03",
+      "group": "TC03D",
+      "parentGroup": "TC03",
+      "domain": "Tài chính",
+      "stage": "Tiếp nhận, kiểm tra chứng từ",
+      "name": "Phiếu yêu cầu bổ sung chứng từ",
+      "product": "Phiếu yêu cầu bổ sung chứng từ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Nêu rõ thiếu sót",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC03D_04",
+      "group": "TC03D",
+      "parentGroup": "TC03",
+      "domain": "Tài chính",
+      "stage": "Tiếp nhận, kiểm tra chứng từ",
+      "name": "Bảng theo dõi chứng từ chưa hoàn chỉnh",
+      "product": "Bảng theo dõi chứng từ chưa hoàn chỉnh",
+      "unit": "bảng",
+      "cadenceSuggestion": "tuần",
+      "acceptance": "Có trạng thái và hạn khắc phục",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC03D_05",
+      "group": "TC03D",
+      "parentGroup": "TC03",
+      "domain": "Tài chính",
+      "stage": "Tiếp nhận, kiểm tra chứng từ",
+      "name": "Bộ chứng từ đã đối chiếu",
+      "product": "Bộ chứng từ đã đối chiếu",
+      "unit": "bộ",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận kiểm tra",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC04D_01",
+      "group": "TC04D",
+      "parentGroup": "TC04",
+      "domain": "Tài chính",
+      "stage": "Hồ sơ thanh toán và quyết toán",
+      "name": "Phiếu đề nghị thanh toán",
+      "product": "Phiếu đề nghị thanh toán",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đúng mẫu theo chế độ áp dụng",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC04D_02",
+      "group": "TC04D",
+      "parentGroup": "TC04",
+      "domain": "Tài chính",
+      "stage": "Hồ sơ thanh toán và quyết toán",
+      "name": "Bảng kê chứng từ kèm đề nghị",
+      "product": "Bảng kê chứng từ kèm đề nghị",
+      "unit": "bảng",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Khớp hồ sơ nguồn",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC04D_03",
+      "group": "TC04D",
+      "parentGroup": "TC04",
+      "domain": "Tài chính",
+      "stage": "Hồ sơ thanh toán và quyết toán",
+      "name": "Bộ hồ sơ thanh toán trình duyệt",
+      "product": "Bộ hồ sơ thanh toán trình duyệt",
+      "unit": "bộ",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Được tiếp nhận theo thẩm quyền",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC04D_04",
+      "group": "TC04D",
+      "parentGroup": "TC04",
+      "domain": "Tài chính",
+      "stage": "Hồ sơ thanh toán và quyết toán",
+      "name": "Phiếu giao nhận hồ sơ tài chính",
+      "product": "Phiếu giao nhận hồ sơ tài chính",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC04D_05",
+      "group": "TC04D",
+      "parentGroup": "TC04",
+      "domain": "Tài chính",
+      "stage": "Hồ sơ thanh toán và quyết toán",
+      "name": "Bảng theo dõi thanh toán chờ xử lý",
+      "product": "Bảng theo dõi thanh toán chờ xử lý",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có tình trạng và căn cứ",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "TC04D_06",
+      "group": "TC04D",
+      "parentGroup": "TC04",
+      "domain": "Tài chính",
+      "stage": "Hồ sơ thanh toán và quyết toán",
+      "name": "Hồ sơ giải trình chênh lệch",
+      "product": "Hồ sơ giải trình chênh lệch",
+      "unit": "hồ sơ",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có giải trình và kết quả xử lý",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "QN-S09",
+        "L12"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT02D_01",
+      "group": "CT02D",
+      "parentGroup": "CT02",
+      "domain": "Công tác Đảng",
+      "stage": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "name": "Dự thảo chương trình sinh hoạt",
+      "product": "Dự thảo chương trình sinh hoạt",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Có rà soát trước trình",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D01",
+        "D03",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT02D_02",
+      "group": "CT02D",
+      "parentGroup": "CT02",
+      "domain": "Công tác Đảng",
+      "stage": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "name": "Dự thảo báo cáo công tác tháng",
+      "product": "Dự thảo báo cáo công tác tháng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Đúng kỳ và được kiểm tra",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D01",
+        "D03",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT02D_03",
+      "group": "CT02D",
+      "parentGroup": "CT02",
+      "domain": "Công tác Đảng",
+      "stage": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "name": "Dự thảo nghị quyết tháng",
+      "product": "Dự thảo nghị quyết tháng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Trình cấp có thẩm quyền",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D01",
+        "D03",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT02D_04",
+      "group": "CT02D",
+      "parentGroup": "CT02",
+      "domain": "Công tác Đảng",
+      "stage": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "name": "Biên bản sinh hoạt chi bộ",
+      "product": "Biên bản sinh hoạt chi bộ",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Có xác nhận theo quy định",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D01",
+        "D03",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT02D_05",
+      "group": "CT02D",
+      "parentGroup": "CT02",
+      "domain": "Công tác Đảng",
+      "stage": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "name": "Bộ hồ sơ sinh hoạt hoàn chỉnh",
+      "product": "Bộ hồ sơ sinh hoạt hoàn chỉnh",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Đủ thành phần được duyệt",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D01",
+        "D03",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT02D_06",
+      "group": "CT02D",
+      "parentGroup": "CT02",
+      "domain": "Công tác Đảng",
+      "stage": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "name": "Bảng theo dõi thực hiện kết luận công việc",
+      "product": "Bảng theo dõi thực hiện kết luận công việc",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Có đầu việc hành chính và xác nhận",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D01",
+        "D03",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT07D_01",
+      "group": "CT07D",
+      "parentGroup": "CT07",
+      "domain": "Công tác chính trị",
+      "stage": "Chuẩn bị giáo án và hồ sơ tổ chức",
+      "name": "Đề cương bài giảng",
+      "product": "Đề cương bài giảng",
+      "unit": "đề cương",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Có nguồn và duyệt nội dung",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "R07",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT07D_02",
+      "group": "CT07D",
+      "parentGroup": "CT07",
+      "domain": "Công tác chính trị",
+      "stage": "Chuẩn bị giáo án và hồ sơ tổ chức",
+      "name": "Giáo án chính trị đã duyệt",
+      "product": "Giáo án chính trị đã duyệt",
+      "unit": "giáo án",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Đúng chương trình được giao",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "R07",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT07D_03",
+      "group": "CT07D",
+      "parentGroup": "CT07",
+      "domain": "Công tác chính trị",
+      "stage": "Chuẩn bị giáo án và hồ sơ tổ chức",
+      "name": "Bộ trình chiếu bài giảng",
+      "product": "Bộ trình chiếu bài giảng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Đã kiểm tra nội dung và trình bày",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "R07",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT07D_04",
+      "group": "CT07D",
+      "parentGroup": "CT07",
+      "domain": "Công tác chính trị",
+      "stage": "Chuẩn bị giáo án và hồ sơ tổ chức",
+      "name": "Tài liệu phát tay",
+      "product": "Tài liệu phát tay",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Khớp nội dung đã duyệt",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "R07",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT07D_05",
+      "group": "CT07D",
+      "parentGroup": "CT07",
+      "domain": "Công tác chính trị",
+      "stage": "Chuẩn bị giáo án và hồ sơ tổ chức",
+      "name": "Hồ sơ tổ chức buổi học",
+      "product": "Hồ sơ tổ chức buổi học",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo hoạt động",
+      "acceptance": "Có xác nhận hoạt động",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "R07",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CT07D_06",
+      "group": "CT07D",
+      "parentGroup": "CT07",
+      "domain": "Công tác chính trị",
+      "stage": "Chuẩn bị giáo án và hồ sơ tổ chức",
+      "name": "Báo cáo kết quả hoạt động giáo dục",
+      "product": "Báo cáo kết quả hoạt động giáo dục",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo kỳ",
+      "acceptance": "Có minh chứng tổng hợp không định danh",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "R07",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CS02D_01",
+      "group": "CS02D",
+      "parentGroup": "CS02",
+      "domain": "Chính sách",
+      "stage": "Tiếp nhận và luân chuyển hồ sơ",
+      "name": "Phiếu tiếp nhận hồ sơ chính sách",
+      "product": "Phiếu tiếp nhận hồ sơ chính sách",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có căn cứ và thời điểm tiếp nhận",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "L18",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CS02D_02",
+      "group": "CS02D",
+      "parentGroup": "CS02",
+      "domain": "Chính sách",
+      "stage": "Tiếp nhận và luân chuyển hồ sơ",
+      "name": "Bảng kiểm thành phần hồ sơ",
+      "product": "Bảng kiểm thành phần hồ sơ",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo hồ sơ",
+      "acceptance": "Đúng thủ tục hiện hành",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "L18",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CS02D_03",
+      "group": "CS02D",
+      "parentGroup": "CS02",
+      "domain": "Chính sách",
+      "stage": "Tiếp nhận và luân chuyển hồ sơ",
+      "name": "Phiếu hướng dẫn bổ sung hồ sơ",
+      "product": "Phiếu hướng dẫn bổ sung hồ sơ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Nêu rõ thành phần cần bổ sung",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "L18",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CS02D_04",
+      "group": "CS02D",
+      "parentGroup": "CS02",
+      "domain": "Chính sách",
+      "stage": "Tiếp nhận và luân chuyển hồ sơ",
+      "name": "Phiếu chuyển hồ sơ",
+      "product": "Phiếu chuyển hồ sơ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Đúng thẩm quyền và xác nhận",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "L18",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CS02D_05",
+      "group": "CS02D",
+      "parentGroup": "CS02",
+      "domain": "Chính sách",
+      "stage": "Tiếp nhận và luân chuyển hồ sơ",
+      "name": "Phiếu theo dõi phản hồi",
+      "product": "Phiếu theo dõi phản hồi",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có trạng thái xử lý",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "L18",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "CS02D_06",
+      "group": "CS02D",
+      "parentGroup": "CS02",
+      "domain": "Chính sách",
+      "stage": "Tiếp nhận và luân chuyển hồ sơ",
+      "name": "Báo cáo tiến độ xử lý hồ sơ",
+      "product": "Báo cáo tiến độ xử lý hồ sơ",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "tháng",
+      "acceptance": "Chỉ dùng số liệu tổng hợp được phép",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "L18",
+        "L15"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "PL02D_01",
+      "group": "PL02D",
+      "parentGroup": "PL02",
+      "domain": "Pháp chế",
+      "stage": "Cập nhật văn bản và mẫu biểu",
+      "name": "Phiếu tiếp nhận văn bản mới",
+      "product": "Phiếu tiếp nhận văn bản mới",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "acceptance": "Có nguồn và ngày ban hành",
+      "roleSuggestions": [
+        "CV12",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D02",
+        "L01"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "PL02D_02",
+      "group": "PL02D",
+      "parentGroup": "PL02",
+      "domain": "Pháp chế",
+      "stage": "Cập nhật văn bản và mẫu biểu",
+      "name": "Bảng đối chiếu hiệu lực văn bản",
+      "product": "Bảng đối chiếu hiệu lực văn bản",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Có điều khoản và ngày áp dụng kiểm chứng",
+      "roleSuggestions": [
+        "CV12",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D02",
+        "L01"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "PL02D_03",
+      "group": "PL02D",
+      "parentGroup": "PL02",
+      "domain": "Pháp chế",
+      "stage": "Cập nhật văn bản và mẫu biểu",
+      "name": "Bảng liên kết văn bản sửa đổi thay thế",
+      "product": "Bảng liên kết văn bản sửa đổi thay thế",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Có căn cứ chuyển tiếp",
+      "roleSuggestions": [
+        "CV12",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D02",
+        "L01"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "PL02D_04",
+      "group": "PL02D",
+      "parentGroup": "PL02",
+      "domain": "Pháp chế",
+      "stage": "Cập nhật văn bản và mẫu biểu",
+      "name": "Phiếu rà soát mẫu biểu bị ảnh hưởng",
+      "product": "Phiếu rà soát mẫu biểu bị ảnh hưởng",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Đối chiếu phiên bản mẫu",
+      "roleSuggestions": [
+        "CV12",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D02",
+        "L01"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    },
+    {
+      "id": "PL02D_05",
+      "group": "PL02D",
+      "parentGroup": "PL02",
+      "domain": "Pháp chế",
+      "stage": "Cập nhật văn bản và mẫu biểu",
+      "name": "Bộ mẫu cập nhật đã kiểm tra",
+      "product": "Bộ mẫu cập nhật đã kiểm tra",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "acceptance": "Có nguồn, phiên bản và nghiệm thu",
+      "roleSuggestions": [
+        "CV12",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "D02",
+        "L01"
+      ],
+      "sourceStatus": "proposed_product_or_supporting_record",
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "handling": "Chỉ theo dõi trạng thái hoàn thành hành chính được phép; không chứa dữ liệu thật, hồ sơ cá nhân, quân số, tồn kho quân sự, dự trữ hoặc thông tin tác chiến.",
+      "countingRule": "Không cộng trùng nhiệm vụ cha, hồ sơ hoàn chỉnh, chứng từ thành phần hoặc sản phẩm đã được giao ở nhóm khác."
+    }
+  ],
+  "sourceRegistry": [
+    {
+      "id": "QN-S01",
+      "title": "Quân khu 9: Xây dựng và ứng dụng hiệu quả phần mềm quản lý bếp ăn",
+      "url": "https://hc.qdnd.vn/trang-sang-kien-cai-tien-ky-thuat/quan-khu-9-xay-dung-va-ung-dung-hieu-qua-phan-mem-quan-ly-bep-an-481518",
+      "kind": "public_practice",
+      "note": "Xác nhận tên sáu sổ/biểu mẫu nghiệp vụ; bài viết năm 2018, không phải bộ mẫu gốc đang áp dụng cấp xã."
+    },
+    {
+      "id": "QN-S02",
+      "title": "Sư đoàn Bộ binh 3: Quản lý chặt chẽ, đồng bộ công tác quân nhu",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/xay-dung-quan-doi/su-doan-bo-binh-3-quan-khu-1-quan-ly-chat-che-dong-bo-cong-tac-quan-nhu-549972",
+      "kind": "public_practice",
+      "note": "Tham khảo quản lý bữa ăn thường xuyên, đối chiếu giao nhận, công khai và dụng cụ cấp dưỡng."
+    },
+    {
+      "id": "QN-S03",
+      "title": "Tăng cường quản lý giá LTTPCĐ",
+      "url": "https://hc.qdnd.vn/trang-sang-kien-cai-tien-ky-thuat/tang-cuong-quan-ly-gia-luong-thuc-thuc-pham-chat-dot-gan-voi-day-manh-tang-gia-san-xuat-che-bien-482243",
+      "kind": "public_practice",
+      "note": "Tham khảo khảo sát giá, chứng từ và hội đồng giá; không áp dụng lịch báo cáo riêng của đơn vị trong bài."
+    },
+    {
+      "id": "QN-S04",
+      "title": "Học viện Hậu cần: Phân đội hậu cần xây dựng nhà ăn, nhà bếp chính quy, an toàn",
+      "url": "https://quanlydaotao.hvhc.mod.gov.vn/tin-tuc-thong-bao/tin-hoat-dong-chung/phan-doi-hau-can-tieu-doan-4-xay-dung-nha-an-nha-bep-chinh-quy-an-toan-nang-cao-chat-luong-bua-an-bo-doi-2082",
+      "kind": "public_practice",
+      "note": "Tham khảo lập thực đơn, kiểm tra chất lượng và an toàn."
+    },
+    {
+      "id": "QN-S05",
+      "title": "Quyết định 1033/QĐ-BQP ngày 09/3/2026",
+      "url": "https://vanban.chinhphu.vn/?docid=217180&pageid=27160",
+      "kind": "official_metadata",
+      "note": "Công bố thông tư hướng dẫn Nghị định 76/2016/NĐ-CP tiếp tục có hiệu lực; chưa kiểm tra danh mục thông tư đính kèm và mẫu gốc."
+    },
+    {
+      "id": "QN-S06",
+      "title": "Luật An toàn thực phẩm 55/2010/QH12",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=96032&pageid=27160&typegroupid=3",
+      "kind": "legal_scope",
+      "note": "Căn cứ lĩnh vực an toàn thực phẩm; kiểm tra sửa đổi và văn bản áp dụng tại thời điểm dùng."
+    },
+    {
+      "id": "QN-S07",
+      "title": "Sở Y tế Đắk Lắk: Tài liệu phổ biến kiến thức ATTP, gồm Quyết định 1246/QĐ-BYT ngày 31/3/2017",
+      "url": "https://yte.daklak.gov.vn/ASPX/TinTuc_ChiTiet.aspx?iDV=1&id=157182",
+      "kind": "official_reference",
+      "note": "Nguồn hướng dẫn kiểm thực, lưu mẫu trong lĩnh vực y tế; đối chiếu quy định quân đội trước khi sử dụng mẫu."
+    },
+    {
+      "id": "QN-S08",
+      "title": "Phát huy hiệu quả cuộc thi đơn vị nuôi quân giỏi, quản lý quân nhu tốt",
+      "url": "https://hc.qdnd.vn/nghien-cuu-kinh-nghiem-trao-doi/phat-huy-hieu-qua-cuoc-thi-don-vi-nuoi-quan-gioi-quan-ly-quan-nhu-tot-481750",
+      "kind": "public_practice",
+      "note": "Tham khảo bảng biểu, sổ sách và quản lý tài sản; hướng dẫn của từng cấp không mặc nhiên áp dụng cấp xã."
+    },
+    {
+      "id": "QN-S09",
+      "title": "Luật Kế toán 88/2015/QH13",
+      "url": "https://vanban.chinhphu.vn/default.aspx?docid=183198&pageid=27160",
+      "kind": "legal_scope",
+      "note": "Căn cứ chung về chứng từ và sổ kế toán; rà soát bản sửa đổi và quy định kế toán quốc phòng."
+    },
+    {
+      "id": "QN-S10",
+      "title": "Quân khu 2: Trung đoàn 174, hội thao cấp Bộ",
+      "url": "https://baoqk2.mod.gov.vn/trung-doan-174-su-doan-316-quyet-tam-khang-dinh-vi-the-trong-hoi-thao-cap-bo/",
+      "kind": "public_practice",
+      "note": "Tham khảo bảng thực đơn tuần, bảng phân công lao động và nội quy nhà ăn."
+    }
+  ],
+  "existingSourceRefs": [
+    "Q09",
+    "L10",
+    "D02",
+    "L12",
+    "D01",
+    "D03",
+    "L15",
+    "R07",
+    "L18",
+    "L01"
+  ],
+  "notes": [
+    "Dữ liệu bổ trợ dạng phân rã, không phải seed nhập trực tiếp; cần đối chiếu trùng với 560 sản phẩm cũ trước khi chọn sản phẩm độc lập.",
+    "Chấm công nhân viên bếp khác sổ chấm cơm. Không lưu danh sách người ăn, quân số hay dữ liệu tồn kho thực tế trong hệ thống KPI.",
+    "Tên 6 biểu được nêu tại bài Quân khu 9 năm 2018; mẫu gốc hiện hành chưa xác minh. Các sổ khác là tên nghiệp vụ tham khảo hoặc đề xuất.",
+    "Chu kỳ đề xuất cần phê duyệt; không coi là lịch bắt buộc.",
+    "Không có định mức, hệ số, sản lượng hoặc số liệu thật. Không dùng để đánh giá cá nhân tự động."
+  ],
+  "stats": {
+    "groups": 26,
+    "entries": 147,
+    "qnGroups": 16,
+    "qnEntries": 93,
+    "otherGroups": 10,
+    "otherEntries": 54,
+    "independentCandidates": 73,
+    "evidence": 74,
+    "tests": 13,
+    "byGroup": [
+      [
+        "QN01",
+        "Chấm cơm và điều chỉnh đăng ký ăn",
+        6
+      ],
+      [
+        "QN02",
+        "Phân công và chấm công lao động",
+        5
+      ],
+      [
+        "QN03",
+        "Lập thực đơn và duyệt thực đơn",
+        6
+      ],
+      [
+        "QN04",
+        "Kế hoạch thực phẩm và hồ sơ giá",
+        6
+      ],
+      [
+        "QN05",
+        "Tiếp nhận, kiểm tra thực phẩm",
+        6
+      ],
+      [
+        "QN06",
+        "Sổ sách nhập xuất kho thực phẩm thường xuyên",
+        8
+      ],
+      [
+        "QN07",
+        "Sơ chế, chế biến, phục vụ bữa ăn",
+        6
+      ],
+      [
+        "QN08",
+        "Kiểm thực ba bước",
+        6
+      ],
+      [
+        "QN09",
+        "Lưu mẫu thức ăn",
+        5
+      ],
+      [
+        "QN10",
+        "Vệ sinh và an toàn nhà ăn nhà bếp",
+        7
+      ],
+      [
+        "QN11",
+        "Công khai tài chính nhà ăn",
+        5
+      ],
+      [
+        "QN12",
+        "Chốt tháng, bàn giao chứng từ",
+        6
+      ],
+      [
+        "QN13",
+        "Hồ sơ dụng cụ nhà ăn, nhà bếp",
+        6
+      ],
+      [
+        "QN14",
+        "Hồ sơ hoạt động tăng gia phục vụ sinh hoạt",
+        5
+      ],
+      [
+        "QN15",
+        "Nề nếp và bảng biểu công khai",
+        5
+      ],
+      [
+        "QN16",
+        "Hồ sơ quyền lợi và bàn giao theo thẩm quyền",
+        5
+      ],
+      [
+        "VT01D",
+        "Tiếp nhận văn bản",
+        5
+      ],
+      [
+        "VT02D",
+        "Giao việc, chuyển và bàn giao",
+        5
+      ],
+      [
+        "VT03D",
+        "Đôn đốc và chốt công việc",
+        5
+      ],
+      [
+        "VT06D",
+        "Lập và kết thúc hồ sơ",
+        5
+      ],
+      [
+        "TC03D",
+        "Tiếp nhận, kiểm tra chứng từ",
+        5
+      ],
+      [
+        "TC04D",
+        "Hồ sơ thanh toán và quyết toán",
+        6
+      ],
+      [
+        "CT02D",
+        "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+        6
+      ],
+      [
+        "CT07D",
+        "Chuẩn bị giáo án và hồ sơ tổ chức",
+        6
+      ],
+      [
+        "CS02D",
+        "Tiếp nhận và luân chuyển hồ sơ",
+        6
+      ],
+      [
+        "PL02D",
+        "Cập nhật văn bản và mẫu biểu",
+        5
+      ]
+    ]
+  }
+}
