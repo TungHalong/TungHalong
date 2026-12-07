@@ -1,0 +1,4686 @@
+{
+  "schema": "tien-do.detail-proposal.v1",
+  "version": "0.7.3-gdqpan-tuve",
+  "date": "2026-12-07",
+  "status": "draft",
+  "baseCatalogCommit": "d08d576e7c791865da5b655e12b8d385f5d9346b",
+  "groups": [
+    {
+      "id": "GD01",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Hội đồng GDQP&AN – kiện toàn, quy chế",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD02",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Tham mưu chương trình, kế hoạch",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02",
+        "GD-L03"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD03",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Rà soát thủ tục, phân loại đối tượng bồi dưỡng",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD04",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Hội nghị Hội đồng",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD05",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Chuẩn bị lớp bồi dưỡng theo thẩm quyền",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01",
+        "GD-P02"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD06",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Tài liệu giảng dạy và tổ chức học tập",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD07",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Hoàn thành chương trình, chứng nhận, lưu hồ sơ",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD08",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Phổ biến kiến thức QP&AN cho toàn dân",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD09",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Phối hợp với cơ sở giáo dục, cơ quan và đoàn thể",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD10",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Chế độ, kinh phí, chứng từ bồi dưỡng",
+      "roleSuggestions": [
+        "CV01",
+        "CV07"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD11",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Chế độ báo cáo Hội đồng",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "approved": false
+    },
+    {
+      "id": "GD12",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "stage": "Kiểm tra, sơ kết, tổng kết, kiến nghị",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02",
+        "GD-P01"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV01",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "stage": "Nghiên cứu pháp lý và tham mưu quản lý tự vệ",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV02",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "stage": "Quan hệ công tác với cơ quan, tổ chức, doanh nghiệp",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV03",
+      "domain": "TV",
+      "parentGroup": "DQ02",
+      "stage": "Thủ tục liên quan thành lập, kiện toàn, giải thể",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV04",
+      "domain": "TV",
+      "parentGroup": "DQ04",
+      "stage": "Quản lý thủ tục nghĩa vụ tham gia tự vệ",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03",
+        "TV-L04"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV05",
+      "domain": "TV",
+      "parentGroup": "DQ06",
+      "stage": "Chế độ, chính sách và quyền lợi tự vệ",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV06",
+      "domain": "TV",
+      "parentGroup": "DQ07",
+      "stage": "Tài chính, bảo hiểm và trách nhiệm cơ quan tổ chức",
+      "roleSuggestions": [
+        "CV02",
+        "CV07",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV07",
+      "domain": "TV",
+      "parentGroup": "DQ09",
+      "stage": "Hồ sơ hành chính tập huấn, phổ biến pháp luật",
+      "roleSuggestions": [
+        "CV01",
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV08",
+      "domain": "TV",
+      "parentGroup": "DQ10",
+      "stage": "Thi đua, khen thưởng, kiểm tra thủ tục",
+      "roleSuggestions": [
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV09",
+      "domain": "TV",
+      "parentGroup": "DQ11",
+      "stage": "Sơ kết, tổng kết và báo cáo công tác tự vệ",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-P01"
+      ],
+      "approved": false
+    },
+    {
+      "id": "TV10",
+      "domain": "TV",
+      "parentGroup": "DQ12",
+      "stage": "Chuẩn hóa biểu mẫu, lưu trữ và cập nhật pháp luật",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "approved": false
+    }
+  ],
+  "entries": [
+    {
+      "id": "GD01_01",
+      "group": "GD01",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo tờ trình kiện toàn Hội đồng",
+      "product": "Dự thảo tờ trình kiện toàn Hội đồng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thẩm quyền, căn cứ và phạm vi",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD01_02",
+      "group": "GD01",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo quyết định kiện toàn Hội đồng",
+      "product": "Dự thảo quyết định kiện toàn Hội đồng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đã rà soát trước trình",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD01_03",
+      "group": "GD01",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo quy chế hoạt động Hội đồng",
+      "product": "Dự thảo quy chế hoạt động Hội đồng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có thẩm định và trình duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD01_04",
+      "group": "GD01",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo phân công nhiệm vụ thành viên",
+      "product": "Dự thảo phân công nhiệm vụ thành viên",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Phù hợp quyết định được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD01_05",
+      "group": "GD01",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bộ hồ sơ kiện toàn Hội đồng",
+      "product": "Bộ hồ sơ kiện toàn Hội đồng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ thành phần được xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD01_06",
+      "group": "GD01",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Sổ theo dõi văn bản và kết luận Hội đồng",
+      "product": "Sổ theo dõi văn bản và kết luận Hội đồng",
+      "unit": "sổ",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ và trạng thái xử lý",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD02_01",
+      "group": "GD02",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo chương trình công tác GDQP&AN năm",
+      "product": "Dự thảo chương trình công tác GDQP&AN năm",
+      "unit": "văn bản",
+      "cadenceSuggestion": "năm",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Phù hợp nhiệm vụ và trình duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD02_02",
+      "group": "GD02",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo kế hoạch GDQP&AN năm",
+      "product": "Dự thảo kế hoạch GDQP&AN năm",
+      "unit": "văn bản",
+      "cadenceSuggestion": "năm",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ, phần việc, thời hạn",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD02_03",
+      "group": "GD02",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bảng theo dõi công việc theo kế hoạch",
+      "product": "Bảng theo dõi công việc theo kế hoạch",
+      "unit": "bảng",
+      "cadenceSuggestion": "tháng",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có mã đầu việc, căn cứ, trạng thái",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD02_04",
+      "group": "GD02",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo kế hoạch bồi dưỡng kiến thức",
+      "product": "Dự thảo kế hoạch bồi dưỡng kiến thức",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo đợt",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Phù hợp kế hoạch được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD02_05",
+      "group": "GD02",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo kế hoạch phổ biến kiến thức toàn dân",
+      "product": "Dự thảo kế hoạch phổ biến kiến thức toàn dân",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Nội dung công khai, đúng phạm vi",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD02_06",
+      "group": "GD02",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu rà soát chồng chéo kế hoạch",
+      "product": "Phiếu rà soát chồng chéo kế hoạch",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận và kiến nghị xử lý",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02",
+        "GD-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD03_01",
+      "group": "GD03",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Tài liệu hướng dẫn đối tượng bồi dưỡng theo quy định",
+      "product": "Tài liệu hướng dẫn đối tượng bồi dưỡng theo quy định",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đối chiếu văn bản có hiệu lực",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD03_02",
+      "group": "GD03",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Văn bản đề nghị cơ quan phối hợp rà soát nhu cầu",
+      "product": "Văn bản đề nghị cơ quan phối hợp rà soát nhu cầu",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng phạm vi và thẩm quyền",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD03_03",
+      "group": "GD03",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu đối chiếu thủ tục đề nghị bồi dưỡng",
+      "product": "Phiếu đối chiếu thủ tục đề nghị bồi dưỡng",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Kiểm tra theo quy định áp dụng",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD03_04",
+      "group": "GD03",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Xác nhận hoàn thành việc rà soát hồ sơ được giao",
+      "product": "Xác nhận hoàn thành việc rà soát hồ sơ được giao",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận; không lưu danh tính",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD03_05",
+      "group": "GD03",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu chuyển hồ sơ đến cơ quan có thẩm quyền",
+      "product": "Phiếu chuyển hồ sơ đến cơ quan có thẩm quyền",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD03_06",
+      "group": "GD03",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bảng theo dõi tình trạng xử lý hồ sơ bồi dưỡng",
+      "product": "Bảng theo dõi tình trạng xử lý hồ sơ bồi dưỡng",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ trạng thái công việc được phép, không lưu danh sách cá nhân",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD04_01",
+      "group": "GD04",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo chương trình họp Hội đồng",
+      "product": "Dự thảo chương trình họp Hội đồng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD04_02",
+      "group": "GD04",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Giấy mời họp Hội đồng",
+      "product": "Giấy mời họp Hội đồng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng phạm vi phát hành",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD04_03",
+      "group": "GD04",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Tài liệu phục vụ họp Hội đồng",
+      "product": "Tài liệu phục vụ họp Hội đồng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ tài liệu được phép",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD04_04",
+      "group": "GD04",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Biên bản họp Hội đồng",
+      "product": "Biên bản họp Hội đồng",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận theo quy chế",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD04_05",
+      "group": "GD04",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo thông báo kết luận Hội đồng",
+      "product": "Dự thảo thông báo kết luận Hội đồng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Trình đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD04_06",
+      "group": "GD04",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bộ hồ sơ phiên họp Hội đồng",
+      "product": "Bộ hồ sơ phiên họp Hội đồng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ thành phần, không tính trùng",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD05_01",
+      "group": "GD05",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo kế hoạch tổ chức lớp bồi dưỡng",
+      "product": "Dự thảo kế hoạch tổ chức lớp bồi dưỡng",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng phân công, chương trình được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01",
+        "GD-P02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD05_02",
+      "group": "GD05",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo văn bản phối hợp mở lớp",
+      "product": "Dự thảo văn bản phối hợp mở lớp",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận phối hợp",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01",
+        "GD-P02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD05_03",
+      "group": "GD05",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ thủ tục triệu tập hoặc cử đi học",
+      "product": "Hồ sơ thủ tục triệu tập hoặc cử đi học",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Được cơ quan có thẩm quyền xử lý",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01",
+        "GD-P02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD05_04",
+      "group": "GD05",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Dự thảo chương trình lớp học",
+      "product": "Dự thảo chương trình lớp học",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Khớp chương trình được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01",
+        "GD-P02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD05_05",
+      "group": "GD05",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bảng kiểm điều kiện hành chính phục vụ lớp",
+      "product": "Bảng kiểm điều kiện hành chính phục vụ lớp",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01",
+        "GD-P02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD05_06",
+      "group": "GD05",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ chuẩn bị lớp bồi dưỡng hoàn chỉnh",
+      "product": "Hồ sơ chuẩn bị lớp bồi dưỡng hoàn chỉnh",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ thành phần đã được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01",
+        "GD-P02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD06_01",
+      "group": "GD06",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Đề cương chuyên đề kiến thức pháp luật công khai",
+      "product": "Đề cương chuyên đề kiến thức pháp luật công khai",
+      "unit": "đề cương",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có nguồn và duyệt nội dung",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD06_02",
+      "group": "GD06",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Tài liệu bồi dưỡng kiến thức pháp luật công khai",
+      "product": "Tài liệu bồi dưỡng kiến thức pháp luật công khai",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng chương trình, được thẩm định",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD06_03",
+      "group": "GD06",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bản trình chiếu chuyên đề công khai",
+      "product": "Bản trình chiếu chuyên đề công khai",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có kiểm tra và duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD06_04",
+      "group": "GD06",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu bàn giao tài liệu lớp",
+      "product": "Phiếu bàn giao tài liệu lớp",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD06_05",
+      "group": "GD06",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ tổ chức khai giảng",
+      "product": "Hồ sơ tổ chức khai giảng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Theo phân công và được xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD06_06",
+      "group": "GD06",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Xác nhận hoàn thành công việc phục vụ lớp",
+      "product": "Xác nhận hoàn thành công việc phục vụ lớp",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ xác nhận phần việc, không ghi dữ liệu học viên",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD07_01",
+      "group": "GD07",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu đối chiếu thành phần hồ sơ kết thúc lớp",
+      "product": "Phiếu đối chiếu thành phần hồ sơ kết thúc lớp",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng quy định, có xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD07_02",
+      "group": "GD07",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ trình công nhận kết quả bồi dưỡng",
+      "product": "Hồ sơ trình công nhận kết quả bồi dưỡng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thẩm quyền; không tự công nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD07_03",
+      "group": "GD07",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Xác nhận bàn giao giấy chứng nhận",
+      "product": "Xác nhận bàn giao giấy chứng nhận",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Theo quy trình, không lưu danh tính",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD07_04",
+      "group": "GD07",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ bế mạc lớp",
+      "product": "Hồ sơ bế mạc lớp",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận hoàn thành",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD07_05",
+      "group": "GD07",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo kết quả tổ chức lớp",
+      "product": "Báo cáo kết quả tổ chức lớp",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Số liệu hành chính được phép và đối soát",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD07_06",
+      "group": "GD07",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bộ hồ sơ lớp bồi dưỡng đã kết thúc",
+      "product": "Bộ hồ sơ lớp bồi dưỡng đã kết thúc",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ hồ sơ được phép lưu, tránh tính trùng",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD08_01",
+      "group": "GD08",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Tài liệu phổ biến pháp luật QP&AN công khai",
+      "product": "Tài liệu phổ biến pháp luật QP&AN công khai",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Nguồn hợp lệ, nội dung được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD08_02",
+      "group": "GD08",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Đề cương tuyên truyền tại cộng đồng",
+      "product": "Đề cương tuyên truyền tại cộng đồng",
+      "unit": "đề cương",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Nội dung công khai, không nhắm tới cá nhân",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD08_03",
+      "group": "GD08",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Tin bài phổ biến kiến thức QP&AN",
+      "product": "Tin bài phổ biến kiến thức QP&AN",
+      "unit": "bài",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có duyệt nội dung",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD08_04",
+      "group": "GD08",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Infographic kiến thức pháp luật và an toàn dân sự",
+      "product": "Infographic kiến thức pháp luật và an toàn dân sự",
+      "unit": "sản phẩm",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Nội dung chính xác, được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD08_05",
+      "group": "GD08",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ hoạt động phổ biến tại khu phố",
+      "product": "Hồ sơ hoạt động phổ biến tại khu phố",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo hoạt động",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận tổ chức",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD08_06",
+      "group": "GD08",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo kết quả phổ biến kiến thức",
+      "product": "Báo cáo kết quả phổ biến kiến thức",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ, chỉ tổng hợp được phép",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD09_01",
+      "group": "GD09",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Văn bản phối hợp với cơ sở giáo dục",
+      "product": "Văn bản phối hợp với cơ sở giáo dục",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng chức năng và phạm vi",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD09_02",
+      "group": "GD09",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Chương trình phối hợp MTTQ, đoàn thể",
+      "product": "Chương trình phối hợp MTTQ, đoàn thể",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có thống nhất và phê duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD09_03",
+      "group": "GD09",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ hoạt động giáo dục truyền thống công khai",
+      "product": "Hồ sơ hoạt động giáo dục truyền thống công khai",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo hoạt động",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận tổ chức",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD09_04",
+      "group": "GD09",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu bàn giao tài liệu tuyên truyền",
+      "product": "Phiếu bàn giao tài liệu tuyên truyền",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD09_05",
+      "group": "GD09",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Biên bản phối hợp giải quyết vướng mắc",
+      "product": "Biên bản phối hợp giải quyết vướng mắc",
+      "unit": "biên bản",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có nội dung và kết quả",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD09_06",
+      "group": "GD09",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo kết quả phối hợp",
+      "product": "Báo cáo kết quả phối hợp",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đối chiếu nhiệm vụ được giao",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17",
+        "C03"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD10_01",
+      "group": "GD10",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Tài liệu hướng dẫn chế độ đối với người học",
+      "product": "Tài liệu hướng dẫn chế độ đối với người học",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Căn cứ Điều 18 và quy định cụ thể",
+      "roleSuggestions": [
+        "CV01",
+        "CV07"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD10_02",
+      "group": "GD10",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ dự toán kinh phí lớp bồi dưỡng",
+      "product": "Hồ sơ dự toán kinh phí lớp bồi dưỡng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ căn cứ, trình đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV01",
+        "CV07"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD10_03",
+      "group": "GD10",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu kiểm tra chứng từ lớp bồi dưỡng",
+      "product": "Phiếu kiểm tra chứng từ lớp bồi dưỡng",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đối chiếu chứng từ được phép",
+      "roleSuggestions": [
+        "CV01",
+        "CV07"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD10_04",
+      "group": "GD10",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bộ hồ sơ thanh quyết toán phần việc được giao",
+      "product": "Bộ hồ sơ thanh quyết toán phần việc được giao",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ thành phần, được tiếp nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV07"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD10_05",
+      "group": "GD10",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Biên bản bàn giao chứng từ",
+      "product": "Biên bản bàn giao chứng từ",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo lớp",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV07"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L01",
+        "GD-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD11_01",
+      "group": "GD11",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo kết quả GDQP&AN tháng",
+      "product": "Báo cáo kết quả GDQP&AN tháng",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "tháng",
+      "cadenceBasis": "Hội đồng GDQP&AN: Điều 5 QĐ 405; lịch cá nhân theo phân công",
+      "acceptance": "Đúng yêu cầu Điều 5 Quyết định 405; được tiếp nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD11_02",
+      "group": "GD11",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo kết quả GDQP&AN quý",
+      "product": "Báo cáo kết quả GDQP&AN quý",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "quý",
+      "cadenceBasis": "Hội đồng GDQP&AN: Điều 5 QĐ 405; lịch cá nhân theo phân công",
+      "acceptance": "Đúng kỳ, đối soát căn cứ",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD11_03",
+      "group": "GD11",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo kết quả GDQP&AN 6 tháng",
+      "product": "Báo cáo kết quả GDQP&AN 6 tháng",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "6 tháng",
+      "cadenceBasis": "Hội đồng GDQP&AN: Điều 5 QĐ 405; lịch cá nhân theo phân công",
+      "acceptance": "Đúng kỳ, đối soát căn cứ",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD11_04",
+      "group": "GD11",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo kết quả GDQP&AN năm",
+      "product": "Báo cáo kết quả GDQP&AN năm",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "năm",
+      "cadenceBasis": "Hội đồng GDQP&AN: Điều 5 QĐ 405; lịch cá nhân theo phân công",
+      "acceptance": "Đúng kỳ, đối soát căn cứ",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD11_05",
+      "group": "GD11",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Báo cáo GDQP&AN đột xuất",
+      "product": "Báo cáo GDQP&AN đột xuất",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "Hội đồng GDQP&AN: Điều 5 QĐ 405; lịch cá nhân theo phân công",
+      "acceptance": "Đúng yêu cầu giao nhiệm vụ",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD11_06",
+      "group": "GD11",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bảng đối chiếu số liệu và nơi nhận báo cáo",
+      "product": "Bảng đối chiếu số liệu và nơi nhận báo cáo",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "Hội đồng GDQP&AN: Điều 5 QĐ 405; lịch cá nhân theo phân công",
+      "acceptance": "Chống trùng và xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD12_01",
+      "group": "GD12",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bộ tài liệu phục vụ kiểm tra GDQP&AN",
+      "product": "Bộ tài liệu phục vụ kiểm tra GDQP&AN",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ hồ sơ được phép, có giao nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD12_02",
+      "group": "GD12",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Biên bản kiểm tra hành chính",
+      "product": "Biên bản kiểm tra hành chính",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận theo thẩm quyền",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD12_03",
+      "group": "GD12",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Bảng theo dõi khắc phục kết luận",
+      "product": "Bảng theo dõi khắc phục kết luận",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo hạn",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ, hạn và xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD12_04",
+      "group": "GD12",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ sơ kết hoặc tổng kết GDQP&AN",
+      "product": "Hồ sơ sơ kết hoặc tổng kết GDQP&AN",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ thành phần được duyệt",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD12_05",
+      "group": "GD12",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Hồ sơ đề nghị khen thưởng công tác GDQP&AN",
+      "product": "Hồ sơ đề nghị khen thưởng công tác GDQP&AN",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thủ tục, không tự xét thưởng",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "GD12_06",
+      "group": "GD12",
+      "domain": "GD",
+      "parentGroup": "TH10",
+      "name": "Phiếu tiếp nhận và chuyển kiến nghị GDQP&AN",
+      "product": "Phiếu tiếp nhận và chuyển kiến nghị GDQP&AN",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chuyển đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "routeRefs": [
+        "G06",
+        "M17"
+      ],
+      "sourceRefs": [
+        "GD-L02",
+        "GD-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV01_01",
+      "group": "TV01",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Bảng đối chiếu quy định về tự vệ cơ quan, tổ chức",
+      "product": "Bảng đối chiếu quy định về tự vệ cơ quan, tổ chức",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có điều khoản và hiệu lực đã kiểm tra",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV01_02",
+      "group": "TV01",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Tài liệu hướng dẫn pháp luật về tự vệ công khai",
+      "product": "Tài liệu hướng dẫn pháp luật về tự vệ công khai",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng nguồn và phạm vi",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV01_03",
+      "group": "TV01",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Dự thảo văn bản tham mưu công tác hành chính tự vệ",
+      "product": "Dự thảo văn bản tham mưu công tác hành chính tự vệ",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thẩm quyền và trình duyệt",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV01_04",
+      "group": "TV01",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Phiếu rà soát thẩm quyền xử lý hồ sơ tự vệ",
+      "product": "Phiếu rà soát thẩm quyền xử lý hồ sơ tự vệ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ xác định cơ quan xử lý",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV01_05",
+      "group": "TV01",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Báo cáo vướng mắc pháp luật về tự vệ",
+      "product": "Báo cáo vướng mắc pháp luật về tự vệ",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ và đề xuất xử lý thủ tục",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV02_01",
+      "group": "TV02",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Văn bản hướng dẫn thủ tục phối hợp công tác tự vệ",
+      "product": "Văn bản hướng dẫn thủ tục phối hợp công tác tự vệ",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ pháp luật và phân công",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV02_02",
+      "group": "TV02",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Văn bản trao đổi công việc với cơ quan, tổ chức",
+      "product": "Văn bản trao đổi công việc với cơ quan, tổ chức",
+      "unit": "văn bản",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng phạm vi phối hợp",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV02_03",
+      "group": "TV02",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Biên bản hội nghị trao đổi nghiệp vụ hành chính",
+      "product": "Biên bản hội nghị trao đổi nghiệp vụ hành chính",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV02_04",
+      "group": "TV02",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Phiếu tiếp nhận yêu cầu hướng dẫn thủ tục",
+      "product": "Phiếu tiếp nhận yêu cầu hướng dẫn thủ tục",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có thời điểm, mã hồ sơ được phép",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV02_05",
+      "group": "TV02",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Bảng theo dõi kiến nghị hành chính của cơ quan, tổ chức",
+      "product": "Bảng theo dõi kiến nghị hành chính của cơ quan, tổ chức",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có hạn, trạng thái và cơ quan xử lý",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV02_06",
+      "group": "TV02",
+      "domain": "TV",
+      "parentGroup": "DQ08",
+      "name": "Báo cáo kết quả phối hợp hành chính",
+      "product": "Báo cáo kết quả phối hợp hành chính",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Không chứa dữ liệu tổ chức lực lượng hoặc cá nhân",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV03_01",
+      "group": "TV03",
+      "domain": "TV",
+      "parentGroup": "DQ02",
+      "name": "Tài liệu hướng dẫn thủ tục theo Điều 17, 22 Luật DQTV",
+      "product": "Tài liệu hướng dẫn thủ tục theo Điều 17, 22 Luật DQTV",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng phạm vi, không tự quyết định",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV03_02",
+      "group": "TV03",
+      "domain": "TV",
+      "parentGroup": "DQ02",
+      "name": "Phiếu tiếp nhận hồ sơ thủ tục cơ quan, tổ chức",
+      "product": "Phiếu tiếp nhận hồ sơ thủ tục cơ quan, tổ chức",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có mã tiếp nhận và thẩm quyền",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV03_03",
+      "group": "TV03",
+      "domain": "TV",
+      "parentGroup": "DQ02",
+      "name": "Phiếu đối chiếu thành phần hồ sơ theo quy định",
+      "product": "Phiếu đối chiếu thành phần hồ sơ theo quy định",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Không lưu thông tin lực lượng",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV03_04",
+      "group": "TV03",
+      "domain": "TV",
+      "parentGroup": "DQ02",
+      "name": "Phiếu hướng dẫn bổ sung hồ sơ",
+      "product": "Phiếu hướng dẫn bổ sung hồ sơ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Nêu thiếu sót thủ tục, không đánh giá quân sự",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV03_05",
+      "group": "TV03",
+      "domain": "TV",
+      "parentGroup": "DQ02",
+      "name": "Xác nhận chuyển hồ sơ tới cấp có thẩm quyền",
+      "product": "Xác nhận chuyển hồ sơ tới cấp có thẩm quyền",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có giao nhận, không chứa phương án tổ chức",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV03_06",
+      "group": "TV03",
+      "domain": "TV",
+      "parentGroup": "DQ02",
+      "name": "Bảng theo dõi kết quả giải quyết thủ tục",
+      "product": "Bảng theo dõi kết quả giải quyết thủ tục",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ trạng thái hồ sơ được phép",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV04_01",
+      "group": "TV04",
+      "domain": "TV",
+      "parentGroup": "DQ04",
+      "name": "Tài liệu phổ biến quyền và nghĩa vụ theo Luật DQTV",
+      "product": "Tài liệu phổ biến quyền và nghĩa vụ theo Luật DQTV",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Căn cứ hiện hành, được duyệt",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03",
+        "TV-L04"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV04_02",
+      "group": "TV04",
+      "domain": "TV",
+      "parentGroup": "DQ04",
+      "name": "Phiếu tiếp nhận đề nghị về thủ tục đăng ký",
+      "product": "Phiếu tiếp nhận đề nghị về thủ tục đăng ký",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03",
+        "TV-L04"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV04_03",
+      "group": "TV04",
+      "domain": "TV",
+      "parentGroup": "DQ04",
+      "name": "Phiếu hướng dẫn thủ tục thay đổi hoặc hoàn thành nghĩa vụ",
+      "product": "Phiếu hướng dẫn thủ tục thay đổi hoặc hoàn thành nghĩa vụ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Theo mẫu và quy định áp dụng",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03",
+        "TV-L04"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV04_04",
+      "group": "TV04",
+      "domain": "TV",
+      "parentGroup": "DQ04",
+      "name": "Phiếu giao nhận hồ sơ chuyên ngành",
+      "product": "Phiếu giao nhận hồ sơ chuyên ngành",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ lưu xác nhận được phép",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03",
+        "TV-L04"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV04_05",
+      "group": "TV04",
+      "domain": "TV",
+      "parentGroup": "DQ04",
+      "name": "Xác nhận hoàn thành phần việc thủ tục theo phân công",
+      "product": "Xác nhận hoàn thành phần việc thủ tục theo phân công",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng phạm vi, không lưu nhân sự hoặc nguồn lực",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03",
+        "TV-L04"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV05_01",
+      "group": "TV05",
+      "domain": "TV",
+      "parentGroup": "DQ06",
+      "name": "Tài liệu hướng dẫn chế độ chính sách tự vệ",
+      "product": "Tài liệu hướng dẫn chế độ chính sách tự vệ",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đối chiếu Điều 34 và văn bản áp dụng",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV05_02",
+      "group": "TV05",
+      "domain": "TV",
+      "parentGroup": "DQ06",
+      "name": "Phiếu tiếp nhận kiến nghị chế độ",
+      "product": "Phiếu tiếp nhận kiến nghị chế độ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV05_03",
+      "group": "TV05",
+      "domain": "TV",
+      "parentGroup": "DQ06",
+      "name": "Phiếu kiểm tra thành phần hồ sơ chế độ",
+      "product": "Phiếu kiểm tra thành phần hồ sơ chế độ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đủ căn cứ thủ tục",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV05_04",
+      "group": "TV05",
+      "domain": "TV",
+      "parentGroup": "DQ06",
+      "name": "Phiếu chuyển đề nghị giải quyết chế độ",
+      "product": "Phiếu chuyển đề nghị giải quyết chế độ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV05_05",
+      "group": "TV05",
+      "domain": "TV",
+      "parentGroup": "DQ06",
+      "name": "Bảng theo dõi tiến độ xử lý kiến nghị chế độ",
+      "product": "Bảng theo dõi tiến độ xử lý kiến nghị chế độ",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ trạng thái hành chính, không lưu dữ liệu cá nhân",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV05_06",
+      "group": "TV05",
+      "domain": "TV",
+      "parentGroup": "DQ06",
+      "name": "Báo cáo vướng mắc về quyền lợi tự vệ",
+      "product": "Báo cáo vướng mắc về quyền lợi tự vệ",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ, không tự kết luận quyền lợi",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV06_01",
+      "group": "TV06",
+      "domain": "TV",
+      "parentGroup": "DQ07",
+      "name": "Tài liệu hướng dẫn trách nhiệm chi của cơ quan, tổ chức",
+      "product": "Tài liệu hướng dẫn trách nhiệm chi của cơ quan, tổ chức",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đối chiếu Điều 39, không lập định mức quân sự",
+      "roleSuggestions": [
+        "CV02",
+        "CV07",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV06_02",
+      "group": "TV06",
+      "domain": "TV",
+      "parentGroup": "DQ07",
+      "name": "Phiếu đối chiếu thành phần hồ sơ bảo hiểm",
+      "product": "Phiếu đối chiếu thành phần hồ sơ bảo hiểm",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Theo quy định, có xác nhận",
+      "roleSuggestions": [
+        "CV02",
+        "CV07",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV06_03",
+      "group": "TV06",
+      "domain": "TV",
+      "parentGroup": "DQ07",
+      "name": "Văn bản phối hợp giải quyết chế độ bảo hiểm",
+      "product": "Văn bản phối hợp giải quyết chế độ bảo hiểm",
+      "unit": "văn bản",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV02",
+        "CV07",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV06_04",
+      "group": "TV06",
+      "domain": "TV",
+      "parentGroup": "DQ07",
+      "name": "Phiếu bàn giao chứng từ được phép",
+      "product": "Phiếu bàn giao chứng từ được phép",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV02",
+        "CV07",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV06_05",
+      "group": "TV06",
+      "domain": "TV",
+      "parentGroup": "DQ07",
+      "name": "Báo cáo vướng mắc tài chính, chế độ",
+      "product": "Báo cáo vướng mắc tài chính, chế độ",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo kỳ",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ nội dung hành chính được phép",
+      "roleSuggestions": [
+        "CV02",
+        "CV07",
+        "CV11"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L03"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV07_01",
+      "group": "TV07",
+      "domain": "TV",
+      "parentGroup": "DQ09",
+      "name": "Tài liệu phổ biến pháp luật DQTV công khai",
+      "product": "Tài liệu phổ biến pháp luật DQTV công khai",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Được duyệt, không chứa nội dung huấn luyện tác chiến",
+      "roleSuggestions": [
+        "CV01",
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV07_02",
+      "group": "TV07",
+      "domain": "TV",
+      "parentGroup": "DQ09",
+      "name": "Văn bản phối hợp thực hiện công việc hành chính được giao",
+      "product": "Văn bản phối hợp thực hiện công việc hành chính được giao",
+      "unit": "văn bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV01",
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV07_03",
+      "group": "TV07",
+      "domain": "TV",
+      "parentGroup": "DQ09",
+      "name": "Phiếu bàn giao tài liệu được phép",
+      "product": "Phiếu bàn giao tài liệu được phép",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận",
+      "roleSuggestions": [
+        "CV01",
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV07_04",
+      "group": "TV07",
+      "domain": "TV",
+      "parentGroup": "DQ09",
+      "name": "Xác nhận hoàn thành phần việc phục vụ hành chính",
+      "product": "Xác nhận hoàn thành phần việc phục vụ hành chính",
+      "unit": "phiếu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Không ghi nội dung huấn luyện hoặc năng lực lực lượng",
+      "roleSuggestions": [
+        "CV01",
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV07_05",
+      "group": "TV07",
+      "domain": "TV",
+      "parentGroup": "DQ09",
+      "name": "Báo cáo kết quả phổ biến pháp luật",
+      "product": "Báo cáo kết quả phổ biến pháp luật",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ nội dung công khai",
+      "roleSuggestions": [
+        "CV01",
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV08_01",
+      "group": "TV08",
+      "domain": "TV",
+      "parentGroup": "DQ10",
+      "name": "Tài liệu hướng dẫn thủ tục khen thưởng",
+      "product": "Tài liệu hướng dẫn thủ tục khen thưởng",
+      "unit": "tài liệu",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ và đúng thẩm quyền",
+      "roleSuggestions": [
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV08_02",
+      "group": "TV08",
+      "domain": "TV",
+      "parentGroup": "DQ10",
+      "name": "Phiếu đối chiếu thành phần hồ sơ đề nghị",
+      "product": "Phiếu đối chiếu thành phần hồ sơ đề nghị",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Theo quy định áp dụng",
+      "roleSuggestions": [
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV08_03",
+      "group": "TV08",
+      "domain": "TV",
+      "parentGroup": "DQ10",
+      "name": "Hồ sơ hành chính đề nghị khen thưởng",
+      "product": "Hồ sơ hành chính đề nghị khen thưởng",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Trình cấp có thẩm quyền, không tự chấm",
+      "roleSuggestions": [
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV08_04",
+      "group": "TV08",
+      "domain": "TV",
+      "parentGroup": "DQ10",
+      "name": "Biên bản kiểm tra việc thực hiện thủ tục",
+      "product": "Biên bản kiểm tra việc thực hiện thủ tục",
+      "unit": "biên bản",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận và kiến nghị",
+      "roleSuggestions": [
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV08_05",
+      "group": "TV08",
+      "domain": "TV",
+      "parentGroup": "DQ10",
+      "name": "Bảng theo dõi khắc phục kết luận kiểm tra",
+      "product": "Bảng theo dõi khắc phục kết luận kiểm tra",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo hạn",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận kết quả khắc phục",
+      "roleSuggestions": [
+        "CV02",
+        "CV03"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV09_01",
+      "group": "TV09",
+      "domain": "TV",
+      "parentGroup": "DQ11",
+      "name": "Báo cáo công việc hành chính tự vệ tháng",
+      "product": "Báo cáo công việc hành chính tự vệ tháng",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "tháng",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Chỉ tình trạng thủ tục, đúng yêu cầu báo cáo",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV09_02",
+      "group": "TV09",
+      "domain": "TV",
+      "parentGroup": "DQ11",
+      "name": "Báo cáo công việc hành chính tự vệ quý",
+      "product": "Báo cáo công việc hành chính tự vệ quý",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "quý",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng yêu cầu giao việc",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV09_03",
+      "group": "TV09",
+      "domain": "TV",
+      "parentGroup": "DQ11",
+      "name": "Báo cáo sơ kết công tác hành chính tự vệ",
+      "product": "Báo cáo sơ kết công tác hành chính tự vệ",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "6 tháng",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có căn cứ, không chứa số liệu lực lượng",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV09_04",
+      "group": "TV09",
+      "domain": "TV",
+      "parentGroup": "DQ11",
+      "name": "Báo cáo tổng kết công tác hành chính tự vệ",
+      "product": "Báo cáo tổng kết công tác hành chính tự vệ",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "năm",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Đúng kỳ và được tiếp nhận",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV09_05",
+      "group": "TV09",
+      "domain": "TV",
+      "parentGroup": "DQ11",
+      "name": "Hồ sơ hội nghị sơ kết, tổng kết",
+      "product": "Hồ sơ hội nghị sơ kết, tổng kết",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có thành phần được phép",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV09_06",
+      "group": "TV09",
+      "domain": "TV",
+      "parentGroup": "DQ11",
+      "name": "Bảng theo dõi kiến nghị sau tổng kết",
+      "product": "Bảng theo dõi kiến nghị sau tổng kết",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo hạn",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận kết quả",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "routeRefs": [
+        "M05",
+        "G05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L04",
+        "TV-P01"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV10_01",
+      "group": "TV10",
+      "domain": "TV",
+      "parentGroup": "DQ12",
+      "name": "Danh mục biểu mẫu thủ tục tự vệ được phép",
+      "product": "Danh mục biểu mẫu thủ tục tự vệ được phép",
+      "unit": "danh mục",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có nguồn, phiên bản, ngày hiệu lực",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV10_02",
+      "group": "TV10",
+      "domain": "TV",
+      "parentGroup": "DQ12",
+      "name": "Bảng đối chiếu thay đổi thẩm quyền sau sửa đổi luật",
+      "product": "Bảng đối chiếu thay đổi thẩm quyền sau sửa đổi luật",
+      "unit": "bảng",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có điều khoản đã kiểm tra",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV10_03",
+      "group": "TV10",
+      "domain": "TV",
+      "parentGroup": "DQ12",
+      "name": "Bộ mẫu hành chính thử nghiệm không có dữ liệu thật",
+      "product": "Bộ mẫu hành chính thử nghiệm không có dữ liệu thật",
+      "unit": "bộ",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có kiểm tra mẫu và phê duyệt thử nghiệm",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV10_04",
+      "group": "TV10",
+      "domain": "TV",
+      "parentGroup": "DQ12",
+      "name": "Phiếu bàn giao hồ sơ lưu trữ",
+      "product": "Phiếu bàn giao hồ sơ lưu trữ",
+      "unit": "phiếu",
+      "cadenceSuggestion": "phát sinh",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Có xác nhận giao nhận",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "evidence_only_default",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    },
+    {
+      "id": "TV10_05",
+      "group": "TV10",
+      "domain": "TV",
+      "parentGroup": "DQ12",
+      "name": "Báo cáo rà soát vướng mắc biểu mẫu",
+      "product": "Báo cáo rà soát vướng mắc biểu mẫu",
+      "unit": "báo cáo",
+      "cadenceSuggestion": "theo giao",
+      "cadenceBasis": "đề xuất, kiểm tra lịch và phân công",
+      "acceptance": "Nêu rõ căn cứ và kiến nghị",
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV12"
+      ],
+      "routeRefs": [
+        "M05"
+      ],
+      "sourceRefs": [
+        "TV-L01",
+        "TV-L02",
+        "TV-L04",
+        "TV-L05"
+      ],
+      "countingMode": "candidate_independent_task_if_assigned",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "templateStatus": "original_not_verified",
+      "authority": "Trợ lý/nhân viên chuẩn bị, kiểm tra thủ tục hoặc xác nhận phần việc theo phân công; không tự quyết định, cấp chứng nhận hoặc thay mặt cơ quan có thẩm quyền.",
+      "handling": "Chỉ metadata hoàn thành hành chính được phép, không lưu dữ liệu cá nhân thật, quân số, danh sách lực lượng, cơ cấu bố trí, trang bị, kế hoạch tác chiến hoặc nội dung mật.",
+      "countingRule": "Đối chiếu nhóm cha và sản phẩm liên quan; nếu đã tính bộ hồ sơ thì chứng từ thành phần là minh chứng."
+    }
+  ],
+  "sourceRegistry": [
+    {
+      "id": "GD-L01",
+      "title": "48/VBHN-VPQH ngày 17/3/2026 – Luật GDQP&AN",
+      "url": "https://vanban.chinhphu.vn/?docid=217233&pageid=27160",
+      "note": "Điều 14–18 bồi dưỡng; Điều 19–21 phổ biến; phạm vi giáo dục trong cơ sở giáo dục thuộc chương II.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "GD-L02",
+      "title": "Quyết định 405/QĐ-TTg ngày 09/3/2026",
+      "url": "https://vanban.chinhphu.vn/?classid=0&docid=217154&pageid=27160",
+      "note": "Điều 5 chức năng, nhiệm vụ, quyền hạn Hội đồng cấp tỉnh và cấp xã; báo cáo tháng, quý, 6 tháng, năm và đột xuất.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "GD-L03",
+      "title": "53/VBHN-BQP ngày 09/9/2025",
+      "url": "https://vanban.chinhphu.vn/?classid=0&docid=215297&pageid=27160",
+      "note": "Quy định chi tiết thi hành Luật GDQP&AN; kiểm tra thẩm quyền và cập nhật trước áp dụng.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "GD-P01",
+      "title": "Phường Hạ Long, bế mạc lớp đối tượng 4 ngày 13/11/2026",
+      "url": "https://www.quangninh.gov.vn/donvi/halong/Trang/ChiTietTinTuc.aspx?nid=543",
+      "note": "Xác nhận thực tiễn tổ chức lớp và cấp giấy chứng nhận; không phải bộ mẫu chính thức.",
+      "status": "public_practice"
+    },
+    {
+      "id": "GD-P02",
+      "title": "Phường Hà An, khai giảng lớp đối tượng 4 ngày 26/10/2026",
+      "url": "https://www.quangninh.gov.vn/bannganh/bochihuyQST/Trang/ChiTietTinTuc.aspx?nid=8389",
+      "note": "Nguồn thực tiễn tổ chức lớp; không lấy dữ liệu học viên.",
+      "status": "public_practice"
+    },
+    {
+      "id": "TV-L01",
+      "title": "139/2026/VBHN-LQ-VPQH ngày 21/9/2026 – Luật DQTV",
+      "url": "https://vanban.chinhphu.vn/?docid=219579&pageid=27160",
+      "note": "Điều 17 điều kiện tổ chức tự vệ trong doanh nghiệp; Điều 20–22 tổ chức, quan hệ công tác, thẩm quyền; Điều 34 và 39 chế độ, chi của cơ quan, tổ chức. Chỉ dùng theo phạm vi hành chính.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "TV-L02",
+      "title": "Luật 14/2026/QH16 ngày 23/8/2026",
+      "url": "https://vanban.chinhphu.vn/?docid=219482&pageid=27160",
+      "note": "Có hiệu lực 01/9/2026; đối chiếu văn bản dưới luật.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "TV-L03",
+      "title": "52/VBHN-BQP ngày 09/9/2025",
+      "url": "https://vanban.chinhphu.vn/?docid=215375&pageid=27160",
+      "note": "Căn cứ lĩnh vực chế độ, chính sách; đối chiếu với sửa đổi năm 2026.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "TV-L04",
+      "title": "79/VBHN-BQP ngày 09/10/2025",
+      "url": "https://vanban.chinhphu.vn/?classid=0&docid=215632&pageid=27160",
+      "note": "Mối quan hệ công tác BCHQS xã/phường/đặc khu và BCHQS cơ quan, tổ chức; cần kiểm tra quy định sau 01/9/2026.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "TV-L05",
+      "title": "Thông tư 83/2025/TT-BQP ngày 07/8/2025",
+      "url": "https://vanban.chinhphu.vn/?classid=0&docid=214917&pageid=27160",
+      "note": "Phân định thẩm quyền trong mô hình chính quyền hai cấp; kiểm tra hiệu lực và sửa đổi.",
+      "status": "legal_scope_reference"
+    },
+    {
+      "id": "TV-P01",
+      "title": "Phường Hạ Long, tổng kết thi hành 3 luật, ngày 06/7/2026",
+      "url": "https://www.quangninh.gov.vn/bannganh/bochihuyQST/Trang/ChiTietTinTuc.aspx?nid=8226",
+      "note": "Ví dụ thực tiễn tổng kết thi hành luật; không chứa dữ liệu lực lượng trong danh mục.",
+      "status": "public_practice"
+    }
+  ],
+  "stats": {
+    "groups": 22,
+    "entries": 125,
+    "domains": {
+      "GD": {
+        "groups": 12,
+        "entries": 71
+      },
+      "TV": {
+        "groups": 10,
+        "entries": 54
+      }
+    },
+    "candidates": 84,
+    "evidence": 41,
+    "checks": 13
+  },
+  "notes": [
+    "Hai chuyên ngành riêng, không cộng cơ học vào 560 sản phẩm và 147 bản ghi cũ; đối chiếu trùng nội dung trước khi kích hoạt.",
+    "Điều 5 QĐ 405 quy định chế độ báo cáo của Hội đồng, không phải chỉ tiêu cá nhân tự động.",
+    "Điều 17, 22 Luật DQTV được dẫn để xác định phạm vi và thẩm quyền, không tự xác lập tổ chức lực lượng, tuyển chọn, chỉ tiêu quân số hay phương án.",
+    "Chưa xác minh mẫu hồ sơ gốc, quy định chuyên ngành sau sửa luật, phân công tại đơn vị; chỉ tài liệu công khai và dữ liệu giả lập."
+  ]
+}
