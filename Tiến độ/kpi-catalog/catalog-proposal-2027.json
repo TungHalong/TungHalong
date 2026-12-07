@@ -1,0 +1,1867 @@
+{
+  "schema": 1,
+  "version": "0.1-proposal",
+  "date": "2026-12-07",
+  "status": "draft",
+  "approvalRequired": true,
+  "scope": "Danh mục đề xuất quản trị sản phẩm công việc hành chính; không dùng cho tác chiến, số liệu lực lượng, hồ sơ cá nhân, phân loại chính trị hay xếp loại cán bộ tự động.",
+  "groups": [
+    {
+      "id": "TM",
+      "name": "Tham mưu, tổng hợp",
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "D02"
+      ]
+    },
+    {
+      "id": "DH",
+      "name": "Điều hành, kiểm tra và đôn đốc",
+      "sourceRefs": [
+        "D02",
+        "D03",
+        "Q01"
+      ]
+    },
+    {
+      "id": "CT",
+      "name": "Công tác Đảng – hồ sơ hành chính",
+      "sourceRefs": [
+        "D01",
+        "D02",
+        "D03",
+        "R07"
+      ]
+    },
+    {
+      "id": "GD",
+      "name": "Giáo dục chính trị, phổ biến pháp luật",
+      "sourceRefs": [
+        "Q02",
+        "R07",
+        "R06"
+      ]
+    },
+    {
+      "id": "DV",
+      "name": "Dân vận, phục vụ cộng đồng",
+      "sourceRefs": [
+        "Q02",
+        "R06"
+      ]
+    },
+    {
+      "id": "CS",
+      "name": "Chính sách và hậu phương quân đội",
+      "sourceRefs": [
+        "Q02",
+        "Q05",
+        "Q08"
+      ]
+    },
+    {
+      "id": "NV",
+      "name": "Nghĩa vụ quân sự – thủ tục hành chính",
+      "sourceRefs": [
+        "Q04",
+        "Q01"
+      ]
+    },
+    {
+      "id": "DQ",
+      "name": "Dân quân tự vệ – hồ sơ hành chính",
+      "sourceRefs": [
+        "Q01",
+        "Q02"
+      ]
+    },
+    {
+      "id": "DB",
+      "name": "Dự bị động viên – hồ sơ hành chính",
+      "sourceRefs": [
+        "Q05",
+        "Q01"
+      ]
+    },
+    {
+      "id": "QP",
+      "name": "Giáo dục quốc phòng và an ninh",
+      "sourceRefs": [
+        "Q06",
+        "Q02"
+      ]
+    },
+    {
+      "id": "DS",
+      "name": "Phòng thủ dân sự, hỗ trợ dân sinh",
+      "sourceRefs": [
+        "Q07",
+        "Q01"
+      ]
+    },
+    {
+      "id": "HC",
+      "name": "Hành chính, tài chính, quản trị công sở",
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "Q09"
+      ]
+    },
+    {
+      "id": "VT",
+      "name": "Văn thư, lưu trữ và quản lý hồ sơ",
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ]
+    },
+    {
+      "id": "TD",
+      "name": "Thi đua, sáng kiến, chuyển đổi số",
+      "sourceRefs": [
+        "Q08",
+        "D03",
+        "R02"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "TM01",
+      "group": "TM",
+      "groupName": "Tham mưu, tổng hợp",
+      "name": "Dự thảo chương trình công tác năm",
+      "product": "Chương trình trình duyệt",
+      "unit": "văn bản",
+      "cadence": "năm",
+      "acceptance": "Danh mục mục tiêu, nhiệm vụ, thời hạn và căn cứ đầy đủ",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 4,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TM02",
+      "group": "TM",
+      "groupName": "Tham mưu, tổng hợp",
+      "name": "Kế hoạch công tác tháng",
+      "product": "Kế hoạch được xác nhận",
+      "unit": "văn bản",
+      "cadence": "tháng",
+      "acceptance": "Có nhiệm vụ, sản phẩm, đầu mối và thời hạn",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TM03",
+      "group": "TM",
+      "groupName": "Tham mưu, tổng hợp",
+      "name": "Báo cáo công tác tuần",
+      "product": "Báo cáo đã tiếp nhận",
+      "unit": "báo cáo",
+      "cadence": "tuần",
+      "acceptance": "Đúng kỳ, đối chiếu nguồn số liệu, đúng hạn",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TM04",
+      "group": "TM",
+      "groupName": "Tham mưu, tổng hợp",
+      "name": "Báo cáo tháng/quý/6 tháng/năm",
+      "product": "Báo cáo theo kỳ được tiếp nhận",
+      "unit": "báo cáo",
+      "cadence": "theo kỳ",
+      "acceptance": "Đúng mẫu được duyệt, số liệu đối soát, nêu việc tồn",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 4,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TM05",
+      "group": "TM",
+      "groupName": "Tham mưu, tổng hợp",
+      "name": "Tờ trình hoặc đề xuất hành chính",
+      "product": "Hồ sơ trình cơ quan có thẩm quyền",
+      "unit": "hồ sơ",
+      "cadence": "theo giao",
+      "acceptance": "Đủ căn cứ, đúng thẩm quyền và được tiếp nhận",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DH01",
+      "group": "DH",
+      "groupName": "Điều hành, kiểm tra và đôn đốc",
+      "name": "Tổng hợp đăng ký tháng",
+      "product": "Danh mục nhiệm vụ đã rà soát",
+      "unit": "bảng",
+      "cadence": "tháng",
+      "acceptance": "Không trùng mã, đầy đủ sản phẩm và hạn",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D02",
+        "D03",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DH02",
+      "group": "DH",
+      "groupName": "Điều hành, kiểm tra và đôn đốc",
+      "name": "Theo dõi kết luận giao ban",
+      "product": "Bảng nhiệm vụ theo kết luận",
+      "unit": "bảng",
+      "cadence": "tuần",
+      "acceptance": "Mỗi đầu việc có mã, đầu mối, hạn và căn cứ",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D02",
+        "D03",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DH03",
+      "group": "DH",
+      "groupName": "Điều hành, kiểm tra và đôn đốc",
+      "name": "Kiểm tra tiến độ tuần",
+      "product": "Bản chốt tuần",
+      "unit": "bảng",
+      "cadence": "tuần",
+      "acceptance": "Phân biệt kế hoạch, thực tế, chờ nghiệm thu",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D02",
+        "D03",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DH04",
+      "group": "DH",
+      "groupName": "Điều hành, kiểm tra và đôn đốc",
+      "name": "Xử lý công việc tồn",
+      "product": "Hồ sơ đôn đốc hoặc giải trình",
+      "unit": "hồ sơ",
+      "cadence": "theo phát sinh",
+      "acceptance": "Có thời điểm, nội dung, tình trạng, xác nhận",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D02",
+        "D03",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DH05",
+      "group": "DH",
+      "groupName": "Điều hành, kiểm tra và đôn đốc",
+      "name": "Theo dõi khắc phục sau kiểm tra",
+      "product": "Bản đối chiếu khắc phục",
+      "unit": "bảng",
+      "cadence": "theo hạn",
+      "acceptance": "Có kết luận nguồn và minh chứng kết quả",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D02",
+        "D03",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CT01",
+      "group": "CT",
+      "groupName": "Công tác Đảng – hồ sơ hành chính",
+      "name": "Chuẩn bị hồ sơ sinh hoạt chi bộ",
+      "product": "Bộ hồ sơ kỳ sinh hoạt",
+      "unit": "bộ",
+      "cadence": "tháng",
+      "acceptance": "Đủ thành phần theo quy định được phổ biến",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D01",
+        "D02",
+        "D03",
+        "R07"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CT02",
+      "group": "CT",
+      "groupName": "Công tác Đảng – hồ sơ hành chính",
+      "name": "Tổng hợp nhiệm vụ theo nghị quyết",
+      "product": "Bảng nhiệm vụ và sản phẩm",
+      "unit": "bảng",
+      "cadence": "tháng",
+      "acceptance": "Có căn cứ nghị quyết, không trùng với nhiệm vụ nguồn",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D01",
+        "D02",
+        "D03",
+        "R07"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CT03",
+      "group": "CT",
+      "groupName": "Công tác Đảng – hồ sơ hành chính",
+      "name": "Ghi nhận kết luận sinh hoạt",
+      "product": "Biên bản hoặc thông báo theo thẩm quyền",
+      "unit": "văn bản",
+      "cadence": "theo kỳ",
+      "acceptance": "Được xác nhận, đúng thể thức và lưu hồ sơ",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D01",
+        "D02",
+        "D03",
+        "R07"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CT04",
+      "group": "CT",
+      "groupName": "Công tác Đảng – hồ sơ hành chính",
+      "name": "Tổng hợp công tác kiểm tra, giám sát hành chính",
+      "product": "Báo cáo tổng hợp theo nhiệm vụ được giao",
+      "unit": "báo cáo",
+      "cadence": "theo kỳ",
+      "acceptance": "Chỉ ghi sản phẩm thủ tục, không chấm quan điểm hoặc cá nhân",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D01",
+        "D02",
+        "D03",
+        "R07"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CT05",
+      "group": "CT",
+      "groupName": "Công tác Đảng – hồ sơ hành chính",
+      "name": "Chuẩn bị hồ sơ kiểm điểm theo hướng dẫn",
+      "product": "Bộ tài liệu phục vụ hội nghị",
+      "unit": "bộ",
+      "cadence": "theo kỳ",
+      "acceptance": "Đúng mẫu được phổ biến; không sinh điểm hay kết luận xếp loại",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 4,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "D01",
+        "D02",
+        "D03",
+        "R07"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "GD01",
+      "group": "GD",
+      "groupName": "Giáo dục chính trị, phổ biến pháp luật",
+      "name": "Kế hoạch giáo dục, phổ biến pháp luật",
+      "product": "Kế hoạch được duyệt",
+      "unit": "văn bản",
+      "cadence": "theo kỳ",
+      "acceptance": "Đủ nội dung, lịch, căn cứ được giao",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R07",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "GD02",
+      "group": "GD",
+      "groupName": "Giáo dục chính trị, phổ biến pháp luật",
+      "name": "Chuẩn bị tài liệu phổ biến",
+      "product": "Tài liệu đã thẩm định",
+      "unit": "tài liệu",
+      "cadence": "theo giao",
+      "acceptance": "Nguồn rõ, nội dung được duyệt, đúng phiên bản",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R07",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "GD03",
+      "group": "GD",
+      "groupName": "Giáo dục chính trị, phổ biến pháp luật",
+      "name": "Tổ chức hoạt động giáo dục theo kế hoạch",
+      "product": "Hồ sơ hoạt động đã xác nhận",
+      "unit": "buổi",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Có chương trình và xác nhận tổ chức, không chấm quan điểm",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R07",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "GD04",
+      "group": "GD",
+      "groupName": "Giáo dục chính trị, phổ biến pháp luật",
+      "name": "Rà soát câu hỏi pháp luật",
+      "product": "Bộ câu hỏi và căn cứ",
+      "unit": "bộ",
+      "cadence": "theo giao",
+      "acceptance": "Đối chiếu điều khoản, không dùng văn bản hết hiệu lực",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R07",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "GD05",
+      "group": "GD",
+      "groupName": "Giáo dục chính trị, phổ biến pháp luật",
+      "name": "Tổng hợp kết quả giáo dục",
+      "product": "Báo cáo tổng hợp",
+      "unit": "báo cáo",
+      "cadence": "tháng/quý",
+      "acceptance": "Chỉ số tổng hợp, không lập hồ sơ chính trị cá nhân",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R07",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DV01",
+      "group": "DV",
+      "groupName": "Dân vận, phục vụ cộng đồng",
+      "name": "Kế hoạch phối hợp hoạt động cộng đồng",
+      "product": "Kế hoạch thống nhất",
+      "unit": "văn bản",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Mục tiêu, trách nhiệm, thời hạn đã thống nhất",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DV02",
+      "group": "DV",
+      "groupName": "Dân vận, phục vụ cộng đồng",
+      "name": "Tổ chức hoạt động hỗ trợ cộng đồng",
+      "product": "Hồ sơ kết quả hoạt động",
+      "unit": "đợt",
+      "cadence": "theo giao",
+      "acceptance": "Có xác nhận kết quả, không lưu thông tin cá nhân thật",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DV03",
+      "group": "DV",
+      "groupName": "Dân vận, phục vụ cộng đồng",
+      "name": "Tiếp nhận kiến nghị liên quan lĩnh vực phụ trách",
+      "product": "Phiếu tiếp nhận hoặc chuyển xử lý",
+      "unit": "hồ sơ",
+      "cadence": "theo phát sinh",
+      "acceptance": "Đúng thẩm quyền, có dấu thời gian, kết quả xử lý",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DV04",
+      "group": "DV",
+      "groupName": "Dân vận, phục vụ cộng đồng",
+      "name": "Rà soát lịch truyền thống và phối hợp",
+      "product": "Danh mục hoạt động theo lịch",
+      "unit": "bảng",
+      "cadence": "tháng",
+      "acceptance": "Nguồn ngày kỷ niệm đã kiểm chứng, có kế hoạch khi được giao",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DV05",
+      "group": "DV",
+      "groupName": "Dân vận, phục vụ cộng đồng",
+      "name": "Báo cáo công tác dân vận",
+      "product": "Báo cáo tổng hợp",
+      "unit": "báo cáo",
+      "cadence": "tháng/quý",
+      "acceptance": "Số liệu kiểm chứng, tách với công tác chính sách",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "R06"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CS01",
+      "group": "CS",
+      "groupName": "Chính sách và hậu phương quân đội",
+      "name": "Hướng dẫn thủ tục chính sách",
+      "product": "Phiếu hướng dẫn theo quy định",
+      "unit": "hồ sơ",
+      "cadence": "theo phát sinh",
+      "acceptance": "Đúng căn cứ, đối tượng và thẩm quyền",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "Q05",
+        "Q08"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CS02",
+      "group": "CS",
+      "groupName": "Chính sách và hậu phương quân đội",
+      "name": "Tiếp nhận, kiểm tra thành phần hồ sơ",
+      "product": "Phiếu kiểm tra thành phần",
+      "unit": "hồ sơ",
+      "cadence": "theo phát sinh",
+      "acceptance": "Có danh sách thành phần và kết quả kiểm tra",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "Q05",
+        "Q08"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CS03",
+      "group": "CS",
+      "groupName": "Chính sách và hậu phương quân đội",
+      "name": "Chuyển hồ sơ hoặc thông báo bổ sung",
+      "product": "Văn bản xử lý hồ sơ",
+      "unit": "hồ sơ",
+      "cadence": "theo hạn",
+      "acceptance": "Nêu rõ căn cứ và tình trạng; không tự quyết định chế độ",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "Q05",
+        "Q08"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CS04",
+      "group": "CS",
+      "groupName": "Chính sách và hậu phương quân đội",
+      "name": "Tham mưu hoạt động chăm lo hậu phương",
+      "product": "Kế hoạch hoặc hồ sơ hoạt động",
+      "unit": "bộ",
+      "cadence": "theo giao",
+      "acceptance": "Có phê duyệt và xác nhận kết quả",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "Q05",
+        "Q08"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "CS05",
+      "group": "CS",
+      "groupName": "Chính sách và hậu phương quân đội",
+      "name": "Tổng hợp tiến độ giải quyết chính sách",
+      "product": "Bảng trạng thái hồ sơ",
+      "unit": "bảng",
+      "cadence": "tháng",
+      "acceptance": "Số tổng hợp đối soát, không đưa dữ liệu cá nhân thật vào demo",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q02",
+        "Q05",
+        "Q08"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "NV01",
+      "group": "NV",
+      "groupName": "Nghĩa vụ quân sự – thủ tục hành chính",
+      "name": "Chuẩn bị bộ biểu mẫu đăng ký NVQS",
+      "product": "Bộ mẫu được rà soát",
+      "unit": "bộ",
+      "cadence": "theo đợt",
+      "acceptance": "Đúng biểu mẫu và phiên bản pháp luật",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q04",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "NV02",
+      "group": "NV",
+      "groupName": "Nghĩa vụ quân sự – thủ tục hành chính",
+      "name": "Hướng dẫn công dân về thủ tục NVQS",
+      "product": "Tài liệu hướng dẫn đã duyệt",
+      "unit": "tài liệu",
+      "cadence": "theo đợt",
+      "acceptance": "Có căn cứ, đúng thẩm quyền, không cam kết kết quả cá nhân",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q04",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "NV03",
+      "group": "NV",
+      "groupName": "Nghĩa vụ quân sự – thủ tục hành chính",
+      "name": "Rà soát tính đầy đủ hồ sơ hành chính",
+      "product": "Phiếu đối chiếu thành phần",
+      "unit": "hồ sơ",
+      "cadence": "theo hạn",
+      "acceptance": "Chỉ xác nhận đủ/thiếu thành phần; không quyết định điều kiện",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q04",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "NV04",
+      "group": "NV",
+      "groupName": "Nghĩa vụ quân sự – thủ tục hành chính",
+      "name": "Chuẩn bị hồ sơ hội nghị tuyển quân",
+      "product": "Bộ hồ sơ hội nghị hành chính",
+      "unit": "bộ",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Thành phần đúng mẫu và phê duyệt",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q04",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "NV05",
+      "group": "NV",
+      "groupName": "Nghĩa vụ quân sự – thủ tục hành chính",
+      "name": "Báo cáo tiến độ thủ tục NVQS",
+      "product": "Báo cáo hành chính tổng hợp",
+      "unit": "báo cáo",
+      "cadence": "theo kỳ",
+      "acceptance": "Đúng kỳ, được tiếp nhận, không chứa danh sách cá nhân",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q04",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DQ01",
+      "group": "DQ",
+      "groupName": "Dân quân tự vệ – hồ sơ hành chính",
+      "name": "Rà soát biểu mẫu quản lý DQTV",
+      "product": "Danh mục mẫu đã đối chiếu",
+      "unit": "bộ",
+      "cadence": "theo kỳ",
+      "acceptance": "Đúng quy định hiện hành và phạm vi thẩm quyền",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DQ02",
+      "group": "DQ",
+      "groupName": "Dân quân tự vệ – hồ sơ hành chính",
+      "name": "Chuẩn bị hồ sơ hành chính kiện toàn",
+      "product": "Hồ sơ trình cấp có thẩm quyền",
+      "unit": "hồ sơ",
+      "cadence": "theo giao",
+      "acceptance": "Đủ thành phần thủ tục, không lưu thông tin lực lượng thật",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DQ03",
+      "group": "DQ",
+      "groupName": "Dân quân tự vệ – hồ sơ hành chính",
+      "name": "Tiếp nhận đề nghị chế độ DQTV",
+      "product": "Phiếu tiếp nhận/đối chiếu",
+      "unit": "hồ sơ",
+      "cadence": "theo phát sinh",
+      "acceptance": "Đúng thời hạn và căn cứ, không tự xét chế độ",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DQ04",
+      "group": "DQ",
+      "groupName": "Dân quân tự vệ – hồ sơ hành chính",
+      "name": "Chuẩn bị hồ sơ hành chính hoạt động theo kế hoạch",
+      "product": "Hồ sơ thủ tục được xác nhận",
+      "unit": "bộ",
+      "cadence": "theo giao",
+      "acceptance": "Chỉ ghi trạng thái hồ sơ, không lưu phương án nghiệp vụ",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DQ05",
+      "group": "DQ",
+      "groupName": "Dân quân tự vệ – hồ sơ hành chính",
+      "name": "Tổng hợp công việc hành chính DQTV",
+      "product": "Báo cáo công việc",
+      "unit": "báo cáo",
+      "cadence": "tháng/quý",
+      "acceptance": "Đúng kỳ, đối chiếu minh chứng không nhạy cảm",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DB01",
+      "group": "DB",
+      "groupName": "Dự bị động viên – hồ sơ hành chính",
+      "name": "Rà soát mẫu hồ sơ hành chính dự bị",
+      "product": "Bộ mẫu được đối chiếu",
+      "unit": "bộ",
+      "cadence": "theo kỳ",
+      "acceptance": "Đúng phiên bản quy định, không chứa dữ liệu lực lượng",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q05",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DB02",
+      "group": "DB",
+      "groupName": "Dự bị động viên – hồ sơ hành chính",
+      "name": "Tiếp nhận thủ tục hành chính liên quan",
+      "product": "Phiếu tiếp nhận",
+      "unit": "hồ sơ",
+      "cadence": "theo phát sinh",
+      "acceptance": "Đủ thành phần, đúng cơ quan xử lý",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q05",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DB03",
+      "group": "DB",
+      "groupName": "Dự bị động viên – hồ sơ hành chính",
+      "name": "Đối chiếu thành phần hồ sơ được giao",
+      "product": "Phiếu kiểm tra thủ tục",
+      "unit": "hồ sơ",
+      "cadence": "theo hạn",
+      "acceptance": "Có xác nhận đủ/thiếu, không lưu danh sách lực lượng",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q05",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DB04",
+      "group": "DB",
+      "groupName": "Dự bị động viên – hồ sơ hành chính",
+      "name": "Tham mưu xử lý hồ sơ chính sách liên quan",
+      "product": "Hồ sơ trình",
+      "unit": "hồ sơ",
+      "cadence": "theo giao",
+      "acceptance": "Đúng thẩm quyền, không tự quyết định quyền lợi",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q05",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DB05",
+      "group": "DB",
+      "groupName": "Dự bị động viên – hồ sơ hành chính",
+      "name": "Tổng hợp tiến độ xử lý thủ tục",
+      "product": "Báo cáo hành chính",
+      "unit": "báo cáo",
+      "cadence": "tháng/quý",
+      "acceptance": "Chỉ đếm trạng thái hồ sơ, không thể hiện năng lực động viên",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q05",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "QP01",
+      "group": "QP",
+      "groupName": "Giáo dục quốc phòng và an ninh",
+      "name": "Tham mưu kế hoạch giáo dục QP&AN",
+      "product": "Kế hoạch được duyệt",
+      "unit": "văn bản",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Đúng chương trình và thẩm quyền",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q06",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "QP02",
+      "group": "QP",
+      "groupName": "Giáo dục quốc phòng và an ninh",
+      "name": "Phối hợp chuẩn bị hồ sơ lớp bồi dưỡng",
+      "product": "Bộ hồ sơ hành chính",
+      "unit": "bộ",
+      "cadence": "theo lớp",
+      "acceptance": "Có lịch, xác nhận tổ chức và thành phần thủ tục",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q06",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "QP03",
+      "group": "QP",
+      "groupName": "Giáo dục quốc phòng và an ninh",
+      "name": "Chuẩn bị tài liệu phổ biến kiến thức công khai",
+      "product": "Tài liệu đã duyệt",
+      "unit": "tài liệu",
+      "cadence": "theo giao",
+      "acceptance": "Nguồn hợp lệ, không chứa nội dung tác chiến",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q06",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "QP04",
+      "group": "QP",
+      "groupName": "Giáo dục quốc phòng và an ninh",
+      "name": "Theo dõi kết quả tổ chức lớp",
+      "product": "Biên bản hoặc xác nhận kết quả",
+      "unit": "lớp",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Có xác nhận hoạt động, không đưa danh tính thật",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q06",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "QP05",
+      "group": "QP",
+      "groupName": "Giáo dục quốc phòng và an ninh",
+      "name": "Tổng hợp kết quả giáo dục QP&AN",
+      "product": "Báo cáo theo kỳ",
+      "unit": "báo cáo",
+      "cadence": "quý/năm",
+      "acceptance": "Số liệu tổng hợp có căn cứ và đối soát",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q06",
+        "Q02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DS01",
+      "group": "DS",
+      "groupName": "Phòng thủ dân sự, hỗ trợ dân sinh",
+      "name": "Rà soát thủ tục phối hợp hỗ trợ dân sự",
+      "product": "Danh mục nhiệm vụ hành chính",
+      "unit": "bảng",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Có căn cứ, đầu mối cơ quan và thời hạn; không phương án tác nghiệp",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q07",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DS02",
+      "group": "DS",
+      "groupName": "Phòng thủ dân sự, hỗ trợ dân sinh",
+      "name": "Chuẩn bị tài liệu phổ biến an toàn dân sự",
+      "product": "Tài liệu đã duyệt",
+      "unit": "tài liệu",
+      "cadence": "theo giao",
+      "acceptance": "Nội dung an toàn công khai, nguồn kiểm chứng",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q07",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DS03",
+      "group": "DS",
+      "groupName": "Phòng thủ dân sự, hỗ trợ dân sinh",
+      "name": "Tiếp nhận đề nghị hỗ trợ dân sinh",
+      "product": "Phiếu tiếp nhận/chuyển",
+      "unit": "hồ sơ",
+      "cadence": "theo phát sinh",
+      "acceptance": "Đúng thẩm quyền, dấu thời gian",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q07",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DS04",
+      "group": "DS",
+      "groupName": "Phòng thủ dân sự, hỗ trợ dân sinh",
+      "name": "Hoàn thiện hồ sơ hoạt động hỗ trợ",
+      "product": "Bộ hồ sơ xác nhận",
+      "unit": "bộ",
+      "cadence": "theo đợt",
+      "acceptance": "Có xác nhận kết quả hỗ trợ dân sự",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q07",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "DS05",
+      "group": "DS",
+      "groupName": "Phòng thủ dân sự, hỗ trợ dân sinh",
+      "name": "Tổng hợp kiến nghị sau hoạt động hỗ trợ",
+      "product": "Báo cáo tổng hợp",
+      "unit": "báo cáo",
+      "cadence": "theo đợt",
+      "acceptance": "Nêu tồn tại thủ tục và đề nghị khắc phục",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q07",
+        "Q01"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "HC01",
+      "group": "HC",
+      "groupName": "Hành chính, tài chính, quản trị công sở",
+      "name": "Tổng hợp nhu cầu hành chính thường xuyên",
+      "product": "Bảng đề nghị đã rà soát",
+      "unit": "bảng",
+      "cadence": "tháng",
+      "acceptance": "Có căn cứ và phê duyệt, không liệt kê trang bị quân sự",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "Q09"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "HC02",
+      "group": "HC",
+      "groupName": "Hành chính, tài chính, quản trị công sở",
+      "name": "Hoàn thiện chứng từ hành chính được giao",
+      "product": "Bộ chứng từ",
+      "unit": "bộ",
+      "cadence": "theo hạn",
+      "acceptance": "Đủ thành phần và xác nhận theo quy định tài chính",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "Q09"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "HC03",
+      "group": "HC",
+      "groupName": "Hành chính, tài chính, quản trị công sở",
+      "name": "Theo dõi tiến độ thanh quyết toán hành chính",
+      "product": "Bảng tổng hợp trạng thái",
+      "unit": "bảng",
+      "cadence": "tháng/quý",
+      "acceptance": "Đối chiếu chứng từ và số liệu được phép sử dụng",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "Q09"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "HC04",
+      "group": "HC",
+      "groupName": "Hành chính, tài chính, quản trị công sở",
+      "name": "Kiểm tra hồ sơ tài sản công sở thông thường",
+      "product": "Biên bản kiểm tra",
+      "unit": "biên bản",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Chỉ tài sản dân dụng, có xác nhận và kiến nghị",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "Q09"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "HC05",
+      "group": "HC",
+      "groupName": "Hành chính, tài chính, quản trị công sở",
+      "name": "Tổng hợp công tác bảo đảm hành chính",
+      "product": "Báo cáo theo kỳ",
+      "unit": "báo cáo",
+      "cadence": "tháng/quý",
+      "acceptance": "Đúng biểu mẫu, không chứa số liệu hậu cần kỹ thuật nhạy cảm",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q01",
+        "Q02",
+        "Q09"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "VT01",
+      "group": "VT",
+      "groupName": "Văn thư, lưu trữ và quản lý hồ sơ",
+      "name": "Đăng ký và chuyển văn bản hành chính",
+      "product": "Bản ghi xử lý văn bản",
+      "unit": "văn bản",
+      "cadence": "theo phát sinh",
+      "acceptance": "Mã, ngày tiếp nhận, trạng thái, đúng thẩm quyền",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 1,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "VT02",
+      "group": "VT",
+      "groupName": "Văn thư, lưu trữ và quản lý hồ sơ",
+      "name": "Hoàn thiện thể thức văn bản",
+      "product": "Bản kiểm tra thể thức",
+      "unit": "văn bản",
+      "cadence": "theo giao",
+      "acceptance": "Đúng mẫu áp dụng, có kiểm tra trước trình ký",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "VT03",
+      "group": "VT",
+      "groupName": "Văn thư, lưu trữ và quản lý hồ sơ",
+      "name": "Lập hồ sơ công việc đã kết thúc",
+      "product": "Hồ sơ lưu",
+      "unit": "hồ sơ",
+      "cadence": "theo kết thúc",
+      "acceptance": "Đủ mục lục, phiên bản và xác nhận lưu",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "VT04",
+      "group": "VT",
+      "groupName": "Văn thư, lưu trữ và quản lý hồ sơ",
+      "name": "Rà soát hồ sơ đến hạn bàn giao",
+      "product": "Danh mục hồ sơ",
+      "unit": "bảng",
+      "cadence": "tháng/quý",
+      "acceptance": "Có đối chiếu, không ghi nội dung tài liệu mật",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "VT05",
+      "group": "VT",
+      "groupName": "Văn thư, lưu trữ và quản lý hồ sơ",
+      "name": "Tổng hợp văn bản tồn đọng",
+      "product": "Bảng theo dõi",
+      "unit": "bảng",
+      "cadence": "tuần/tháng",
+      "acceptance": "Không trùng mã, tách chờ xử lý và chờ ký",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q09",
+        "D02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TD01",
+      "group": "TD",
+      "groupName": "Thi đua, sáng kiến, chuyển đổi số",
+      "name": "Chuẩn bị hồ sơ phát động/tổng kết thi đua",
+      "product": "Bộ hồ sơ được duyệt",
+      "unit": "bộ",
+      "cadence": "theo kế hoạch",
+      "acceptance": "Đúng thủ tục, không tự xếp hạng cá nhân",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q08",
+        "D03",
+        "R02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TD02",
+      "group": "TD",
+      "groupName": "Thi đua, sáng kiến, chuyển đổi số",
+      "name": "Rà soát thành phần hồ sơ khen thưởng",
+      "product": "Phiếu đối chiếu thành phần",
+      "unit": "hồ sơ",
+      "cadence": "theo giao",
+      "acceptance": "Đúng mẫu và thẩm quyền, không tự quyết định khen thưởng",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 2,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q08",
+        "D03",
+        "R02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TD03",
+      "group": "TD",
+      "groupName": "Thi đua, sáng kiến, chuyển đổi số",
+      "name": "Chuẩn hóa biểu mẫu dùng chung",
+      "product": "Bộ mẫu có phiên bản",
+      "unit": "bộ",
+      "cadence": "theo giao",
+      "acceptance": "Có mẫu gốc, trường, người duyệt và lịch sử",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 3,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q08",
+        "D03",
+        "R02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TD04",
+      "group": "TD",
+      "groupName": "Thi đua, sáng kiến, chuyển đổi số",
+      "name": "Nghiệm thu cải tiến quy trình hành chính",
+      "product": "Biên bản nghiệm thu và kết quả thử",
+      "unit": "bộ",
+      "cadence": "theo giao",
+      "acceptance": "Đo thời gian/chất lượng bằng dữ liệu giả lập",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 5,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q08",
+        "D03",
+        "R02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    },
+    {
+      "id": "TD05",
+      "group": "TD",
+      "groupName": "Thi đua, sáng kiến, chuyển đổi số",
+      "name": "Kiểm thử và sao lưu dữ liệu thử nghiệm",
+      "product": "Báo cáo kiểm thử",
+      "unit": "báo cáo",
+      "cadence": "theo kỳ",
+      "acceptance": "Có ca thử, kết quả phục hồi, không chứa dữ liệu thật",
+      "evidence": "Mã hồ sơ/văn bản hoặc xác nhận nghiệm thu được phép lưu; dữ liệu giả lập",
+      "complexityProposal": 4,
+      "coefficient": null,
+      "target": null,
+      "approved": false,
+      "sourceRefs": [
+        "Q08",
+        "D03",
+        "R02"
+      ],
+      "legalMeaning": "Căn cứ lĩnh vực và phương pháp; sản phẩm và chu kỳ là đề xuất, không phải quy định bắt buộc"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "K01",
+      "name": "Số nhiệm vụ đăng ký đã duyệt",
+      "formula": "COUNT_APPROVED_BASELINE",
+      "unit": "nhiệm vụ",
+      "note": "Kế hoạch gốc",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K02",
+      "name": "Số nhiệm vụ phát sinh đã duyệt",
+      "formula": "COUNT_APPROVED_EXTRA",
+      "unit": "nhiệm vụ",
+      "note": "Phát sinh",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K03",
+      "name": "Số nhiệm vụ chuyển tiếp đã duyệt",
+      "formula": "COUNT_APPROVED_CARRY",
+      "unit": "nhiệm vụ",
+      "note": "Chuyển tiếp",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K04",
+      "name": "Hoàn thành kế hoạch gốc",
+      "formula": "100*accepted_baseline_weight/baseline_weight",
+      "unit": "%",
+      "note": "Kế hoạch gốc khóa; hủy ghi riêng",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K05",
+      "name": "Tiến độ xác nhận kế hoạch gốc",
+      "formula": "100*sum(baseline_weight*verified_milestone_fraction)/baseline_weight",
+      "unit": "%",
+      "note": "Cùng mẫu số với kế hoạch tuần",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K06",
+      "name": "Tiến độ kế hoạch gốc đến mốc tuần",
+      "formula": "100*sum(baseline_weight*planned_milestone_fraction)/baseline_weight",
+      "unit": "%",
+      "note": "Mốc dự kiến tại ngày kiểm tra",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K07",
+      "name": "Nộp đúng hạn",
+      "formula": "100*on_time_submitted_due_weight/due_weight",
+      "unit": "%",
+      "note": "Tách lần nộp đầu và gần nhất",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K08",
+      "name": "Nghiệm thu đúng hạn",
+      "formula": "100*on_time_accepted_due_weight/due_weight",
+      "unit": "%",
+      "note": "Hạn gốc và hạn hiệu lực báo cáo riêng",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K09",
+      "name": "Nghiệm thu lần đầu",
+      "formula": "100*first_pass_accepted_weight/accepted_weight",
+      "unit": "%",
+      "note": "Không đo chính trị, phẩm chất cá nhân",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K10",
+      "name": "Nhiệm vụ quá hạn thực hiện",
+      "formula": "COUNT_OVERDUE_EXECUTION",
+      "unit": "nhiệm vụ",
+      "note": "Không tính đã nộp đang chờ kiểm tra",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K11",
+      "name": "Nhiệm vụ quá hạn chờ kiểm tra",
+      "formula": "COUNT_OVERDUE_REVIEW",
+      "unit": "nhiệm vụ",
+      "note": "Không tự xác định lỗi",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K12",
+      "name": "Nhiệm vụ đang chờ nghiệm thu",
+      "formula": "COUNT_PENDING_REVIEW",
+      "unit": "nhiệm vụ",
+      "note": "Tách trạng thái",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K13",
+      "name": "Nhiệm vụ yêu cầu bổ sung",
+      "formula": "COUNT_OPEN_REWORK",
+      "unit": "nhiệm vụ",
+      "note": "Không đếm số lượt thành số nhiệm vụ",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K14",
+      "name": "Nhiệm vụ hủy có căn cứ",
+      "formula": "COUNT_CANCELLED",
+      "unit": "nhiệm vụ",
+      "note": "Không xóa lịch sử",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    },
+    {
+      "id": "K15",
+      "name": "Nhiệm vụ tồn/chuyển tiếp cuối tháng",
+      "formula": "COUNT_OPEN_AT_CLOSE",
+      "unit": "nhiệm vụ",
+      "note": "Liên kết mã gốc, không tính trùng khi tổng hợp liên kỳ",
+      "target": null,
+      "approved": false,
+      "scope": "Tập thể/nhóm sản phẩm; không xếp loại cá nhân"
+    }
+  ],
+  "sourceRegistry": [
+    {
+      "id": "D01",
+      "title": "Quy định 366-QĐ/TW; Hướng dẫn 43-HD/BTCTW; Công văn 2772-CV/BTCTW",
+      "scope": "2026",
+      "note": "Đánh giá năm 2026 và chuyển tiếp; không tự động xếp loại",
+      "url": "https://xaydungchinhsach.chinhphu.vn/ban-to-chuc-trung-uong-huong-dan-kiem-diem-danh-gia-xep-loai-nam-2026-119261117161932375.htm"
+    },
+    {
+      "id": "D02",
+      "title": "Hướng dẫn 02-HD/BTCTW ngày 22/5/2026",
+      "scope": "2026",
+      "note": "Phương pháp danh mục sản phẩm và đánh giá quý đối với lãnh đạo quản lý; cần phê duyệt danh mục",
+      "url": "https://xaydungchinhsach.chinhphu.vn/huong-dan-so-02-hd-btctw-danh-gia-can-bo-hang-quy-voi-lanh-dao-quan-ly-cac-cap-trong-he-thong-chinh-tri-119260526085125287.htm"
+    },
+    {
+      "id": "D03",
+      "title": "Quy định 227-QĐ/TW ngày 19/10/2026",
+      "scope": "2027",
+      "note": "Áp dụng từ 01/01/2027; kiểm tra hướng dẫn cụ thể hóa mới trước khi triển khai",
+      "url": "https://xaydungchinhsach.chinhphu.vn/danh-gia-tap-the-ca-nhan-bao-dam-yeu-cau-sau-ro-va-mot-xuyen-suot-119261022115310974.htm"
+    },
+    {
+      "id": "Q01",
+      "title": "Luật 14/2026/QH16 ngày 23/8/2026",
+      "scope": "2026-09-01",
+      "note": "Khoản 1 Điều 9 sửa Điều 20 Luật DQTV; Bộ trưởng BQP quy định chức năng, nhiệm vụ, tổ chức và biên chế",
+      "url": "https://congbao.chinhphu.vn/van-ban/luat-so-14-2026-qh16-470449.htm"
+    },
+    {
+      "id": "Q02",
+      "title": "Nghị quyết 66.12/2026/NQ-CP ngày 26/01/2026",
+      "scope": "tham chiếu chuyển tiếp",
+      "note": "Tham khảo nhóm chức năng công khai; rà soát tương thích với Luật 14 và văn bản BQP mới, không coi là danh mục KPI đã ban hành",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-6612-2026-nq-cp-ve-to-chuc-hoat-dong-cua-ban-chi-huy-quan-su-xa-phuong-dac-khu-119260127103804971.htm"
+    },
+    {
+      "id": "Q03",
+      "title": "Quyết định 2084/QĐ-TTg ngày 02/11/2026",
+      "scope": "2026",
+      "note": "Kế hoạch thi hành Luật 14/2026/QH16",
+      "url": "https://chinhphu.vn/?classid=2&docid=220168&pageid=27160"
+    },
+    {
+      "id": "Q04",
+      "title": "VBHN 133/2026/VBHN-LQ-VPQH về Luật Nghĩa vụ quân sự",
+      "scope": "2026",
+      "note": "Nguồn phạm vi lĩnh vực; chỉ sản phẩm hành chính, không thu thập dữ liệu tuyển quân thật",
+      "url": "https://vanban.chinhphu.vn/?docid=219575&pageid=27160"
+    },
+    {
+      "id": "Q05",
+      "title": "Luật 53/2019/QH14 về lực lượng dự bị động viên; Luật 14/2026/QH16",
+      "scope": "2026",
+      "note": "Nguồn lĩnh vực, đối chiếu bản cập nhật trước khi sử dụng",
+      "url": "https://vanban.chinhphu.vn/?docid=198549&pageid=27160"
+    },
+    {
+      "id": "Q06",
+      "title": "Luật Giáo dục quốc phòng và an ninh; VBHN 48/VBHN-VPQH",
+      "scope": "2026",
+      "note": "Nguồn lĩnh vực; kiểm tra văn bản sửa đổi mới hơn",
+      "url": "https://vanban.chinhphu.vn/?docid=217233&pageid=27160"
+    },
+    {
+      "id": "Q07",
+      "title": "VBHN 132/2026/VBHN-LQ-VPQH về Luật Phòng thủ dân sự",
+      "scope": "2026",
+      "note": "Nguồn lĩnh vực hành chính và hỗ trợ dân sự",
+      "url": "https://vanban.chinhphu.vn/?docid=219574&pageid=27160"
+    },
+    {
+      "id": "Q08",
+      "title": "Thông tư 155/2026/TT-BQP ngày 01/10/2026",
+      "scope": "2026-10-01",
+      "note": "Thi đua khen thưởng; chỉ theo dõi hồ sơ, không tự đề nghị mức thưởng",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=219908&pageid=27160&typegroupid=6"
+    },
+    {
+      "id": "Q09",
+      "title": "Nghị định 30/2020/NĐ-CP",
+      "scope": "2020",
+      "note": "Văn thư; đối chiếu quy định văn thư chuyên ngành và bảo mật",
+      "url": "https://vanban.chinhphu.vn/?docid=199378&pageid=27160"
+    },
+    {
+      "id": "R01",
+      "title": "Nghị định 335/2025/NĐ-CP, khoản 4 Điều 2",
+      "scope": "chỉ tham khảo",
+      "note": "Loại trừ Quân đội, Công an, cơ yếu; không dùng công thức xếp loại công chức",
+      "url": "https://vbpl.moj.gov.vn/kontum/Pages/vbpq-toanvan.aspx?ItemID=186604&Keyword="
+    },
+    {
+      "id": "R02",
+      "title": "Công văn 1087/BNV-CCVC và Sổ tay Bộ Nội vụ",
+      "scope": "chỉ tham khảo",
+      "note": "Cách lập danh mục, phần mềm giao việc liên thông",
+      "url": "https://cchc.khanhhoa.gov.vn/vi/cai-cach-cong-vu-cong-chuc/bo-noi-vu-ban-hanh-so-tay-huong-dan-danh-gia-ket-qua-thuc-hien-nhiem-vu-cua-cong-chuc"
+    },
+    {
+      "id": "R03",
+      "title": "Quyết định 06/2026/QĐ-UBND Quảng Ninh",
+      "scope": "chỉ tham khảo",
+      "note": "Điều 11–13 theo bản đăng lại; Công báo có metadata hiệu lực chưa rõ, cần kiểm tra bản chính",
+      "url": "https://congbao.quangninh.gov.vn/congbao/congbao.nsf/ThuocTinh?ParentUNID=A59DEA847A4F7F0847258D9A002A2077&openForm="
+    },
+    {
+      "id": "R04",
+      "title": "Phường Long Biên, Hà Nội: xây dựng danh mục sản phẩm",
+      "scope": "chỉ tham khảo",
+      "note": "547 sản phẩm được báo cáo, phân theo lĩnh vực, không sao chép chỉ tiêu",
+      "url": "https://longbien.hanoi.gov.vn/van-hoa-xa-hoi/ubnd-phuong-bao-cao-ket-qua-xay-dung-danh-muc-san-pham-cong-viec-dau-ra-cua-cong-chuc-theo-nghi-dinh-so-335-2025-nd-cp-281126051521313166.htm"
+    },
+    {
+      "id": "R05",
+      "title": "Quảng Trị: Công văn 4120/UBND-NC ngày 20/8/2026",
+      "scope": "chỉ tham khảo",
+      "note": "Xây dựng danh mục theo vị trí, thẩm định và tổng hợp",
+      "url": "https://www.quangtri.gov.vn/tin-tuc/trien-khai-thuc-hien-viec-xay-dung-va-ban-hanh-bo-cong-cu-danh-gia-hieu-qua-cong-viec-kpi-doi-voi-can-bo-cong-chuc-vien-chuc"
+    },
+    {
+      "id": "R06",
+      "title": "Phường Hạ Long: sơ kết 6 tháng 2026",
+      "scope": "thực tiễn công khai",
+      "note": "Xác nhận các nhóm công tác địa phương; không lấy dữ liệu lực lượng hoặc hồ sơ cá nhân",
+      "url": "https://quangninh.gov.vn/donvi/halong/Trang/ChiTietTinTuc.aspx?nid=223"
+    },
+    {
+      "id": "R07",
+      "title": "Tổng cục Chính trị: hội nghị góp ý hướng dẫn ngày 09/01/2026",
+      "scope": "chưa đủ văn bản gốc",
+      "note": "Chỉ xác nhận đang cụ thể hóa văn bản Trung ương; cần bản hướng dẫn được cấp có thẩm quyền cung cấp",
+      "url": "https://xaydungchinhsach.chinhphu.vn/thong-nhat-tieu-chi-kiem-diem-danh-gia-xep-loai-chat-luong-to-chuc-dang-dang-vien-va-can-bo-cac-cap-trong-dang-bo-quan-doi-119260109141724215.htm"
+    }
+  ],
+  "coefficientPolicy": "Hệ số và chỉ tiêu chưa phê duyệt đều null. Phân nhóm độ phức tạp 1–5 là giả thuyết để khảo sát. Chọn đơn vị chuẩn, khảo sát khối lượng và xin phê duyệt trước khi kích hoạt.",
+  "nullDenominator": "null; không biến không phát sinh thành 0% hoặc 100%",
+  "notes": [
+    "Bản 2027 cần rà soát hướng dẫn mới theo Quy định 227-QĐ/TW.",
+    "Cần quy định chức trách mới nhất do cấp có thẩm quyền cung cấp; chưa xác minh bản gốc toàn văn hướng dẫn quân đội.",
+    "Nghị định 335/2025/NĐ-CP và mô hình địa phương chỉ tham khảo phương pháp.",
+    "Chỉ lưu metadata minh chứng được phép; không đưa hồ sơ thật hoặc dữ liệu quân sự nhạy cảm vào kho công khai."
+  ]
+}
