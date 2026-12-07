@@ -1,0 +1,3292 @@
+{
+  "schema": "tien-do.assignment-source-crosswalk.v1",
+  "version": "0.7.2",
+  "date": "2026-12-07",
+  "status": "draft",
+  "baseCommit": "3c0a240aaf8235959de666dbabde900af88d23b4",
+  "lanes": [
+    {
+      "id": "MIL",
+      "title": "Ngành dọc quân đội",
+      "meaning": "Chỉ đạo, hướng dẫn, chế độ báo cáo và nhiệm vụ từ cơ quan quân sự có thẩm quyền. Không mặc định cơ quan chuyên môn là cấp trực tiếp giao lệnh."
+    },
+    {
+      "id": "PARTY",
+      "title": "Cấp ủy địa phương",
+      "meaning": "Nghị quyết, kết luận, chương trình, nhiệm vụ tham mưu theo phân công; không thay thế hệ thống chỉ huy."
+    },
+    {
+      "id": "GOV",
+      "title": "Chính quyền địa phương",
+      "meaning": "Nghị quyết HĐND, quyết định, kế hoạch, nhiệm vụ UBND/Chủ tịch UBND có thẩm quyền; xác định nguồn văn bản riêng với người phân công."
+    },
+    {
+      "id": "COORD",
+      "title": "Phối hợp liên ngành",
+      "meaning": "Chương trình phối hợp và công việc được chỉ huy phân công; yêu cầu phối hợp không mặc nhiên là mệnh lệnh."
+    },
+    {
+      "id": "ROUTINE",
+      "title": "Chức trách và chế độ nội bộ",
+      "meaning": "Nhiệm vụ theo phân công, quy chế và lịch công tác được xác nhận; không cần văn bản mới cho mỗi lần thực hiện nếu có căn cứ định kỳ."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Luật 14/2026/QH16, khoản 1 Điều 9",
+      "url": "https://vanban.chinhphu.vn/?classid=1&docid=219482&orggroupid=1&pageid=27160",
+      "note": "Hiệu lực 01/9/2026; xác định tổ chức và giao Bộ trưởng BQP quy định nhiệm vụ, quan hệ công tác."
+    },
+    {
+      "id": "S02",
+      "title": "Nghị quyết 66.12/2026/NQ-CP, Điều 3–4",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-6612-2026-nq-cp-ve-to-chuc-hoat-dong-cua-ban-chi-huy-quan-su-xa-phuong-dac-khu-119260127103804971.htm",
+      "note": "Căn cứ tham khảo giai đoạn chuyển tiếp; đối chiếu Luật 14 và văn bản BQP mới."
+    },
+    {
+      "id": "S03",
+      "title": "Luật Tổ chức chính quyền địa phương 72/2025/QH15",
+      "url": "https://vanban.chinhphu.vn/?docid=214553&pageid=27160",
+      "note": "Căn cứ chung thẩm quyền HĐND/UBND, không tự suy diễn quyền chỉ huy quân sự."
+    },
+    {
+      "id": "S04",
+      "title": "Báo QĐND, tập huấn cán bộ Ban CHQS cấp xã Quảng Ninh 24/4/2026",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/quang-ninh-hoan-thanh-tap-huan-bo-sung-can-bo-ban-chqs-cap-xa-1036664",
+      "note": "Nguồn thực tiễn ngành, không phải bảng phân công chính thức."
+    },
+    {
+      "id": "S05",
+      "title": "Báo QĐND, tập huấn QNCN Ban CHQS cấp xã Quảng Trị 04/02/2026",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/quang-tri-tap-huan-nghiep-vu-cho-qncn-ban-chqs-cap-xa-1024568",
+      "note": "Xác nhận nhóm nghiệp vụ tham mưu, hậu cần, tài chính, văn thư, bảo mật."
+    },
+    {
+      "id": "S06",
+      "title": "Cổng Quảng Ninh, tổng kết thi hành ba luật tại phường Hạ Long 06/7/2026",
+      "url": "https://www.quangninh.gov.vn/bannganh/bochihuyQST/Trang/ChiTietTinTuc.aspx?nid=8226",
+      "note": "Ví dụ nhiệm vụ tổng kết thi hành luật, tham mưu chính quyền, hồ sơ hội nghị."
+    },
+    {
+      "id": "S07",
+      "title": "Cổng Quảng Ninh, kiểm tra phòng thủ dân sự ở Hạ Long 20/5/2026",
+      "url": "https://www.quangninh.gov.vn/donvi/halong/Trang/ChiTietTinTuc.aspx?nid=178",
+      "note": "Ví dụ phối hợp đoàn kiểm tra và UBND, chỉ khai thác hồ sơ hành chính."
+    },
+    {
+      "id": "S08",
+      "title": "Cổng Quảng Ninh, hội nghị công tác cán bộ khu đội trưởng 01/7/2026",
+      "url": "https://www.quangninh.gov.vn/bannganh/bochihuyQST/Trang/ChiTietTinTuc.aspx?nid=8216",
+      "note": "Ví dụ công tác kiện toàn và bàn giao hành chính; không trích dữ liệu nhân sự."
+    },
+    {
+      "id": "S09",
+      "title": "Báo QĐND, Bộ Quốc phòng trả lời kiến nghị về tổ chức cán bộ 30/6/2026",
+      "url": "https://www.qdnd.vn/ban-doc/thu-ban-doc/bo-quoc-phong-tra-loi-kien-nghi-chinh-tri-vien-ban-chqs-cap-xa-la-si-quan-chuyen-trach-1047687",
+      "note": "Nguồn tham khảo về chức danh lái xe; không xác nhận biên chế cụ thể tại mỗi xã."
+    },
+    {
+      "id": "S10",
+      "title": "Báo QĐND, bồi dưỡng cán bộ Ban CHQS cấp xã Quảng Ninh 20/4/2026",
+      "url": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/boi-duong-toan-dien-can-bo-ban-chqs-cap-xa-nam-2026-o-quang-ninh-1035911",
+      "note": "Tham khảo phạm vi nghiệp vụ chính trị, hành chính, bảo đảm sinh hoạt và an toàn dân sự."
+    },
+    {
+      "id": "S11",
+      "title": "Cổng thông tin tỉnh Quảng Ninh, Nghị quyết 21/2026/NQ-HĐND",
+      "url": "https://www.quangninh.gov.vn/chuyen-de/tangtruong/Trang/ChiTietTinTuc.aspx?nid=168142",
+      "note": "Tham khảo chính sách địa phương; phải kiểm tra điều kiện, thời điểm và bản chính."
+    },
+    {
+      "id": "S12",
+      "title": "Cổng thông tin Chính phủ, Quy định 227-QĐ/TW",
+      "url": "https://xaydungchinhsach.chinhphu.vn/danh-gia-tap-the-ca-nhan-bao-dam-yeu-cau-sau-ro-va-mot-xuyen-suot-119261022115310974.htm",
+      "note": "Tham khảo quản trị kết quả công tác từ 2027, không tự xếp loại cá nhân."
+    }
+  ],
+  "routes": [
+    {
+      "id": "M01",
+      "lane": "MIL",
+      "area": "Tham mưu – tổng hợp",
+      "baseGroupRefs": [
+        "TH01",
+        "TH02",
+        "TH03",
+        "TH16"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV05"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "exampleOutputs": [
+        "Dự thảo chương trình công tác",
+        "lịch tuần",
+        "bảng theo dõi kết luận",
+        "báo cáo định kỳ"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M02",
+      "lane": "MIL",
+      "area": "Hồ sơ hành chính tập huấn, huấn luyện, hội thi",
+      "baseGroupRefs": [
+        "TH04",
+        "TH05",
+        "TH06",
+        "TH07"
+      ],
+      "roleSuggestions": [
+        "CV01"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S04",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ hành chính được phép",
+        "phiếu bàn giao",
+        "xác nhận hoàn thành phần việc",
+        "báo cáo thủ tục"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M03",
+      "lane": "MIL",
+      "area": "Chính quy, kỷ luật, an toàn công sở",
+      "baseGroupRefs": [
+        "TH08",
+        "TH09",
+        "TH15"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Tài liệu phổ biến",
+        "biên bản kiểm tra hành chính",
+        "bảng khắc phục",
+        "báo cáo kết quả"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M04",
+      "lane": "MIL",
+      "area": "Nghĩa vụ quân sự – quản lý thủ tục",
+      "baseGroupRefs": [
+        "NV01",
+        "NV03",
+        "NV04",
+        "NV05",
+        "NV06",
+        "NV07",
+        "NV08",
+        "NV09",
+        "NV10",
+        "NV11",
+        "NV12",
+        "NV14",
+        "NV15",
+        "NV18"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S04"
+      ],
+      "exampleOutputs": [
+        "Bộ mẫu",
+        "phiếu kiểm thành phần",
+        "hồ sơ trình theo thẩm quyền",
+        "báo cáo công việc"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M05",
+      "lane": "MIL",
+      "area": "Dân quân tự vệ – thủ tục chuyên ngành",
+      "baseGroupRefs": [
+        "DQ01",
+        "DQ02",
+        "DQ03",
+        "DQ04",
+        "DQ05",
+        "DQ06",
+        "DQ07",
+        "DQ08",
+        "DQ09",
+        "DQ10",
+        "DQ11",
+        "DQ12"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S08"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ trình",
+        "tài liệu hướng dẫn",
+        "phiếu giao nhận",
+        "báo cáo công việc hành chính"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M06",
+      "lane": "MIL",
+      "area": "Dự bị động viên – thủ tục và chế độ",
+      "baseGroupRefs": [
+        "DB01",
+        "DB02",
+        "DB03",
+        "DB04",
+        "DB05",
+        "DB06",
+        "DB07",
+        "DB08"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S04"
+      ],
+      "exampleOutputs": [
+        "Bộ mẫu thủ tục",
+        "xác nhận hoàn thành công việc được giao",
+        "phiếu chuyển xử lý",
+        "báo cáo hành chính"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M07",
+      "lane": "MIL",
+      "area": "Tuyển sinh quân sự – tư vấn và thủ tục",
+      "baseGroupRefs": [
+        "TS01",
+        "TS02",
+        "TS03",
+        "TS04"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV03",
+        "CV04"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S04"
+      ],
+      "exampleOutputs": [
+        "Tài liệu thông tin công khai",
+        "phiếu kiểm thành phần",
+        "hồ sơ chuyển",
+        "báo cáo tư vấn"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M08",
+      "lane": "MIL",
+      "area": "Tổ chức Đảng, hồ sơ cán bộ",
+      "baseGroupRefs": [
+        "CT01",
+        "CT02",
+        "CT03",
+        "CT04",
+        "CT05",
+        "CT06",
+        "CT14"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S10",
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Dự thảo văn bản",
+        "hồ sơ sinh hoạt",
+        "phiếu đối chiếu thủ tục",
+        "bảng khắc phục hành chính"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M09",
+      "lane": "MIL",
+      "area": "Giáo dục chính trị, pháp luật và tuyên huấn",
+      "baseGroupRefs": [
+        "CT07",
+        "CT08",
+        "CT09",
+        "CT10",
+        "CT11",
+        "CT20"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Giáo án",
+        "tài liệu đã thẩm định",
+        "sản phẩm truyền thông công khai",
+        "hồ sơ tổ chức",
+        "báo cáo"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M10",
+      "lane": "MIL",
+      "area": "Dân chủ, thi đua, hoạt động tập thể",
+      "baseGroupRefs": [
+        "CT12",
+        "CT13",
+        "CT15",
+        "CT16",
+        "CT18",
+        "CT19"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ đối thoại",
+        "kế hoạch thi đua",
+        "phiếu kiểm hồ sơ",
+        "hồ sơ hoạt động"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M11",
+      "lane": "MIL",
+      "area": "Chính sách, hậu phương quân đội",
+      "baseGroupRefs": [
+        "CS01",
+        "CS02",
+        "CS03",
+        "CS04",
+        "CS05",
+        "CS06",
+        "CS07",
+        "CS08",
+        "CS09",
+        "CS10",
+        "CS11",
+        "CS12"
+      ],
+      "roleSuggestions": [
+        "CV03",
+        "CV11"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S04",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Phiếu tiếp nhận",
+        "phiếu bổ sung",
+        "hồ sơ chuyển",
+        "xác nhận xử lý",
+        "báo cáo"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M12",
+      "lane": "MIL",
+      "area": "Quân nhu, quân trang – hành chính sinh hoạt",
+      "baseGroupRefs": [
+        "HC01",
+        "HC02",
+        "HC03",
+        "HC04",
+        "HC05",
+        "HC06",
+        "HC07"
+      ],
+      "roleSuggestions": [
+        "CV08",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Sổ thực đơn",
+        "sổ chấm cơm",
+        "chứng từ kho thực phẩm sinh hoạt",
+        "hồ sơ kiểm thực",
+        "chốt tháng"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M13",
+      "lane": "MIL",
+      "area": "Doanh trại, vệ sinh phòng bệnh, thiết bị công sở",
+      "baseGroupRefs": [
+        "HC08",
+        "HC09",
+        "HC10",
+        "HC11",
+        "HC12"
+      ],
+      "roleSuggestions": [
+        "CV08",
+        "CV09"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S05",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Phiếu đề nghị sửa chữa",
+        "biên bản nghiệm thu",
+        "hồ sơ vệ sinh",
+        "báo cáo phần việc được phép"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M14",
+      "lane": "MIL",
+      "area": "Tài chính, kế toán, tài sản công sở",
+      "baseGroupRefs": [
+        "TC01",
+        "TC02",
+        "TC03",
+        "TC04",
+        "TC05",
+        "TC06",
+        "TC07",
+        "TC08"
+      ],
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S05"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ dự toán",
+        "bộ chứng từ",
+        "hồ sơ thanh quyết toán",
+        "biên bản kiểm kê dân dụng"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M15",
+      "lane": "MIL",
+      "area": "Văn thư, lưu trữ, bảo mật",
+      "baseGroupRefs": [
+        "VT01",
+        "VT02",
+        "VT03",
+        "VT04",
+        "VT05",
+        "VT06",
+        "VT07",
+        "VT08",
+        "DP08"
+      ],
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "sourceRefs": [
+        "S05",
+        "S02"
+      ],
+      "exampleOutputs": [
+        "Bản ghi tiếp nhận",
+        "phiếu bàn giao",
+        "danh mục hồ sơ",
+        "xác nhận tuân thủ"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M16",
+      "lane": "MIL",
+      "area": "CNTT, cải cách, sáng kiến, pháp chế",
+      "baseGroupRefs": [
+        "IT01",
+        "IT02",
+        "IT03",
+        "IT04",
+        "IT05",
+        "IT06",
+        "IT07",
+        "IT08",
+        "PL01",
+        "PL02",
+        "PL03",
+        "PL04",
+        "PL05",
+        "PL06"
+      ],
+      "roleSuggestions": [
+        "CV06",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S05",
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Đặc tả",
+        "bộ mẫu giả lập",
+        "báo cáo kiểm thử",
+        "bảng hiệu lực pháp luật",
+        "hồ sơ cải tiến"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M17",
+      "lane": "MIL",
+      "area": "Giáo dục QP&AN, phối hợp dân sự theo nghiệp vụ",
+      "baseGroupRefs": [
+        "TH10",
+        "TH11",
+        "TH12",
+        "TH13",
+        "TH14",
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP04",
+        "DP05",
+        "DP06",
+        "DP07"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S04"
+      ],
+      "exampleOutputs": [
+        "Tài liệu luật công khai",
+        "hồ sơ phối hợp",
+        "báo cáo hành chính được phép"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M18",
+      "lane": "MIL",
+      "area": "Công tác dân vận theo ngành chính trị",
+      "baseGroupRefs": [
+        "CT17"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S04"
+      ],
+      "exampleOutputs": [
+        "Chương trình phối hợp",
+        "hồ sơ hoạt động cộng đồng",
+        "báo cáo kết quả"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "M19",
+      "lane": "MIL",
+      "area": "Hồ sơ xuất ngũ, hướng nghiệp và nghi lễ",
+      "baseGroupRefs": [
+        "NV13",
+        "NV16",
+        "NV17"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02"
+      ],
+      "exampleOutputs": [
+        "Phiếu tiếp nhận",
+        "tài liệu hướng dẫn",
+        "hồ sơ lễ tân",
+        "báo cáo công việc"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "P01",
+      "lane": "PARTY",
+      "area": "Tham mưu nghị quyết lãnh đạo nhiệm vụ QS-QP",
+      "baseGroupRefs": [
+        "TH01",
+        "CT01",
+        "CT02"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02"
+      ],
+      "exampleOutputs": [
+        "Dự thảo nghị quyết",
+        "tờ trình",
+        "bảng tiếp thu góp ý",
+        "văn bản hoàn thiện"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "P02",
+      "lane": "PARTY",
+      "area": "Theo dõi chương trình công tác, kết luận cấp ủy",
+      "baseGroupRefs": [
+        "TH02",
+        "CT01",
+        "CT20",
+        "VT03"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Bảng phân công thực hiện kết luận",
+        "báo cáo tiến độ",
+        "phiếu đề xuất tháo gỡ"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "P03",
+      "lane": "PARTY",
+      "area": "Sinh hoạt, xây dựng Đảng và kiểm tra giám sát",
+      "baseGroupRefs": [
+        "CT02",
+        "CT03",
+        "CT04",
+        "CT05"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ kỳ sinh hoạt",
+        "tài liệu",
+        "biên bản",
+        "bảng khắc phục được xác nhận"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "P04",
+      "lane": "PARTY",
+      "area": "Tuyên giáo, dân vận, dân chủ cơ sở",
+      "baseGroupRefs": [
+        "CT08",
+        "CT09",
+        "CT10",
+        "CT11",
+        "CT13",
+        "CT17",
+        "CT18",
+        "CT19"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Tài liệu công khai",
+        "chương trình phối hợp",
+        "biên bản đối thoại",
+        "hồ sơ hoạt động"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "P05",
+      "lane": "PARTY",
+      "area": "Sơ kết, tổng kết nghị quyết và chuyên đề",
+      "baseGroupRefs": [
+        "TH16",
+        "CT20"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S06"
+      ],
+      "exampleOutputs": [
+        "Đề cương",
+        "báo cáo",
+        "tham luận",
+        "hồ sơ hội nghị",
+        "bảng kiến nghị"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "P06",
+      "lane": "PARTY",
+      "area": "Thi đua và thực hiện chương trình đổi mới",
+      "baseGroupRefs": [
+        "CT15",
+        "CT16",
+        "IT05",
+        "IT06"
+      ],
+      "roleSuggestions": [
+        "CV03",
+        "CV06",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ phong trào",
+        "hồ sơ sáng kiến",
+        "báo cáo đo hiệu quả",
+        "tài liệu trình duyệt"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "P07",
+      "lane": "PARTY",
+      "area": "Phối hợp chuẩn bị chương trình giám sát và tiếp xúc",
+      "baseGroupRefs": [
+        "TH14",
+        "CT13",
+        "PL06"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S03"
+      ],
+      "exampleOutputs": [
+        "Tài liệu trả lời theo giao việc",
+        "biên bản tiếp nhận",
+        "bảng kiến nghị",
+        "báo cáo xử lý"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G01",
+      "lane": "GOV",
+      "area": "Tham mưu văn bản quản lý nhà nước về QS-QP",
+      "baseGroupRefs": [
+        "TH01",
+        "TH02",
+        "PL05"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "exampleOutputs": [
+        "Dự thảo kế hoạch",
+        "tờ trình",
+        "bảng rà soát thẩm quyền",
+        "văn bản tiếp thu"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G02",
+      "lane": "GOV",
+      "area": "Hồ sơ phục vụ kỳ họp HĐND và họp UBND",
+      "baseGroupRefs": [
+        "TH16",
+        "VT02",
+        "VT03",
+        "PL06"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV05",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S03",
+        "S06"
+      ],
+      "exampleOutputs": [
+        "Báo cáo chuyên đề được giao",
+        "tài liệu kỳ họp",
+        "dự thảo trả lời",
+        "bảng theo dõi kết luận"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G03",
+      "lane": "GOV",
+      "area": "Hội đồng NVQS và thủ tục tuyển quân",
+      "baseGroupRefs": [
+        "NV01",
+        "NV02",
+        "NV06",
+        "NV08",
+        "NV09",
+        "NV10",
+        "NV11",
+        "NV12",
+        "NV13",
+        "NV14"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "exampleOutputs": [
+        "Dự thảo kiện toàn",
+        "giấy mời",
+        "hồ sơ hội nghị",
+        "phiếu trình",
+        "báo cáo tiến độ"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G04",
+      "lane": "GOV",
+      "area": "Đăng ký NVQS, xuất ngũ và chính sách địa phương",
+      "baseGroupRefs": [
+        "NV03",
+        "NV04",
+        "NV05",
+        "NV15",
+        "NV16",
+        "NV17",
+        "CS10"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV04",
+        "CV11"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S11"
+      ],
+      "exampleOutputs": [
+        "Tài liệu thủ tục",
+        "phiếu tiếp nhận",
+        "hồ sơ đề nghị",
+        "báo cáo theo dõi giải quyết"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G05",
+      "lane": "GOV",
+      "area": "Công tác DQTV và phối hợp khu phố",
+      "baseGroupRefs": [
+        "DQ01",
+        "DQ02",
+        "DQ03",
+        "DQ05",
+        "DQ06",
+        "DQ07",
+        "DQ08",
+        "DQ11"
+      ],
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S08"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ trình",
+        "giấy mời",
+        "biên bản giao nhận",
+        "hồ sơ chế độ",
+        "báo cáo hành chính"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G06",
+      "lane": "GOV",
+      "area": "Giáo dục quốc phòng và an ninh",
+      "baseGroupRefs": [
+        "TH10"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S06"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ hội đồng",
+        "kế hoạch phổ biến",
+        "hồ sơ lớp",
+        "báo cáo kết quả"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G07",
+      "lane": "GOV",
+      "area": "Phòng thủ dân sự – hỗ trợ cộng đồng và kiểm tra",
+      "baseGroupRefs": [
+        "TH11",
+        "TH13",
+        "DP05",
+        "DP06",
+        "DP07"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S07"
+      ],
+      "exampleOutputs": [
+        "Tài liệu an toàn",
+        "hồ sơ hỗ trợ",
+        "biên bản phối hợp",
+        "báo cáo khắc phục hậu quả dân sinh"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G08",
+      "lane": "GOV",
+      "area": "Chính sách xã hội, người có công, đền ơn đáp nghĩa",
+      "baseGroupRefs": [
+        "CS01",
+        "CS02",
+        "CS03",
+        "CS07",
+        "CS10",
+        "CS11",
+        "CS12"
+      ],
+      "roleSuggestions": [
+        "CV03",
+        "CV11"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S11"
+      ],
+      "exampleOutputs": [
+        "Phiếu tiếp nhận",
+        "hồ sơ trình",
+        "chương trình thăm hỏi",
+        "báo cáo kết quả"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G09",
+      "lane": "GOV",
+      "area": "Kinh phí địa phương và tài sản công sở",
+      "baseGroupRefs": [
+        "TC01",
+        "TC03",
+        "TC04",
+        "TC05",
+        "TC06",
+        "TC07",
+        "HC08"
+      ],
+      "roleSuggestions": [
+        "CV07",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "S01",
+        "S03"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ dự toán, đề nghị cấp kinh phí",
+        "chứng từ",
+        "hồ sơ quyết toán",
+        "biên bản dân dụng"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G10",
+      "lane": "GOV",
+      "area": "Tiếp nhận, trả lời kiến nghị, tổng kết thi hành luật",
+      "baseGroupRefs": [
+        "NV11",
+        "PL01",
+        "PL02",
+        "PL03",
+        "PL05",
+        "PL06",
+        "TH16"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV12",
+        "CV04"
+      ],
+      "sourceRefs": [
+        "S03",
+        "S06"
+      ],
+      "exampleOutputs": [
+        "Phiếu chuyển",
+        "bảng căn cứ",
+        "dự thảo trả lời",
+        "báo cáo tổng kết thi hành"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G11",
+      "lane": "GOV",
+      "area": "Phong trào, sự kiện và hoạt động cộng đồng",
+      "baseGroupRefs": [
+        "CT10",
+        "CT17",
+        "CT18",
+        "CT19",
+        "DP07"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S03"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ nhiệm vụ phối hợp",
+        "chương trình",
+        "biên bản",
+        "báo cáo kết quả"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "G12",
+      "lane": "GOV",
+      "area": "Cải cách hành chính, chuyển đổi số, chế độ báo cáo",
+      "baseGroupRefs": [
+        "IT02",
+        "IT03",
+        "IT05",
+        "IT06",
+        "IT08",
+        "PL03",
+        "VT08"
+      ],
+      "roleSuggestions": [
+        "CV05",
+        "CV06",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S03",
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Bộ mẫu",
+        "quy trình chuẩn",
+        "báo cáo kiểm thử",
+        "báo cáo kết quả cải cách"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "C01",
+      "lane": "COORD",
+      "area": "Phối hợp cơ quan công an, lực lượng chức năng – hành chính",
+      "baseGroupRefs": [
+        "TH14",
+        "DP01",
+        "DP02",
+        "DP03",
+        "DP04"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S02"
+      ],
+      "exampleOutputs": [
+        "Văn bản phối hợp",
+        "biên bản giao nhận phần việc",
+        "báo cáo hành chính được phép"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "C02",
+      "lane": "COORD",
+      "area": "MTTQ, đoàn thể, khu phố – dân vận, hỗ trợ cộng đồng",
+      "baseGroupRefs": [
+        "CT17",
+        "CT18",
+        "DQ03",
+        "DP07",
+        "CS11"
+      ],
+      "roleSuggestions": [
+        "CV03",
+        "CV04",
+        "CV11"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S08"
+      ],
+      "exampleOutputs": [
+        "Chương trình phối hợp",
+        "hồ sơ hoạt động",
+        "phiếu bàn giao",
+        "báo cáo kết quả"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "C03",
+      "lane": "COORD",
+      "area": "Cơ sở giáo dục, hướng nghiệp, y tế – thủ tục",
+      "baseGroupRefs": [
+        "TS01",
+        "TS02",
+        "NV08",
+        "NV17",
+        "TH10",
+        "HC10"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV02",
+        "CV03",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Tài liệu tư vấn",
+        "văn bản phối hợp",
+        "phiếu giao nhận",
+        "hồ sơ hoạt động"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "C04",
+      "lane": "COORD",
+      "area": "Phòng thủ dân sự, an toàn và vệ sinh cộng đồng",
+      "baseGroupRefs": [
+        "TH11",
+        "TH13",
+        "DP05",
+        "DP06",
+        "HC10"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV08"
+      ],
+      "sourceRefs": [
+        "S02",
+        "S07"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ hỗ trợ dân sinh",
+        "biên bản phối hợp",
+        "bảng kiến nghị",
+        "báo cáo kết quả"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "C05",
+      "lane": "COORD",
+      "area": "Tài chính, văn phòng, cơ quan chuyên môn địa phương",
+      "baseGroupRefs": [
+        "TC01",
+        "TC03",
+        "TC04",
+        "TC05",
+        "VT02",
+        "VT07",
+        "PL06"
+      ],
+      "roleSuggestions": [
+        "CV05",
+        "CV07",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S03",
+        "S05"
+      ],
+      "exampleOutputs": [
+        "Phiếu giao nhận",
+        "bảng đối chiếu",
+        "hồ sơ trình",
+        "báo cáo vướng mắc"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "R01",
+      "lane": "ROUTINE",
+      "area": "Đăng ký, giao việc, kiểm tra tuần và chốt kỳ",
+      "baseGroupRefs": [
+        "TH02",
+        "TH03",
+        "VT03",
+        "TH16",
+        "CT20"
+      ],
+      "roleSuggestions": [
+        "CV01",
+        "CV03",
+        "CV05"
+      ],
+      "sourceRefs": [
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Bảng đăng ký",
+        "bản chốt tuần",
+        "sổ đôn đốc",
+        "báo cáo tháng"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "R02",
+      "lane": "ROUTINE",
+      "area": "Quân nhu, công sở, vệ sinh, tài sản dân dụng",
+      "baseGroupRefs": [
+        "HC02",
+        "HC03",
+        "HC04",
+        "HC05",
+        "HC06",
+        "HC07",
+        "HC08",
+        "HC09",
+        "HC10",
+        "HC12"
+      ],
+      "roleSuggestions": [
+        "CV08",
+        "CV09",
+        "CV10"
+      ],
+      "sourceRefs": [
+        "S05",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ bữa ăn",
+        "phiếu kiểm tra",
+        "chứng từ hành chính",
+        "bàn giao",
+        "chốt sổ"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "R03",
+      "lane": "ROUTINE",
+      "area": "Văn thư, tài chính, tiếp nhận và lưu hồ sơ",
+      "baseGroupRefs": [
+        "VT01",
+        "VT02",
+        "VT03",
+        "VT04",
+        "VT05",
+        "VT06",
+        "VT07",
+        "VT08",
+        "TC03",
+        "TC04",
+        "TC05"
+      ],
+      "roleSuggestions": [
+        "CV05",
+        "CV07"
+      ],
+      "sourceRefs": [
+        "S05"
+      ],
+      "exampleOutputs": [
+        "Sổ văn bản",
+        "phiếu chuyển",
+        "hồ sơ lưu",
+        "hồ sơ chứng từ"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "R04",
+      "lane": "ROUTINE",
+      "area": "Sinh hoạt tập thể và công tác chính trị định kỳ",
+      "baseGroupRefs": [
+        "CT01",
+        "CT02",
+        "CT07",
+        "CT08",
+        "CT09",
+        "CT12",
+        "CT13",
+        "CT15",
+        "CT20"
+      ],
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "sourceRefs": [
+        "S04",
+        "S10"
+      ],
+      "exampleOutputs": [
+        "Hồ sơ sinh hoạt",
+        "giáo án",
+        "chương trình",
+        "báo cáo định kỳ"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    },
+    {
+      "id": "R05",
+      "lane": "ROUTINE",
+      "area": "Cập nhật quy định, kỹ năng, bảo trì và sao lưu",
+      "baseGroupRefs": [
+        "PL01",
+        "PL02",
+        "PL04",
+        "IT01",
+        "IT07",
+        "IT08",
+        "HC12"
+      ],
+      "roleSuggestions": [
+        "CV06",
+        "CV09",
+        "CV12"
+      ],
+      "sourceRefs": [
+        "S05",
+        "S12"
+      ],
+      "exampleOutputs": [
+        "Bảng hiệu lực",
+        "tài liệu hướng dẫn",
+        "phiếu bảo trì",
+        "báo cáo thử phục hồi"
+      ],
+      "status": "draft",
+      "issuerPolicy": "Xác định cơ quan ban hành/cơ quan hướng dẫn và người có thẩm quyền phân công theo văn bản thực tế. Không suy diễn thẩm quyền.",
+      "countPolicy": "Một đầu việc có một mã; có thể gắn nhiều nguồn, nhiều nơi nhận; không cộng trùng kết quả."
+    }
+  ],
+  "groupIndex": [
+    {
+      "group": "TH01",
+      "routes": [
+        "M01",
+        "P01",
+        "G01"
+      ]
+    },
+    {
+      "group": "TH02",
+      "routes": [
+        "M01",
+        "P02",
+        "G01",
+        "R01"
+      ]
+    },
+    {
+      "group": "TH03",
+      "routes": [
+        "M01",
+        "R01"
+      ]
+    },
+    {
+      "group": "TH04",
+      "routes": [
+        "M02"
+      ]
+    },
+    {
+      "group": "TH05",
+      "routes": [
+        "M02"
+      ]
+    },
+    {
+      "group": "TH06",
+      "routes": [
+        "M02"
+      ]
+    },
+    {
+      "group": "TH07",
+      "routes": [
+        "M02"
+      ]
+    },
+    {
+      "group": "TH08",
+      "routes": [
+        "M03"
+      ]
+    },
+    {
+      "group": "TH09",
+      "routes": [
+        "M03"
+      ]
+    },
+    {
+      "group": "TH10",
+      "routes": [
+        "M17",
+        "G06",
+        "C03"
+      ]
+    },
+    {
+      "group": "TH11",
+      "routes": [
+        "M17",
+        "G07",
+        "C04"
+      ]
+    },
+    {
+      "group": "TH12",
+      "routes": [
+        "M17"
+      ]
+    },
+    {
+      "group": "TH13",
+      "routes": [
+        "M17",
+        "G07",
+        "C04"
+      ]
+    },
+    {
+      "group": "TH14",
+      "routes": [
+        "M17",
+        "P07",
+        "C01"
+      ]
+    },
+    {
+      "group": "TH15",
+      "routes": [
+        "M03"
+      ]
+    },
+    {
+      "group": "TH16",
+      "routes": [
+        "M01",
+        "P05",
+        "G02",
+        "G10",
+        "R01"
+      ]
+    },
+    {
+      "group": "NV01",
+      "routes": [
+        "M04",
+        "G03"
+      ]
+    },
+    {
+      "group": "NV02",
+      "routes": [
+        "G03"
+      ]
+    },
+    {
+      "group": "NV03",
+      "routes": [
+        "M04",
+        "G04"
+      ]
+    },
+    {
+      "group": "NV04",
+      "routes": [
+        "M04",
+        "G04"
+      ]
+    },
+    {
+      "group": "NV05",
+      "routes": [
+        "M04",
+        "G04"
+      ]
+    },
+    {
+      "group": "NV06",
+      "routes": [
+        "M04",
+        "G03"
+      ]
+    },
+    {
+      "group": "NV07",
+      "routes": [
+        "M04"
+      ]
+    },
+    {
+      "group": "NV08",
+      "routes": [
+        "M04",
+        "G03",
+        "C03"
+      ]
+    },
+    {
+      "group": "NV09",
+      "routes": [
+        "M04",
+        "G03"
+      ]
+    },
+    {
+      "group": "NV10",
+      "routes": [
+        "M04",
+        "G03"
+      ]
+    },
+    {
+      "group": "NV11",
+      "routes": [
+        "M04",
+        "G03",
+        "G10"
+      ]
+    },
+    {
+      "group": "NV12",
+      "routes": [
+        "M04",
+        "G03"
+      ]
+    },
+    {
+      "group": "NV13",
+      "routes": [
+        "M19",
+        "G03"
+      ]
+    },
+    {
+      "group": "NV14",
+      "routes": [
+        "M04",
+        "G03"
+      ]
+    },
+    {
+      "group": "NV15",
+      "routes": [
+        "M04",
+        "G04"
+      ]
+    },
+    {
+      "group": "NV16",
+      "routes": [
+        "M19",
+        "G04"
+      ]
+    },
+    {
+      "group": "NV17",
+      "routes": [
+        "M19",
+        "G04",
+        "C03"
+      ]
+    },
+    {
+      "group": "NV18",
+      "routes": [
+        "M04"
+      ]
+    },
+    {
+      "group": "DQ01",
+      "routes": [
+        "M05",
+        "G05"
+      ]
+    },
+    {
+      "group": "DQ02",
+      "routes": [
+        "M05",
+        "G05"
+      ]
+    },
+    {
+      "group": "DQ03",
+      "routes": [
+        "M05",
+        "G05",
+        "C02"
+      ]
+    },
+    {
+      "group": "DQ04",
+      "routes": [
+        "M05"
+      ]
+    },
+    {
+      "group": "DQ05",
+      "routes": [
+        "M05",
+        "G05"
+      ]
+    },
+    {
+      "group": "DQ06",
+      "routes": [
+        "M05",
+        "G05"
+      ]
+    },
+    {
+      "group": "DQ07",
+      "routes": [
+        "M05",
+        "G05"
+      ]
+    },
+    {
+      "group": "DQ08",
+      "routes": [
+        "M05",
+        "G05"
+      ]
+    },
+    {
+      "group": "DQ09",
+      "routes": [
+        "M05"
+      ]
+    },
+    {
+      "group": "DQ10",
+      "routes": [
+        "M05"
+      ]
+    },
+    {
+      "group": "DQ11",
+      "routes": [
+        "M05",
+        "G05"
+      ]
+    },
+    {
+      "group": "DQ12",
+      "routes": [
+        "M05"
+      ]
+    },
+    {
+      "group": "DB01",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "DB02",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "DB03",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "DB04",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "DB05",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "DB06",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "DB07",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "DB08",
+      "routes": [
+        "M06"
+      ]
+    },
+    {
+      "group": "TS01",
+      "routes": [
+        "M07",
+        "C03"
+      ]
+    },
+    {
+      "group": "TS02",
+      "routes": [
+        "M07",
+        "C03"
+      ]
+    },
+    {
+      "group": "TS03",
+      "routes": [
+        "M07"
+      ]
+    },
+    {
+      "group": "TS04",
+      "routes": [
+        "M07"
+      ]
+    },
+    {
+      "group": "CT01",
+      "routes": [
+        "M08",
+        "P01",
+        "P02",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT02",
+      "routes": [
+        "M08",
+        "P01",
+        "P03",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT03",
+      "routes": [
+        "M08",
+        "P03"
+      ]
+    },
+    {
+      "group": "CT04",
+      "routes": [
+        "M08",
+        "P03"
+      ]
+    },
+    {
+      "group": "CT05",
+      "routes": [
+        "M08",
+        "P03"
+      ]
+    },
+    {
+      "group": "CT06",
+      "routes": [
+        "M08"
+      ]
+    },
+    {
+      "group": "CT07",
+      "routes": [
+        "M09",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT08",
+      "routes": [
+        "M09",
+        "P04",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT09",
+      "routes": [
+        "M09",
+        "P04",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT10",
+      "routes": [
+        "M09",
+        "P04",
+        "G11"
+      ]
+    },
+    {
+      "group": "CT11",
+      "routes": [
+        "M09",
+        "P04"
+      ]
+    },
+    {
+      "group": "CT12",
+      "routes": [
+        "M10",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT13",
+      "routes": [
+        "M10",
+        "P04",
+        "P07",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT14",
+      "routes": [
+        "M08"
+      ]
+    },
+    {
+      "group": "CT15",
+      "routes": [
+        "M10",
+        "P06",
+        "R04"
+      ]
+    },
+    {
+      "group": "CT16",
+      "routes": [
+        "M10",
+        "P06"
+      ]
+    },
+    {
+      "group": "CT17",
+      "routes": [
+        "M18",
+        "P04",
+        "G11",
+        "C02"
+      ]
+    },
+    {
+      "group": "CT18",
+      "routes": [
+        "M10",
+        "P04",
+        "G11",
+        "C02"
+      ]
+    },
+    {
+      "group": "CT19",
+      "routes": [
+        "M10",
+        "P04",
+        "G11"
+      ]
+    },
+    {
+      "group": "CT20",
+      "routes": [
+        "M09",
+        "P02",
+        "P05",
+        "R01",
+        "R04"
+      ]
+    },
+    {
+      "group": "CS01",
+      "routes": [
+        "M11",
+        "G08"
+      ]
+    },
+    {
+      "group": "CS02",
+      "routes": [
+        "M11",
+        "G08"
+      ]
+    },
+    {
+      "group": "CS03",
+      "routes": [
+        "M11",
+        "G08"
+      ]
+    },
+    {
+      "group": "CS04",
+      "routes": [
+        "M11"
+      ]
+    },
+    {
+      "group": "CS05",
+      "routes": [
+        "M11"
+      ]
+    },
+    {
+      "group": "CS06",
+      "routes": [
+        "M11"
+      ]
+    },
+    {
+      "group": "CS07",
+      "routes": [
+        "M11",
+        "G08"
+      ]
+    },
+    {
+      "group": "CS08",
+      "routes": [
+        "M11"
+      ]
+    },
+    {
+      "group": "CS09",
+      "routes": [
+        "M11"
+      ]
+    },
+    {
+      "group": "CS10",
+      "routes": [
+        "M11",
+        "G04",
+        "G08"
+      ]
+    },
+    {
+      "group": "CS11",
+      "routes": [
+        "M11",
+        "G08",
+        "C02"
+      ]
+    },
+    {
+      "group": "CS12",
+      "routes": [
+        "M11",
+        "G08"
+      ]
+    },
+    {
+      "group": "HC01",
+      "routes": [
+        "M12"
+      ]
+    },
+    {
+      "group": "HC02",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC03",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC04",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC05",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC06",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC07",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC08",
+      "routes": [
+        "M13",
+        "G09",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC09",
+      "routes": [
+        "M13",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC10",
+      "routes": [
+        "M13",
+        "C03",
+        "C04",
+        "R02"
+      ]
+    },
+    {
+      "group": "HC11",
+      "routes": [
+        "M13"
+      ]
+    },
+    {
+      "group": "HC12",
+      "routes": [
+        "M13",
+        "R02",
+        "R05"
+      ]
+    },
+    {
+      "group": "TC01",
+      "routes": [
+        "M14",
+        "G09",
+        "C05"
+      ]
+    },
+    {
+      "group": "TC02",
+      "routes": [
+        "M14"
+      ]
+    },
+    {
+      "group": "TC03",
+      "routes": [
+        "M14",
+        "G09",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "group": "TC04",
+      "routes": [
+        "M14",
+        "G09",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "group": "TC05",
+      "routes": [
+        "M14",
+        "G09",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "group": "TC06",
+      "routes": [
+        "M14",
+        "G09"
+      ]
+    },
+    {
+      "group": "TC07",
+      "routes": [
+        "M14",
+        "G09"
+      ]
+    },
+    {
+      "group": "TC08",
+      "routes": [
+        "M14"
+      ]
+    },
+    {
+      "group": "VT01",
+      "routes": [
+        "M15",
+        "R03"
+      ]
+    },
+    {
+      "group": "VT02",
+      "routes": [
+        "M15",
+        "G02",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "group": "VT03",
+      "routes": [
+        "M15",
+        "P02",
+        "G02",
+        "R01",
+        "R03"
+      ]
+    },
+    {
+      "group": "VT04",
+      "routes": [
+        "M15",
+        "R03"
+      ]
+    },
+    {
+      "group": "VT05",
+      "routes": [
+        "M15",
+        "R03"
+      ]
+    },
+    {
+      "group": "VT06",
+      "routes": [
+        "M15",
+        "R03"
+      ]
+    },
+    {
+      "group": "VT07",
+      "routes": [
+        "M15",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "group": "VT08",
+      "routes": [
+        "M15",
+        "G12",
+        "R03"
+      ]
+    },
+    {
+      "group": "IT01",
+      "routes": [
+        "M16",
+        "R05"
+      ]
+    },
+    {
+      "group": "IT02",
+      "routes": [
+        "M16",
+        "G12"
+      ]
+    },
+    {
+      "group": "IT03",
+      "routes": [
+        "M16",
+        "G12"
+      ]
+    },
+    {
+      "group": "IT04",
+      "routes": [
+        "M16"
+      ]
+    },
+    {
+      "group": "IT05",
+      "routes": [
+        "M16",
+        "P06",
+        "G12"
+      ]
+    },
+    {
+      "group": "IT06",
+      "routes": [
+        "M16",
+        "P06",
+        "G12"
+      ]
+    },
+    {
+      "group": "IT07",
+      "routes": [
+        "M16",
+        "R05"
+      ]
+    },
+    {
+      "group": "IT08",
+      "routes": [
+        "M16",
+        "G12",
+        "R05"
+      ]
+    },
+    {
+      "group": "PL01",
+      "routes": [
+        "M16",
+        "G10",
+        "R05"
+      ]
+    },
+    {
+      "group": "PL02",
+      "routes": [
+        "M16",
+        "G10",
+        "R05"
+      ]
+    },
+    {
+      "group": "PL03",
+      "routes": [
+        "M16",
+        "G10",
+        "G12"
+      ]
+    },
+    {
+      "group": "PL04",
+      "routes": [
+        "M16",
+        "R05"
+      ]
+    },
+    {
+      "group": "PL05",
+      "routes": [
+        "M16",
+        "G01",
+        "G10"
+      ]
+    },
+    {
+      "group": "PL06",
+      "routes": [
+        "M16",
+        "P07",
+        "G02",
+        "G10",
+        "C05"
+      ]
+    },
+    {
+      "group": "DP01",
+      "routes": [
+        "M17",
+        "C01"
+      ]
+    },
+    {
+      "group": "DP02",
+      "routes": [
+        "M17",
+        "C01"
+      ]
+    },
+    {
+      "group": "DP03",
+      "routes": [
+        "M17",
+        "C01"
+      ]
+    },
+    {
+      "group": "DP04",
+      "routes": [
+        "M17",
+        "C01"
+      ]
+    },
+    {
+      "group": "DP05",
+      "routes": [
+        "M17",
+        "G07",
+        "C04"
+      ]
+    },
+    {
+      "group": "DP06",
+      "routes": [
+        "M17",
+        "G07",
+        "C04"
+      ]
+    },
+    {
+      "group": "DP07",
+      "routes": [
+        "M17",
+        "G07",
+        "G11",
+        "C02"
+      ]
+    },
+    {
+      "group": "DP08",
+      "routes": [
+        "M15"
+      ]
+    }
+  ],
+  "detailIndex": [
+    {
+      "detailGroup": "QN01",
+      "parentGroup": "HC02",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN02",
+      "parentGroup": "HC03",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN03",
+      "parentGroup": "HC02",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN04",
+      "parentGroup": "HC02",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN05",
+      "parentGroup": "HC05",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN06",
+      "parentGroup": "HC06",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN07",
+      "parentGroup": "HC03",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN08",
+      "parentGroup": "HC04",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN09",
+      "parentGroup": "HC04",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN10",
+      "parentGroup": "HC04",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN11",
+      "parentGroup": "HC02",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN12",
+      "parentGroup": "HC02",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN13",
+      "parentGroup": "HC12",
+      "routes": [
+        "M13",
+        "R02",
+        "R05"
+      ]
+    },
+    {
+      "detailGroup": "QN14",
+      "parentGroup": "HC07",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN15",
+      "parentGroup": "HC08",
+      "routes": [
+        "M13",
+        "G09",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "QN16",
+      "parentGroup": "HC02",
+      "routes": [
+        "M12",
+        "R02"
+      ]
+    },
+    {
+      "detailGroup": "VT01D",
+      "parentGroup": "VT01",
+      "routes": [
+        "M15",
+        "R03"
+      ]
+    },
+    {
+      "detailGroup": "VT02D",
+      "parentGroup": "VT02",
+      "routes": [
+        "M15",
+        "G02",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "detailGroup": "VT03D",
+      "parentGroup": "VT03",
+      "routes": [
+        "M15",
+        "P02",
+        "G02",
+        "R01",
+        "R03"
+      ]
+    },
+    {
+      "detailGroup": "VT06D",
+      "parentGroup": "VT06",
+      "routes": [
+        "M15",
+        "R03"
+      ]
+    },
+    {
+      "detailGroup": "TC03D",
+      "parentGroup": "TC03",
+      "routes": [
+        "M14",
+        "G09",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "detailGroup": "TC04D",
+      "parentGroup": "TC04",
+      "routes": [
+        "M14",
+        "G09",
+        "C05",
+        "R03"
+      ]
+    },
+    {
+      "detailGroup": "CT02D",
+      "parentGroup": "CT02",
+      "routes": [
+        "M08",
+        "P01",
+        "P03",
+        "R04"
+      ]
+    },
+    {
+      "detailGroup": "CT07D",
+      "parentGroup": "CT07",
+      "routes": [
+        "M09",
+        "R04"
+      ]
+    },
+    {
+      "detailGroup": "CS02D",
+      "parentGroup": "CS02",
+      "routes": [
+        "M11",
+        "G08"
+      ]
+    },
+    {
+      "detailGroup": "PL02D",
+      "parentGroup": "PL02",
+      "routes": [
+        "M16",
+        "G10",
+        "R05"
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "id": "X01",
+      "route": "G02",
+      "parentGroup": "VT03",
+      "roleSuggestions": [
+        "CV05",
+        "CV01"
+      ],
+      "name": "Bảng theo dõi kết luận kỳ họp hoặc cuộc họp chính quyền",
+      "unit": "bảng",
+      "acceptance": "Có mã kết luận, phần việc được giao, hạn và trạng thái xác nhận.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "id": "X02",
+      "route": "G02",
+      "parentGroup": "TH16",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "name": "Bộ tài liệu trả lời nội dung giám sát được giao",
+      "unit": "bộ",
+      "acceptance": "Đúng yêu cầu, có căn cứ, được tiếp nhận theo thẩm quyền.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "id": "X03",
+      "route": "G10",
+      "parentGroup": "PL06",
+      "roleSuggestions": [
+        "CV12",
+        "CV05"
+      ],
+      "name": "Phiếu tiếp nhận và chuyển kiến nghị cử tri thuộc lĩnh vực phụ trách",
+      "unit": "phiếu",
+      "acceptance": "Có căn cứ tiếp nhận, thẩm quyền chuyển và thời hạn.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "id": "X04",
+      "route": "G10",
+      "parentGroup": "PL06",
+      "roleSuggestions": [
+        "CV12",
+        "CV01"
+      ],
+      "name": "Dự thảo văn bản trả lời kiến nghị thuộc thẩm quyền",
+      "unit": "văn bản",
+      "acceptance": "Có đối chiếu quy định và được trình duyệt.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "id": "X05",
+      "route": "P02",
+      "parentGroup": "TH02",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "name": "Bảng đối chiếu nhiệm vụ nghị quyết cấp ủy với chương trình công tác",
+      "unit": "bảng",
+      "acceptance": "Gắn căn cứ, đầu mối và sản phẩm; không tạo bản ghi trùng.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S02",
+        "S12"
+      ]
+    },
+    {
+      "id": "X06",
+      "route": "M01",
+      "parentGroup": "TH01",
+      "roleSuggestions": [
+        "CV01",
+        "CV05"
+      ],
+      "name": "Phiếu rà soát yêu cầu báo cáo từ nhiều cơ quan",
+      "unit": "phiếu",
+      "acceptance": "Xác định trùng nội dung, khác kỳ, hạn và người nhận.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S04"
+      ]
+    },
+    {
+      "id": "X07",
+      "route": "G10",
+      "parentGroup": "TH16",
+      "roleSuggestions": [
+        "CV01",
+        "CV12"
+      ],
+      "name": "Bộ hồ sơ tổng kết thi hành luật được giao",
+      "unit": "bộ",
+      "acceptance": "Có đề cương, báo cáo, góp ý và xác nhận tiếp nhận.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S03",
+        "S06"
+      ]
+    },
+    {
+      "id": "X08",
+      "route": "G05",
+      "parentGroup": "DQ03",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "name": "Biên bản bàn giao công việc hành chính khu đội, thôn đội",
+      "unit": "biên bản",
+      "acceptance": "Có xác nhận giao nhận, không chứa dữ liệu lực lượng.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S08"
+      ]
+    },
+    {
+      "id": "X09",
+      "route": "G03",
+      "parentGroup": "NV10",
+      "roleSuggestions": [
+        "CV02",
+        "CV04"
+      ],
+      "name": "Bảng theo dõi kết luận Hội đồng NVQS",
+      "unit": "bảng",
+      "acceptance": "Chỉ trạng thái thủ tục; có căn cứ và xác nhận.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S03"
+      ]
+    },
+    {
+      "id": "X10",
+      "route": "G04",
+      "parentGroup": "CS10",
+      "roleSuggestions": [
+        "CV11",
+        "CV03"
+      ],
+      "name": "Bảng theo dõi tiến độ xử lý chính sách hỗ trợ xuất ngũ của địa phương",
+      "unit": "bảng",
+      "acceptance": "Đúng chính sách áp dụng; không lưu thông tin cá nhân thật.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S01",
+        "S02",
+        "S11"
+      ]
+    },
+    {
+      "id": "X11",
+      "route": "G06",
+      "parentGroup": "TH10",
+      "roleSuggestions": [
+        "CV01",
+        "CV03"
+      ],
+      "name": "Hồ sơ hành chính phục vụ phiên họp Hội đồng GDQP&AN",
+      "unit": "bộ",
+      "acceptance": "Đủ thành phần theo phân công và xác nhận.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S02",
+        "S06"
+      ]
+    },
+    {
+      "id": "X12",
+      "route": "G07",
+      "parentGroup": "TH11",
+      "roleSuggestions": [
+        "CV01",
+        "CV05"
+      ],
+      "name": "Bộ tài liệu phục vụ đoàn kiểm tra phòng thủ dân sự",
+      "unit": "bộ",
+      "acceptance": "Chỉ phần hành chính được phép, có bàn giao.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S02",
+        "S07"
+      ]
+    },
+    {
+      "id": "X13",
+      "route": "C02",
+      "parentGroup": "CT17",
+      "roleSuggestions": [
+        "CV03"
+      ],
+      "name": "Bảng theo dõi việc phối hợp với MTTQ và đoàn thể",
+      "unit": "bảng",
+      "acceptance": "Gắn văn bản phối hợp, đầu mối và kết quả.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S02",
+        "S08"
+      ]
+    },
+    {
+      "id": "X14",
+      "route": "C05",
+      "parentGroup": "VT02",
+      "roleSuggestions": [
+        "CV05",
+        "CV07"
+      ],
+      "name": "Phiếu bàn giao hồ sơ liên cơ quan",
+      "unit": "phiếu",
+      "acceptance": "Có thời điểm, trạng thái nhận, mã hồ sơ được phép.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S03",
+        "S05"
+      ]
+    },
+    {
+      "id": "X15",
+      "route": "G09",
+      "parentGroup": "TC01",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "name": "Bảng theo dõi hồ sơ đề nghị kinh phí từ nguồn được giao",
+      "unit": "bảng",
+      "acceptance": "Đối chiếu căn cứ và thẩm quyền, không chứa số liệu nhạy cảm.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S01",
+        "S03"
+      ]
+    },
+    {
+      "id": "X16",
+      "route": "G09",
+      "parentGroup": "TC05",
+      "roleSuggestions": [
+        "CV07"
+      ],
+      "name": "Biên bản đối chiếu hồ sơ thanh quyết toán với cơ quan liên quan",
+      "unit": "biên bản",
+      "acceptance": "Được xác nhận và có kiến nghị xử lý sai lệch.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S01",
+        "S03"
+      ]
+    },
+    {
+      "id": "X17",
+      "route": "R03",
+      "parentGroup": "VT06",
+      "roleSuggestions": [
+        "CV05"
+      ],
+      "name": "Bảng theo dõi hồ sơ bàn giao khi thay đổi phân công",
+      "unit": "bảng",
+      "acceptance": "Có trạng thái bàn giao và xác nhận.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S05"
+      ]
+    },
+    {
+      "id": "X18",
+      "route": "R05",
+      "parentGroup": "HC12",
+      "roleSuggestions": [
+        "CV09",
+        "CV08"
+      ],
+      "name": "Phiếu kiểm tra bảo trì phương tiện dân dụng được giao",
+      "unit": "phiếu",
+      "acceptance": "Xác nhận an toàn và hoàn thành theo quy định; không ghi lịch trình hoặc vị trí.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S05",
+        "S12"
+      ]
+    },
+    {
+      "id": "X19",
+      "route": "R01",
+      "parentGroup": "VT03",
+      "roleSuggestions": [
+        "CV05",
+        "CV01"
+      ],
+      "name": "Bảng xử lý xung đột thời hạn giữa hai nguồn giao việc",
+      "unit": "bảng",
+      "acceptance": "Giữ hạn gốc; có quyết định điều chỉnh hoặc ý kiến có thẩm quyền.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S12"
+      ]
+    },
+    {
+      "id": "X20",
+      "route": "R01",
+      "parentGroup": "TH16",
+      "roleSuggestions": [
+        "CV01",
+        "CV05"
+      ],
+      "name": "Báo cáo nhiệm vụ chờ phối hợp, chờ phê duyệt, chờ nghiệm thu",
+      "unit": "báo cáo",
+      "acceptance": "Tách công đoạn; không tự xác định lỗi cá nhân.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S12"
+      ]
+    },
+    {
+      "id": "X21",
+      "route": "G12",
+      "parentGroup": "IT05",
+      "roleSuggestions": [
+        "CV06",
+        "CV12"
+      ],
+      "name": "Bộ hồ sơ đánh giá quy trình hành chính trước và sau cải tiến",
+      "unit": "bộ",
+      "acceptance": "Có đo kiểm giả lập, phạm vi không trùng và xác nhận.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S03",
+        "S12"
+      ]
+    },
+    {
+      "id": "X22",
+      "route": "M15",
+      "parentGroup": "DP08",
+      "roleSuggestions": [
+        "CV05",
+        "CV06"
+      ],
+      "name": "Phiếu rà soát phạm vi thông tin được phép ghi nhận trong KPI",
+      "unit": "phiếu",
+      "acceptance": "Có xác nhận theo thẩm quyền; không ghi nội dung mật.",
+      "approved": false,
+      "coefficient": null,
+      "target": null,
+      "disposition": "candidate_or_evidence_after_deduplication",
+      "sourceRefs": [
+        "S05",
+        "S02"
+      ]
+    }
+  ],
+  "stats": {
+    "routes": 48,
+    "byLane": {
+      "MIL": 19,
+      "PARTY": 7,
+      "GOV": 12,
+      "COORD": 5,
+      "ROUTINE": 5
+    },
+    "mappedBaseGroups": 140,
+    "mappedDetailGroups": 26,
+    "gaps": 22,
+    "checks": 12
+  },
+  "taskSchemaProposal": {
+    "taskId": "unique",
+    "origins": "array: lane, issuer, reference, issuedDate, originalDeadline, roleInAssignment, permittedReference",
+    "internalAssignment": "authorized assignment reference, lead, contributors, acceptance authority",
+    "deliverable": "catalog version and product ID",
+    "deadline": "effective due and change history",
+    "evidence": "permitted completion reference only",
+    "recipients": "array of authorized receiving bodies",
+    "countRule": "one task/output identity; distinct outputs only when separately assigned/accepted"
+  },
+  "notes": [
+    "Phân loại nghiệp vụ, không phải sơ đồ chỉ huy hoặc danh mục bắt buộc.",
+    "Các chức trách là gợi ý, chưa xác minh bản chính quy định chuyên ngành mới nhất và phân công thực tế.",
+    "Nhiều tuyến cùng tham chiếu một nhóm không làm tăng số sản phẩm KPI.",
+    "Các nhiệm vụ chuyên ngành nhạy cảm chỉ lưu xác nhận hoàn thành nếu được phép; không lưu nội dung tác chiến, dữ liệu lực lượng, kho quân sự, hồ sơ cá nhân thật.",
+    "Nguồn thực tiễn công khai không chứng minh thẩm quyền giao từng đầu việc.",
+    "22 ứng viên bổ sung chưa đối chiếu trùng ở cấp từng sản phẩm; không cộng trực tiếp vào 560 hoặc 147 bản ghi."
+  ]
+}
