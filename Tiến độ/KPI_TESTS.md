@@ -1,0 +1,32 @@
+# KPI prototype – 07/12/2026
+29 ca mới, 25+28 ca hồi quy chạy trong JS Code Mode. Không phải kiểm thử trình duyệt/SQLite. Chỉ số theo dõi sản phẩm công việc tập thể; không phải xếp loại chính thức. Kế hoạch gốc khóa danh sách/trọng số; nhiệm vụ hủy vẫn ở mẫu số gốc và có số hủy riêng. Phát sinh/chuyển tiếp tách riêng. Tuần thứ Hai–Chủ nhật, cắt đầu/cuối tháng. Chốt tuần muộn trong tháng phản ánh ngày ghi thực tế, không hồi tố. Chỉ hiển thị kết quả tuần đã chốt. Ngưỡng nhắc 2 ngày lịch là thử nghiệm. Tỷ lệ nộp đúng hạn dựa trên lần nộp gần nhất. Không tự quy trách nhiệm. Chỉ dữ liệu giả lập.
+
+- PASS K01 tháng 4 tuần
+- PASS K02 tháng 5 tuần
+- PASS K03 tháng 6 tuần
+- PASS K04 năm nhuận
+- PASS K05 không khóa rỗng
+- PASS K06 không khóa khi còn nháp
+- PASS K07 trọng số gốc
+- PASS K08 không thêm kế hoạch gốc
+- PASS K09 không khóa lại
+- PASS K10 phát sinh riêng
+- PASS K11 tiến độ trọng số
+- PASS K12 chậm mốc
+- PASS K13 chống lặp
+- PASS K14 chốt tuần
+- PASS K15 chống ghi đè
+- PASS K16 không chốt sớm
+- PASS K17 hủy không đổi mẫu số gốc
+- PASS K18 hạn gốc
+- PASS K19 tách chờ nghiệm thu
+- PASS K20 định tuyến nhắc
+- PASS K21 nộp và nghiệm thu riêng
+- PASS K22 nghiệm thu trọng số
+- PASS K23 dừng nhắc
+- PASS K24 snapshot tuần bất biến
+- PASS K25 không dựng số liệu tuần chưa chốt
+- PASS K26 snapshot tháng
+- PASS K27 tháng khóa
+- PASS K28 không nhắc tháng khóa
+- PASS K29 mẫu số 0
