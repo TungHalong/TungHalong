@@ -7,6 +7,7 @@ ROOT = Path(__file__).resolve().parent
 MODELS = ("qwen3.5:9b-q4_K_M", "qwen3.5:4b-q4_K_M", "qwen3:8b")
 LIMIT = 512 * 1024
 LOCK = threading.Lock()
+OFFICE_LOCK = threading.Lock()
 SCHEMA = {"type":"object","required":["suggestions"],"additionalProperties":False,
  "properties":{"suggestions":{"type":"array","maxItems":100,"items":{"type":"object",
  "required":["target","expression","reason","sources"],"additionalProperties":False,
@@ -55,11 +56,12 @@ class Handler(BaseHTTPRequestHandler):
         if self.path=="/api/models":
             try:return self.reply(200,{"models":installed()})
             except Exception:return self.reply(503,{"error":"Không kết nối được Ollama cục bộ"})
-        assets={"/":("index.html","text/html"),"/ui.mjs":("ui.mjs","text/javascript"),"/engine.mjs":("engine.mjs","text/javascript"),"/demo.mjs":("demo.mjs","text/javascript"),"/style.css":("style.css","text/css"),"/designer.mjs":("designer.mjs","text/javascript"),"/package.mjs":("package.mjs","text/javascript"),"/visual-ui.mjs":("visual-ui.mjs","text/javascript")}
+        assets={"/":("index.html","text/html"),"/ui.mjs":("ui.mjs","text/javascript"),"/engine.mjs":("engine.mjs","text/javascript"),"/demo.mjs":("demo.mjs","text/javascript"),"/style.css":("style.css","text/css"),"/designer.mjs":("designer.mjs","text/javascript"),"/package.mjs":("package.mjs","text/javascript"),"/visual-ui.mjs":("visual-ui.mjs","text/javascript"),"/office-ui.mjs":("office-ui.mjs","text/javascript")}
         if self.path not in assets:return self.reply(404,{"error":"Không tìm thấy"})
         name,kind=assets[self.path];return self.reply(200,(ROOT/name).read_bytes(),kind+"; charset=utf-8")
     def do_POST(self):
         if not self.allowed() or self.headers.get("Origin")!=f"http://127.0.0.1:{self.server.server_port}":return self.reply(403,{"error":"Origin không hợp lệ"})
+        if self.path in ("/api/office/scan","/api/office/render") and self.headers.get("Content-Type")=="application/json":return self.office()
         if self.path!="/api/suggest" or self.headers.get("Content-Type")!="application/json":return self.reply(400,{"error":"Yêu cầu sai"})
         if not LOCK.acquire(blocking=False):return self.reply(429,{"error":"Một yêu cầu AI đang chạy"})
         try:
@@ -69,6 +71,39 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError,KeyError,TypeError) as e:self.reply(400,{"error":str(e)[:200]})
         except Exception:self.reply(503,{"error":"AI cục bộ không sẵn sàng hoặc phản hồi sai"})
         finally:LOCK.release()
+
+    def office(self):
+        import base64, binascii, zipfile
+        try:
+            from office_templates import scan, render
+            from lxml import etree
+        except ImportError:
+            return self.reply(503,{"error":"Cài requirements-office.txt trước"})
+        if not OFFICE_LOCK.acquire(blocking=False):
+            return self.reply(429,{"error":"Một yêu cầu Office đang chạy"})
+        try:
+            n=int(self.headers.get("Content-Length","0"))
+            if not 0<n<=9*1024*1024:
+                raise ValueError("Yêu cầu Office quá lớn")
+            body=json.loads(self.rfile.read(n))
+            if not isinstance(body,dict) or body.get("synthetic") is not True:
+                raise ValueError("Chỉ dữ liệu giả lập")
+            kind=body.get("kind")
+            if kind not in ("docx","xlsx"):
+                raise ValueError("Chỉ DOCX/XLSX")
+            data=base64.b64decode(body["data"],validate=True)
+            if self.path=="/api/office/scan":
+                return self.reply(200,scan(data,kind))
+            out=render(data,kind,body["sha256"],body["values"])
+            mime=("application/vnd.openxmlformats-officedocument.wordprocessingml.document" if kind=="docx" else "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
+            return self.reply(200,out,mime)
+        except (ValueError,KeyError,TypeError,OverflowError,binascii.Error,zipfile.BadZipFile,etree.XMLSyntaxError) as e:
+            return self.reply(400,{"error":str(e)[:200]})
+        except Exception:
+            return self.reply(500,{"error":"Không xử lý được mẫu Office"})
+        finally:
+            OFFICE_LOCK.release()
+
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--port",type=int,default=8766);a=p.parse_args()
     print(f"TIEN DO Studio: http://127.0.0.1:{a.port} (synthetic only)",flush=True)

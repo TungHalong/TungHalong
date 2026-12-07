@@ -3,6 +3,7 @@ import {demo} from './demo.mjs';
 import {designer} from './designer.mjs';
 import {packager} from './package.mjs';
 import {mountVisual} from './visual-ui.mjs';
+import {mountOffice} from './office-ui.mjs';
 const $=id=>document.getElementById(id),json=x=>JSON.stringify(x,null,2);
 const get=id=>JSON.parse($(id).value),say=s=>{$('status').textContent=s};
 const node=(tag,value)=>{const n=document.createElement(tag);n.textContent=value;return n};
@@ -61,4 +62,5 @@ $('openProject').onchange=guarded(async()=>{
  }finally{$('openProject').value=''}
 });
 visual=mountVisual({getSpec:()=>get('spec'),setSpec,say});
+mountOffice({getSpec:()=>get('spec'),getInput:()=>get('input'),setSpec,say,refresh:()=>visual.refresh()});
 demoLoad();
