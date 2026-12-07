@@ -1,0 +1,40 @@
+import {kpi} from './kpi.mjs';
+export function mountKPI({getState,getMonth,getDay,mutate,download,show,selectTask}){
+ const $=id=>document.getElementById(id);
+ const el=(tag,value)=>{const n=document.createElement(tag);if(value!==undefined)n.textContent=String(value);return n};
+ const fmt=v=>v==null?'—':v+'%';
+ const row=(parent,values)=>{const tr=el('tr');for(const v of values)tr.append(el('td',v??'—'));parent.append(tr);return tr};
+ let last=null;
+ function render(){
+  const s=getState(),m=getMonth(),day=getDay(),r=kpi.report(s,m,day);last=r;
+  $('kpiCards').replaceChildren();$('kpiWeeks').replaceChildren();$('kpiQueue').replaceChildren();$('kpiKinds').replaceChildren();
+  $('kpiBaseline').disabled=r.locked||r.baselineLocked||!r.baselineCount;
+  $('kpiWeekSave').disabled=r.locked||!r.baselineLocked;
+  $('kpiNote').textContent=r.legacy?'Tháng đã khóa trước nâng cấp. Sử dụng bản chốt cũ.':(r.locked?'Số liệu tháng đã khóa tại '+r.day:r.baselineLocked?'Kế hoạch gốc đã khóa':'Kế hoạch tạm tính, chưa khóa');
+  $('kpiWeek').replaceChildren();
+  if(r.legacy)return;
+  const o=r.operational;
+  for(const [name,value] of [['Nhiệm vụ kế hoạch gốc',r.baselineCount],['Nghiệm thu kế hoạch gốc',fmt(r.baselineAcceptedPct)],['Trọng số kế hoạch gốc',r.baselineWeight],['Hủy trong kế hoạch gốc',r.baselineCanceled],['Tiến độ đã xác nhận',fmt(o.verifiedPct)],['Nghiệm thu hiện hành',fmt(o.acceptedPct)],['Nộp đúng hạn (lần gần nhất)',fmt(o.onTimeSubmitPct)],['Nghiệm thu đúng hạn',fmt(o.onTimeAcceptPct)],['Quá hạn thực hiện',o.lateExecution],['Quá hạn chờ kiểm tra',o.lateReview],['Chờ kiểm tra',o.waiting],['Nháp chưa duyệt',r.drafts]]){
+   const b=el('div');b.append(el('span',name),el('strong',value));$('kpiCards').append(b)
+  }
+  for(const [key,label] of [['planned','Đăng ký'],['extra','Phát sinh'],['carry','Chuyển tiếp']]){
+   const x=r.byKind[key];row($('kpiKinds'),[label,x.tasks,x.weight,x.accepted,fmt(x.verifiedPct),fmt(x.acceptedPct)])
+  }
+  for(const w of r.weeks){
+   const a=w.review;
+   row($('kpiWeeks'),[w.id,w.start+' – '+w.end,fmt(w.planPct),a?fmt(a.data.operational.verifiedPct):'Chưa chốt',a?fmt(a.data.baselineAcceptedPct):'—',a?a.recordedDay:'—']);
+   if(!a&&day>=w.end){const opt=el('option',w.id+' · '+w.start+' – '+w.end);opt.value=w.id;$('kpiWeek').append(opt)}
+  }
+  if(!$('kpiWeek').options.length)$('kpiWeekSave').disabled=true;
+  for(const q of r.queue){
+   const tr=row($('kpiQueue'),[q.id,q.title,q.due,q.reason,q.route,q.wait??'—',q.already?'Đã nhắc':'Chưa nhắc']);
+   const td=el('td'),b=el('button','Mở');b.type='button';b.onclick=()=>selectTask(q.id);td.append(b);
+   if(!r.locked&&!q.already){const n=el('button','Ghi nhắc');n.type='button';n.onclick=async()=>{const reason=prompt('Nội dung đôn đốc công việc',q.reason);if(reason?.trim())await mutate({type:'kpi_remind',id:q.id,month:m,reason})};td.append(n)}
+   tr.append(td)
+  }
+ }
+ $('kpiBaseline').onclick=async()=>{const evidence=$('kpiEvidence').value.trim();if(!evidence){show('Cần căn cứ xác nhận');return}if(confirm('Khóa danh sách và trọng số kế hoạch tháng? Nhiệm vụ bổ sung sẽ đăng ký phát sinh hoặc chuyển tiếp.'))await mutate({type:'kpi_lock_baseline',month:getMonth(),evidence})};
+ $('kpiWeekSave').onclick=async()=>{const evidence=$('kpiEvidence').value.trim(),week=$('kpiWeek').value;if(!evidence||!week){show('Chọn tuần và nhập căn cứ');return}await mutate({type:'kpi_week',month:getMonth(),week,evidence})};
+ $('kpiExport').onclick=()=>{if(last)download('KPI-TONG-HOP-'+last.month+'.json',JSON.stringify(last,null,2),'application/json')};
+ return {render};
+}

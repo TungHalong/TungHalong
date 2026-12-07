@@ -32,3 +32,6 @@ Bản mẫu lưu snapshot toàn trạng thái, kiểm tra quy tắc ở client; 
 - Chạy kiểm thử: `node tests-forms.mjs`. 28 ca kiểm thử engine đã chạy với bộ mô phỏng giao diện lõi (contract adapter), chưa xác nhận tích hợp thực tế với Node/trình duyệt/Python. Chưa có kéo thả bố cục in, nhóm lặp, công thức tùy ý, điều kiện kích hoạt nâng cao, xuất Word/Excel/PDF theo mẫu, xác thực, mã hóa hoặc bảo mật đủ chuẩn. Không dùng dữ liệu thật.
 
 Đã kiểm tra thêm 28/28 ca bằng chính mã lõi V0.1 và engine V0.2 trong môi trường JavaScript Code Mode; không phải kiểm thử trình duyệt.
+
+## KPI V0.5 (thử nghiệm)
+Màn hình điều hành KPI tập thể, khóa kế hoạch tháng, chia tuần theo lịch, chốt tuần bằng căn cứ, đôn đốc theo khâu thực hiện/kiểm tra, tách kế hoạch gốc và nhiệm vụ phát sinh/chuyển tiếp, báo cáo JSON. Dùng giao diện tại cổng 8765, không cần AI. Ngưỡng nhắc 2 ngày lịch chỉ là mặc định thử nghiệm. Chưa kiểm thử DOM/Python/SQLite đầu cuối, chưa thẩm định quy định hoặc bảo mật. Không dùng để tự động đánh giá, xếp loại cá nhân. Xem KPI_TESTS.md.
