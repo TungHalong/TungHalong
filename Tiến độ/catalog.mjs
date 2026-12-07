@@ -15,13 +15,13 @@ export const catalog = (function makeCatalog(kpi){
   return s;
  }
  function validateSeed(seed){
-  require(seed?.schema===1&&seed.status==="draft"&&seed.approvalRequired===true&&Array.isArray(seed.items)&&seed.items.length>0&&seed.items.length<=500&&Array.isArray(seed.sourceRegistry),"Chỉ nhập danh mục dự thảo có nguồn");
+  require(seed?.schema===1&&seed.status==="draft"&&seed.approvalRequired===true&&Array.isArray(seed.items)&&seed.items.length>0&&seed.items.length<=1000&&Array.isArray(seed.sourceRegistry),"Chỉ nhập danh mục dự thảo có nguồn");
   const ids=new Set(),sources=new Set(seed.sourceRegistry.map(x=>x.id));
   return seed.items.map(x=>{
    const key=id(x.id,"sản phẩm");require(!ids.has(key),"Trùng mã "+key);ids.add(key);
    require(x.approved===false&&x.coefficient===null&&x.target===null,"Không nhập hệ số/chỉ tiêu chưa thẩm định");
    require(Array.isArray(x.sourceRefs)&&x.sourceRefs.length>0&&x.sourceRefs.every(r=>sources.has(r)),"Nguồn tham chiếu thiếu");
-   return {id:key,group:id(x.group,"nhóm"),groupName:str(x.groupName,"nhóm"),name:str(x.name,"tên công việc"),product:str(x.product,"sản phẩm"),unit:str(x.unit,"đơn vị"),cadence:str(x.cadence,"chu kỳ"),acceptance:str(x.acceptance,"nghiệm thu"),sourceRefs:clone(x.sourceRefs),complexity:finite(x.complexityProposal,1,5,"độ phức tạp dự thảo"),enabled:false,positions:[],coefficient:null,coefficientRef:null};
+   return {id:key,group:id(x.group,"nhóm"),groupName:str(x.groupName,"nhóm"),name:str(x.name,"tên công việc"),product:str(x.product,"sản phẩm"),unit:str(x.unit,"đơn vị"),cadence:str(x.cadence,"chu kỳ"),acceptance:str(x.acceptance,"nghiệm thu"),sourceRefs:clone(x.sourceRefs),complexity:finite(x.complexityProposal,1,5,"độ phức tạp dự thảo"),enabled:false,positions:[],coefficient:null,coefficientRef:null,roleSuggestions:Array.isArray(x.roleSuggestions)?x.roleSuggestions.filter(r=>typeof r==="string"&&/^CV\d{2}$/.test(r)):[],authority:typeof x.authority==="string"?x.authority:"Theo phân công",countPolicy:typeof x.countPolicy==="string"?x.countPolicy:"Không tính trùng sản phẩm",sourceTransitions:Array.isArray(x.sourceTransitions)?clone(x.sourceTransitions):[]};
   });
  }
  function draft(s){const d=s.catalog.versions.find(v=>v.status==="draft");require(d,"Chưa có bản nháp");return d}

@@ -1,0 +1,27 @@
+import {readFileSync} from 'node:fs';
+import {core} from './core.mjs';
+import {catalog} from './catalog.mjs';
+const seed=JSON.parse(readFileSync(new URL('./kpi-catalog/catalog-proposal-2027-expanded.json',import.meta.url),'utf8'));
+const old=JSON.parse(readFileSync(new URL('./kpi-catalog/catalog-proposal-2027.json',import.meta.url),'utf8'));
+const expandedTests=function expandedTests(C,core,seed,old){
+ const pass=[],ok=(b,n)=>{if(!b)throw Error(n);pass.push(n)},bad=(f,n)=>{let b=false;try{f()}catch{b=true}ok(b,n)};
+ const items=C.validateSeed(seed);
+ ok(items.length===560,"E01 đủ 560 sản phẩm");
+ ok(seed.groups.length===140&&seed.groups.every(g=>items.filter(p=>p.group===g.id).length===4),"E02 140 nhóm, 4 lựa chọn mỗi nhóm");
+ ok(new Set(items.map(p=>p.id)).size===560,"E03 mã duy nhất");
+ ok(items.every(p=>!p.enabled&&p.coefficient===null),"E04 chưa kích hoạt");
+ ok(items.every(p=>p.roleSuggestions.length&&p.countPolicy&&p.authority),"E05 bảo toàn metadata");
+ ok(seed.roles.length===12&&seed.roles.every(r=>!r.officialPosition),"E06 chức trách chỉ gợi ý");
+ ok(items.filter(p=>p.group==="CT08").every(p=>p.sourceTransitions[1].from==="2027-03-01"),"E07 chuyển tiếp luật giáo dục pháp luật");
+ const state=C.apply(core.blank(),{type:"catalog_import",seed},"2026-12-07").state;
+ ok(state.catalog.versions[0].items.length===560&&C.items(state,"2027-01").length===0,"E08 nhập nháp không kích hoạt");
+ bad(()=>C.apply(state,{type:"catalog_approve",effective:"2027-01",evidence:"DEMO"},"2026-12-07"),"E09 không duyệt khi chưa cấu hình");
+ const legacy=C.apply(core.blank(),{type:"catalog_import",seed:old},"2026-12-07").state;
+ ok(legacy.catalog.versions[0].items.length===70,"E10 tương thích danh mục cũ");
+ bad(()=>C.apply(legacy,{type:"catalog_import",seed},"2026-12-07"),"E11 không ghi đè dữ liệu cũ");
+ const dup=JSON.parse(JSON.stringify(seed));dup.items[1].id=dup.items[0].id;bad(()=>C.validateSeed(dup),"E12 chặn mã trùng");
+ const orphan=JSON.parse(JSON.stringify(seed));orphan.items[0].sourceRefs=["SAI"];bad(()=>C.validateSeed(orphan),"E13 chặn nguồn không tồn tại");
+ ok(JSON.stringify(state).length<4*1024*1024,"E14 một lần nhập nằm trong giới hạn payload hiện tại");
+ return pass;
+};
+for(const n of expandedTests(catalog,core,seed,old))console.log('PASS',n);
