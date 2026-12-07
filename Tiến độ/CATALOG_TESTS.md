@@ -1,0 +1,38 @@
+# V0.6 KPI catalog / 07-12-2026
+35 ca mới và 82 ca hồi quy (25 core, 28 forms, 29 KPI) đã thực thi bằng JavaScript trong Code Mode trên mã nguồn thật. Chỉ dữ liệu giả lập. Danh mục gốc 70 loại sản phẩm nhập nháp; không tự duyệt. Gắn nhóm chức trách do người dùng khai báo, không định biên hoặc đánh giá cá nhân. Hệ số do người có thẩm quyền xác nhận ngoài phần mềm; đo thời gian chỉ là dữ liệu tham khảo, không tự đổi hệ số. Phiên bản hiệu lực theo tháng, giữ snapshot đăng ký. Chỉ số cải tiến ròng trừ thời gian phát sinh, không cộng giữa sản phẩm nếu chưa kiểm chứng phạm vi không trùng. Mỗi sản phẩm/tháng một bản tổng hợp. Kết quả tiến độ tuần mới cùng mẫu số gốc, các chốt cũ không hồi tố. Đây là khóa nghiệp vụ phía client, không phải xác thực/chữ ký số/chống sửa dữ liệu. Chưa chạy HTTP/SQLite/browser. Không nhập dữ liệu thật.
+
+- PASS C01 70 sản phẩm
+- PASS C02 từ chối hệ số từ bản nhập
+- PASS C03 nhập nháp không kích hoạt
+- PASS C04 không ghi đè
+- PASS C05 chưa cấu hình
+- PASS C06 mã chức trách trùng
+- PASS C07 cần chức trách
+- PASS C08 cần căn cứ hệ số
+- PASS C09 chưa duyệt không đăng ký từ danh mục
+- PASS C10 không hồi tố
+- PASS C11 chỉ kích hoạt sản phẩm đã cấu hình
+- PASS C12 chặn sai chức trách
+- PASS C13 chặn sản phẩm chưa chọn
+- PASS C14 hệ số và sản phẩm từ danh mục
+- PASS C15 lưu snapshot căn cứ
+- PASS C16 không sửa bản đã duyệt
+- PASS C17 không thay kỳ cũ
+- PASS C18 chọn phiên bản theo tháng
+- PASS C19 bản cũ bất biến
+- PASS C20 phát hiện chọn cũ
+- PASS C21 đo nháp không tính
+- PASS C22 phiên đo trùng
+- PASS C23 trung vị phút/SP
+- PASS C24 đo không đổi hệ số
+- PASS C25 xác nhận đo một lần
+- PASS C26 giờ ròng và tỷ lệ
+- PASS C27 chống trùng đo cải tiến
+- PASS C28 từ chối mẫu số 0
+- PASS C29 giữ kết quả âm
+- PASS C30 xác nhận kết quả
+- PASS C31 cùng mẫu số gốc
+- PASS C32 snapshot tuần cùng mẫu số
+- PASS C33 nhiệm vụ ngoài danh mục tách riêng
+- PASS C34 bảo toàn khóa kế hoạch
+- PASS C35 lưu/mở JSON

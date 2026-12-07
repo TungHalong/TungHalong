@@ -43,7 +43,7 @@ export const kpi = (function makeKPI(core,forms){
   const w=sum(items,t=>t.weight),get=x=>all.find(t=>t.id===x.id);
   const baseDone=items.filter(x=>done(get(x),d)),canceled=items.filter(x=>get(x)?.stage==="canceled");
   const byKind=Object.fromEntries(["planned","extra","carry"].map(k=>[k,summary(ts.filter(t=>t.kind===k),d)]));
-  return {month:m,day:d,baselineLocked:!!base,baselineRef:base?.ref??null,baselineCount:items.length,baselineWeight:w/100,baselineAcceptedPct:pct(sum(baseDone,x=>x.weight),w),baselineCanceled:canceled.length,baselineCanceledWeight:sum(canceled,x=>x.weight)/100,drafts:all.filter(t=>t.stage==="draft").length,operational:summary(ts,d),byKind,weeks:weeks(m).map(x=>{
+  return {month:m,day:d,baselineLocked:!!base,baselineRef:base?.ref??null,baselineCount:items.length,baselineWeight:w/100,baselineAcceptedPct:pct(sum(baseDone,x=>x.weight),w),baselineVerifiedPct:pct(sum(items,x=>{const t=get(x);return t&&t.stage!=="canceled"?x.weight*verified(t.milestones,d)/100:0}),w),baselineCanceled:canceled.length,baselineCanceledWeight:sum(canceled,x=>x.weight)/100,drafts:all.filter(t=>t.stage==="draft").length,operational:summary(ts,d),byKind,weeks:weeks(m).map(x=>{
    const review=s.kpi.weeks.find(y=>y.month===m&&y.week===x.id);
    return {...x,planPct:pct(sum(items,t=>t.weight*planned(t.milestones,x.end)/100),w),review:review?cp(review):null};
   }),queue:queue(s,m,d),rows:ts.map(t=>({id:t.id,title:t.title,kind:t.kind,due:t.due,originalDue:t.original.due,weight:weight(t)/100,planned:planned(t.milestones,d),verified:verified(t.milestones,d),status:core.status(t,d),submitted:t.submission?.day??null,accepted:t.accepted?.day??null}))};
@@ -70,7 +70,7 @@ export const kpi = (function makeKPI(core,forms){
     req(d>=w.end&&d<=core.end(m),"Chỉ chốt khi hết tuần trong tháng; không hồi tố");
     req(s.kpi.baselines.some(x=>x.month===m),"Khóa kế hoạch trước");
     req(!s.kpi.weeks.some(x=>x.month===m&&x.week===w.id),"Tuần đã chốt");
-    const r=current(s,m,d);s.kpi.weeks.push({month:m,week:w.id,start:w.start,end:w.end,recordedDay:d,ref:evidence(),data:{planAtWeekEnd:r.weeks.find(x=>x.id===w.id).planPct,baselineAcceptedPct:r.baselineAcceptedPct,operational:cp(r.operational),byKind:cp(r.byKind),queue:cp(r.queue),rows:cp(r.rows)}});
+    const r=current(s,m,d);s.kpi.weeks.push({month:m,week:w.id,start:w.start,end:w.end,recordedDay:d,ref:evidence(),data:{planAtWeekEnd:r.weeks.find(x=>x.id===w.id).planPct,baselineAcceptedPct:r.baselineAcceptedPct,baselineVerifiedPct:r.baselineVerifiedPct,operational:cp(r.operational),byKind:cp(r.byKind),queue:cp(r.queue),rows:cp(r.rows)}});
    }else if(c.type==="kpi_remind"){
     const q=queue(s,m,d).find(x=>x.id===c.id);req(q&&!q.already,"Không cần nhắc hoặc đã ghi hôm nay");
     req(typeof c.reason==="string"&&c.reason.trim()&&c.reason.length<=4000,"Cần nội dung nhắc");
