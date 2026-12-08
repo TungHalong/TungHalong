@@ -56,7 +56,7 @@
   if(state.phase==="finished")panel.append(el("p","Đã kết thúc; đồng hạng được giữ nguyên. Chưa tự động xử lý câu hỏi phụ."));
   panel.append(actions);root.append(panel,el("section",null,{id:"show-preview",className:"show-stage"}));const log=el("details");log.append(el("summary","Nhật ký "+state.events.length+" sự kiện"),el("pre",JSON.stringify(state.events.slice(-100),null,2)));root.append(log);refresh();
  }
- function open(){window.VisualUI.pauseAll();app.hidden=true;studio.hidden=true;root.hidden=false;showing=true;render();if(!timer)timer=setInterval(tick,250)}
+ function open(){window.ExamBuilderUI.hide();window.VisualUI.pauseAll();app.hidden=true;studio.hidden=true;root.hidden=false;showing=true;render();if(!timer)timer=setInterval(tick,250)}
  document.getElementById("nav-show").onclick=open;
  document.addEventListener("keydown",e=>{if(!showing||!state||state.phase!=="live"||H.round(state).mode!=="buzzer"||state.lockedTeam||e.repeat||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||["INPUT","TEXTAREA","SELECT","BUTTON"].includes(e.target?.tagName)||! /^[1-9]$/.test(e.key))return;const t=state.teams[Number(e.key)-1];if(t?.active&&!state.attempted.includes(t.id)){e.preventDefault();event("buzz",{teamId:t.id})}});
  window.ExamShowUI={hide};

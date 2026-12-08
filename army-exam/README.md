@@ -1,4 +1,4 @@
-# ARMY EXAM V0.5 — EXAM SHOW
+# ARMY EXAM V0.6 — EXAM BUILDER
 Mở index.html trên trình duyệt; không cần mạng hay thư viện bên ngoài. Chỉ dữ liệu giả lập; không nhập hồ sơ cá nhân, bí mật hoặc tài liệu nội bộ. Kho GitHub công khai. Không phải phần mềm thi chính thức: đáp án nằm ở máy khách, duyệt thử và nhật ký không có xác thực.
 ## V0.4
 - 17 cơ chế, 20 câu mẫu, gồm 6 câu nghiệp vụ tự biên soạn (2 tình huống, 2 biểu mẫu tổng hợp, 2 rà soát hồ sơ). Các ví dụ hành chính, tuyển quân, DQTV, chính sách chỉ minh họa số liệu/quy tắc hư cấu, không phải quy trình pháp lý.
@@ -14,7 +14,13 @@ Mở index.html trên trình duyệt; không cần mạng hay thư viện bên n
 - Bảng điểm, bảng chủ đề, trình chiếu cửa sổ riêng nếu trình duyệt cho phép. Dữ liệu màn hình công khai không có đáp án trước khi chốt câu. Host có đáp án. Phím 1–9 hoặc nút đội trên máy điều hành, không phải thiết bị bấm chuông vật lý/mạng LAN.
 - Xuất cấu hình, kết quả, nhật ký JSON; core có replay đối chiếu trạng thái; chưa có phục hồi phiên trong giao diện, tải lại trang mất phiên. Nhật ký không chống sửa đổi. Đổi phân hệ tạm dừng đồng hồ hoặc ghi hết giờ, đóng cửa sổ trình chiếu.
 - Chưa làm ô chữ, vòng quay, đuổi hình bắt chữ, tiếp sức, cứu trợ, câu hỏi phụ tự động, rubric, thiết bị ngoại vi, LAN; chưa nối ngân hàng Studio vào bộ tạo kịch bản hội thi. Danh mục 120 biến thể/29 ánh xạ dạng câu hỏi giữ nguyên.
+## V0.6 – EXAM BUILDER
+- Ma trận tối đa 25 ô; lọc theo chuyên ngành, chủ đề, độ khó, năng lực, dạng câu (hoặc tất cả). Cấu hình số câu và điểm nguyên mỗi ô, thời lượng 1–180 phút, tối đa 10 mã, 100 câu/mã, 500 lượt câu/gói, 1000 điểm/mã, 1000 câu đủ điều kiện trong nguyên mẫu.
+- Chỉ lấy câu synthetic đã duyệt thử từ EXAM STUDIO; có bộ 20 câu mẫu được duyệt mô phỏng riêng, không ghi vào Studio. Thuật toán ghép cặp đường tăng kiểm tra phân bổ toàn bộ ô kể cả chồng lấn; không trùng trong từng mã, tùy chọn không trùng giữa các mã hoặc cho phép dùng lại. Báo thiếu câu/tổ hợp thay vì tự hạ điều kiện. Seed tái lập khi cùng dữ liệu/ma trận. Đảo thứ tự câu; tùy chọn đảo phương án theo ID cho 5 dạng phù hợp cấu trúc. Người biên soạn phải kiểm tra nội dung phụ thuộc vị trí như “tất cả các phương án trên”. Không đảo thứ tự các dạng sắp xếp/ghép nối/đúng-sai/vùng ảnh. Mã đề cùng quota và thang điểm; không chứng minh tương đương tâm trắc, độ khó thực nghiệm. Thống kê độ khó thực tế và mức trùng lặp.
+- Gói snapshot phiên bản, ma trận, thứ tự và đáp án được đóng băng trong bộ nhớ; mã kiểm tra FNV-1a 32 bit chỉ phát hiện thay đổi ngẫu nhiên, không phải chữ ký số, có thể tính lại. Xuất/nhập gói JSON kiểm tra cấu trúc, không xác thực nguồn gốc phê duyệt. Gói chứa đáp án và media, chỉ dùng giả lập; không chuyển cho thí sinh kỳ thi chính thức. Gói tối đa 12 triệu ký tự, tệp nhập tối đa 24 MB. Phiên khóa mất khi tải lại nếu chưa xuất.
+- Mở mã đề luyện tập có đồng hồ cục bộ, tự nộp khi hết giờ; đổi sang phân hệ khác đồng hồ tiếp tục, bắt đầu bài mới hoặc tải lại trang mất bài. Chưa kiểm thử đồng hồ trình duyệt; không chống sửa đồng hồ/đáp án. Chưa xây máy chủ hoặc gói riêng dành thí sinh.
+- Chưa có bộ đề chức danh đã thẩm định hoặc ngân hàng nghiệp vụ thật; 17 cơ chế thi cá nhân, 20 câu mẫu, 4 chế độ hội thi, 16 câu hội thi, 120 biến thể/29 ánh xạ giữ nguyên.
 ## Kiểm thử
-Chạy node tests.js, node studio-tests.js, node visual-tests.js, node scenario-tests.js, node show-tests.js. Đã thực thi 4 tệp kiểm thử cũ và tệp show-tests.js qua CommonJS shim: 239 kiểm tra hồi quy + 69 kiểm tra mới = 308 đạt. Hai tệp UI thay đổi vượt kiểm tra cú pháp. Chưa chạy Node CLI, trình duyệt thật, cửa sổ trình chiếu, đồng hồ thực tế, thiết bị bấm chuông, LAN, đóng gói hay đánh giá bảo mật.
-## V0.6
-Dự kiến ma trận đề và sinh nhiều mã đề từ câu đã duyệt thử.
+Chạy node tests.js, node studio-tests.js, node visual-tests.js, node scenario-tests.js, node show-tests.js, node builder-tests.js. 308 kiểm tra hồi quy thực hiện từ V0.5 + 59 kiểm tra Builder trên core và phụ thuộc V0.6 qua CommonJS shim = 367 đạt; 4 UI thay đổi vượt kiểm tra cú pháp. Chưa chạy Node CLI, trình duyệt, codec, đồng hồ thật, máy chiếu, LAN, đóng gói hoặc đánh giá bảo mật.
+## V0.7
+Dự kiến máy chủ cục bộ và máy thí sinh: phiên thi, phân phối đề không có đáp án, thời gian phía máy chủ, chấm điểm, kiểm thử ngắt kết nối và nộp bài lặp.

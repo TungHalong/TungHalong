@@ -1,5 +1,5 @@
 {
-  "version": "0.5",
+  "version": "0.6",
   "date": "2026-12-08",
   "purpose": "research/demo only",
   "source_count": 22,
@@ -25,8 +25,8 @@
   ],
   "prototype_mapping_count": 29,
   "demo_questions": 20,
-  "logic_tests_passed": 308,
-  "logic_tests_total": 308,
+  "logic_tests_passed": 367,
+  "logic_tests_total": 367,
   "browser_tests": "not_run",
   "lan_tests": "not_run",
   "third_party_content_copied": false,
@@ -34,7 +34,7 @@
   "studio_types": 17,
   "studio_tests_passed": 62,
   "studio_tests_total": 62,
-  "logic_test_note": "Executed four legacy test files and show-tests.js via CommonJS shim; two changed UI files syntax checked. Browser, projection, actual input devices, Node CLI, LAN not run.",
+  "logic_test_note": "308 regression checks run from V0.5 files; builder-tests.js executed against exact V0.6 core and dependencies via CommonJS shim; four changed UI files syntax checked. No real browser/Node CLI/LAN.",
   "imports": [
     "JSON",
     "TSV (V0.1 legacy types only)"
@@ -43,8 +43,8 @@
   "storage": "localStorage best effort; not tamper-resistant",
   "visual_tests_passed": 57,
   "visual_tests_total": 57,
-  "legacy_retested": 239,
-  "ui_syntax_checks": 2,
+  "legacy_retested": 308,
+  "ui_syntax_checks": 4,
   "media": "embedded data URL, demo only; 600000 characters per media; signature check only",
   "scenario_demo_questions": 6,
   "scenario_tests_passed": 67,
@@ -59,5 +59,25 @@
   "show_demo_questions": 16,
   "show_tests_passed": 69,
   "show_tests_total": 69,
-  "show": "single-host demo; manual adjudication, keyboard/button buzzer; no network"
+  "show": "single-host demo; manual adjudication, keyboard/button buzzer; no network",
+  "builder_tests_passed": 59,
+  "builder_tests_total": 59,
+  "builder": {
+    "max_forms": 10,
+    "max_questions_per_form": 100,
+    "max_question_slots": 500,
+    "max_rows": 25,
+    "max_eligible_questions": 1000,
+    "max_duration_minutes": 180,
+    "filters": [
+      "category",
+      "topic",
+      "difficulty",
+      "competency",
+      "type"
+    ],
+    "allocation": "augmenting path matching",
+    "snapshot": "frozen with non-cryptographic checksum",
+    "timed_practice": "client-side only"
+  }
 }

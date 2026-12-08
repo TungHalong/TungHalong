@@ -1,0 +1,42 @@
+const B=require("./builder-core.js"),S=require("./studio-core.js"),E=require("./engine.js"),legacy=require("./demo-bank.js"),visual=require("./visual-demo.js"),scenario=require("./scenario-demo.js");
+const testBuilder=function testBuilder(B,S,E,legacy,visual,scenario){
+ let n=0;const check=(name,v)=>{if(!v)throw Error("FAIL "+name);n++},reject=(name,f)=>{let hit=false;try{f()}catch{hit=true}check(name,hit)},copy=x=>JSON.parse(JSON.stringify(x)),at="2026-12-08T00:00:00.000Z";
+ const makeRow=(id,filter={})=>({id,count:2,points:5,category:"*",topic:"*",difficulty:"*",competency:"*",type:"*",...filter});
+ const base={title:"Đề thử",durationMinutes:30,formCount:2,reuse:"allow",shuffleOptions:true,rows:[makeRow("R1",{category:"Nghiệp vụ giả lập",difficulty:"medium",competency:"apply"}),makeRow("R2",{category:"Hành chính – dữ liệu",difficulty:"easy"})]};
+ const state=B.sampleState([...legacy,...visual,...scenario],S);const pool=B.eligible(state,S,E);
+ check("20 demo approved",pool.length===20&&S.approved(state).length===20);check("version snapshot",pool.every(s=>s.version===3));check("empty pool",B.eligible(S.blank(),S,E).length===0);
+ const entry={question:{...legacy[0],id:"DRAFT-X",prompt:"Câu nháp riêng"},category:"Demo",topic:"Demo",difficulty:"easy",competency:"recall",source:{kind:"synthetic",title:"Demo",locator:""}};
+ let mixed=S.apply(state,"DRAFT-X","create",entry,at);check("draft ignored",B.eligible(mixed,S,E).length===20);mixed=S.apply(mixed,"DRAFT-X","submit",null,at);check("review ignored",B.eligible(mixed,S,E).length===20);
+ const pub={...entry,question:{...entry.question,id:"PUBLIC-X",prompt:"Câu nguồn công khai"},source:{kind:"public_reference",title:"Chưa xác minh",locator:"https://example.org"}};
+ mixed=S.apply(mixed,"PUBLIC-X","create",pub,at);mixed=S.apply(mixed,"PUBLIC-X","submit",null,at);check("public source ignored",B.eligible(mixed,S,E).length===20);reject("public approve denied",()=>S.apply(mixed,"PUBLIC-X","approve",null,at));
+ const b=B.normalize(base,E);check("count and points",b.count===4&&b.maxPoints===20);check("available count",B.available(pool,b).map(x=>x.available).join(",")==="6,10");
+ for(const [name,mut] of [["missing title",x=>x.title=""],["invalid duration",x=>x.durationMinutes=0],["invalid form count",x=>x.formCount=11],["invalid reuse",x=>x.reuse="bad"],["duplicate row",x=>x.rows[1].id="R1"],["bad difficulty",x=>x.rows[0].difficulty="impossible"],["bad competency",x=>x.rows[0].competency="bad"],["bad type",x=>x.rows[0].type="bad"],["zero count",x=>x.rows[0].count=0],["fractional points",x=>x.rows[0].points=1.5],["too many questions",x=>x.rows[0].count=100],["too many points",x=>{x.rows[0].count=20;x.rows[0].points=100}]]){
+  const x=copy(base);mut(x);reject(name,()=>B.normalize(x,E));
+ }
+ reject("bad seed",()=>B.build(state,base,-1,S,E));reject("empty source",()=>B.build(S.blank(),base,1,S,E));
+ const p=B.build(state,base,42,S,E);check("two forms",p.forms.length===2&&p.forms.every(f=>f.items.length===4));check("locked frozen",Object.isFrozen(p)&&Object.isFrozen(p.forms[0].items[0]));check("reproducible",JSON.stringify(p)===JSON.stringify(B.build(state,base,42,S,E)));check("checksum stable",p.checksum===B.verify(copy(p),S,E).checksum);
+ check("unique within form",p.forms.every(f=>new Set(f.items.map(i=>i.questionId)).size===4));check("row quotas",B.distribution(p).every(f=>f.rows.every(r=>r.count===2&&r.points===10)));check("difficulty quotas",B.distribution(p).every(f=>f.difficulty.medium===2&&f.difficulty.easy===2));check("metadata",p.bank.every(s=>s.entry.source.verification==="demo_only"));
+ const m=B.materialize(p,"M01",S,E);check("materialized length",m.questions.length===4);check("points override",m.questions.every(q=>q.maxPoints===5));check("duration and id",m.durationMinutes===30&&m.formId==="M01"&&m.packageChecksum===p.checksum);check("valid materialized",m.questions.every(E.validate));check("unanswered score",E.gradeExam(m.questions,{}).maxPoints===20&&E.gradeExam(m.questions,{}).points===0);reject("unknown form",()=>B.materialize(p,"M99",S,E));
+ const dis=B.build(state,{...base,reuse:"disjoint"},42,S,E);check("no overlap",B.overlaps(dis)[0].shared===0&&dis.bank.length===8);
+ reject("insufficient disjoint",()=>B.build(state,{...base,reuse:"disjoint",formCount:4},42,S,E));
+ const overlapRows={...base,formCount:1,rows:[makeRow("A",{count:5,category:"Nghiệp vụ giả lập"}),makeRow("B",{count:5,difficulty:"medium"})]};
+ reject("overlapping impossible",()=>B.build(state,overlapRows,42,S,E));
+ const feasible={...base,formCount:1,rows:[makeRow("A",{count:5}),makeRow("B",{count:6,category:"Nghiệp vụ giả lập"})]};
+ const matched=B.build(state,feasible,42,S,E);check("augment overlapping feasible",matched.bank.length===11&&matched.forms[0].items.filter(i=>i.rowId==="B").length===6);
+ const single=B.build(state,{...base,formCount:1,rows:[makeRow("A",{count:1,type:"single"})]},9,S,E);const sm=B.materialize(single,"M01",S,E).questions[0],orig=single.bank[0].entry.question;check("choice answer by id preserved",sm.answer===orig.answer&&E.grade(sm,orig.answer).correct);check("permutation complete",sm.options.map(o=>o.id).sort().join(",")===orig.options.map(o=>o.id).sort().join(","));
+ const ordered=B.build(state,{...base,formCount:1,rows:[makeRow("A",{count:1,type:"order"})]},9,S,E);check("order options not shuffled",ordered.forms[0].items[0].optionOrder===null);
+ const noShuffle=B.build(state,{...base,shuffleOptions:false},42,S,E);check("shuffle opt-in",noShuffle.forms.every(f=>f.items.every(i=>i.optionOrder===null)));
+ const retired=S.apply(state,p.bank[0].id,"retire",null,at);check("retired excluded",B.eligible(retired,S,E).length===19);check("locked snapshot unaffected",B.materialize(p,"M01",S,E).questions.length===4);
+ let bad=copy(p);bad.blueprint.title="แก้";reject("checksum detects edit",()=>B.verify(bad,S,E));
+ const rehash=x=>{delete x.checksum;x.checksum=B.checksum(x);return x};
+ bad=copy(p);bad.forms[0].items[1].questionId=bad.forms[0].items[0].questionId;reject("duplicate even rehashed",()=>B.verify(rehash(bad),S,E));
+ bad=copy(p);bad.forms[0].items[0].rowId="missing";reject("bad row even rehashed",()=>B.verify(rehash(bad),S,E));
+ bad=copy(p);bad.bank[0].entry.source.kind="public_reference";reject("unverified even rehashed",()=>B.verify(rehash(bad),S,E));
+ bad=copy(p);bad.forms[0].items[0].questionId="missing";reject("missing snapshot",()=>B.verify(rehash(bad),S,E));
+ bad=copy(p);bad.forms[0].items[0].optionOrder=["invalid"];reject("invalid option permutation",()=>B.verify(rehash(bad),S,E));
+ bad=copy(p);bad.blueprint.maxPoints=999;reject("bad blueprint total",()=>B.verify(rehash(bad),S,E));
+ bad=copy(dis);bad.forms[1].items=copy(bad.forms[0].items);reject("cross form repeat",()=>B.verify(rehash(bad),S,E));
+ check("clock untimed",B.clock(null,0)===null);check("clock ceil",B.clock(10000,9001)===1);check("clock zero",B.clock(10000,10000)===0&&B.clock(10000,20000)===0);
+ check("source not mutated",S.approved(state).every(q=>q.maxPoints===10));return n;
+};
+console.log(testBuilder(B,S,E,legacy,visual,scenario)+" builder logic checks passed");

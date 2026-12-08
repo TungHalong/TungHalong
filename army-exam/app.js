@@ -1,10 +1,15 @@
 (function boot(){
  let bank=window.DEMO_BANK;const E=window.ExamEngine;
  const root=document.getElementById("app");
- const answers=Object.create(null);const seenCheckpoints=new Set();let index=0,result=null;
+ const answers=Object.create(null);const seenCheckpoints=new Set();let index=0,result=null,settings={},deadline=null,timer=null;
  const el=(tag,text,props={})=>{const x=document.createElement(tag);if(text!==null&&text!==undefined)x.textContent=text;Object.assign(x,props);return x};
  const button=(text,fn,cls="")=>{const b=el("button",text,{type:"button",className:cls});b.addEventListener("click",fn);return b};
- const write=(q,v)=>{answers[q.id]=v;const p=document.getElementById("progress");if(p)p.textContent=E.gradeExam(bank,answers).answered+"/"+bank.length+" câu đã trả lời hợp lệ";};
+ const write=(q,v)=>{if(result||expired())return;answers[q.id]=v;const p=document.getElementById("progress");if(p)p.textContent=E.gradeExam(bank,answers).answered+"/"+bank.length+" câu đã trả lời hợp lệ";};
+ function stopTimer(){if(timer!==null){clearInterval(timer);timer=null}}
+ function finish(reason){if(result)return;stopTimer();result={...E.gradeExam(bank,answers),submissionReason:reason,...(settings.formId?{formId:settings.formId,packageChecksum:settings.packageChecksum,durationMinutes:settings.durationMinutes}:{})};render()}
+ function expired(){if(!result&&deadline!==null&&performance.now()>=deadline){finish("time_up");return true}return false}
+ function tick(){if(expired())return;const node=document.getElementById("exam-countdown"),sec=window.ExamBuilder.clock(deadline,performance.now());if(node&&sec!==null)node.textContent="Thời gian còn lại: "+String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0")}
+ function restart(){stopTimer();for(const k of Object.keys(answers))delete answers[k];seenCheckpoints.clear();index=0;result=null;deadline=settings.durationMinutes?performance.now()+settings.durationMinutes*60000:null;render();if(deadline!==null){timer=setInterval(tick,250);tick()}}
  function select(options,value,fn,aria){const s=el("select",null);s.setAttribute("aria-label",aria);s.append(el("option","— Chọn —",{value:""}));for(const o of options)s.append(el("option",o.label,{value:o.id}));s.value=value||"";s.addEventListener("change",()=>fn(s.value));return s}
  function controls(q,section){
   const r=answers[q.id];
@@ -42,14 +47,14 @@
   if(result){
    root.append(el("h2","Kết quả luyện tập"),el("p",result.points+"/"+result.maxPoints+" điểm — "+result.percent+"%",{className:"score"}),el("p",result.answered+"/"+result.total+" câu trả lời hợp lệ"));
    result.items.forEach((item,i)=>{const box=el("article",null,{className:"review"});box.append(el("h3","Câu "+(i+1)+" · "+item.points+"/"+item.maxPoints),el("p",bank[i].prompt),el("p",bank[i].explanation,{className:"muted"}));if(item.details?.length){const list=el("ul");for(const d of item.details)list.append(el("li",d.label+" — "+d.feedback+" ("+d.earned+(d.max!==undefined?"/"+d.max:"")+" điểm trọng số)"));box.append(list)}root.append(box)});
-   const nav=el("div",null,{className:"nav"});nav.append(button("Xuất kết quả JSON",()=>{const blob=new Blob([JSON.stringify({version:"0.4",mode:"demo",...result},null,2)],{type:"application/json"});const u=URL.createObjectURL(blob);const a=el("a",null,{href:u,download:"army-exam-demo-result.json"});a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}),button("Luyện tập lại",()=>{for(const k of Object.keys(answers))delete answers[k];seenCheckpoints.clear();index=0;result=null;render()},"primary"));root.append(nav);return;
+   const nav=el("div",null,{className:"nav"});nav.append(button("Xuất kết quả JSON",()=>{const blob=new Blob([JSON.stringify({version:"0.6",mode:"demo",...result},null,2)],{type:"application/json"});const u=URL.createObjectURL(blob);const a=el("a",null,{href:u,download:"army-exam-demo-result.json"});a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}),button("Luyện tập lại",restart,"primary"));root.append(nav);return;
   }
-  const q=bank[index];root.append(el("p",E.gradeExam(bank,answers).answered+"/"+bank.length+" câu đã trả lời hợp lệ",{id:"progress",className:"muted"}));
+  const q=bank[index];if(settings.formId){root.append(el("p","Mã đề "+settings.formId+" · "+settings.packageChecksum,{className:"scoreline"}),el("p","Thời gian còn lại",{id:"exam-countdown",className:"scoreline"}));const sec=window.ExamBuilder.clock(deadline,performance.now());document.getElementById("exam-countdown").textContent="Thời gian còn lại: "+String(Math.floor(sec/60)).padStart(2,"0")+":"+String(sec%60).padStart(2,"0")}root.append(el("p",E.gradeExam(bank,answers).answered+"/"+bank.length+" câu đã trả lời hợp lệ",{id:"progress",className:"muted"}));
   const jumps=el("nav",null,{className:"jumps"});bank.forEach((item,i)=>{const b=button(String(i+1),()=>{index=i;render()},i===index?"primary":E.grade(item,answers[item.id]).valid?"answered":"");b.setAttribute("aria-label","Câu "+(i+1));if(i===index)b.setAttribute("aria-current","step");jumps.append(b)});root.append(jumps);
   const section=el("section",null,{className:"question"});section.append(el("p","Câu "+(index+1)+"/"+bank.length+" · "+q.type+" · "+q.maxPoints+" điểm",{className:"muted"}),el("h2",q.type==="video_checkpoint"?"Video tương tác — phát đến mốc đặt câu hỏi":q.prompt));controls(q,section);root.append(section);
   const nav=el("div",null,{className:"nav"});const prev=button("Câu trước",()=>{index--;render()});prev.disabled=index===0;const next=button("Câu sau",()=>{index++;render()});next.disabled=index===bank.length-1;
-  nav.append(prev,next,button("Nộp bài luyện tập",()=>{const r=E.gradeExam(bank,answers);if(r.answered<r.total&&!window.confirm("Còn câu chưa hoàn thành hợp lệ. Vẫn nộp bài?"))return;result=r;render()},"primary"));root.append(nav);
+  nav.append(prev,next,button("Nộp bài luyện tập",()=>{const r=E.gradeExam(bank,answers);if(expired())return;if(r.answered<r.total&&!window.confirm("Còn câu chưa hoàn thành hợp lệ. Vẫn nộp bài?"))return;if(!expired())finish("manual")},"primary"));root.append(nav);
  }
- window.startPractice=function(items){if(!Array.isArray(items)||!items.length||!items.every(E.validate)||new Set(items.map(q=>q.id)).size!==items.length)throw Error("Ngân hàng không hợp lệ.");bank=JSON.parse(JSON.stringify(items));for(const k of Object.keys(answers))delete answers[k];seenCheckpoints.clear();index=0;result=null;render()};
+ window.startPractice=function(items,config={}){if(!Array.isArray(items)||!items.length||!items.every(E.validate)||new Set(items.map(q=>q.id)).size!==items.length)throw Error("Ngân hàng không hợp lệ.");if(config.durationMinutes!==undefined&&(!Number.isInteger(config.durationMinutes)||config.durationMinutes<1||config.durationMinutes>180))throw Error("Thời lượng không hợp lệ.");bank=JSON.parse(JSON.stringify(items));settings={...config};restart()};
  if(!bank.every(E.validate)){root.textContent="Dữ liệu mẫu không hợp lệ.";return}render();
 })();
