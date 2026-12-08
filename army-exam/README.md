@@ -1,20 +1,21 @@
-# ARMY EXAM V0.1 — nguyên mẫu nghiên cứu
+# ARMY EXAM V0.2 — nguyên mẫu offline, EXAM STUDIO
 
-**Không phải phần mềm thi chính thức.** Mở index.html trực tiếp trên trình duyệt (không cần cài thư viện, không cần Internet). Dữ liệu tự biên soạn, giả lập, không thu thập thông tin cá nhân, không lưu bài làm lâu dài. Khi tải lại trang bài làm sẽ mất. Có thể xuất kết quả JSON thủ công. Đáp án nằm trong mã phía máy khách: không dùng cho thi có yêu cầu chống gian lận.
+Mở index.html trong trình duyệt. Không cần cài thư viện, không cần mạng Internet. **Chỉ dùng dữ liệu giả lập. Không phải phần mềm thi chính thức.** Đáp án nằm phía máy khách, thao tác duyệt chỉ mang tính mô phỏng, không xác thực danh tính, nhật ký cục bộ có thể sửa. Không nhập dữ liệu cá nhân, tài liệu nội bộ hoặc thông tin hạn chế. Kho GitHub là công khai.
 
-## Đã triển khai
-- 10 loại cơ chế: single, multi, tf, text, match, order, number, group, sjt, hotspot (lựa chọn vùng văn bản minh họa, chưa có tọa độ ảnh).
-- 10 câu mẫu, mỗi câu 10 điểm; chấm từng phần hoặc toàn phần tùy dạng; kiểm tra dữ liệu đầu vào; chỉ chấp nhận status=demo.
-- Điều hướng câu hỏi, xem tiến độ hợp lệ, cảnh báo trước khi nộp thiếu câu, tổng hợp điểm và giải thích, xuất JSON.
-- Sắp xếp và ghép nối bằng danh sách chọn, chưa phải thao tác kéo thả.
-- Danh mục 120 biến thể nghiên cứu: catalog.json. Ánh xạ prototype_mapping chỉ là khả năng dùng cơ chế mẫu, không phải chức năng hoàn chỉnh.
-- Chỉ mục 20 nguồn công khai: sources.json. Không sao chép mã hoặc câu hỏi từ kho khác. Thông tin giấy phép là ghi nhận sơ bộ, phải kiểm tra tệp LICENSE và quyền nội dung trước khi tích hợp.
+## V0.2: đã triển khai
+- Giữ 10 cơ chế thi và chấm của V0.1; thêm giao diện EXAM STUDIO, biên soạn 10 loại câu hỏi, mẫu cấu trúc JSON, phân loại chuyên ngành/chủ đề, độ khó, năng lực, nguồn.
+- Luồng nháp → chờ duyệt → duyệt thử → ngừng sử dụng; trả lại, sửa nháp, tạo phiên bản sửa từ câu đã duyệt. Lưu lịch sử đầy đủ từng sự kiện. Chỉ nguồn giả lập tự biên soạn được duyệt thử; nguồn công khai chưa xác minh bị khóa. Không có phê duyệt chính thức.
+- Nhập gói JSON hoặc TSV, kiểm tra trước khi nhập, phát hiện trùng mã/nội dung, không ghi một phần khi lỗi, tất cả câu nhập là nháp; xuất gói JSON để nhập lại và xuất lịch sử riêng để đối chiếu.
+- Dùng localStorage nếu trình duyệt cho phép, cảnh báo khi lỗi. Trên file:// khả năng lưu tùy trình duyệt; gói JSON là cách sao lưu chuyển máy. Gói JSON không bảo toàn lịch sử hay trạng thái duyệt; tệp lịch sử dùng đối chiếu, chưa có nút phục hồi lịch sử.
+- Luyện tập từ câu đã duyệt thử, giữ bộ 10 câu mẫu V0.1 riêng. Bài làm vẫn chỉ giữ trong phiên; đổi phân hệ và bắt đầu bài mới sẽ mất bài đang làm.
+- Danh mục 120 biến thể; 22 nguồn tham khảo. Không sao chép mã hoặc dữ liệu của bên thứ ba.
+
+## Nhập dữ liệu
+JSON: object { "schemaVersion": 1, "kind": "army-exam-demo-bank", "entries": [...] }. Mỗi entry gồm question, category, topic, difficulty (easy/medium/hard), competency (recall/understand/apply), source (kind: synthetic hoặc public_reference; title; locator). question gồm id, type, prompt, maxPoints, answer, explanation và options/items/tolerance/scoring tùy dạng. Có nút tải mẫu JSON/TSV và cấu trúc mẫu từng loại trong giao diện.
+TSV: đúng dòng tiêu đề 17 cột như tệp mẫu; options, answer, items là JSON trong một ô, không có tab hoặc xuống dòng trong ô. Tối đa 500 câu/lần, 2 MB (tệp) hoặc 2 triệu ký tự (nội dung), không đọc trực tiếp XLSX, Word/PDF; có thể chuẩn bị TSV từ bảng tính. Không tự động xác minh pháp lý hay bản quyền.
 
 ## Kiểm thử
-Chạy `node tests.js` tại thư mục này. Đã thực hiện 43/43 kiểm tra logic trong môi trường JavaScript khi tạo commit; chưa kiểm thử trên trình duyệt thực, chưa đóng gói ứng dụng, chưa kiểm thử hai máy/LAN. Không có cam kết bảo mật cho kỳ thi chính thức.
-
-## Hướng tiếp theo
-1. Thiết kế trình nhập câu hỏi, nguồn và duyệt phiên bản; chỉ dùng tài liệu công khai được phép sử dụng.
-2. Tách máy chủ lưu đề/đáp án, máy khách, đồng hồ, phiên thi, chấm điểm, phân quyền và nhật ký. Kiểm thử ngắt kết nối, khôi phục, nộp lại idempotent.
-3. Bổ sung ảnh tương tác, âm thanh, video, tình huống phân nhánh, hội thi, giám khảo, ma trận đề và kiểm định độ khó.
-4. Không nhập thông tin thật, dữ liệu hạn chế hoặc tài liệu nội bộ lên GitHub công khai. Khi có máy thứ hai, thử LAN cô lập với dữ liệu giả lập.
+- V0.1: 43 kiểm tra logic đạt ở commit trước.
+- V0.2: 62/62 kiểm tra logic studio đã chạy trong môi trường JavaScript lúc chuẩn bị commit. Chưa chạy Node/test tích hợp trên bản checkout, chưa thử trình duyệt hay mạng LAN. Chạy `node tests.js` và `node studio-tests.js` để kiểm tra lại (studio-tests.js bổ sung 10 phép kiểm tương thích với bộ máy V0.1; chưa chạy trong lượt này).
+- Chưa đóng gói, chưa chống gian lận, chưa triển khai mạng.
+- V0.3 dự kiến: kéo thả thực, vùng tọa độ ảnh, media offline; sau đó ma trận đề và hội thi.

@@ -138,5 +138,19 @@
     "license_note": "Chưa xác định",
     "scope": "Môi trường thi hạn chế",
     "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "QTI SDK",
+    "url": "https://github.com/oat-sa/qti-sdk",
+    "license_note": "README GPL2 badge; verify LICENSE before reuse",
+    "scope": "Nhập và kiểm tra QTI 2.x; chưa tích hợp",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "SheetJS CE",
+    "url": "https://github.com/SheetJS/sheetjs",
+    "license_note": "README Apache-2.0; repository moved to git.sheetjs.com",
+    "scope": "Đọc XLSX tương lai; chưa tích hợp",
+    "policy": "reference_only_no_code_or_data_copied"
   }
 ]
