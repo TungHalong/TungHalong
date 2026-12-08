@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "date": "2026-12-08",
   "purpose": "research/demo only",
   "source_count": 22,
@@ -14,24 +14,33 @@
     "number",
     "group",
     "sjt",
-    "hotspot"
+    "hotspot",
+    "image_point",
+    "audio_choice",
+    "video_choice",
+    "video_checkpoint"
   ],
-  "prototype_mapping_count": 16,
-  "demo_questions": 10,
-  "logic_tests_passed": 105,
-  "logic_tests_total": 105,
+  "prototype_mapping_count": 22,
+  "demo_questions": 14,
+  "logic_tests_passed": 172,
+  "logic_tests_total": 172,
   "browser_tests": "not_run",
   "lan_tests": "not_run",
   "third_party_content_copied": false,
   "official_exam_ready": false,
-  "studio_types": 10,
+  "studio_types": 14,
   "studio_tests_passed": 62,
   "studio_tests_total": 62,
-  "logic_test_note": "43 historical V0.1 checks + V0.2 studio checks executed in JS when preparing commit; Node/browser integration not run",
+  "logic_test_note": "Executed all three exact JS test files in JS runtime using CommonJS shim; UI files syntax checked; Node CLI/real browser/LAN not run.",
   "imports": [
     "JSON",
-    "TSV"
+    "TSV (legacy types only)"
   ],
   "approval": "synthetic-only local demo workflow",
-  "storage": "localStorage best effort; not tamper-resistant"
+  "storage": "localStorage best effort; not tamper-resistant",
+  "visual_tests_passed": 57,
+  "visual_tests_total": 57,
+  "legacy_retested": 115,
+  "ui_syntax_checks": 3,
+  "media": "embedded data URL, demo only; 600000 characters per media; signature check only"
 }

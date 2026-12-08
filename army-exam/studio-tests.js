@@ -109,7 +109,7 @@ const runStudioTests=function runStudioTests(S,base,at){
  throws("sjt same",()=>S.entry(withQ({type:"sjt",answer:{best:"a",worst:"a"}})));
  check("hotspot",S.entry(withQ({type:"hotspot",answer:["a"]})).question.type==="hotspot");
  throws("unknown type",()=>S.entry(withQ({type:"video"})));
- check("all ten types",S.types.length===10);
+ check("at least ten legacy types",S.types.length>=10);
  return n;
 };
 console.log(runStudioTests(S,seed,"2026-12-08T10:00:00.000Z")+" studio logic checks passed");

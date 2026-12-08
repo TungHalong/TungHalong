@@ -48,5 +48,6 @@ const ExamEngine = (function makeEngine(){
   }
   return {types,validate,grade,gradeExam};
 })();
-if(typeof module!=="undefined"&&module.exports)module.exports=ExamEngine;
-if(typeof window!=="undefined")window.ExamEngine=ExamEngine;
+const ExamEngineV03=(typeof module!=="undefined"&&module.exports?require("./visual-core.js"):window.ExamVisual).wrap(ExamEngine);
+if(typeof module!=="undefined"&&module.exports)module.exports=ExamEngineV03;
+if(typeof window!=="undefined")window.ExamEngine=ExamEngineV03;

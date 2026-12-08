@@ -1,21 +1,16 @@
-# ARMY EXAM V0.2 — nguyên mẫu offline, EXAM STUDIO
+# ARMY EXAM V0.3 — Visual Exam
 
-Mở index.html trong trình duyệt. Không cần cài thư viện, không cần mạng Internet. **Chỉ dùng dữ liệu giả lập. Không phải phần mềm thi chính thức.** Đáp án nằm phía máy khách, thao tác duyệt chỉ mang tính mô phỏng, không xác thực danh tính, nhật ký cục bộ có thể sửa. Không nhập dữ liệu cá nhân, tài liệu nội bộ hoặc thông tin hạn chế. Kho GitHub là công khai.
+Mở index.html từ thư mục army-exam trên máy tính. Không cần Internet, không cần thư viện bên ngoài. Chỉ dùng dữ liệu giả lập; không phải hệ thống thi chính thức. Đáp án nằm trong mã phía máy khách; không có xác thực hoặc chống gian lận. Không nhập dữ liệu cá nhân, tài liệu nội bộ, bí mật hoặc thông tin hạn chế vào ứng dụng/kho GitHub công khai.
 
-## V0.2: đã triển khai
-- Giữ 10 cơ chế thi và chấm của V0.1; thêm giao diện EXAM STUDIO, biên soạn 10 loại câu hỏi, mẫu cấu trúc JSON, phân loại chuyên ngành/chủ đề, độ khó, năng lực, nguồn.
-- Luồng nháp → chờ duyệt → duyệt thử → ngừng sử dụng; trả lại, sửa nháp, tạo phiên bản sửa từ câu đã duyệt. Lưu lịch sử đầy đủ từng sự kiện. Chỉ nguồn giả lập tự biên soạn được duyệt thử; nguồn công khai chưa xác minh bị khóa. Không có phê duyệt chính thức.
-- Nhập gói JSON hoặc TSV, kiểm tra trước khi nhập, phát hiện trùng mã/nội dung, không ghi một phần khi lỗi, tất cả câu nhập là nháp; xuất gói JSON để nhập lại và xuất lịch sử riêng để đối chiếu.
-- Dùng localStorage nếu trình duyệt cho phép, cảnh báo khi lỗi. Trên file:// khả năng lưu tùy trình duyệt; gói JSON là cách sao lưu chuyển máy. Gói JSON không bảo toàn lịch sử hay trạng thái duyệt; tệp lịch sử dùng đối chiếu, chưa có nút phục hồi lịch sử.
-- Luyện tập từ câu đã duyệt thử, giữ bộ 10 câu mẫu V0.1 riêng. Bài làm vẫn chỉ giữ trong phiên; đổi phân hệ và bắt đầu bài mới sẽ mất bài đang làm.
-- Danh mục 120 biến thể; 22 nguồn tham khảo. Không sao chép mã hoặc dữ liệu của bên thứ ba.
-
-## Nhập dữ liệu
-JSON: object { "schemaVersion": 1, "kind": "army-exam-demo-bank", "entries": [...] }. Mỗi entry gồm question, category, topic, difficulty (easy/medium/hard), competency (recall/understand/apply), source (kind: synthetic hoặc public_reference; title; locator). question gồm id, type, prompt, maxPoints, answer, explanation và options/items/tolerance/scoring tùy dạng. Có nút tải mẫu JSON/TSV và cấu trúc mẫu từng loại trong giao diện.
-TSV: đúng dòng tiêu đề 17 cột như tệp mẫu; options, answer, items là JSON trong một ô, không có tab hoặc xuống dòng trong ô. Tối đa 500 câu/lần, 2 MB (tệp) hoặc 2 triệu ký tự (nội dung), không đọc trực tiếp XLSX, Word/PDF; có thể chuẩn bị TSV từ bảng tính. Không tự động xác minh pháp lý hay bản quyền.
+## V0.3
+- Giữ 10 dạng V0.1 và EXAM STUDIO V0.2; thêm image_point, audio_choice, video_choice, video_checkpoint (14 dạng). Kéo thả HTML5 cho sắp xếp, ghép nối, phân nhóm; nút lên/xuống hoặc select thay thế cho bàn phím/thiết bị không hỗ trợ kéo thả.
+- Bấm một tọa độ chuẩn hóa x,y trên ảnh, chấm đúng nếu nằm trong ít nhất một vùng chữ nhật đáp án; chưa hỗ trợ vẽ đa giác, khoanh tự do hoặc nhiều điểm.
+- Audio/video nhúng offline; mốc video dừng và mở câu hỏi khi currentTime >= checkpoint. Cho phép tua, không phải cơ chế chống gian lận; không đo mức độ xem liên tục. Video mẫu WebM 2 giây do FFmpeg tạo; ảnh PNG bốn ô màu và WAV tín hiệu do mã tự tạo; không sử dụng nội dung bên thứ ba.
+- 14 câu mẫu (10 cũ, 4 mới). Nút luyện tập 14 câu; có thể nhập 4 câu mẫu vào Studio dưới dạng nháp, duyệt thử nguồn giả lập. Thêm trường mô tả, nhúng tệp, mốc dừng và đáp án tọa độ. Chỉ nguồn synthetic được duyệt thử.
+- Media data URL tối đa 600.000 ký tự, tệp chọn tối đa 440.000 byte; PNG/JPEG/WebP, WAV/MP3/OGG, WebM/MP4. Kiểm tra MIME và magic bytes sơ bộ, không phải phân tích toàn bộ tệp hoặc quét mã độc. Khả năng phát phụ thuộc codec/trình duyệt. Câu đa phương tiện nhập JSON, TSV vẫn dành cho 10 dạng cũ. Gói JSON tối đa 2 triệu ký tự hoặc tệp 2 MB; dữ liệu nhúng và lịch sử có thể nhanh chóng vượt localStorage. Nếu lưu thất bại, giữ phiên và cảnh báo xuất gói nhỏ; không lưu nội dung thật.
+- Không xây dựng thư viện media dùng chung/tách tệp, kéo thả ảnh với ảnh, đánh dấu nhiều tọa độ, xử lý tình huống phân nhánh, LAN hay chống gian lận trong phiên bản này.
+- Danh mục 120 biến thể, 22 nguồn tham khảo; chưa sao chép code hoặc câu hỏi bên thứ ba.
 
 ## Kiểm thử
-- V0.1: 43 kiểm tra logic đạt ở commit trước.
-- V0.2: 62/62 kiểm tra logic studio đã chạy trong môi trường JavaScript lúc chuẩn bị commit. Chưa chạy Node/test tích hợp trên bản checkout, chưa thử trình duyệt hay mạng LAN. Chạy `node tests.js` và `node studio-tests.js` để kiểm tra lại (studio-tests.js bổ sung 10 phép kiểm tương thích với bộ máy V0.1; chưa chạy trong lượt này).
-- Chưa đóng gói, chưa chống gian lận, chưa triển khai mạng.
-- V0.3 dự kiến: kéo thả thực, vùng tọa độ ảnh, media offline; sau đó ma trận đề và hội thi.
+Chạy `node tests.js`, `node studio-tests.js`, `node visual-tests.js` tại thư mục army-exam.
+Đã thực thi chính xác nội dung 3 tệp kiểm thử qua trình chạy JS CommonJS giả lập khi chuẩn bị commit: 43 kiểm tra logic V0.1, 62 kiểm tra Studio V0.2, 10 kiểm tra tương thích và 57 kiểm tra V0.3 = 172 kiểm tra đạt. 3 tệp UI qua kiểm tra cú pháp. Chưa chạy Node CLI, trình duyệt thực, thử codec, kéo thả thực tế, LAN hoặc đóng gói. 

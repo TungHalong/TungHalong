@@ -144,7 +144,8 @@
     "group": "Kéo thả và sắp xếp",
     "name": "Ghép hai cột",
     "engine": "match",
-    "status": "prototype_mapping"
+    "status": "prototype_mapping",
+    "interaction": "drag_and_keyboard_or_select"
   },
   {
     "id": "F022",
@@ -172,7 +173,8 @@
     "group": "Kéo thả và sắp xếp",
     "name": "Phân nhóm",
     "engine": "group",
-    "status": "prototype_mapping"
+    "status": "prototype_mapping",
+    "interaction": "drag_and_keyboard_or_select"
   },
   {
     "id": "F026",
@@ -193,7 +195,8 @@
     "group": "Kéo thả và sắp xếp",
     "name": "Sắp xếp câu",
     "engine": "order",
-    "status": "prototype_mapping"
+    "status": "prototype_mapping",
+    "interaction": "drag_and_keyboard_or_select"
   },
   {
     "id": "F029",
@@ -207,7 +210,8 @@
     "group": "Kéo thả và sắp xếp",
     "name": "Sắp xếp quy trình",
     "engine": "order",
-    "status": "prototype_mapping"
+    "status": "prototype_mapping",
+    "interaction": "drag_and_keyboard_or_select"
   },
   {
     "id": "F031",
@@ -227,15 +231,15 @@
     "id": "F033",
     "group": "Hình ảnh",
     "name": "Tìm lỗi trong ảnh",
-    "engine": null,
-    "status": "research_only"
+    "engine": "image_point",
+    "status": "prototype_mapping"
   },
   {
     "id": "F034",
     "group": "Hình ảnh",
     "name": "Đánh dấu một vùng",
-    "engine": null,
-    "status": "research_only"
+    "engine": "image_point",
+    "status": "prototype_mapping"
   },
   {
     "id": "F035",
@@ -283,8 +287,8 @@
     "id": "F041",
     "group": "Âm thanh",
     "name": "Nhận diện",
-    "engine": null,
-    "status": "research_only"
+    "engine": "audio_choice",
+    "status": "prototype_mapping"
   },
   {
     "id": "F042",
@@ -297,8 +301,8 @@
     "id": "F043",
     "group": "Âm thanh",
     "name": "Nghe chọn đáp án",
-    "engine": null,
-    "status": "research_only"
+    "engine": "audio_choice",
+    "status": "prototype_mapping"
   },
   {
     "id": "F044",
@@ -353,15 +357,15 @@
     "id": "F051",
     "group": "Video",
     "name": "Xem trả lời",
-    "engine": null,
-    "status": "research_only"
+    "engine": "video_choice",
+    "status": "prototype_mapping"
   },
   {
     "id": "F052",
     "group": "Video",
     "name": "Dừng video hỏi",
-    "engine": null,
-    "status": "research_only"
+    "engine": "video_checkpoint",
+    "status": "prototype_mapping"
   },
   {
     "id": "F053",

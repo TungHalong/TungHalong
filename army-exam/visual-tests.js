@@ -1,0 +1,26 @@
+const V=require("./visual-core.js"),E=require("./engine.js"),S=require("./studio-core.js"),legacy=require("./demo-bank.js"),demos=require("./visual-demo.js");
+const visualTests=function visualTests(V,E,S,legacy,demos){
+ let n=0;const c=(name,v)=>{if(!v)throw Error("FAIL "+name);n++};const reject=(name,f)=>{let hit=false;try{f()}catch{hit=true}c(name,hit)};
+ const [im,au,vi,cp]=demos,old=legacy[0],patch=(q,p)=>({...q,...p});
+ c("14 engine types",E.types.length===14);c("14 studio types",S.types.length===14);c("4 visual fixtures",demos.length===4&&demos.every(E.validate));c("legacy all",legacy.every(E.validate));
+ c("PNG accepted",V.media(im.media,"image").kind==="image");c("WAV accepted",V.media(au.media,"audio").kind==="audio");c("WebM accepted",V.media(vi.media,"video").kind==="video");
+ reject("remote media rejected",()=>V.media({...im.media,data:"https://example.org/a.png"},"image"));reject("svg rejected",()=>V.media({...im.media,data:"data:image/svg+xml;base64,PHN2Zz4="},"image"));reject("wrong kind",()=>V.media(im.media,"video"));reject("wrong signature",()=>V.media({...im.media,data:im.media.data.replace("image/png","image/jpeg")},"image"));reject("invalid base64",()=>V.media({...im.media,data:"data:image/png;base64,%%%"},"image"));reject("oversize",()=>V.media({...im.media,data:"data:image/png;base64,"+"A".repeat(600000)},"image"));reject("missing alt",()=>V.media({...im.media,alt:" "},"image"));
+ c("non-demo denied",!E.validate(patch(im,{status:"approved"})));c("point correct",E.grade(im,{x:.75,y:.2}).points===10);c("point incorrect",E.grade(im,{x:.25,y:.2}).valid&&E.grade(im,{x:.25,y:.2}).points===0);c("point outside",!E.grade(im,{x:1.1,y:.2}).valid);c("point string",!E.grade(im,{x:".75",y:.2}).valid);c("point blank",!E.grade(im,null).valid);c("point boundary",E.grade(im,{x:49/96,y:0}).correct);
+ c("invalid rect",!E.validate(patch(im,{answer:[{x:.9,y:0,w:.2,h:.2}]})));c("zero rect",!E.validate(patch(im,{answer:[{x:0,y:0,w:0,h:1}]})));c("empty rect",!E.validate(patch(im,{answer:[]})));
+ c("audio correct",E.grade(au,"b").correct);c("audio wrong",E.grade(au,"a").valid&&!E.grade(au,"a").correct);c("audio invalid",!E.grade(au,"x").valid);
+ c("video correct",E.grade(vi,"a").correct);c("video wrong",!E.grade(vi,"b").correct);c("checkpoint correct",E.grade(cp,{choice:"b",checkpointReached:true}).correct);c("checkpoint not reached",!E.grade(cp,{choice:"b",checkpointReached:false}).valid);c("checkpoint raw answer rejected",!E.grade(cp,"b").valid);c("checkpoint zero",!E.validate(patch(cp,{checkpoint:0})));c("checkpoint bad value",!E.validate(patch(cp,{checkpoint:"1"})));
+ c("checkpoint wait",V.checkpoint(.8,1,2,false)==="wait");c("checkpoint crossing",V.checkpoint(1.01,1,2,false)==="pause_unlock");c("checkpoint already unlocked",V.checkpoint(1.5,1,2,true)==="unlocked");c("checkpoint duration invalid",V.checkpoint(1,2,2,false)==="invalid");c("checkpoint unknown duration",V.checkpoint(0,1,NaN,false)==="invalid");
+ c("move forwards",V.move(["a","b","c"],0,2).join("")==="bca");c("move backwards",V.move(["a","b","c"],2,0).join("")==="cab");const arr=["a","b"];V.move(arr,0,1);c("move immutable",arr.join("")==="ab");reject("move out of bounds",()=>V.move(arr,0,2));reject("move fractional",()=>V.move(arr,.5,1));
+ const box={left:10,top:20,width:100,height:200};const p=V.pointFromRect(60,120,box);c("normalized coordinate",p.x===.5&&p.y===.5);c("outside coord",V.pointFromRect(9,120,box)===null);reject("zero dimension",()=>V.pointFromRect(10,20,{...box,width:0}));
+ const answers={[old.id]:old.answer,[im.id]:{x:.75,y:.2},[au.id]:"b",[vi.id]:"a",[cp.id]:{choice:"b",checkpointReached:true}};
+ const mixed=E.gradeExam([old,...demos],answers);c("mixed grade",mixed.percent===100&&mixed.answered===5);c("blank mixed",E.gradeExam([old,...demos],{}).points===0);reject("duplicate exam",()=>E.gradeExam([im,im],{}));
+ const entries=demos.map(q=>({question:q,category:"Hành chính",topic:"Demo",difficulty:"easy",competency:"understand",source:{kind:"synthetic",title:"Tự tạo",locator:""}}));
+ const time="2026-12-08T12:00:00.000Z";let state=S.importEntries(S.blank(),entries,time);
+ c("visual import drafts",state.records.length===4&&S.approved(state).length===0);state=S.apply(state,im.id,"submit",null,time);state=S.apply(state,im.id,"approve",null,time);
+ c("visual approved",S.approved(state).length===1&&E.validate(S.approved(state)[0]));c("visual restore",JSON.stringify(S.restore(JSON.parse(JSON.stringify(state))))===JSON.stringify(state));c("visual json roundtrip",S.importJSON(JSON.stringify(S.packet(state))).length===4);
+ let pub=S.apply(S.blank(),au.id,"create",{...entries[1],source:{kind:"public_reference",title:"Nguồn chưa duyệt",locator:"https://example.org"}},time);pub=S.apply(pub,au.id,"submit",null,time);reject("public visual blocked",()=>S.apply(pub,au.id,"approve",null,time));
+ reject("studio rejects invalid media",()=>S.entry({...entries[0],question:patch(im,{media:{...im.media,data:"https://example.org"}})}));
+ c("legacy source no changed",S.entry({question:old,category:"Demo",topic:"Demo",difficulty:"easy",competency:"recall",source:{kind:"synthetic",title:"Demo",locator:""}}).question.type===old.type);
+ return n;
+};
+console.log(visualTests(V,E,S,legacy,demos)+" visual logic checks passed");
