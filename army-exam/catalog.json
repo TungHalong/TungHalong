@@ -525,15 +525,15 @@
     "id": "F075",
     "group": "Nghiệp vụ văn bản",
     "name": "Sửa bố cục",
-    "engine": null,
-    "status": "research_only"
+    "engine": "scenario_branch",
+    "status": "prototype_mapping"
   },
   {
     "id": "F076",
     "group": "Nghiệp vụ văn bản",
     "name": "Hoàn thiện biểu mẫu",
-    "engine": null,
-    "status": "research_only"
+    "engine": "scenario_branch",
+    "status": "prototype_mapping"
   },
   {
     "id": "F077",
@@ -602,7 +602,7 @@
     "id": "F086",
     "group": "Số liệu",
     "name": "Tính tỷ lệ",
-    "engine": "number",
+    "engine": "form_fill",
     "status": "prototype_mapping"
   },
   {
@@ -630,8 +630,8 @@
     "id": "F090",
     "group": "Số liệu",
     "name": "Kiểm tra nhất quán",
-    "engine": null,
-    "status": "research_only"
+    "engine": "dossier_audit",
+    "status": "prototype_mapping"
   },
   {
     "id": "F091",
@@ -644,15 +644,15 @@
     "id": "F092",
     "group": "Logic",
     "name": "Tìm khác biệt",
-    "engine": null,
-    "status": "research_only"
+    "engine": "form_fill",
+    "status": "prototype_mapping"
   },
   {
     "id": "F093",
     "group": "Logic",
     "name": "Suy luận",
-    "engine": null,
-    "status": "research_only"
+    "engine": "dossier_audit",
+    "status": "prototype_mapping"
   },
   {
     "id": "F094",
@@ -672,8 +672,8 @@
     "id": "F096",
     "group": "Logic",
     "name": "Hoàn thiện sơ đồ",
-    "engine": null,
-    "status": "research_only"
+    "engine": "form_fill",
+    "status": "prototype_mapping"
   },
   {
     "id": "F097",
@@ -700,8 +700,8 @@
     "id": "F100",
     "group": "Logic",
     "name": "Lựa chọn kết luận",
-    "engine": null,
-    "status": "research_only"
+    "engine": "dossier_audit",
+    "status": "prototype_mapping"
   },
   {
     "id": "F101",

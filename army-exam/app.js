@@ -8,6 +8,7 @@
  function select(options,value,fn,aria){const s=el("select",null);s.setAttribute("aria-label",aria);s.append(el("option","— Chọn —",{value:""}));for(const o of options)s.append(el("option",o.label,{value:o.id}));s.value=value||"";s.addEventListener("change",()=>fn(s.value));return s}
  function controls(q,section){
   const r=answers[q.id];
+  if(window.ScenarioUI.render(q,r,section,v=>write(q,v)))return;
   if(window.VisualUI.render(q,r,section,v=>write(q,v),seenCheckpoints))return;
   if(["single","tf","multi","hotspot"].includes(q.type)){
     const multiple=["multi","hotspot"].includes(q.type);
@@ -40,8 +41,8 @@
   window.VisualUI.pauseAll();root.replaceChildren();
   if(result){
    root.append(el("h2","Kết quả luyện tập"),el("p",result.points+"/"+result.maxPoints+" điểm — "+result.percent+"%",{className:"score"}),el("p",result.answered+"/"+result.total+" câu trả lời hợp lệ"));
-   result.items.forEach((item,i)=>{const box=el("article",null,{className:"review"});box.append(el("h3","Câu "+(i+1)+" · "+item.points+"/"+item.maxPoints),el("p",bank[i].prompt),el("p",bank[i].explanation,{className:"muted"}));root.append(box)});
-   const nav=el("div",null,{className:"nav"});nav.append(button("Xuất kết quả JSON",()=>{const blob=new Blob([JSON.stringify({version:"0.3",mode:"demo",...result},null,2)],{type:"application/json"});const u=URL.createObjectURL(blob);const a=el("a",null,{href:u,download:"army-exam-demo-result.json"});a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}),button("Luyện tập lại",()=>{for(const k of Object.keys(answers))delete answers[k];seenCheckpoints.clear();index=0;result=null;render()},"primary"));root.append(nav);return;
+   result.items.forEach((item,i)=>{const box=el("article",null,{className:"review"});box.append(el("h3","Câu "+(i+1)+" · "+item.points+"/"+item.maxPoints),el("p",bank[i].prompt),el("p",bank[i].explanation,{className:"muted"}));if(item.details?.length){const list=el("ul");for(const d of item.details)list.append(el("li",d.label+" — "+d.feedback+" ("+d.earned+(d.max!==undefined?"/"+d.max:"")+" điểm trọng số)"));box.append(list)}root.append(box)});
+   const nav=el("div",null,{className:"nav"});nav.append(button("Xuất kết quả JSON",()=>{const blob=new Blob([JSON.stringify({version:"0.4",mode:"demo",...result},null,2)],{type:"application/json"});const u=URL.createObjectURL(blob);const a=el("a",null,{href:u,download:"army-exam-demo-result.json"});a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}),button("Luyện tập lại",()=>{for(const k of Object.keys(answers))delete answers[k];seenCheckpoints.clear();index=0;result=null;render()},"primary"));root.append(nav);return;
   }
   const q=bank[index];root.append(el("p",E.gradeExam(bank,answers).answered+"/"+bank.length+" câu đã trả lời hợp lệ",{id:"progress",className:"muted"}));
   const jumps=el("nav",null,{className:"jumps"});bank.forEach((item,i)=>{const b=button(String(i+1),()=>{index=i;render()},i===index?"primary":E.grade(item,answers[item.id]).valid?"answered":"");b.setAttribute("aria-label","Câu "+(i+1));if(i===index)b.setAttribute("aria-current","step");jumps.append(b)});root.append(jumps);

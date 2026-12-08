@@ -1,16 +1,14 @@
-# ARMY EXAM V0.3 — Visual Exam
-
-Mở index.html từ thư mục army-exam trên máy tính. Không cần Internet, không cần thư viện bên ngoài. Chỉ dùng dữ liệu giả lập; không phải hệ thống thi chính thức. Đáp án nằm trong mã phía máy khách; không có xác thực hoặc chống gian lận. Không nhập dữ liệu cá nhân, tài liệu nội bộ, bí mật hoặc thông tin hạn chế vào ứng dụng/kho GitHub công khai.
-
-## V0.3
-- Giữ 10 dạng V0.1 và EXAM STUDIO V0.2; thêm image_point, audio_choice, video_choice, video_checkpoint (14 dạng). Kéo thả HTML5 cho sắp xếp, ghép nối, phân nhóm; nút lên/xuống hoặc select thay thế cho bàn phím/thiết bị không hỗ trợ kéo thả.
-- Bấm một tọa độ chuẩn hóa x,y trên ảnh, chấm đúng nếu nằm trong ít nhất một vùng chữ nhật đáp án; chưa hỗ trợ vẽ đa giác, khoanh tự do hoặc nhiều điểm.
-- Audio/video nhúng offline; mốc video dừng và mở câu hỏi khi currentTime >= checkpoint. Cho phép tua, không phải cơ chế chống gian lận; không đo mức độ xem liên tục. Video mẫu WebM 2 giây do FFmpeg tạo; ảnh PNG bốn ô màu và WAV tín hiệu do mã tự tạo; không sử dụng nội dung bên thứ ba.
-- 14 câu mẫu (10 cũ, 4 mới). Nút luyện tập 14 câu; có thể nhập 4 câu mẫu vào Studio dưới dạng nháp, duyệt thử nguồn giả lập. Thêm trường mô tả, nhúng tệp, mốc dừng và đáp án tọa độ. Chỉ nguồn synthetic được duyệt thử.
-- Media data URL tối đa 600.000 ký tự, tệp chọn tối đa 440.000 byte; PNG/JPEG/WebP, WAV/MP3/OGG, WebM/MP4. Kiểm tra MIME và magic bytes sơ bộ, không phải phân tích toàn bộ tệp hoặc quét mã độc. Khả năng phát phụ thuộc codec/trình duyệt. Câu đa phương tiện nhập JSON, TSV vẫn dành cho 10 dạng cũ. Gói JSON tối đa 2 triệu ký tự hoặc tệp 2 MB; dữ liệu nhúng và lịch sử có thể nhanh chóng vượt localStorage. Nếu lưu thất bại, giữ phiên và cảnh báo xuất gói nhỏ; không lưu nội dung thật.
-- Không xây dựng thư viện media dùng chung/tách tệp, kéo thả ảnh với ảnh, đánh dấu nhiều tọa độ, xử lý tình huống phân nhánh, LAN hay chống gian lận trong phiên bản này.
-- Danh mục 120 biến thể, 22 nguồn tham khảo; chưa sao chép code hoặc câu hỏi bên thứ ba.
-
+# ARMY EXAM V0.4 — SCENARIO EXAM
+Mở index.html trên trình duyệt; không cần mạng hay thư viện bên ngoài. Chỉ dữ liệu giả lập; không nhập hồ sơ cá nhân, bí mật hoặc tài liệu nội bộ. Kho GitHub công khai. Không phải phần mềm thi chính thức: đáp án nằm ở máy khách, duyệt thử và nhật ký không có xác thực.
+## V0.4
+- 17 cơ chế, 20 câu mẫu, gồm 6 câu nghiệp vụ tự biên soạn (2 tình huống, 2 biểu mẫu tổng hợp, 2 rà soát hồ sơ). Các ví dụ hành chính, tuyển quân, DQTV, chính sách chỉ minh họa số liệu/quy tắc hư cấu, không phải quy trình pháp lý.
+- scenario_branch: cây có hướng không chu trình, 2–40 nút, 2–8 lựa chọn/nút, kiểm tra nút không đến được, điểm tối đa theo đường đi tốt nhất, điểm từng quyết định và giải thích sau khi nộp. Chỉ đường đi hoàn chỉnh tới nút kết thúc mới hợp lệ; cho phép quay lại trong chế độ luyện tập.
+- form_fill: trường số (sai số, dấu chấm hoặc dấu phẩy thập phân), chữ (NFC, không phân biệt hoa thường), lựa chọn; trọng số từng trường; không chấm khi thiếu trường/đáp án không hợp lệ.
+- dossier_audit: phân loại phù hợp, có sai sót, cần xác minh; trọng số từng dòng; giải thích sau khi nộp.
+- Studio hỗ trợ nhập/soạn 17 loại; định nghĩa tình huống/biểu mẫu/bảng rà soát bằng JSON và cấu trúc mẫu. Chưa có trình vẽ cây kéo thả trực quan. Duyệt thử chỉ cho nguồn synthetic. Dữ liệu JSON, TSV chỉ dành 10 dạng V0.1. Lưu localStorage có giới hạn; xuất JSON sao lưu.
+- Giữ nguyên các tính năng V0.3: media nhúng giới hạn 600.000 ký tự, tệp chọn <=440.000 byte; 1 mốc video; HTML5 kéo thả có lựa chọn thay thế. Chưa kiểm tra codec/browser hoặc file đầy đủ. Không có thư viện media độc lập.
+- 120 biến thể trong catalog.json, 29 ánh xạ cơ chế nguyên mẫu, 22 nguồn tham khảo, không sao chép mã hoặc dữ liệu bên thứ ba.
 ## Kiểm thử
-Chạy `node tests.js`, `node studio-tests.js`, `node visual-tests.js` tại thư mục army-exam.
-Đã thực thi chính xác nội dung 3 tệp kiểm thử qua trình chạy JS CommonJS giả lập khi chuẩn bị commit: 43 kiểm tra logic V0.1, 62 kiểm tra Studio V0.2, 10 kiểm tra tương thích và 57 kiểm tra V0.3 = 172 kiểm tra đạt. 3 tệp UI qua kiểm tra cú pháp. Chưa chạy Node CLI, trình duyệt thực, thử codec, kéo thả thực tế, LAN hoặc đóng gói. 
+Chạy node tests.js, node studio-tests.js, node visual-tests.js, node scenario-tests.js. Đã thực thi nội dung 4 tệp kiểm thử qua trình chạy JS có CommonJS shim: 172 kiểm tra hồi quy + 67 kiểm tra V0.4 = 239 kiểm tra đạt. 4 tệp UI kiểm tra cú pháp. Chưa chạy Node CLI/trình duyệt thật, chưa kiểm thử kéo thả/codec, LAN, đóng gói hay bảo mật.
+## V0.5
+Dự kiến bộ máy hội thi, điểm theo vòng, điều hành người dẫn chương trình và trình chiếu trên một máy; chưa triển khai trong V0.4.

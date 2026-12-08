@@ -1,5 +1,5 @@
 {
-  "version": "0.3",
+  "version": "0.4",
   "date": "2026-12-08",
   "purpose": "research/demo only",
   "source_count": 22,
@@ -18,29 +18,35 @@
     "image_point",
     "audio_choice",
     "video_choice",
-    "video_checkpoint"
+    "video_checkpoint",
+    "scenario_branch",
+    "form_fill",
+    "dossier_audit"
   ],
-  "prototype_mapping_count": 22,
-  "demo_questions": 14,
-  "logic_tests_passed": 172,
-  "logic_tests_total": 172,
+  "prototype_mapping_count": 29,
+  "demo_questions": 20,
+  "logic_tests_passed": 239,
+  "logic_tests_total": 239,
   "browser_tests": "not_run",
   "lan_tests": "not_run",
   "third_party_content_copied": false,
   "official_exam_ready": false,
-  "studio_types": 14,
+  "studio_types": 17,
   "studio_tests_passed": 62,
   "studio_tests_total": 62,
-  "logic_test_note": "Executed all three exact JS test files in JS runtime using CommonJS shim; UI files syntax checked; Node CLI/real browser/LAN not run.",
+  "logic_test_note": "Executed 4 exact JS test files through CommonJS shim; 4 UI files syntax checked. Node CLI, real browser, media codecs, LAN not run.",
   "imports": [
     "JSON",
-    "TSV (legacy types only)"
+    "TSV (V0.1 legacy types only)"
   ],
   "approval": "synthetic-only local demo workflow",
   "storage": "localStorage best effort; not tamper-resistant",
   "visual_tests_passed": 57,
   "visual_tests_total": 57,
-  "legacy_retested": 115,
-  "ui_syntax_checks": 3,
-  "media": "embedded data URL, demo only; 600000 characters per media; signature check only"
+  "legacy_retested": 172,
+  "ui_syntax_checks": 4,
+  "media": "embedded data URL, demo only; 600000 characters per media; signature check only",
+  "scenario_demo_questions": 6,
+  "scenario_tests_passed": 67,
+  "scenario_tests_total": 67
 }

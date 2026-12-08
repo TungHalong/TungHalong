@@ -2,7 +2,8 @@
 const ExamStudio=(function makeStudio(){
   const clone=x=>JSON.parse(JSON.stringify(x)), plain=x=>x!==null&&typeof x==="object"&&!Array.isArray(x), norm=x=>x.normalize("NFC").trim().replace(/\s+/g," ").toLocaleLowerCase("vi"), nonempty=(x,max=5000)=>typeof x==="string"&&x.trim().length>0&&x.length<=max, unique=a=>new Set(a).size===a.length;
   const visual=typeof module!=="undefined"&&module.exports?require("./visual-core.js"):window.ExamVisual;
-  const types=["single","multi","tf","text","match","order","number","group","sjt","hotspot",...visual.types];
+  const scenario=typeof module!=="undefined"&&module.exports?require("./scenario-core.js"):window.ExamScenario;
+  const types=["single","multi","tf","text","match","order","number","group","sjt","hotspot",...visual.types,...scenario.types];
   const states=["draft","review","approved_demo","retired"];
   const safeId=x=>typeof x==="string"&&/^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$/.test(x)&&!["constructor","prototype","__proto__","toString","valueOf"].includes(x);
   const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
@@ -21,6 +22,7 @@ const ExamStudio=(function makeStudio(){
       const n=visual.normalize({...q,source:s.title.trim()});
       Object.assign(x,n);
     }
+    if(scenario.types.includes(q.type))Object.assign(x,scenario.normalize({...q,source:s.title.trim()}));
     const a=q.answer;
     const choice=()=>{if(!list(q.options)||q.options.length<2)fail("Cần ít nhất hai lựa chọn, mã không trùng.");x.options=q.options.map(o=>({id:o.id,label:o.label.trim()}));return x.options.map(o=>o.id)};
     switch(q.type){
@@ -100,7 +102,7 @@ const ExamStudio=(function makeStudio(){
     return lines.slice(1).map((line,i)=>{try{
       const cells=line.split("\t");if(cells.length!==headers.length)fail("Sai số cột.");
       const r=Object.fromEntries(headers.map((k,j)=>[k,cells[j]]));
-      if(visual.types.includes(r.type))fail("Câu đa phương tiện phải nhập qua gói JSON.");
+      if(visual.types.includes(r.type)||scenario.types.includes(r.type))fail("Câu đa phương tiện/thực hành phải nhập qua gói JSON.");
       const q={id:r.id,type:r.type,prompt:r.prompt,answer:parse(r.answer,"answer"),explanation:r.explanation,maxPoints:r.maxPoints.trim()?Number(r.maxPoints):NaN};
       if(r.options)q.options=parse(r.options,"options");
       if(r.items)q.items=parse(r.items,"items");
