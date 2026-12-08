@@ -17,8 +17,8 @@
  const phases={draft:"Nháp",review:"Chờ duyệt",approved_demo:"Đã duyệt thử",retired:"Ngừng sử dụng"};
  const labels={single:"Một đáp án",multi:"Nhiều đáp án",tf:"Đúng/sai",text:"Trả lời ngắn",match:"Ghép nối",order:"Sắp xếp",number:"Tính toán",group:"Phân nhóm",sjt:"Phán đoán",hotspot:"Vùng văn bản",image_point:"Bấm tọa độ ảnh",audio_choice:"Nghe âm thanh",video_choice:"Xem video",video_checkpoint:"Video dừng hỏi",scenario_branch:"Tình huống phân nhánh",form_fill:"Hoàn thiện biểu mẫu",dossier_audit:"Rà soát hồ sơ"};
  const difficulties={easy:"Dễ",medium:"Trung bình",hard:"Khó"},competencies={recall:"Nhận biết",understand:"Thông hiểu",apply:"Vận dụng"};
- function practice(bank){if(!bank.length)throw Error("Chưa có câu hỏi được duyệt thử.");if(!bank.every(E.validate))throw Error("Có câu hỏi không tương thích bộ máy thi.");window.startPractice(bank);root.hidden=true;app.hidden=false;notice.textContent="";}
- function openStudio(){window.VisualUI.pauseAll();app.hidden=true;root.hidden=false;render()}
+ function practice(bank){if(!bank.length)throw Error("Chưa có câu hỏi được duyệt thử.");if(!bank.every(E.validate))throw Error("Có câu hỏi không tương thích bộ máy thi.");window.ExamShowUI.hide();window.startPractice(bank);root.hidden=true;app.hidden=false;notice.textContent="";}
+ function openStudio(){window.ExamShowUI.hide();window.VisualUI.pauseAll();app.hidden=true;root.hidden=false;render()}
  document.getElementById("nav-studio").onclick=openStudio;
  document.getElementById("nav-demo").onclick=()=>exec(()=>practice(window.DEMO_BANK));
  document.getElementById("nav-visual").onclick=()=>exec(()=>practice([...window.DEMO_BANK,...window.VISUAL_DEMOS]));
