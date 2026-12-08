@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "date": "2026-12-08",
+  "purpose": "research/demo only",
+  "source_count": 20,
+  "question_catalog_count": 120,
+  "engine_types": [
+    "single",
+    "multi",
+    "tf",
+    "text",
+    "match",
+    "order",
+    "number",
+    "group",
+    "sjt",
+    "hotspot"
+  ],
+  "prototype_mapping_count": 16,
+  "demo_questions": 10,
+  "logic_tests_passed": 43,
+  "logic_tests_total": 43,
+  "browser_tests": "not_run",
+  "lan_tests": "not_run",
+  "third_party_content_copied": false,
+  "official_exam_ready": false
+}

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "F001",
+    "group": "Trắc nghiệm",
+    "name": "Một đáp án",
+    "engine": "single",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F002",
+    "group": "Trắc nghiệm",
+    "name": "Nhiều đáp án",
+    "engine": "multi",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F003",
+    "group": "Trắc nghiệm",
+    "name": "Đúng sai",
+    "engine": "tf",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F004",
+    "group": "Trắc nghiệm",
+    "name": "Đúng sai nhiều ý",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F005",
+    "group": "Trắc nghiệm",
+    "name": "Tìm nhận định sai",
+    "engine": "single",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F006",
+    "group": "Trắc nghiệm",
+    "name": "Chọn phù hợp nhất",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F007",
+    "group": "Trắc nghiệm",
+    "name": "Chọn ít phù hợp nhất",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F008",
+    "group": "Trắc nghiệm",
+    "name": "Chọn số lượng quy định",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F009",
+    "group": "Trắc nghiệm",
+    "name": "Theo tài liệu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F010",
+    "group": "Trắc nghiệm",
+    "name": "Liên hoàn",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F011",
+    "group": "Văn bản",
+    "name": "Điền từ",
+    "engine": "text",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F012",
+    "group": "Văn bản",
+    "name": "Điền cụm từ",
+    "engine": "text",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F013",
+    "group": "Văn bản",
+    "name": "Điền nhiều chỗ trống",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F014",
+    "group": "Văn bản",
+    "name": "Hoàn thiện câu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F015",
+    "group": "Văn bản",
+    "name": "Trả lời ngắn",
+    "engine": "text",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F016",
+    "group": "Văn bản",
+    "name": "Tự luận",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F017",
+    "group": "Văn bản",
+    "name": "Tóm tắt",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F018",
+    "group": "Văn bản",
+    "name": "Giải thích thuật ngữ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F019",
+    "group": "Văn bản",
+    "name": "Tìm lỗi chính tả",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F020",
+    "group": "Văn bản",
+    "name": "Sửa lỗi nội dung",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F021",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Ghép hai cột",
+    "engine": "match",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F022",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Ghép nhiều cột",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F023",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Ghép chữ và hình",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F024",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Ghép hình và hình",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F025",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Phân nhóm",
+    "engine": "group",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F026",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Phân nhóm nhiều cấp",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F027",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Kéo từ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F028",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Sắp xếp câu",
+    "engine": "order",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F029",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Sắp xếp ảnh",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F030",
+    "group": "Kéo thả và sắp xếp",
+    "name": "Sắp xếp quy trình",
+    "engine": "order",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F031",
+    "group": "Hình ảnh",
+    "name": "Nhận diện ảnh",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F032",
+    "group": "Hình ảnh",
+    "name": "Chọn ảnh đúng",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F033",
+    "group": "Hình ảnh",
+    "name": "Tìm lỗi trong ảnh",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F034",
+    "group": "Hình ảnh",
+    "name": "Đánh dấu một vùng",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F035",
+    "group": "Hình ảnh",
+    "name": "Đánh dấu nhiều vùng",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F036",
+    "group": "Hình ảnh",
+    "name": "Khoanh vùng",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F037",
+    "group": "Hình ảnh",
+    "name": "Chú thích",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F038",
+    "group": "Hình ảnh",
+    "name": "So sánh ảnh",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F039",
+    "group": "Hình ảnh",
+    "name": "Nhận diện ảnh che khuất",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F040",
+    "group": "Hình ảnh",
+    "name": "Ghép mảnh",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F041",
+    "group": "Âm thanh",
+    "name": "Nhận diện",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F042",
+    "group": "Âm thanh",
+    "name": "Nghe câu hỏi",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F043",
+    "group": "Âm thanh",
+    "name": "Nghe chọn đáp án",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F044",
+    "group": "Âm thanh",
+    "name": "Nghe điền khuyết",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F045",
+    "group": "Âm thanh",
+    "name": "Nghe ghi chép",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F046",
+    "group": "Âm thanh",
+    "name": "Nghe tìm lỗi",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F047",
+    "group": "Âm thanh",
+    "name": "Nghe tóm tắt",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F048",
+    "group": "Âm thanh",
+    "name": "Ghi âm",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F049",
+    "group": "Âm thanh",
+    "name": "Phân tích tình huống",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F050",
+    "group": "Âm thanh",
+    "name": "Đối chiếu văn bản",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F051",
+    "group": "Video",
+    "name": "Xem trả lời",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F052",
+    "group": "Video",
+    "name": "Dừng video hỏi",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F053",
+    "group": "Video",
+    "name": "Tìm thời điểm sai",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F054",
+    "group": "Video",
+    "name": "Nhận diện hành vi",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F055",
+    "group": "Video",
+    "name": "Phân tích trình tự",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F056",
+    "group": "Video",
+    "name": "Chọn đoạn đúng",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F057",
+    "group": "Video",
+    "name": "Sắp xếp đoạn",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F058",
+    "group": "Video",
+    "name": "Đối chiếu video",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F059",
+    "group": "Video",
+    "name": "Ghi hình",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F060",
+    "group": "Video",
+    "name": "Trình bày video",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F061",
+    "group": "Tình huống",
+    "name": "Chọn cách xử lý",
+    "engine": "sjt",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F062",
+    "group": "Tình huống",
+    "name": "Chọn cách không phù hợp",
+    "engine": "sjt",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F063",
+    "group": "Tình huống",
+    "name": "Xếp hạng phương án",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F064",
+    "group": "Tình huống",
+    "name": "Đánh giá phương án",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F065",
+    "group": "Tình huống",
+    "name": "Nhiều bước",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F066",
+    "group": "Tình huống",
+    "name": "Phân nhánh",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F067",
+    "group": "Tình huống",
+    "name": "Theo vai trò",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F068",
+    "group": "Tình huống",
+    "name": "Kèm tài liệu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F069",
+    "group": "Tình huống",
+    "name": "Tìm căn cứ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F070",
+    "group": "Tình huống",
+    "name": "Đề xuất phương án",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F071",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Loại văn bản",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F072",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Chọn căn cứ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F073",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Chọn thẩm quyền",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F074",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Sửa thể thức",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F075",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Sửa bố cục",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F076",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Hoàn thiện biểu mẫu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F077",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Soạn báo cáo",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F078",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Soạn kế hoạch hành chính",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F079",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Soạn quyết định",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F080",
+    "group": "Nghiệp vụ văn bản",
+    "name": "Kiểm tra hồ sơ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F081",
+    "group": "Số liệu",
+    "name": "Tính toán",
+    "engine": "number",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F082",
+    "group": "Số liệu",
+    "name": "Điền bảng",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F083",
+    "group": "Số liệu",
+    "name": "Đối chiếu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F084",
+    "group": "Số liệu",
+    "name": "Tìm sai số",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F085",
+    "group": "Số liệu",
+    "name": "Lập bảng",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F086",
+    "group": "Số liệu",
+    "name": "Tính tỷ lệ",
+    "engine": "number",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F087",
+    "group": "Số liệu",
+    "name": "Đọc biểu đồ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F088",
+    "group": "Số liệu",
+    "name": "Lập biểu đồ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F089",
+    "group": "Số liệu",
+    "name": "Tham số ngẫu nhiên",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F090",
+    "group": "Số liệu",
+    "name": "Kiểm tra nhất quán",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F091",
+    "group": "Logic",
+    "name": "Tìm quy luật",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F092",
+    "group": "Logic",
+    "name": "Tìm khác biệt",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F093",
+    "group": "Logic",
+    "name": "Suy luận",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F094",
+    "group": "Logic",
+    "name": "Loại trừ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F095",
+    "group": "Logic",
+    "name": "Sắp xếp thời gian",
+    "engine": "order",
+    "status": "prototype_mapping"
+  },
+  {
+    "id": "F096",
+    "group": "Logic",
+    "name": "Hoàn thiện sơ đồ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F097",
+    "group": "Logic",
+    "name": "Sơ đồ quan hệ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F098",
+    "group": "Logic",
+    "name": "Sơ đồ tư duy",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F099",
+    "group": "Logic",
+    "name": "Phân tích hồ sơ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F100",
+    "group": "Logic",
+    "name": "Lựa chọn kết luận",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F101",
+    "group": "Trò chơi",
+    "name": "Ô chữ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F102",
+    "group": "Trò chơi",
+    "name": "Tìm từ ẩn",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F103",
+    "group": "Trò chơi",
+    "name": "Lật thẻ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F104",
+    "group": "Trò chơi",
+    "name": "Mở ô bí mật",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F105",
+    "group": "Trò chơi",
+    "name": "Ghép từ khóa",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F106",
+    "group": "Trò chơi",
+    "name": "Vượt chướng ngại vật",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F107",
+    "group": "Trò chơi",
+    "name": "Mê cung",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F108",
+    "group": "Trò chơi",
+    "name": "Đuổi hình bắt chữ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F109",
+    "group": "Trò chơi",
+    "name": "Trí nhớ hình ảnh",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F110",
+    "group": "Trò chơi",
+    "name": "Vòng quay",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F111",
+    "group": "Thực hành số",
+    "name": "Nhập dữ liệu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F112",
+    "group": "Thực hành số",
+    "name": "Tìm kiếm tài liệu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F113",
+    "group": "Thực hành số",
+    "name": "Tra cứu pháp luật",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F114",
+    "group": "Thực hành số",
+    "name": "Quản lý tệp",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F115",
+    "group": "Thực hành số",
+    "name": "Định dạng văn bản",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F116",
+    "group": "Thực hành số",
+    "name": "Bảng tính",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F117",
+    "group": "Thực hành số",
+    "name": "Trình chiếu",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F118",
+    "group": "Thực hành số",
+    "name": "Phần mềm nghiệp vụ",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F119",
+    "group": "Thực hành số",
+    "name": "An toàn thông tin",
+    "engine": null,
+    "status": "research_only"
+  },
+  {
+    "id": "F120",
+    "group": "Thực hành số",
+    "name": "Nộp sản phẩm",
+    "engine": null,
+    "status": "research_only"
+  }
+]

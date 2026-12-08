@@ -1,0 +1,142 @@
+[
+  {
+    "name": "TCExam",
+    "url": "https://github.com/tecnickcom/tcexam",
+    "license_note": "README: AGPL-3.0-or-later; API NOASSERTION",
+    "scope": "Quản lý thi, tạo mã đề, xuất kết quả",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "Moodle",
+    "url": "https://github.com/moodle/moodle",
+    "license_note": "GPL-3.0 (API)",
+    "scope": "Ngân hàng câu hỏi",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "H5P Drag Question",
+    "url": "https://github.com/h5p/h5p-drag-question",
+    "license_note": "README MIT; API chưa nhận diện",
+    "scope": "Kéo thả",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "H5P Branching",
+    "url": "https://github.com/h5p/h5p-branching-scenario",
+    "license_note": "README MIT; API chưa nhận diện",
+    "scope": "Tình huống phân nhánh",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "H5P Video",
+    "url": "https://github.com/h5p/h5p-interactive-video",
+    "license_note": "MIT (API)",
+    "scope": "Video tương tác",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "QTI Player",
+    "url": "https://github.com/amp-up-io/qti3-item-player",
+    "license_note": "MIT (API)",
+    "scope": "Chuẩn QTI 3",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "SI",
+    "url": "https://github.com/VladimirKhil/SI",
+    "license_note": "MIT (API)",
+    "scope": "Điều hành hội thi",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "Multibuzzer",
+    "url": "https://github.com/wsun/multibuzzer",
+    "license_note": "MIT (API)",
+    "scope": "Bấm chuông",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "GDQPAN Quiz",
+    "url": "https://github.com/huynhlethienloc181210-hue/GDQPAN_QUIZ",
+    "license_note": "Chưa xác định; không sao chép dữ liệu",
+    "scope": "Tệp questions.json: 5 bộ đề x 50 bản ghi; chưa kiểm tra nội dung hoặc trùng lặp",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "PDF2CBT",
+    "url": "https://github.com/TheMoonVyy/pdf2cbt",
+    "license_note": "AGPL-3.0 (API)",
+    "scope": "Số hóa đề PDF",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "catsim",
+    "url": "https://github.com/douglasrizzo/catsim",
+    "license_note": "BSD-3-Clause (API)",
+    "scope": "Thi thích ứng, cần hiệu chuẩn",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "OMRChecker",
+    "url": "https://github.com/Udayraj123/OMRChecker",
+    "license_note": "MIT (API)",
+    "scope": "Chấm phiếu giấy",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "E104A-H2-HVHC",
+    "url": "https://github.com/e104a/E104A-H2-HVHC",
+    "license_note": "Chưa xác định",
+    "scope": "Tham khảo cấu trúc thi; không lấy dữ liệu",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "Moodle Offline Quiz",
+    "url": "https://github.com/academic-moodle-cooperation/moodle-mod_offlinequiz",
+    "license_note": "README GPL v3+",
+    "scope": "Thi giấy, chấm phiếu",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "Situational Judgement Tests",
+    "url": "https://github.com/martinmphil/judgement_tests",
+    "license_note": "Chưa xác định",
+    "scope": "Chọn tốt nhất và kém phù hợp nhất",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "PixelsCamp Quiz Stage",
+    "url": "https://github.com/PixelsCamp/pixelscamp-quiz-stage",
+    "license_note": "Chưa xác định",
+    "scope": "Điều hành hội trường",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "Crossword Materia",
+    "url": "https://github.com/ucfopen/crossword-materia-widget",
+    "license_note": "Chưa xác định",
+    "scope": "Ô chữ",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "Numbas",
+    "url": "https://github.com/numbas/Numbas",
+    "license_note": "Chưa xác định",
+    "scope": "Bài tính toán",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "GIFT Parser",
+    "url": "https://github.com/rgmf/pygiftparser",
+    "license_note": "Chưa xác định",
+    "scope": "Nhập đề GIFT",
+    "policy": "reference_only_no_code_or_data_copied"
+  },
+  {
+    "name": "Safe Exam Browser",
+    "url": "https://github.com/SafeExamBrowser/seb-win-refactoring",
+    "license_note": "Chưa xác định",
+    "scope": "Môi trường thi hạn chế",
+    "policy": "reference_only_no_code_or_data_copied"
+  }
+]
