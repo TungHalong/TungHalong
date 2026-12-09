@@ -66,11 +66,15 @@ export const policy = (() => {
  function apply(state,c,d){
   date(d);const s=init(clone(state)),p=s.policy;assert(c.synthetic===true,"Synthetic configuration only");
   if(c.type==="policy_import"){
-   assert(!p.versions.some(v=>v.status==="draft"),"Discard or confirm existing draft");assert(p.versions.length<30,"Version limit; archive required");const pack=validate(c.pack);p.versions.push({id:"P"+p.next++,status:"draft",created:d,pack});
+   assert(!p.versions.some(v=>v.status==="draft"),"Discard or confirm existing draft");assert(p.versions.length<30,"Version limit; archive required");const pack=validate(c.pack);p.versions.push({id:"P"+p.next++,status:"draft",revision:1,created:d,pack});
+  }else if(c.type==="policy_replace_draft"){
+   const v=p.versions.find(x=>x.id===c.id&&x.status==="draft");assert(v,"Draft missing");
+   assert(c.expectedRevision===(v.revision??1),"Draft changed; reload");
+   v.pack=validate(c.pack);v.revision=(v.revision??1)+1;v.updated=d;
   }else if(c.type==="policy_discard"){
    const v=p.versions.find(x=>x.id===c.id&&x.status==="draft");assert(v,"Draft missing");v.status="discarded";v.ref=text(c.ref);
   }else if(c.type==="policy_confirm"){
-   const v=p.versions.find(x=>x.id===c.id&&x.status==="draft"),m=month(c.effective);assert(v,"Draft missing");assert(m>=d.slice(0,7)&&!p.versions.some(x=>x.status==="confirmed_demo"&&x.effective>=m)&&!p.bindings.some(x=>x.month>=m)&&!s.closed.some(x=>x>=m)&&!s.review?.snapshots?.some(x=>x.month>=m),"Retroactive/locked version");v.pack=validate(v.pack);v.status="confirmed_demo";v.effective=m;v.ref=text(c.ref);v.confirmedDay=d;
+   const v=p.versions.find(x=>x.id===c.id&&x.status==="draft"),m=month(c.effective);assert(v,"Draft missing");assert(c.expectedRevision===undefined||c.expectedRevision===(v.revision??1),"Draft changed; reload");assert(m>=d.slice(0,7)&&!p.versions.some(x=>x.status==="confirmed_demo"&&x.effective>=m)&&!p.bindings.some(x=>x.month>=m)&&!s.closed.some(x=>x>=m)&&!s.review?.snapshots?.some(x=>x.month>=m),"Retroactive/locked version");v.pack=validate(v.pack);v.status="confirmed_demo";v.effective=m;v.ref=text(c.ref);v.confirmedDay=d;
   }else if(c.type==="policy_bind"){
    const m=month(c.month),v=active(s,m);assert(m>=d.slice(0,7)&&v&&!bound(s,m)&&!locked(s,m),"Period cannot be bound");assert(!s.kpi?.baselines?.some(x=>x.month===m)&&!s.kpi?.weeks?.some(x=>x.month===m)&&!s.snapshots.some(x=>x.month===m),"Plan already locked");p.bindings.push({month:m,version:v.id,ref:text(c.ref),day:d});
   }else if(c.type==="policy_link"){
