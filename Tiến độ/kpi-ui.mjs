@@ -11,7 +11,26 @@ export function mountKPI({getState,getMonth,getDay,mutate,download,show,selectTa
   $('trendRows').replaceChildren();
   $('trendNote').textContent=comparison.previous+' → '+m+(comparison.rows.length?' · Số nhiệm vụ đạt / tổng số.':' · Cần hai bản chốt tháng liền nhau cùng phiên bản chỉ số.');
   const display=x=>x.total ? x.count+'/'+x.total+' · '+fmt(x.percent) : '0/0 · Không áp dụng';
-  for(const item of comparison.rows)row($('trendRows'),[item.label,display(item.before),display(item.after),item.points===null?'—':String(item.points)]);
+  for(const item of comparison.rows){
+   const tr=row($('trendRows'),[item.label,display(item.before),display(item.after),item.points===null?'—':String(item.points)]);
+   for(const [column,tasks] of [[1,item.beforeTasks],[2,item.afterTasks]]){
+    const cell=tr.children[column];
+    if(!tasks){cell.append(el('small',' · Bản chốt thiếu chi tiết để đối chiếu'));continue}
+    if(!tasks.length)continue;
+    const details=el('details');
+    details.append(el('summary','Xem '+tasks.length+' nhiệm vụ'));
+    details.ontoggle=()=>{
+     if(!details.open||details.children.length>1)return;
+     const list=el('ul');
+     for(const task of tasks){
+      const dates=[task.deadline&&'hạn '+task.deadline,task.observed&&'ghi nhận '+task.observed].filter(Boolean);
+      list.append(el('li',[task.id,task.title,task.met?'Đạt':'Chưa đạt',...dates].filter(Boolean).join(' · ')));
+     }
+     details.append(list);
+    };
+    cell.append(details);
+   }
+  }
   $('kpiCards').replaceChildren();$('kpiWeeks').replaceChildren();$('kpiQueue').replaceChildren();$('kpiKinds').replaceChildren();
   $('kpiBaseline').disabled=r.locked||r.baselineLocked||!r.baselineCount;
   $('kpiWeekSave').disabled=r.locked||!r.baselineLocked;

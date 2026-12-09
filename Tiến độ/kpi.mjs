@@ -57,31 +57,54 @@ export const kpi = (function makeKPI(core,forms){
   const taskRates={version:1,asOf:d,baseline:countRate(baseDone.length,items.length),
    extra:countRate(extra.filter(t=>done(t,d)).length,extra.length),
    original:deadlineCounts(ts,d,t=>t.original.due),current:deadlineCounts(ts,d,t=>t.due)};
-  return {month:m,day:d,taskRates,baselineLocked:!!base,baselineRef:base?.ref??null,baselineCount:items.length,baselineWeight:w/100,baselineAcceptedPct:pct(sum(baseDone,x=>x.weight),w),baselineVerifiedPct:pct(sum(items,x=>{const t=get(x);return t&&t.stage!=="canceled"?x.weight*verified(t.milestones,d)/100:0}),w),baselineCanceled:canceled.length,baselineCanceledWeight:sum(canceled,x=>x.weight)/100,drafts:all.filter(t=>t.stage==="draft").length,operational:summary(ts,d),byKind,weeks:weeks(m).map(x=>{
+  return {month:m,day:d,baselineIds:items.map(x=>x.id),canceledRows:approved.filter(t=>t.stage==="canceled").map(t=>({id:t.id,title:t.title,kind:t.kind,accepted:null})),taskRates,baselineLocked:!!base,baselineRef:base?.ref??null,baselineCount:items.length,baselineWeight:w/100,baselineAcceptedPct:pct(sum(baseDone,x=>x.weight),w),baselineVerifiedPct:pct(sum(items,x=>{const t=get(x);return t&&t.stage!=="canceled"?x.weight*verified(t.milestones,d)/100:0}),w),baselineCanceled:canceled.length,baselineCanceledWeight:sum(canceled,x=>x.weight)/100,drafts:all.filter(t=>t.stage==="draft").length,operational:summary(ts,d),byKind,weeks:weeks(m).map(x=>{
    const review=s.kpi.weeks.find(y=>y.month===m&&y.week===x.id);
    return {...x,planPct:pct(sum(items,t=>t.weight*planned(t.milestones,x.end)/100),w),review:review?cp(review):null};
   }),queue:queue(s,m,d),rows:ts.map(t=>({id:t.id,title:t.title,kind:t.kind,due:t.due,originalDue:t.original.due,weight:weight(t)/100,planned:planned(t.milestones,d),verified:verified(t.milestones,d),status:core.status(t,d),submitted:t.submission?.day??null,accepted:t.accepted?.day??null}))};
+ }
+ function taskDetail(snapshot,key,rate){
+  if(!Array.isArray(snapshot.rows))return null;
+  const [group,event]=key.split(".");
+  const detail=[];
+  const candidates=event?snapshot.rows:snapshot.rows.concat(snapshot.canceledRows??[]);
+  const baseline=new Set(snapshot.baselineIds??[]);
+  for(const task of candidates){
+   let deadline=null,observed;
+   if(event){
+    deadline=group==="original"?task.originalDue:task.due;
+    if(!deadline||deadline>snapshot.day)continue;
+    observed=task[event];
+   }else{
+    if(group==="baseline" ? !baseline.has(task.id) : task.kind!=="extra")continue;
+    observed=task.accepted;
+   }
+   detail.push({id:task.id,title:task.title,deadline,observed:observed??null,
+    met:Boolean(observed && observed<=(deadline??snapshot.day))});
+  }
+  if(detail.length!==rate.total || detail.filter(x=>x.met).length!==rate.count)return null;
+  return detail;
  }
  function compareMonths(state, selected){
   month(selected);
   const [year,number]=selected.split("-").map(Number);
   const previous=number===1 ? (year-1)+"-12" : year+"-"+String(number-1).padStart(2,"0");
-  const ratesFor=period=>state.kpi?.months.find(item=>item.month===period)?.data?.taskRates;
+  const snapshotFor=period=>state.kpi?.months.find(item=>item.month===period)?.data;
+  const ratesFor=period=>snapshotFor(period)?.taskRates;
   const currentRates=ratesFor(selected), previousRates=ratesFor(previous);
   const rows=[];
   if(currentRates?.version===1 && previousRates?.version===1){
    const measures=[
-    ["KPI-08 · Nghiệm thu kế hoạch gốc",r=>r.baseline],
-    ["KPI-09 · Nghiệm thu phát sinh",r=>r.extra],
-    ["KPI-12 · Nộp đúng hạn gốc",r=>r.original.submitted],
-    ["KPI-12 · Nộp đúng hạn hiện hành",r=>r.current.submitted],
-    ["KPI-13 · Nghiệm thu đúng hạn gốc",r=>r.original.accepted],
-    ["KPI-13 · Nghiệm thu đúng hạn hiện hành",r=>r.current.accepted]
+    ["KPI-08 · Nghiệm thu kế hoạch gốc","baseline",r=>r.baseline],
+    ["KPI-09 · Nghiệm thu phát sinh","extra",r=>r.extra],
+    ["KPI-12 · Nộp đúng hạn gốc","original.submitted",r=>r.original.submitted],
+    ["KPI-12 · Nộp đúng hạn hiện hành","current.submitted",r=>r.current.submitted],
+    ["KPI-13 · Nghiệm thu đúng hạn gốc","original.accepted",r=>r.original.accepted],
+    ["KPI-13 · Nghiệm thu đúng hạn hiện hành","current.accepted",r=>r.current.accepted]
    ];
-   for(const [label,read] of measures){
+   for(const [label,key,read] of measures){
     const before=read(previousRates),after=read(currentRates);
     const points=before.total && after.total ? Math.round((after.percent-before.percent)*100)/100 : null;
-    rows.push({label,before:cp(before),after:cp(after),points});
+    rows.push({label,before:cp(before),after:cp(after),beforeTasks:taskDetail(snapshotFor(previous),key,before),afterTasks:taskDetail(snapshotFor(selected),key,after),points});
    }
   }
   return {previous,selected,rows};
