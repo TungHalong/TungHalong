@@ -52,7 +52,40 @@ export function mountPolicy({getState,getMonth,getDay,mutate,show,download}){
  const syncPanel=el("div"),syncStatus=el("p"),syncRows=el("div");syncPanel.append(el("h3","Liên thông theo phiên bản đã gắn"),syncStatus,syncRows);
  actions.append(button("Kiểm tra và so sánh",()=>{syncName();const p=policy.validate(pack);const v=getState().policy.versions.filter(x=>x.status==="confirmed_demo").at(-1);preview.textContent=JSON.stringify(policy.diff(v?.pack??null,p),null,2)}),button("Lưu gói nháp",async()=>{syncName();const p=policy.validate(pack);const cmd=base?{type:"policy_replace_draft",id:base.id,expectedRevision:base.revision,pack:p}:{type:"policy_import",pack:p};if(await mutate({...cmd,synthetic:true})){const v=draft();setPack(v.pack,{id:v.id,revision:v.revision??1})}}),button("Xuất JSON",()=>{syncName();download("policy-demo.json",JSON.stringify(policy.validate(pack),null,2),"application/json")}),button("Xác nhận thử nghiệm",async()=>{if(rowDirty||dirty||!base)throw Error("Lưu và mở bản nháp trước");if(await mutate({type:"policy_confirm",id:base.id,expectedRevision:base.revision,effective:effective.value,ref:ref.value,synthetic:true})){setPack(blank(),null)}}),button("Hủy bản nháp đã lưu",async()=>{const v=draft();if(!v||!confirm("Hủy bản nháp và các chỉnh sửa chưa lưu?"))return;if(await mutate({type:"policy_discard",id:v.id,ref:ref.value,synthetic:true})){setPack(blank(),null)}}),button("Gắn phiên bản vào tháng",()=>mutate({type:"policy_bind",month:getMonth(),ref:ref.value,synthetic:true})),button("Xuất kết quả tháng",()=>download("policy-results-"+getMonth()+".json",JSON.stringify(policy.report(getState(),getMonth(),getDay()),null,2),"application/json")));
  syncPanel.append(button("Xem trước đồng bộ",()=>{const r=policy.previewSync(getState(),getMonth(),getDay());show("Dự kiến: "+r.created+" mới, "+r.updated+" cập nhật, "+r.skipped+" giữ nguyên.")}),button("Xác nhận đồng bộ",async()=>{const m=getMonth(),r=policy.previewSync(getState(),m,getDay());if(!confirm("Đồng bộ "+r.created+" mới, "+r.updated+" cập nhật?"))return;await mutate({type:"policy_sync",month:m,ref:ref.value,synthetic:true})}));
- root.append(el("h2","Quản trị cấu hình nghiệp vụ — DEMO"),el("p","Chỉ dữ liệu giả lập. Không tự chấm điểm hoặc xếp loại cá nhân."),status,history,toolbar,label("Nhập gói JSON",file),label("Tên gói",name),label("Danh mục",tabs),listing,editor,label("Tháng áp dụng",effective),label("Căn cứ xác nhận",ref),actions,preview,syncPanel);
+ const importPanel=el("fieldset"),scanFile=el("input"),scanConsent=el("input"),scanOutput=el("div"),scanId=el("input"),scanTitle=el("input"),scanDomain=el("select"),scanSource=el("select"),scanScope=choose([["collective","Tập thể"],["individual","Cá nhân"]],"collective");
+ scanFile.type="file";scanFile.accept=".docx,.xlsx,.pdf";scanConsent.type="checkbox";
+ scanId.placeholder="Mã mẫu mới (a-z, 0-9, _)";scanTitle.placeholder="Tên biểu mẫu";
+ let scanReport=null,scanChoices=[],scanGeneration=0;
+ function clearScan(){scanGeneration++;scanReport=null;scanChoices=[];scanOutput.replaceChildren()}
+ scanFile.onchange=clearScan;scanConsent.onchange=()=>{if(!scanConsent.checked)clearScan()};
+ function fillScanOptions(){for(const [control,key] of [[scanDomain,"domains"],[scanSource,"sources"]]){const old=control.value;control.replaceChildren();const empty=el("option","— Chọn —");empty.value="";control.append(empty);for(const x of pack?.[key]??[]){const o=el("option",x.name||x.number);o.value=x.id;control.append(o)}control.value=old;if(!control.value)control.value=""}}
+ async function scanTemplate(){
+  if(!scanConsent.checked)throw Error("Chỉ quét tài liệu giả lập; cần xác nhận.");
+  const file=scanFile.files[0];if(!file||!file.size||file.size>2*1024*1024)throw Error("Chọn tệp tối đa 2 MiB.");
+  const kind=file.name.split(".").pop().toLowerCase();if(!["docx","xlsx","pdf"].includes(kind))throw Error("Định dạng không hỗ trợ.");
+  clearScan();const generation=scanGeneration;
+  const bytes=new Uint8Array(await file.arrayBuffer());let binary="";for(let i=0;i<bytes.length;i+=16384)binary+=String.fromCharCode(...bytes.subarray(i,i+16384));
+  const response=await fetch("/api/template/scan",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({synthetic:true,kind,data:btoa(binary)})});
+  const result=await response.json();if(!response.ok)throw Error(result.error||"Không quét được mẫu.");
+  if(generation!==scanGeneration||!scanConsent.checked||scanFile.files[0]!==file)return;
+  if(result.status!=="draft_unverified"||!Array.isArray(result.candidates)||result.candidates.length>100||!/^[a-f0-9]{64}$/.test(result.sha256))throw Error("Báo cáo không hợp lệ.");
+  scanReport=result;scanOutput.append(el("p","SHA-256: "+result.sha256));
+  for(const warning of result.warnings??[])scanOutput.append(el("p",String(warning)));
+  for(const c of result.candidates){const row=el("div");row.className="fields";const pick=el("input");pick.type="checkbox";const title=el("input");title.value=c.label;row.append(label("Chọn trường",pick),label("Tên trường",title),el("p",c.key+" · "+c.kind+" · "+c.locations.join(", ")));scanOutput.append(row);scanChoices.push({candidate:c,pick,title})}
+  fillScanOptions();show("Đã nhận diện "+scanChoices.length+" trường đề xuất; đối chiếu mẫu gốc trước khi chọn.");
+ }
+ function addImportedTemplate(){
+  requireRow();if(!scanConsent.checked||!scanReport||!pack)throw Error("Quét và đối chiếu mẫu trước.");
+  const selectedFields=scanChoices.filter(x=>x.pick.checked).map(x=>({key:x.candidate.key,label:x.title.value,section:"Thông tin",subsection:"Trường đề xuất",type:"text",required:false,options:[]}));
+  if(!selectedFields.length)throw Error("Chọn ít nhất một trường.");
+  const template={id:scanId.value.trim(),name:scanTitle.value.trim(),source:scanSource.value,scope:scanScope.value,domain:scanDomain.value,criteria:[],fields:selectedFields};
+  if(pack.templates.some(x=>x.id===template.id))throw Error("Mã mẫu đã tồn tại; không ghi đè.");
+  const next=cp(pack);next.name=name.value;next.templates.push(template);policy.validate(next);
+  if(!confirm("Đã đối chiếu các trường đã chọn với mẫu gốc? Chỉ thêm vào bản nháp."))return;
+  pack=next;dirty=true;table="templates";tabs.value=table;selected=template.id;drawList();renderEditor();show("Đã thêm mẫu vào bản nháp. Điều chỉnh kiểu trường và lưu gói; chưa xác nhận áp dụng.");
+ }
+ importPanel.append(el("legend","Nhập mẫu Office / PDF — DEMO"),label("Tài liệu giả lập",scanFile),label("Xác nhận chỉ sử dụng tài liệu giả lập",scanConsent),button("Quét mẫu",scanTemplate),scanOutput,label("Mã mẫu mới",scanId),label("Tên mẫu",scanTitle),button("Làm mới danh mục lựa chọn",fillScanOptions),label("Chuyên ngành",scanDomain),label("Căn cứ",scanSource),label("Phạm vi",scanScope),button("Thêm mẫu đã đối chiếu vào bản nháp",addImportedTemplate),button("Xuất báo cáo nhận diện",()=>{if(!scanReport||!scanConsent.checked)throw Error("Chưa quét mẫu.");download("template-discovery-demo.json",JSON.stringify(scanReport,null,2),"application/json")}));
+ root.append(el("h2","Quản trị cấu hình nghiệp vụ — DEMO"),el("p","Chỉ dữ liệu giả lập. Không tự chấm điểm hoặc xếp loại cá nhân."),status,history,toolbar,label("Nhập gói JSON",file),label("Tên gói",name),label("Danh mục",tabs),listing,editor,label("Tháng áp dụng",effective),label("Căn cứ xác nhận",ref),actions,preview,syncPanel,importPanel);
  function render(){const s=getState(),m=getMonth();status.textContent="Tháng "+m+" | Phiên bản gắn: "+(policy.bound(s,m)?.id||"chưa gắn")+" | Bản nháp: "+(draft()?.id||"chưa có");history.replaceChildren(...s.policy.versions.map(v=>el("p",v.id+" · "+v.pack.name+" · "+({draft:"Nháp",confirmed_demo:"Đã xác nhận thử nghiệm",discarded:"Đã hủy"}[v.status]||v.status)+(v.effective?" · Áp dụng "+v.effective:"")+(v.ref?" · "+v.ref:""))));const v=policy.bound(s,m);syncStatus.textContent=v?"Phiên bản "+v.id+" · "+(v.pack.flows??[]).length+" luồng":"Chưa gắn phiên bản.";syncRows.replaceChildren(...(v?.pack.flows??[]).map(f=>el("p",f.name+" · "+f.from+" → "+f.to+" · "+f.map.length+" trường")));if(!effective.value)effective.value=m}
  setPack(blank(),null);return {render,hasUnsaved:()=>dirty||rowDirty};
 }
