@@ -1,4 +1,4 @@
-import {wardDraft,recommendations} from './role-suggestions.mjs';
+import {wardDraft,recommendations,roleDisplay} from './role-suggestions.mjs';
 import {migratePackage} from './migration.mjs';
 import {mountPreview} from './template-preview.mjs';
 import {policy} from './policy.mjs';
@@ -79,9 +79,9 @@ export function mountPolicy({getState,getMonth,getDay,mutate,show,download}){
  function refreshRecommendations(version){
   const previous=roleChoice.value;
   currentPack=version?.pack??proposal;
-  origin.textContent=version?"Theo cấu hình đã gắn vào tháng: "+currentPack.name:"Đề xuất từ đặc tả · 7 tên tham khảo và 5 vị trí chờ xác minh.";
+  origin.textContent=version?"Theo cấu hình đã gắn vào tháng: "+currentPack.name:"Gợi ý cho 12 vị trí · hai vị trí Trợ lý Tác huấn có mã riêng.";
   roleChoice.replaceChildren();
-  for(const role of currentPack.roles){const option=el("option",role.name);option.value=role.id;roleChoice.append(option)}
+  for(const role of currentPack.roles){const option=el("option",roleDisplay(role,currentPack.roles));option.value=role.id;roleChoice.append(option)}
   if(currentPack.roles.some(role=>role.id===previous))roleChoice.value=previous;
   drawRecommendations();
  }
