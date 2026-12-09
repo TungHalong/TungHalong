@@ -14,7 +14,12 @@ export const policy = (() => {
  const ref=(xs,k)=>{id(k);assert(xs.some(x=>x.id===k),"Unknown reference: "+k);return k};
  const scope=x=>{assert(["collective","individual"].includes(x),"Invalid scope");return x};
  const demo=x=>{assert(typeof x==="string"&&/^DEMO-[A-Z0-9_-]{1,40}$/.test(x),"Synthetic identifiers only");return x};
- const keys=["sources","roles","domains","duties","products","criteria","templates","rules"];
+ const keys=["sources","roles","domains","duties","products","criteria","templates","rules","flows"];
+ function orderedFlows(flows){
+  const pending=[...flows],out=[];
+  while(pending.length){const i=pending.findIndex(f=>!pending.some(g=>g.to===f.from));assert(i>=0,"Flow cycle");out.push(pending.splice(i,1)[0])}
+  return out;
+ }
  function validate(raw){
   object(raw,["schema","name",...keys]);assert(raw.schema===1&&JSON.stringify(raw).length<=500000,"Invalid schema or package too large");
   const sources=rows(raw.sources,100,x=>{object(x,["id","number","issuer","clause"]);return {id:id(x.id),number:text(x.number),issuer:text(x.issuer),clause:text(x.clause,500)}});
@@ -38,7 +43,22 @@ export const policy = (() => {
    object(x,["id","name","source","criterion","products","metric"]);ref(criteria,x.criterion);const c=criteria.find(y=>y.id===x.criterion);assert(c.scope==="collective"&&c.mode==="work_summary","No automatic individual evaluation");assert(["accepted_count","accepted_pct","ontime_pct"].includes(x.metric),"Unsupported metric");
    const ps=unique(list(x.products,3000).map(k=>{ref(products,k);assert(duties.find(d=>d.id===products.find(p=>p.id===k).duty).domain===c.domain,"Product domain mismatch");return k}));assert(ps.length,"Products required");return {...common(x),criterion:c.id,products:ps,metric:x.metric};
   });
-  return {schema:1,name:text(raw.name),sources,roles,domains,duties,products,criteria,templates,rules};
+  const flows=rows(raw.flows??[],200,x=>{
+   object(x,["id","name","source","from","to","map"]);const from=ref(templates,x.from),to=ref(templates,x.to);
+   const a=templates.find(t=>t.id===from),b=templates.find(t=>t.id===to);
+   assert(from!==to&&a.scope===b.scope,"Flow must keep same scope and distinct forms");
+   const map=list(x.map,100).map(m=>{
+    object(m,["from","to"]);const src=a.fields.find(y=>y.key===m.from),dst=b.fields.find(y=>y.key===m.to);
+    assert(src&&dst&&src.type===dst.type&&(!dst.required||src.required),"Incompatible flow fields");
+    if(["select","multiselect"].includes(src.type))assert(src.options.every(o=>dst.options.includes(o)),"Incompatible flow choices");
+    return {from:src.key,to:dst.key};
+   });
+   assert(map.length,"Empty mapping");unique(map.map(m=>m.to));
+   assert(b.fields.filter(y=>y.required).every(y=>map.some(m=>m.to===y.key)),"Map all required target fields");
+   return {...common(x),from,to,map};
+  });
+  unique(flows.map(x=>x.to));orderedFlows(flows);
+  return {schema:1,name:text(raw.name),sources,roles,domains,duties,products,criteria,templates,rules,flows};
  }
  function diff(old,next){const n=validate(next),o=old?validate(old):null;return Object.fromEntries(keys.map(k=>{const a=o?.[k]??[],b=n[k],m=new Map(a.map(x=>[x.id,x]));return [k,{added:b.filter(x=>!m.has(x.id)).map(x=>x.id),removed:a.filter(x=>!b.some(y=>y.id===x.id)).map(x=>x.id),changed:b.filter(x=>m.has(x.id)&&JSON.stringify(m.get(x.id))!==JSON.stringify(x)).map(x=>x.id)}]}))}
  function init(s){if(!s.policy)s.policy={schema:1,next:1,versions:[],bindings:[],links:[],records:[],snapshots:[],audit:[]};assert(s.policy.schema===1,"Unsupported policy state");return s}
@@ -47,6 +67,32 @@ export const policy = (() => {
  const locked=(s,m)=>s.closed.includes(m)||s.policy.snapshots.some(x=>x.month===m)||!!s.review?.snapshots?.some(x=>x.month===m);
  const audit=(s,d,type,details)=>s.policy.audit.push({seq:s.policy.audit.length+1,day:d,type,details:clone(details)});
  function values(t,raw){object(raw,t.fields.map(f=>f.key));return Object.fromEntries(t.fields.map(f=>{let v=own(raw,f.key)?raw[f.key]:null;if(v===null||v===undefined||v===""||(f.type==="multiselect"&&Array.isArray(v)&&v.length===0)){assert(!f.required,"Required: "+f.label);return [f.key,null]}if(f.type==="number")assert(typeof v==="number"&&Number.isFinite(v),"Invalid number");else if(f.type==="integer")assert(Number.isSafeInteger(v),"Invalid integer");else if(f.type==="percent")assert(typeof v==="number"&&Number.isFinite(v)&&v>=0&&v<=100,"Percent must be 0–100");else if(f.type==="multiselect"){v=unique(list(v,50));assert(v.every(x=>f.options.includes(x)),"Invalid multiple choice");v=f.options.filter(x=>v.includes(x))}else if(f.type==="boolean")assert(typeof v==="boolean","Invalid boolean");else if(f.type==="date")date(v);else if(f.type==="select")assert(f.options.includes(v),"Invalid choice");else v=text(v,4000);return [f.key,v]}))}
+ // The synchronization is transactional: only a fully validated copy is returned.
+ function project(s,m,d){
+  const v=bound(s,m);assert(v&&!locked(s,m),"Period missing or locked");
+  const p=s.policy;const flows=orderedFlows(v.pack.flows??[]),result={created:0,updated:0,skipped:0};
+  for(const f of flows){
+   const t=v.pack.templates.find(x=>x.id===f.to);
+   const sources=p.records.filter(r=>r.month===m&&r.version===v.id&&r.template===f.from);
+   for(const a of sources){
+    const subject=demo(a.subject),role=t.scope==="individual"?ref(v.pack.roles,a.role):null;
+    assert(a.scope===t.scope&&a.role===role,"Source scope mismatch");
+    const vals=values(t,Object.fromEntries(f.map.map(x=>[x.to,clone(a.values[x.from]??null)])));
+    const origin={flow:f.id,sourceRecord:a.id,sourceRevision:a.revision,sourceTemplate:a.template,sourceRef:a.ref};
+    const prev=p.records.find(r=>r.month===m&&r.template===t.id&&r.subject===subject&&r.role===role);
+    if(prev){
+     assert(prev.version===v.id&&prev.origin?.flow===f.id&&prev.origin.sourceRecord===a.id,"Existing target conflict; no overwrite");
+     if(JSON.stringify(prev.values)===JSON.stringify(vals)&&JSON.stringify(prev.origin)===JSON.stringify(origin)){result.skipped++;continue}
+     prev.values=vals;prev.origin=origin;prev.ref=a.ref;prev.revision++;prev.updated=d;result.updated++;
+    }else{
+     assert(p.records.length<10000,"Record limit");
+     p.records.push({id:"R"+p.next++,month:m,version:v.id,template:t.id,scope:t.scope,subject,role,values:vals,ref:a.ref,origin,revision:1,updated:d});result.created++;
+    }
+   }
+  }
+  return result;
+ }
+ function previewSync(state,m,d){month(m);date(d);const s=init(clone(state));return project(s,m,d)}
  function current(s,m,d){
   const v=bound(s,m);if(!v)return {month:m,day:d,version:null,metrics:[],records:[],officialRating:null};
   const ts=s.tasks.filter(t=>t.month===m),ls=s.policy.links.filter(x=>x.month===m),by=new Map(ts.map(t=>[t.id,t]));
@@ -79,13 +125,16 @@ export const policy = (() => {
    const m=month(c.month),v=active(s,m);assert(m>=d.slice(0,7)&&v&&!bound(s,m)&&!locked(s,m),"Period cannot be bound");assert(!s.kpi?.baselines?.some(x=>x.month===m)&&!s.kpi?.weeks?.some(x=>x.month===m)&&!s.snapshots.some(x=>x.month===m),"Plan already locked");p.bindings.push({month:m,version:v.id,ref:text(c.ref),day:d});
   }else if(c.type==="policy_link"){
    const t=s.tasks.find(x=>x.id===c.task);assert(t&&t.stage!=="canceled"&&!locked(s,t.month),"Task missing or locked");const v=bound(s,t.month);assert(v&&!p.links.some(x=>x.task===t.id),"No binding or task already linked");ref(v.pack.products,c.product);p.links.push({task:t.id,month:t.month,version:v.id,product:c.product,ref:text(c.ref),day:d});
+  }else if(c.type==="policy_sync"){
+   const m=month(c.month),evidence=text(c.ref);const result=project(s,m,d);
+   audit(s,d,c.type,{month:m,ref:evidence,...result});return {state:s,result};
   }else if(c.type==="policy_record"){
-   const m=month(c.month),v=bound(s,m);assert(v&&!locked(s,m),"Period missing or locked");const t=v.pack.templates.find(x=>x.id===c.template);assert(t,"Form missing");const subject=demo(c.subject),role=t.scope==="individual"?ref(v.pack.roles,c.role):null;const vals=values(t,c.values),evidence=text(c.ref);const prev=p.records.find(r=>r.month===m&&r.template===t.id&&r.subject===subject&&r.role===role);
+   const m=month(c.month),v=bound(s,m);assert(v&&!locked(s,m),"Period missing or locked");const t=v.pack.templates.find(x=>x.id===c.template);assert(t,"Form missing");assert(!(v.pack.flows??[]).some(f=>f.to===t.id),"Derived form is read-only; edit source then synchronize");const subject=demo(c.subject),role=t.scope==="individual"?ref(v.pack.roles,c.role):null;const vals=values(t,c.values),evidence=text(c.ref);const prev=p.records.find(r=>r.month===m&&r.template===t.id&&r.subject===subject&&r.role===role);
    if(prev){assert(c.expectedRevision===prev.revision,"Stale record");prev.values=vals;prev.ref=evidence;prev.revision++;prev.updated=d}
    else{assert(c.expectedRevision===0&&p.records.length<10000,"Invalid revision or record limit");p.records.push({id:"R"+p.next++,month:m,version:v.id,template:t.id,scope:t.scope,subject,role,values:vals,ref:evidence,revision:1,updated:d})}
   }else throw Error("Unsupported policy command");
   audit(s,d,c.type,{id:c.id??null,month:c.month??null,task:c.task??null,template:c.template??null});
   return {state:s,result:{created:0,updated:0,skipped:0}};
  }
- return {init,validate,diff,active,bound,report,freeze,apply};
+ return {init,validate,diff,active,bound,report,freeze,previewSync,apply};
 })();
