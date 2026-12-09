@@ -6,6 +6,17 @@ export const workflow = (function makeWorkflow(policy,review,forms){
  function init(s){return policy.init(review.init(forms.init(s)))}
  function apply(state,c,d){
   const s=init(cp(state));
+  if(c.type==="assign"){
+   const issuer=typeof c.issuer==="string"?c.issuer.trim():"";
+   if(!issuer||issuer.length>160)throw Error("Cần ghi rõ người giao việc.");
+   const registered=review.apply(s,{...c,type:"register"},d);
+   const task=registered.state.tasks.at(-1);
+   const out=review.apply(registered.state,{type:"approve",id:task.id,evidence:c.source},d);
+   const saved=out.state.tasks.find(t=>t.id===task.id);
+   saved.assignment={issuer,recipient:saved.owner,day:d,reference:saved.source};
+   out.state.events.push({seq:++out.state.sequence,type:"assign",day:d,task:task.id,details:{...saved.assignment}});
+   return out;
+  }
   if(c.type==="register_batch"){
    if(!Array.isArray(c.rows)||!c.rows.length||c.rows.length>100)throw Error("Mỗi lần nhập từ 1 đến 100 nhiệm vụ.");
    let next=s;

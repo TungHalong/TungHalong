@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {core} from './core.mjs';
+import {workflow} from './workflow.mjs';
+const state=workflow.init(core.blank()),day='2026-12-09';
+const c={type:'assign',month:'2026-12',issuer:'DEMO-A',owner:'DEMO-B',source:'DEMO-01',title:'Tổng hợp',output:'Báo cáo',quantity:1,coefficient:1,kind:'planned',due:'2026-12-20',milestones:[{title:'Cuối',due:'2026-12-20',weight:100}]};
+const next=workflow.apply(state,c,day).state;
+assert.equal(next.tasks[0].stage,'active');
+assert.equal(next.tasks[0].assignment.issuer,c.issuer);
+assert.equal(next.events.at(-1).type,'assign');
+assert.equal(workflow.apply(state,{...c,type:'register'},day).state.tasks[0].stage,'draft');
+assert.throws(()=>workflow.apply(next,c,day));
+assert.throws(()=>workflow.apply(state,{...c,issuer:''},day));
+assert.equal(state.tasks.length,0);

@@ -36,7 +36,7 @@ function render(){
  tr.onclick=()=>{selected=t.id;render()};body.append(tr);
  }
  const t=state.tasks.find(t=>t.id===selected&&t.month===month());
- $('selected').textContent=t?t.id+' — '+t.title:'Chọn một nhiệm vụ';
+ $('selected').textContent=t?t.id+' — '+t.title+(t.assignment?' · '+t.assignment.issuer+' giao cho '+t.assignment.recipient+' ngày '+t.assignment.day:''):'Chọn một nhiệm vụ';
  $('milestoneText').textContent=t?t.milestones.map(m=>m.id+': '+m.title+' ('+m.weight+'%, '+m.due+', '+(m.verified?'đã xác nhận':'chưa xác nhận')+')').join(' • '):'';
  $('action').querySelector('button').disabled=!t||state.closed.includes(month());
  $('register').querySelector('button').disabled=state.closed.includes(month());

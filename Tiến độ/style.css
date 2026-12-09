@@ -32,3 +32,10 @@
 .task-ribbon button{background:#e3f0ec;color:#16443c}.task-ribbon button:first-child{background:#126959;color:white}
 .ribbon-picker{display:grid}.ribbon-picker button{margin:.25rem;text-align:left}
 @media(max-width:700px){.workspace-shell{grid-template-columns:minmax(120px,34%) minmax(0,1fr)}.workspace-side{padding:10px 4px}.workspace-side .module-nav>button{padding:.5rem}.workspace-shell section{padding:.65rem}.workspace-shell main{overflow-x:auto}.task-ribbon button{font-size:.85rem}}
+#assignForm{display:grid;gap:1rem;max-width:960px}
+#assignForm fieldset{border:1px solid #cadbd6;border-radius:10px;padding:1rem}
+#assignForm legend{color:#18564c;font-weight:700}
+#assignForm details{background:#f2f7f5;padding:.75rem;border-radius:8px}
+#assignForm summary{cursor:pointer}
+#assignSummary{border-left:3px solid #148070;padding:.6rem;color:#28544b}
+#assignForm button{justify-self:start;background:#126959}

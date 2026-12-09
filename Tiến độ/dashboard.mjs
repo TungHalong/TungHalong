@@ -1,7 +1,8 @@
+import {mountAssignment} from './assign.mjs';
 import {readRegistration,columns} from './registration.mjs';
 import {templateURL} from './registration-template.mjs';
 const el=(tag,value)=>{const n=document.createElement(tag);if(value!=null)n.textContent=value;return n};
-const moduleNames={board:'Tổng quan',seats:'Theo chức danh',register:'Đăng ký',tasks:'Sổ nhiệm vụ',kpi:'Phân tích KPI',forms:'Biểu mẫu',policy:'Quản trị',history:'Chốt kỳ và nhật ký'};
+const moduleNames={board:'Tổng quan',seats:'Theo chức danh',assign:'Giao nhiệm vụ',register:'Tự đăng ký',tasks:'Sổ nhiệm vụ',kpi:'Phân tích KPI',forms:'Biểu mẫu',policy:'Quản trị',history:'Chốt kỳ và nhật ký'};
 const nav=el('nav');nav.className='module-nav';nav.setAttribute('aria-label','Phân hệ');
 export function navigate(key){
  if(key.startsWith('seats/'))key='seats';
@@ -13,6 +14,7 @@ export function setupBoard({month,mutate,show}){
  const main=document.querySelector('main'),sections=[...main.querySelectorAll(':scope > section')];
  const panelKeys=['board','policy','kpi','register','tasks','forms','forms','forms','history','history'];
  sections.forEach((s,i)=>s.dataset.panel=panelKeys[i]);
+ mountAssignment(main,mutate,month,show);
  const seatPanel=el('section');seatPanel.id='seatPanel';seatPanel.dataset.panel='seats';main.append(seatPanel);
  const ownerList=el('datalist');ownerList.id='seatOwners';main.append(ownerList);
  for(const f of ['register','action'])document.getElementById(f).elements.owner.setAttribute('list','seatOwners');
@@ -29,7 +31,8 @@ export function setupBoard({month,mutate,show}){
  const shell=el('div');shell.className='workspace-shell';sidebar.before(shell);shell.append(sidebar,main);
  const ribbon=el('div');ribbon.className='task-ribbon';ribbon.setAttribute('role','toolbar');ribbon.setAttribute('aria-label','Thao tác nhanh');
  function shortcut(title,action){const b=el('button',title);b.type='button';b.onclick=action;ribbon.append(b)}
- shortcut('＋ Thêm việc',()=>{
+ shortcut('Giao nhiệm vụ',()=>{location.hash='assign';navigate('assign');document.querySelector('#assignForm [name=issuer]').focus()});
+ shortcut('Tự đăng ký',()=>{
   const current=location.hash.startsWith('#seats/')?document.querySelector('.seat-detail button'):null;
   if(current?.dataset.registerSeat){current.click();return}
   location.hash='register';navigate('register');document.querySelector('#register [name=title]').focus();
