@@ -1,3 +1,4 @@
+from contextlib import closing
 import argparse
 import os
 import sys
@@ -21,7 +22,7 @@ def main():
     base = Path(os.environ['LOCALAPPDATA']) if os.name == 'nt' else Path.home()/'Library'/'Application Support'
     server.DB = args.db or base/'ARMY KPI'/'demo.sqlite3'
     server.DB.parent.mkdir(parents=True,exist_ok=True)
-    with server.connect(): pass
+    with closing(server.connect()): pass
     with server.ThreadingHTTPServer(('127.0.0.1',args.port),server.Handler) as httpd:
         url = f'http://127.0.0.1:{httpd.server_port}'
         print(url,flush=True)

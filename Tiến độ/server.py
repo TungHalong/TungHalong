@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Offline prototype. Synthetic data only. Python 3.10+ standard library."""
+from contextlib import closing
 import argparse, base64, binascii, json, sqlite3, subprocess, sys
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -85,7 +86,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(403,{"error":"Host denied"})
         p = urlsplit(self.path).path
         if p == "/api/state":
-            with connect() as con:
+            with closing(connect()) as con, con:
                 rev,payload=con.execute("SELECT revision,payload FROM state WHERE id=1").fetchone()
             return self.send_json(200,{"revision":rev,"state":json.loads(payload) if payload else None})
         assets={"/":("index.html","text/html; charset=utf-8"),"/app.mjs":("app.mjs","text/javascript; charset=utf-8"),"/core.mjs":("core.mjs","text/javascript; charset=utf-8"),"/style.css":("style.css","text/css; charset=utf-8"),"/forms.mjs":("forms.mjs","text/javascript; charset=utf-8"),"/forms-ui.mjs":("forms-ui.mjs","text/javascript; charset=utf-8"),"/kpi.mjs":("kpi.mjs","text/javascript; charset=utf-8"),"/kpi-ui.mjs":("kpi-ui.mjs","text/javascript; charset=utf-8")}
@@ -130,7 +131,7 @@ class Handler(BaseHTTPRequestHandler):
             if any(not isinstance(state.get(k),list) for k in ("tasks","events","snapshots","closed")):
                 raise ValueError("schema")
             payload=json.dumps(state,ensure_ascii=False,allow_nan=False)
-            with connect() as con:
+            with closing(connect()) as con, con:
                 con.execute("BEGIN IMMEDIATE")
                 cur=con.execute("UPDATE state SET revision=revision+1,payload=? WHERE id=1 AND revision=?",(payload,rev))
                 if cur.rowcount!=1:
@@ -148,6 +149,6 @@ if __name__=="__main__":
     parser.add_argument("--db",type=Path,default=ROOT/"data"/"demo.sqlite3")
     args=parser.parse_args()
     DB=args.db.resolve(); DB.parent.mkdir(parents=True,exist_ok=True)
-    with connect(): pass
+    with closing(connect()): pass
     print(f"Demo local only: http://127.0.0.1:{args.port}",flush=True)
     ThreadingHTTPServer(("127.0.0.1",args.port),Handler).serve_forever()
