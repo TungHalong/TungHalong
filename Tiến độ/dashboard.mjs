@@ -1,9 +1,10 @@
 import {readRegistration,columns} from './registration.mjs';
 import {templateURL} from './registration-template.mjs';
 const el=(tag,value)=>{const n=document.createElement(tag);if(value!=null)n.textContent=value;return n};
-const moduleNames={board:'Tổng quan',register:'Đăng ký',tasks:'Sổ nhiệm vụ',kpi:'Phân tích KPI',forms:'Biểu mẫu',policy:'Quản trị',history:'Chốt kỳ và nhật ký'};
+const moduleNames={board:'Tổng quan',seats:'Theo chức danh',register:'Đăng ký',tasks:'Sổ nhiệm vụ',kpi:'Phân tích KPI',forms:'Biểu mẫu',policy:'Quản trị',history:'Chốt kỳ và nhật ký'};
 const nav=el('nav');nav.className='module-nav';nav.setAttribute('aria-label','Phân hệ');
 export function navigate(key){
+ if(key.startsWith('seats/'))key='seats';
  if(!moduleNames[key])key='board';
  for(const panel of document.querySelectorAll('[data-panel]'))panel.hidden=panel.dataset.panel!==key;
  for(const button of nav.children)button.setAttribute('aria-pressed',String(button.dataset.key===key));
@@ -12,6 +13,9 @@ export function setupBoard({month,mutate,show}){
  const main=document.querySelector('main'),sections=[...main.querySelectorAll(':scope > section')];
  const panelKeys=['board','policy','kpi','register','tasks','forms','forms','forms','history','history'];
  sections.forEach((s,i)=>s.dataset.panel=panelKeys[i]);
+ const seatPanel=el('section');seatPanel.id='seatPanel';seatPanel.dataset.panel='seats';main.append(seatPanel);
+ const ownerList=el('datalist');ownerList.id='seatOwners';main.append(ownerList);
+ for(const f of ['register','action'])document.getElementById(f).elements.owner.setAttribute('list','seatOwners');
  const overview=sections[0],period=document.getElementById('month').closest('.fields')??document.getElementById('month').parentElement.parentElement;
  main.insertBefore(nav,overview);nav.before(period);
  const message=document.getElementById('message');nav.after(message);
