@@ -20,6 +20,44 @@ export function drawSeats({state,month,day,openTask}){
  options.replaceChildren(...roles.map(r=>{const o=node('option');o.value=roleDisplay(r,roles);return o}));
  const buckets=new Map(roles.map(r=>[r.id,[]])),unassigned=[];
  for(const t of tasks)(buckets.get(resolveSeat(t.owner,roles))??unassigned).push(t);
+ const closeMonth=state.closed.includes(month);
+ const tree=document.getElementById('seatTree');
+ const opened=new Set([...tree.querySelectorAll('details[open]')].map(x=>x.dataset.id));
+ tree.replaceChildren();
+ function branch(id,label,items){
+  const group=node('details');group.dataset.id=id;group.open=opened.has(id)||location.hash==='#seats/'+id;
+  const summary=node('summary',label+' ('+items.length+')');group.append(summary);
+  const overview=node('a','Theo dõi vị trí');overview.href='#seats/'+id;group.append(overview);
+  for(const task of items){
+   const b=node('button',task.title);b.type='button';b.title=task.id+' · '+task.due;b.onclick=()=>openTask(task.id);group.append(b);
+  }
+  if(!items.length)group.append(node('small','Chưa có việc trong tháng'));
+  tree.append(group);
+ }
+ for(const r of roles)branch(r.id,roleDisplay(r,roles),buckets.get(r.id));
+ if(unassigned.length)branch('~','Chưa khớp chức danh',unassigned);
+ const picker=document.getElementById('ribbonSuggestions'),prior=picker.querySelector('select')?.value;
+ picker.replaceChildren();
+ const label=node('label','Chọn chức danh'),select=node('select');label.append(select);picker.append(label);
+ for(const r of roles){const o=node('option',roleDisplay(r,roles));o.value=r.id;select.append(o)}
+ const chosen=location.hash.startsWith('#seats/')?location.hash.slice(7):prior;
+ if(roles.some(r=>r.id===chosen))select.value=chosen;
+ const choices=node('div');picker.append(choices);
+ function listSuggestions(){
+  choices.replaceChildren();const r=roles.find(x=>x.id===select.value);
+  const suggestions=r?recommendations(pack,r.id):[];
+  if(!suggestions.length)choices.append(node('p','Chưa có gợi ý cho chức danh này.'));
+  for(const item of suggestions){
+   const b=node('button',item.title+' → '+item.output);b.type='button';b.disabled=closeMonth;
+   b.onclick=()=>{
+    const f=document.getElementById('register').elements;
+    if([f.title,f.owner,f.source,f.output].some(x=>x.value.trim())&&!confirm('Thay nội dung, sản phẩm, căn cứ và đầu mối trên phiếu đang nhập?'))return;
+    f.title.value=item.title;f.output.value=item.output;f.owner.value=roleDisplay(r,roles);f.source.value='';
+    picker.hidden=true;location.hash='register';setTimeout(()=>f.source.focus(),0);
+   };choices.append(b);
+  }
+ }
+ select.onchange=listSuggestions;listSuggestions();
  panel.replaceChildren(node('h2','Theo dõi theo chức danh'));
  const menu=node('div');menu.className='seat-menu';panel.append(menu);
  function link(key,title,count){
@@ -40,7 +78,7 @@ export function drawSeats({state,month,day,openTask}){
  const late=rows.filter(t=>['active','rework','submitted'].includes(t.stage)&&t.due<day).length;
  detail.append(node('p',rows.length+' nhiệm vụ · '+accepted+' đã nghiệm thu · '+late+' đang quá hạn'));
  if(role){
-  const button=node('button','Đăng ký nhiệm vụ cho vị trí này');button.disabled=closed;
+  const button=node('button','Đăng ký nhiệm vụ cho vị trí này');button.disabled=closed;button.dataset.registerSeat='yes';
   button.onclick=()=>{
    const field=document.getElementById('register').elements.owner;
    if(field.value&&field.value!==title&&!confirm('Đổi đầu mối trên phiếu đang nhập?'))return;

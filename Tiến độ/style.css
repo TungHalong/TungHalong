@@ -17,3 +17,18 @@
 .seat-menu a{display:grid;gap:.35rem;padding:.8rem;border:1px solid #aecac4;border-radius:12px;color:#174942;text-decoration:none;background:#f3faf8}
 .seat-menu a[aria-current=page]{color:white;background:#185a51}.seat-menu small{font-weight:normal}
 .seat-detail{padding:1rem 0}.seat-scroll{overflow:auto}
+.workspace-shell{display:grid;grid-template-columns:clamp(205px,22vw,285px) minmax(0,1fr);align-items:start}
+.workspace-shell main{width:100%;min-width:0;padding:clamp(12px,2vw,28px)}
+.workspace-side{position:sticky;top:0;max-height:100vh;overflow:auto;background:#133d39;color:white;padding:18px 12px;min-height:100vh}
+.workspace-side h2{font-size:1rem;margin-left:.55rem}
+.workspace-side .module-nav{display:flex;flex-direction:column;gap:.22rem;margin:0}
+.workspace-side .module-nav>button{text-align:left;background:transparent;color:white;border:0;border-radius:6px}
+.workspace-side .module-nav>button[aria-pressed=true]{background:#e0f4ee;color:#133d39}
+#seatTree{font-size:.87rem;margin:0 0 .4rem .7rem;border-left:1px solid #53847d;padding-left:.4rem}
+#seatTree summary{cursor:pointer;padding:.35rem .2rem}
+#seatTree a,#seatTree button,#seatTree small{display:block;margin:.2rem .4rem .3rem 1rem;color:white}
+#seatTree button{background:#24534e;text-align:left;font-size:.85rem}
+.task-ribbon,.ribbon-picker{display:flex;gap:.5rem;flex-wrap:wrap;background:white;border:1px solid #d1dfdc;border-radius:9px;padding:.65rem;margin:.75rem 0}
+.task-ribbon button{background:#e3f0ec;color:#16443c}.task-ribbon button:first-child{background:#126959;color:white}
+.ribbon-picker{display:grid}.ribbon-picker button{margin:.25rem;text-align:left}
+@media(max-width:700px){.workspace-shell{grid-template-columns:minmax(120px,34%) minmax(0,1fr)}.workspace-side{padding:10px 4px}.workspace-side .module-nav>button{padding:.5rem}.workspace-shell section{padding:.65rem}.workspace-shell main{overflow-x:auto}.task-ribbon button{font-size:.85rem}}

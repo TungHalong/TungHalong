@@ -7,7 +7,7 @@ export function navigate(key){
  if(key.startsWith('seats/'))key='seats';
  if(!moduleNames[key])key='board';
  for(const panel of document.querySelectorAll('[data-panel]'))panel.hidden=panel.dataset.panel!==key;
- for(const button of nav.children)button.setAttribute('aria-pressed',String(button.dataset.key===key));
+ for(const button of nav.querySelectorAll('button[data-key]'))button.setAttribute('aria-pressed',String(button.dataset.key===key));
 }
 export function setupBoard({month,mutate,show}){
  const main=document.querySelector('main'),sections=[...main.querySelectorAll(':scope > section')];
@@ -22,6 +22,26 @@ export function setupBoard({month,mutate,show}){
  for(const [key,label] of Object.entries(moduleNames)){
   const b=el('button',label);b.dataset.key=key;b.onclick=()=>{location.hash=key;navigate(key)};nav.append(b);
  }
+ const sidebar=el('aside');sidebar.className='workspace-side';main.before(sidebar);
+ sidebar.append(el('h2','Phân hệ'),nav);
+ const tree=el('div');tree.id='seatTree';
+ nav.querySelector('[data-key=seats]').after(tree);
+ const shell=el('div');shell.className='workspace-shell';sidebar.before(shell);shell.append(sidebar,main);
+ const ribbon=el('div');ribbon.className='task-ribbon';ribbon.setAttribute('role','toolbar');ribbon.setAttribute('aria-label','Thao tác nhanh');
+ function shortcut(title,action){const b=el('button',title);b.type='button';b.onclick=action;ribbon.append(b)}
+ shortcut('＋ Thêm việc',()=>{
+  const current=location.hash.startsWith('#seats/')?document.querySelector('.seat-detail button'):null;
+  if(current?.dataset.registerSeat){current.click();return}
+  location.hash='register';navigate('register');document.querySelector('#register [name=title]').focus();
+ });
+ shortcut('Chọn việc gợi ý',()=>{
+  const picker=document.getElementById('ribbonSuggestions');picker.hidden=!picker.hidden;
+  if(!picker.hidden)picker.querySelector('select')?.focus();
+ });
+ shortcut('Nhập Word',()=>{location.hash='register';navigate('register');document.querySelector('.word-upload input[type=file]').focus()});
+ shortcut('Xem KPI',()=>{location.hash='kpi';navigate('kpi')});
+ const picker=el('div');picker.id='ribbonSuggestions';picker.hidden=true;picker.className='ribbon-picker';
+ main.insertBefore(ribbon,period);ribbon.after(picker);
  addEventListener('hashchange',()=>navigate(location.hash.slice(1)));
  navigate(location.hash.slice(1));
  overview.querySelector('h2').textContent='Tổng quan công việc';
