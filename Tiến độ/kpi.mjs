@@ -62,6 +62,30 @@ export const kpi = (function makeKPI(core,forms){
    return {...x,planPct:pct(sum(items,t=>t.weight*planned(t.milestones,x.end)/100),w),review:review?cp(review):null};
   }),queue:queue(s,m,d),rows:ts.map(t=>({id:t.id,title:t.title,kind:t.kind,due:t.due,originalDue:t.original.due,weight:weight(t)/100,planned:planned(t.milestones,d),verified:verified(t.milestones,d),status:core.status(t,d),submitted:t.submission?.day??null,accepted:t.accepted?.day??null}))};
  }
+ function compareMonths(state, selected){
+  month(selected);
+  const [year,number]=selected.split("-").map(Number);
+  const previous=number===1 ? (year-1)+"-12" : year+"-"+String(number-1).padStart(2,"0");
+  const ratesFor=period=>state.kpi?.months.find(item=>item.month===period)?.data?.taskRates;
+  const currentRates=ratesFor(selected), previousRates=ratesFor(previous);
+  const rows=[];
+  if(currentRates?.version===1 && previousRates?.version===1){
+   const measures=[
+    ["KPI-08 · Nghiệm thu kế hoạch gốc",r=>r.baseline],
+    ["KPI-09 · Nghiệm thu phát sinh",r=>r.extra],
+    ["KPI-12 · Nộp đúng hạn gốc",r=>r.original.submitted],
+    ["KPI-12 · Nộp đúng hạn hiện hành",r=>r.current.submitted],
+    ["KPI-13 · Nghiệm thu đúng hạn gốc",r=>r.original.accepted],
+    ["KPI-13 · Nghiệm thu đúng hạn hiện hành",r=>r.current.accepted]
+   ];
+   for(const [label,read] of measures){
+    const before=read(previousRates),after=read(currentRates);
+    const points=before.total && after.total ? Math.round((after.percent-before.percent)*100)/100 : null;
+    rows.push({label,before:cp(before),after:cp(after),points});
+   }
+  }
+  return {previous,selected,rows};
+ }
  function report(s,m,d){
   init(s);month(m);date(d);const closed=s.kpi.months.find(x=>x.month===m);
   if(closed)return {...cp(closed.data),locked:true};
@@ -100,5 +124,5 @@ export const kpi = (function makeKPI(core,forms){
   }
   return forms.integrate(s,c,d,core);
  }
- return {init,weeks,queue,report,apply};
+ return {init,weeks,queue,report,apply,compareMonths};
 })(core,forms);

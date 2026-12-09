@@ -6,7 +6,12 @@ export function mountKPI({getState,getMonth,getDay,mutate,download,show,selectTa
  const row=(parent,values)=>{const tr=el('tr');for(const v of values)tr.append(el('td',v??'—'));parent.append(tr);return tr};
  let last=null;
  function render(){
-  const s=getState(),m=getMonth(),day=getDay(),r=kpi.report(s,m,day);last=r;
+  const s=getState(),m=getMonth(),day=getDay(),r=kpi.report(s,m,day);const comparison=kpi.compareMonths(s,m);
+  last={...r,comparison};
+  $('trendRows').replaceChildren();
+  $('trendNote').textContent=comparison.previous+' → '+m+(comparison.rows.length?' · Số nhiệm vụ đạt / tổng số.':' · Cần hai bản chốt tháng liền nhau cùng phiên bản chỉ số.');
+  const display=x=>x.total ? x.count+'/'+x.total+' · '+fmt(x.percent) : '0/0 · Không áp dụng';
+  for(const item of comparison.rows)row($('trendRows'),[item.label,display(item.before),display(item.after),item.points===null?'—':String(item.points)]);
   $('kpiCards').replaceChildren();$('kpiWeeks').replaceChildren();$('kpiQueue').replaceChildren();$('kpiKinds').replaceChildren();
   $('kpiBaseline').disabled=r.locked||r.baselineLocked||!r.baselineCount;
   $('kpiWeekSave').disabled=r.locked||!r.baselineLocked;
