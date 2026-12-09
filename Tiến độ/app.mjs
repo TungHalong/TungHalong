@@ -1,3 +1,4 @@
+import {setupBoard,drawBoard,navigate} from './dashboard.mjs';
 import {core} from './core.mjs';
 import {workflow} from './workflow.mjs';
 import {mountPolicy} from './policy-ui.mjs';
@@ -21,6 +22,7 @@ async function mutate(command){
 }
 function render(){
  const r=core.report(state,month(),day());$('day').value=day();
+ drawBoard(state,month(),day(),r);
  const stats=$('stats');stats.replaceChildren();
  for(const [label,val] of [['Đã duyệt đăng ký',r.totalTasks],['Chờ duyệt đăng ký',r.drafts],['Đã nghiệm thu',r.acceptedTasks],['Quá hạn chưa xong',r.overdue],['Chờ kiểm tra',r.pendingReview],['Kế hoạch / thực tế',fmt(r.planPct)+' / '+fmt(r.actualPct)],['Đạt mốc đến hạn',fmt(r.dueMilestonePct)],['Đúng hạn nghiệm thu',fmt(r.onTimePct)]]){
  const b=text('div','');b.append(text('span',label),text('strong',String(val)));stats.append(b)
@@ -58,5 +60,6 @@ if(!$('policyPanel')){const panel=document.createElement('section');panel.id='po
 const policyUI=mountPolicy({getState:()=>state,getMonth:month,getDay:day,mutate,show,download});
 const feedback=document.createElement('p');feedback.id='policyFeedback';feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');$('policyPanel').prepend(feedback);
 window.addEventListener('beforeunload',e=>{if(busy||policyUI.hasUnsaved?.()){e.preventDefault();e.returnValue=''}});
-const kpiUI=mountKPI({getState:()=>state,getMonth:month,getDay:day,mutate,download,show,selectTask:id=>{selected=id;render();$('selected').scrollIntoView({block:'center'})}});
+const kpiUI=mountKPI({getState:()=>state,getMonth:month,getDay:day,mutate,download,show,selectTask:id=>{selected=id;location.hash='tasks';navigate('tasks');render();$('selected').scrollIntoView({block:'center'})}});
+setupBoard({month,mutate,show});
 load();

@@ -70,7 +70,7 @@ export function mountPolicy({getState,getMonth,getDay,mutate,show,download}){
     if(getState().closed.includes(getMonth()))throw Error("Tháng đã khóa.");
     if([fields.title,fields.output,fields.owner].some(node=>node.value.trim())&&!confirm("Thay tên việc, sản phẩm và đầu mối trong phiếu đang nhập?"))return;
     fields.title.value=item.title;fields.output.value=item.output;fields.owner.value=roleChoice.selectedOptions[0].textContent;
-    fields.source.value="";fields.source.focus();show("Bổ sung căn cứ giao việc, hạn và các mốc rồi đăng ký.");
+    fields.source.value="";location.hash="register";setTimeout(()=>fields.source.focus(),0);show("Bổ sung căn cứ giao việc, hạn và các mốc rồi đăng ký.");
    }));
    choices.append(group);
   }

@@ -90,7 +90,7 @@ class Handler(BaseHTTPRequestHandler):
                 rev,payload=con.execute("SELECT revision,payload FROM state WHERE id=1").fetchone()
             return self.send_json(200,{"revision":rev,"state":json.loads(payload) if payload else None})
         assets={"/":("index.html","text/html; charset=utf-8"),"/app.mjs":("app.mjs","text/javascript; charset=utf-8"),"/core.mjs":("core.mjs","text/javascript; charset=utf-8"),"/style.css":("style.css","text/css; charset=utf-8"),"/forms.mjs":("forms.mjs","text/javascript; charset=utf-8"),"/forms-ui.mjs":("forms-ui.mjs","text/javascript; charset=utf-8"),"/kpi.mjs":("kpi.mjs","text/javascript; charset=utf-8"),"/kpi-ui.mjs":("kpi-ui.mjs","text/javascript; charset=utf-8")}
-        for module in ("role-suggestions.mjs","migration.mjs","template-preview.mjs","policy.mjs","policy-ui.mjs","review.mjs","workflow.mjs"):
+        for module in ("dashboard.mjs","registration.mjs","registration-template.mjs","role-suggestions.mjs","migration.mjs","template-preview.mjs","policy.mjs","policy-ui.mjs","review.mjs","workflow.mjs"):
             assets["/"+module]=(module,"text/javascript; charset=utf-8")
         if p not in assets:
             return self.send_json(404,{"error":"Not found"})

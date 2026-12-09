@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {columns,readRegistration} from './registration.mjs';
+import {core} from './core.mjs';
+import {workflow} from './workflow.mjs';
+const row=(entries,i)=>({row:i,cells:entries.map(text=>({text,span:1}))});
+const report={kind:'docx',structure:{tables:[{rows:[row(columns,1),row(['Báo cáo','DEMO','KH','Bảng','2','1,5','2026-12-25'],2)]}]}};
+const rows=readRegistration(report);
+assert.equal(rows[0].coefficient,1.5);
+const state=workflow.init(core.blank());
+const command={type:'register_batch',month:'2026-12',rows};
+const saved=workflow.apply(state,command,'2026-12-09').state;
+assert.equal(saved.tasks[0].stage,'draft');
+assert.throws(()=>workflow.apply(state,{...command,rows:[...rows,...rows]},'2026-12-09'));
+assert.equal(state.tasks.length,0);
+assert.throws(()=>workflow.apply(saved,command,'2026-12-09'));
