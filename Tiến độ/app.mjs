@@ -1,21 +1,22 @@
 import {core} from './core.mjs';
-import {kpi} from './kpi.mjs';
+import {workflow} from './workflow.mjs';
+import {mountPolicy} from './policy-ui.mjs';
 import {mountKPI} from './kpi-ui.mjs';
 import {forms} from './forms.mjs';
 import {mountDesigner} from './forms-ui.mjs';
 const $=id=>document.getElementById(id);
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Ho_Chi_Minh',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-let state=kpi.init(forms.init(core.blank())), revision=0, selected=null, busy=false, loaded=false;
-const show=(msg)=>{$('message').textContent=msg};
+let state=workflow.init(core.blank()), revision=0, selected=null, busy=false, loaded=false, loading=false;
+const show=(msg)=>{$('message').textContent=msg;const p=$('policyFeedback');if(p)p.textContent=msg};
 const text=(tag,value,cls)=>{const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;return e};
 const day=()=>today();
 const month=()=>$('month').value;
 const designer=mountDesigner({getState:()=>state,getMonth:month,mutate,show});
 $('day').value=day();$('month').value=day().slice(0,7);
-async function load(){try{const r=await fetch('/api/state');if(!r.ok)throw Error('Không tải được dữ liệu');const j=await r.json();state=kpi.init(forms.init(j.state||core.blank()));revision=j.revision;loaded=true;render();show('Dữ liệu cục bộ đã tải.');const projected=forms.integrate(state,{type:'form_sync'},day(),core);if(projected.result.created||projected.result.updated)await mutate({type:'form_sync'})}catch(e){loaded=false;show(e.message)}}
+async function load(){if(busy||loading){show('Đang tải hoặc lưu.');return}loading=true;loaded=false;try{const r=await fetch('/api/state');if(!r.ok)throw Error('Không tải được dữ liệu');const j=await r.json();state=workflow.init(j.state||core.blank());revision=j.revision;loaded=true;render();show('Dữ liệu cục bộ đã tải.');const projected=forms.integrate(state,{type:'form_sync'},day(),core);if(projected.result.created||projected.result.updated)await mutate({type:'form_sync'})}catch(e){loaded=false;show(e.message)}finally{loading=false}}
 async function mutate(command){
   if(busy||!loaded){show('Chưa sẵn sàng hoặc đang lưu');return false}busy=true;
-  try{const {state:next,result}=kpi.apply(state,command,day());const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;render();show('Đã lưu thao tác. Luồng: '+result.created+' mới, '+result.updated+' cập nhật, '+result.skipped+' không tương thích phiên bản.');return true}
+  try{const {state:next,result}=workflow.apply(state,command,day());const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;try{render()}catch(e){loaded=false;show('Đã lưu nhưng lỗi hiển thị: '+e.message+'. Tải lại trước khi tiếp tục.');return true}show('Đã lưu thao tác. Luồng: '+(result?.created??0)+' mới, '+(result?.updated??0)+' cập nhật, '+(result?.skipped??0)+' không tương thích phiên bản.');return true}
   catch(e){show('Không lưu: '+e.message);return false}finally{busy=false}
 }
 function render(){
@@ -39,6 +40,7 @@ function render(){
  $('events').replaceChildren(...state.events.slice(-50).reverse().map(e=>text('div',e.day+' · '+e.type+' · '+(e.task||'Kỳ')+' · '+JSON.stringify(e.details),'entry')));
  designer.render(selected);
  kpiUI.render();
+ policyUI.render();
 }
 function fmt(v){return v==null?'—':v+'%'}
 $('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));try{
@@ -52,5 +54,9 @@ function download(name,content,mime){const b=new Blob([content],{type:mime}),u=U
 function csv(v){let s=String(v??'');if(/^\s*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
 $('csv').onclick=()=>{const r=core.report(state,month(),day());const cols=['id','title','owner','source','kind','output','due','originalDue','plan','actual','status','submitted','accepted','reworks'];download('KPI-DEMO-'+month()+'.csv','\ufeff'+[cols,...r.rows.map(x=>cols.map(k=>x[k]))].map(row=>row.map(csv).join(',')).join('\r\n'),'text/csv;charset=utf-8')};
 $('json').onclick=()=>download('KPI-DEMO-backup.json',JSON.stringify(state,null,2),'application/json');
+if(!$('policyPanel')){const panel=document.createElement('section');panel.id='policyPanel';$('kpiPanel').before(panel)}
+const policyUI=mountPolicy({getState:()=>state,getMonth:month,getDay:day,mutate,show,download});
+const feedback=document.createElement('p');feedback.id='policyFeedback';feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');$('policyPanel').prepend(feedback);
+window.addEventListener('beforeunload',e=>{if(busy||policyUI.hasUnsaved?.()){e.preventDefault();e.returnValue=''}});
 const kpiUI=mountKPI({getState:()=>state,getMonth:month,getDay:day,mutate,download,show,selectTask:id=>{selected=id;render();$('selected').scrollIntoView({block:'center'})}});
 load();
