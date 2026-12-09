@@ -19,18 +19,23 @@ export function mountOffice({getSpec,getInput,setSpec,say,refresh}){
   consent();const f=$('officeFile').files[0];if(!f)throw Error('Chọn mẫu');
   template=null;info=null;$('officeReport').textContent='';$('officeScan').disabled=true;
   try{
-   const kind=f.name.toLowerCase().endsWith('.docx')?'docx':f.name.toLowerCase().endsWith('.xlsx')?'xlsx':null;
-   if(!kind)throw Error('Chỉ DOCX hoặc XLSX');
+   const kind=f.name.toLowerCase().endsWith('.docx')?'docx':f.name.toLowerCase().endsWith('.xlsx')?'xlsx':f.name.toLowerCase().endsWith('.pdf')?'pdf':null;
+   if(!kind)throw Error('Chỉ DOCX, XLSX hoặc PDF');
    const data=await readFile(f),result=await (await request('/api/office/scan',{synthetic:true,kind,data})).json();
    if($('officeFile').files[0]!==f)throw Error('Tệp đã thay đổi; quét lại');
    template={kind,data};info=result;
-   $('officeReport').textContent='SHA-256: '+info.sha256+'\n'+info.fields.map(x=>x.id+' : '+x.locations.join(', ')).join('\n')+'\n\n'+info.blocks.slice(0,100).map(x=>x.location+' — '+x.text).join('\n');
-   say('Đã quét '+info.fields.length+' từ khóa.');
+   if(kind==='pdf'){
+    $('officeReport').textContent='SHA-256: '+info.sha256+'\n'+info.warning+'\n'+info.pages.map(p=>'Trang '+p.page+' ('+p.width+' × '+p.height+' pt), '+p.line_count+' dòng'+(p.has_text?'':' — không có lớp chữ')+'\n'+p.lines.join('\n')).join('\n\n');
+    say('Đã nhận diện '+info.page_count+' trang PDF để đối chiếu.');
+   }else{
+    $('officeReport').textContent='SHA-256: '+info.sha256+'\n'+info.fields.map(x=>x.id+' : '+x.locations.join(', ')).join('\n')+'\n\n'+info.blocks.slice(0,100).map(x=>x.location+' — '+x.text).join('\n');
+    say('Đã quét '+info.fields.length+' từ khóa.');
+   }
   }finally{$('officeScan').disabled=false}
  });
  $('officeFile').onchange=()=>{template=null;info=null;$('officeReport').textContent=''};
  $('officeImport').onclick=guarded(()=>{
-  consent();if(!info||!info.fields.length)throw Error('Quét mẫu đã đánh dấu từ khóa trước');
+  consent();if(info?.kind==='pdf')throw Error('PDF chỉ dùng đối chiếu; chưa nhập trường tự động');if(!info||!info.fields.length)throw Error('Quét mẫu đã đánh dấu từ khóa trước');
   const id=$('officeDocId').value.trim(),title=$('officeTitle').value.trim(),s=engine.compile(getSpec()).spec;
   if(s.documents.some(d=>d.id===id))throw Error('Mã đã tồn tại; chọn mã mới hoặc dùng mẫu với văn bản hiện có khi xuất');
   const fields=info.fields.map(f=>({id:f.id,label:f.id,type:'text'}));
@@ -39,7 +44,7 @@ export function mountOffice({getSpec,getInput,setSpec,say,refresh}){
   say('Đã nhập danh mục trường; chọn lại kiểu và nối luồng. Bố cục Office giữ trong tệp gốc, không phải bản xem trước.');
  });
  $('officeRender').onclick=guarded(async()=>{
-  consent();if(!info||!template||!info.fields.length)throw Error('Quét mẫu trước');
+  consent();if(info?.kind==='pdf')throw Error('PDF chỉ dùng đối chiếu; không kết xuất');if(!info||!template||!info.fields.length)throw Error('Quét mẫu trước');
   const id=$('officeDocId').value.trim(),s=engine.compile(getSpec()).spec,doc=s.documents.find(x=>x.id===id);
   if(!doc)throw Error('Không tìm thấy mã văn bản trong luồng');
   const result=engine.run(s,getInput()),values={};

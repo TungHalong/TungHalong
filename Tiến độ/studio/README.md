@@ -1,4 +1,6 @@
 # TIẾN ĐỘ AI Studio V0.3
+## V0.9.5.5 — kiểm kê PDF giả lập
+Có thể chọn PDF tối đa 6 MiB để xem số trang, kích thước trang, số dòng và lớp chữ trích xuất theo từng trang. Tệp mã hóa bị từ chối; trang không có lớp chữ được đánh dấu để OCR và kiểm tra thủ công. PDF chỉ để nhận diện/đối chiếu, chưa nhập trường và chưa kết xuất theo mẫu. Chạy `python3 -m unittest -q test_pdf_structure` để kiểm thử bốn ca giả lập. Nguồn nghiên cứu KPI nằm tại `../KPI_FRAMEWORK.md`; tên thư mục trên Mac là ARMY KPI.
 Bản thử nghiệm dữ liệu giả lập. Giữ nguyên V0.2. Chưa đủ điều kiện xử lý dữ liệu thật.
 ## Chạy
 ```

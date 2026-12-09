@@ -89,9 +89,14 @@ class Handler(BaseHTTPRequestHandler):
             if not isinstance(body,dict) or body.get("synthetic") is not True:
                 raise ValueError("Chỉ dữ liệu giả lập")
             kind=body.get("kind")
-            if kind not in ("docx","xlsx"):
-                raise ValueError("Chỉ DOCX/XLSX")
+            if kind not in ("docx","xlsx","pdf"):
+                raise ValueError("Chỉ DOCX/XLSX/PDF")
             data=base64.b64decode(body["data"],validate=True)
+            if kind=="pdf":
+                if self.path!="/api/office/scan":
+                    raise ValueError("PDF chỉ hỗ trợ nhận diện, không kết xuất")
+                from pdf_structure import scan_pdf
+                return self.reply(200,scan_pdf(data))
             if self.path=="/api/office/scan":
                 return self.reply(200,scan(data,kind))
             out=render(data,kind,body["sha256"],body["values"])
