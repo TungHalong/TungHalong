@@ -1,0 +1,27 @@
+name: TIEN DO Windows x64
+on:
+  push:
+    branches: [tien-do-v0.3-document-flow-design]
+    paths: ['Tiến độ/**', '.github/workflows/tien-do-windows.yml']
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-2022
+    defaults:
+      run:
+        working-directory: Tiến độ
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - run: python -m pip install pyinstaller lxml pypdf python-docx openpyxl
+      - run: python -m unittest -q test_backup test_integration
+      - run: python build_offline.py
+      - run: python smoke_binary.py dist/ARMY_KPI/ARMY_KPI.exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ARMY_KPI_Windows_x64_RC
+          path: Tiến độ/dist/ARMY_KPI/
