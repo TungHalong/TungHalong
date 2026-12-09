@@ -1,3 +1,4 @@
+import {mountPreview} from './template-preview.mjs';
 import {policy} from './policy.mjs';
 const cp=x=>JSON.parse(JSON.stringify(x));
 const el=(tag,label)=>{const e=document.createElement(tag);if(label!==undefined)e.textContent=label;return e};
@@ -70,6 +71,7 @@ export function mountPolicy({getState,getMonth,getDay,mutate,show,download}){
   if(generation!==scanGeneration||!scanConsent.checked||scanFile.files[0]!==file)return;
   if(result.kind!==kind||result.status!=="draft_unverified"||!Array.isArray(result.candidates)||result.candidates.length>100||!/^[a-f0-9]{64}$/.test(result.sha256))throw Error("Báo cáo không hợp lệ.");
   scanReport=result;scanOutput.append(el("p","SHA-256: "+result.sha256));const blocks=el("details");blocks.append(el("summary","Xem văn bản và vị trí nguồn (không phải bản render)"));for(const x of result.blocks??[])blocks.append(el("p",x.location+" — "+x.text));if(result.blocksTruncated)blocks.append(el("p","Bản xem trước đã giới hạn số đoạn."));scanOutput.append(blocks);
+  mountPreview(scanOutput,result,file,btoa(binary),()=>generation===scanGeneration&&scanConsent.checked&&scanFile.files[0]===file);
   for(const warning of result.warnings??[])scanOutput.append(el("p",String(warning)));
   for(const c of result.candidates){const row=el("div");row.className="fields";const pick=el("input");pick.type="checkbox";const title=el("input");title.value=c.label;row.append(label("Chọn trường",pick),label("Tên trường",title),el("p",c.key+" · "+c.kind+" · "+c.locations.join(", ")));scanOutput.append(row);scanChoices.push({candidate:c,pick,title})}
   fillScanOptions();show("Đã nhận diện "+scanChoices.length+" trường đề xuất; đối chiếu mẫu gốc trước khi chọn.");

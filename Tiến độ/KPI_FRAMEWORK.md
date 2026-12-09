@@ -1,10 +1,10 @@
-# ARMY KPI — khung nghiên cứu độc lập
+# ARMY KPI — khung nghiên cứu
 
 **Trạng thái:** Đề xuất nghiên cứu, ngày 09/12/2026. Chưa phải quy định chính thức, chưa được phê duyệt, chưa dùng để xếp loại quân nhân hoặc đơn vị.
 
 ## Phạm vi
 
-Khung dùng chung từ cá nhân đến tập thể, chưa gán cấp đơn vị cụ thể. Chỉ dùng dữ liệu giả lập. Không nhập bí mật nhà nước, thông tin tác chiến, nhân sự thực tế hay hồ sơ nội bộ. Dự án độc lập với phần mềm TIẾN ĐỘ; có thể tham khảo mô hình nhiệm vụ và minh chứng của TIẾN ĐỘ sau khi rà soát quyền sử dụng và mức độ phù hợp.
+Khung dùng chung từ cá nhân đến tập thể, chưa gán cấp đơn vị cụ thể. Chỉ dùng dữ liệu giả lập. Không nhập bí mật nhà nước, thông tin tác chiến, nhân sự thực tế hay hồ sơ nội bộ. ARMY KPI trên Mac và TIẾN ĐỘ trên GitHub là cùng một dự án.
 
 ## Cơ sở và giới hạn nghiên cứu
 
@@ -45,6 +45,3 @@ Phương án số hóa: ứng dụng offline theo vai trò, SQLite cục bộ ch
 - Mẫu biểu được phê duyệt, quy tắc chấm và thẩm quyền đánh giá.
 - Phân loại dữ liệu, yêu cầu lưu trữ, sao lưu, sử dụng mạng và điều kiện nghiệm thu.
 
-## Quan hệ với TIẾN ĐỘ
-
-Nhánh `tien-do-v0.3-document-flow-design` tại commit `34adce4f` là mã nguồn riêng. Không gộp mã hoặc dữ liệu TIẾN ĐỘ vào ARMY KPI trong bước khởi tạo. Có thể xây dựng bộ chuyển dữ liệu giả lập về sau nếu được yêu cầu.

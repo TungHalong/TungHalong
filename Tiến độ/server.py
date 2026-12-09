@@ -88,7 +88,7 @@ class Handler(BaseHTTPRequestHandler):
                 rev,payload=con.execute("SELECT revision,payload FROM state WHERE id=1").fetchone()
             return self.send_json(200,{"revision":rev,"state":json.loads(payload) if payload else None})
         assets={"/":("index.html","text/html; charset=utf-8"),"/app.mjs":("app.mjs","text/javascript; charset=utf-8"),"/core.mjs":("core.mjs","text/javascript; charset=utf-8"),"/style.css":("style.css","text/css; charset=utf-8"),"/forms.mjs":("forms.mjs","text/javascript; charset=utf-8"),"/forms-ui.mjs":("forms-ui.mjs","text/javascript; charset=utf-8"),"/kpi.mjs":("kpi.mjs","text/javascript; charset=utf-8"),"/kpi-ui.mjs":("kpi-ui.mjs","text/javascript; charset=utf-8")}
-        for module in ("policy.mjs","policy-ui.mjs","review.mjs","workflow.mjs"):
+        for module in ("template-preview.mjs","policy.mjs","policy-ui.mjs","review.mjs","workflow.mjs"):
             assets["/"+module]=(module,"text/javascript; charset=utf-8")
         if p not in assets:
             return self.send_json(404,{"error":"Not found"})
@@ -97,7 +97,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.host_ok() or self.headers.get("Origin")!=f"http://127.0.0.1:{self.server.server_port}":
             return self.send_json(403,{"error":"Origin denied"})
-        if self.path not in ("/api/state", "/api/template/scan") or self.headers.get("Content-Type","").split(";")[0]!="application/json":
+        if self.path not in ("/api/state", "/api/template/scan", "/api/template/render") or self.headers.get("Content-Type","").split(";")[0]!="application/json":
             return self.send_json(400,{"error":"Bad request"})
         try:
             n=int(self.headers.get("Content-Length","0"))
@@ -111,6 +111,18 @@ class Handler(BaseHTTPRequestHandler):
                 except OSError:
                     return self.send_json(503, {"error": "Local parser unavailable"})
                 return self.send_json(200, report)
+            if self.path == "/api/template/render":
+                from studio.office_templates import render
+                if body.get("synthetic") is not True or body.get("kind") not in ("docx","xlsx"):
+                    raise ValueError("Unsupported template")
+                raw = base64.b64decode(body["data"], validate=True)
+                if len(raw) > SCAN_MAX:
+                    raise ValueError("Template too large")
+                try:
+                    result = render(raw, body["kind"], body["sha256"], body["values"])
+                except Exception:
+                    return self.send_json(400, {"error":"Kiểm tra lại mẫu, mã trường và giá trị cần điền."})
+                return self.send_bytes(200, result, "application/octet-stream")
             rev=body["revision"]; state=body["state"]
             if type(rev) is not int or rev<0 or not isinstance(state,dict) or state.get("schema")!=1:
                 raise ValueError("schema")
