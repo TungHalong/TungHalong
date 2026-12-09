@@ -36,6 +36,16 @@ export const kpi = (function makeKPI(core,forms){
   const w=sum(ts,weight),accepted=ts.filter(t=>done(t,d)),due=ts.filter(t=>t.due<=d),dw=sum(due,weight),p=sum(ts,t=>weight(t)*planned(t.milestones,d)/100),v=sum(ts,t=>weight(t)*verified(t.milestones,d)/100);
   return {tasks:ts.length,accepted:accepted.length,weight:w/100,acceptedWeight:sum(accepted,weight)/100,planPct:pct(p,w),verifiedPct:pct(v,w),acceptedPct:pct(sum(accepted,weight),w),dueCount:due.length,dueAcceptedPct:pct(sum(due.filter(t=>done(t,d)),weight),dw),onTimeSubmitPct:pct(sum(due.filter(t=>t.submission&&t.submission.day<=t.due),weight),dw),onTimeAcceptPct:pct(sum(due.filter(t=>done(t,d)&&t.accepted.day<=t.due),weight),dw),waiting:ts.filter(t=>t.stage==="submitted").length,lateExecution:ts.filter(t=>t.due<d&&["active","rework"].includes(t.stage)).length,lateReview:ts.filter(t=>t.due<d&&t.stage==="submitted").length,firstPassPct:pct(sum(accepted.filter(t=>t.reworks===0),weight),sum(accepted,weight))};
  }
+ function countRate(count,total){
+  return {count,total,percent:pct(count,total)};
+ }
+ function deadlineCounts(tasks,day,deadline){
+  const due=tasks.filter(t=>deadline(t)<=day);
+  return {
+   submitted:countRate(due.filter(t=>t.submission?.day && t.submission.day<=deadline(t)).length,due.length),
+   accepted:countRate(due.filter(t=>done(t,day) && t.accepted.day<=deadline(t)).length,due.length)
+  };
+ }
  function current(s,m,d){
   init(s);month(m);date(d);
   const all=s.tasks.filter(t=>t.month===m&&t.created<=d),approved=all.filter(t=>t.original&&t.original.day<=d),ts=approved.filter(active);
@@ -43,7 +53,11 @@ export const kpi = (function makeKPI(core,forms){
   const w=sum(items,t=>t.weight),get=x=>all.find(t=>t.id===x.id);
   const baseDone=items.filter(x=>done(get(x),d)),canceled=items.filter(x=>get(x)?.stage==="canceled");
   const byKind=Object.fromEntries(["planned","extra","carry"].map(k=>[k,summary(ts.filter(t=>t.kind===k),d)]));
-  return {month:m,day:d,baselineLocked:!!base,baselineRef:base?.ref??null,baselineCount:items.length,baselineWeight:w/100,baselineAcceptedPct:pct(sum(baseDone,x=>x.weight),w),baselineVerifiedPct:pct(sum(items,x=>{const t=get(x);return t&&t.stage!=="canceled"?x.weight*verified(t.milestones,d)/100:0}),w),baselineCanceled:canceled.length,baselineCanceledWeight:sum(canceled,x=>x.weight)/100,drafts:all.filter(t=>t.stage==="draft").length,operational:summary(ts,d),byKind,weeks:weeks(m).map(x=>{
+  const extra=approved.filter(t=>t.kind==="extra");
+  const taskRates={version:1,asOf:d,baseline:countRate(baseDone.length,items.length),
+   extra:countRate(extra.filter(t=>done(t,d)).length,extra.length),
+   original:deadlineCounts(ts,d,t=>t.original.due),current:deadlineCounts(ts,d,t=>t.due)};
+  return {month:m,day:d,taskRates,baselineLocked:!!base,baselineRef:base?.ref??null,baselineCount:items.length,baselineWeight:w/100,baselineAcceptedPct:pct(sum(baseDone,x=>x.weight),w),baselineVerifiedPct:pct(sum(items,x=>{const t=get(x);return t&&t.stage!=="canceled"?x.weight*verified(t.milestones,d)/100:0}),w),baselineCanceled:canceled.length,baselineCanceledWeight:sum(canceled,x=>x.weight)/100,drafts:all.filter(t=>t.stage==="draft").length,operational:summary(ts,d),byKind,weeks:weeks(m).map(x=>{
    const review=s.kpi.weeks.find(y=>y.month===m&&y.week===x.id);
    return {...x,planPct:pct(sum(items,t=>t.weight*planned(t.milestones,x.end)/100),w),review:review?cp(review):null};
   }),queue:queue(s,m,d),rows:ts.map(t=>({id:t.id,title:t.title,kind:t.kind,due:t.due,originalDue:t.original.due,weight:weight(t)/100,planned:planned(t.milestones,d),verified:verified(t.milestones,d),status:core.status(t,d),submitted:t.submission?.day??null,accepted:t.accepted?.day??null}))};

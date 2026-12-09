@@ -14,7 +14,7 @@ export function mountKPI({getState,getMonth,getDay,mutate,download,show,selectTa
   $('kpiWeek').replaceChildren();
   if(r.legacy)return;
   const o=r.operational;
-  for(const [name,value] of [['Nhiệm vụ kế hoạch gốc',r.baselineCount],['Nghiệm thu kế hoạch gốc',fmt(r.baselineAcceptedPct)],['Trọng số kế hoạch gốc',r.baselineWeight],['Hủy trong kế hoạch gốc',r.baselineCanceled],['Tiến độ đã xác nhận',fmt(o.verifiedPct)],['Nghiệm thu hiện hành',fmt(o.acceptedPct)],['Nộp đúng hạn (lần gần nhất)',fmt(o.onTimeSubmitPct)],['Nghiệm thu đúng hạn',fmt(o.onTimeAcceptPct)],['Quá hạn thực hiện',o.lateExecution],['Quá hạn chờ kiểm tra',o.lateReview],['Chờ kiểm tra',o.waiting],['Nháp chưa duyệt',r.drafts]]){
+  for(const [name,value] of [['Nhiệm vụ kế hoạch gốc',r.baselineCount],['Nghiệm thu kế hoạch gốc theo trọng số',fmt(r.baselineAcceptedPct)],['Trọng số kế hoạch gốc',r.baselineWeight],['Hủy trong kế hoạch gốc',r.baselineCanceled],['Tiến độ đã xác nhận',fmt(o.verifiedPct)],['Nghiệm thu hiện hành',fmt(o.acceptedPct)],['Nộp đúng hạn theo trọng số (lần gần nhất)',fmt(o.onTimeSubmitPct)],['Nghiệm thu đúng hạn theo trọng số',fmt(o.onTimeAcceptPct)],['Quá hạn thực hiện',o.lateExecution],['Quá hạn chờ kiểm tra',o.lateReview],['Chờ kiểm tra',o.waiting],['Nháp chưa duyệt',r.drafts],...countCards(r.taskRates)]){
    const b=el('div');b.append(el('span',name),el('strong',value));$('kpiCards').append(b)
   }
   for(const [key,label] of [['planned','Đăng ký'],['extra','Phát sinh'],['carry','Chuyển tiếp']]){
@@ -37,4 +37,18 @@ export function mountKPI({getState,getMonth,getDay,mutate,download,show,selectTa
  $('kpiWeekSave').onclick=async()=>{const evidence=$('kpiEvidence').value.trim(),week=$('kpiWeek').value;if(!evidence||!week){show('Chọn tuần và nhập căn cứ');return}await mutate({type:'kpi_week',month:getMonth(),week,evidence})};
  $('kpiExport').onclick=()=>{if(last)download('KPI-TONG-HOP-'+last.month+'.json',JSON.stringify(last,null,2),'application/json')};
  return {render};
+}
+
+
+function countCards(rates){
+ if(!rates)return [];
+ const labels=[
+  ['KPI-08 · Nghiệm thu kế hoạch gốc',rates.baseline],
+  ['KPI-09 · Nghiệm thu phát sinh',rates.extra],
+  ['KPI-12 · Nộp lần gần nhất đúng hạn gốc',rates.original.submitted],
+  ['KPI-12 · Nộp lần gần nhất đúng hạn hiện hành',rates.current.submitted],
+  ['KPI-13 · Nghiệm thu đúng hạn gốc',rates.original.accepted],
+  ['KPI-13 · Nghiệm thu đúng hạn hiện hành',rates.current.accepted]
+ ];
+ return labels.map(([name,r])=>[name,r.total ? r.count+'/'+r.total+' nhiệm vụ · '+r.percent+'%' : '0/0 · Không áp dụng']);
 }
