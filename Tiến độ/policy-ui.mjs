@@ -1,3 +1,4 @@
+import {wardDraft,recommendations} from './role-suggestions.mjs';
 import {migratePackage} from './migration.mjs';
 import {mountPreview} from './template-preview.mjs';
 import {policy} from './policy.mjs';
@@ -50,6 +51,41 @@ export function mountPolicy({getState,getMonth,getDay,mutate,show,download}){
  const file=el("input");file.type="file";file.accept=".json,application/json";file.onchange=async()=>{try{if((dirty||rowDirty)&&!confirm("Bỏ chỉnh sửa chưa lưu?"))return;const f=file.files[0];if(!f||f.size>1000000)throw Error("Tệp quá lớn");const result=migratePackage(JSON.parse(await f.text()));setPack(result.pack,null);show(result.changes.length?"Đã chuyển cấu hình vào bản nháp. "+result.changes.join(", "):"Đã nhập cấu hình vào bản nháp.")}catch(e){show(e.message)}finally{file.value=""}};
  const draft=()=>getState().policy.versions.find(v=>v.status==="draft");
  toolbar.append(button("Gói mới",()=>{if(!(dirty||rowDirty)||confirm("Bỏ chỉnh sửa chưa lưu?"))setPack(blank(),null)}),button("Mở bản nháp",()=>{if((dirty||rowDirty)&&!confirm("Bỏ chỉnh sửa chưa lưu?"))return;const v=draft();if(!v)throw Error("Chưa có bản nháp");setPack(v.pack,{id:v.id,revision:v.revision??1})}),button("Sao từ phiên bản đã xác nhận",()=>{if((dirty||rowDirty)&&!confirm("Bỏ chỉnh sửa chưa lưu?"))return;const v=getState().policy.versions.filter(x=>x.status==="confirmed_demo").at(-1);if(!v)throw Error("Chưa có phiên bản");setPack(v.pack,null)}),button("+ Mục mới",()=>{if(!abandon())return;selected=null;renderEditor()}));
+ toolbar.append(button("Mở gói 12 vị trí Ban CHQS phường",()=>{
+  if((dirty||rowDirty)&&!confirm("Thay phần chỉnh sửa chưa lưu bằng gói gợi ý?"))return;
+  setPack(policy.validate(wardDraft()),null);
+  show("Đã mở bản nháp. Đối chiếu chức danh và nhiệm vụ trước khi xác nhận.");
+ }));
+ const suggestionPanel=el("fieldset"),roleChoice=el("select"),choices=el("div"),origin=el("p");
+ const proposal=wardDraft();
+ let currentPack=proposal;
+ function drawRecommendations(){
+  choices.replaceChildren();
+  const items=recommendations(currentPack,roleChoice.value);
+  if(!items.length)choices.append(el("p","Chưa có nhiệm vụ và sản phẩm được gắn cho vị trí này."));
+  for(const item of items){
+   const group=el("div");
+   group.append(el("p",item.title+" · Sản phẩm: "+item.output),button("Dùng gợi ý để đăng ký",()=>{
+    const form=document.getElementById("register"),fields=form.elements;
+    if(getState().closed.includes(getMonth()))throw Error("Tháng đã khóa.");
+    if([fields.title,fields.output,fields.owner].some(node=>node.value.trim())&&!confirm("Thay tên việc, sản phẩm và đầu mối trong phiếu đang nhập?"))return;
+    fields.title.value=item.title;fields.output.value=item.output;fields.owner.value=roleChoice.selectedOptions[0].textContent;
+    fields.source.value="";fields.source.focus();show("Bổ sung căn cứ giao việc, hạn và các mốc rồi đăng ký.");
+   }));
+   choices.append(group);
+  }
+ }
+ roleChoice.onchange=drawRecommendations;
+ function refreshRecommendations(version){
+  const previous=roleChoice.value;
+  currentPack=version?.pack??proposal;
+  origin.textContent=version?"Theo cấu hình đã gắn vào tháng: "+currentPack.name:"Đề xuất từ đặc tả · 7 tên tham khảo và 5 vị trí chờ xác minh.";
+  roleChoice.replaceChildren();
+  for(const role of currentPack.roles){const option=el("option",role.name);option.value=role.id;roleChoice.append(option)}
+  if(currentPack.roles.some(role=>role.id===previous))roleChoice.value=previous;
+  drawRecommendations();
+ }
+ suggestionPanel.append(el("legend","Gợi ý nhiệm vụ theo chức danh"),origin,label("Chức danh",roleChoice),choices);
  const actions=el("div");actions.className="compact";
  const syncPanel=el("div"),syncStatus=el("p"),syncRows=el("div");syncPanel.append(el("h3","Liên thông theo phiên bản đã gắn"),syncStatus,syncRows);
  actions.append(button("Kiểm tra và so sánh",()=>{syncName();const p=policy.validate(pack);const v=getState().policy.versions.filter(x=>x.status==="confirmed_demo").at(-1);preview.textContent=JSON.stringify(policy.diff(v?.pack??null,p),null,2)}),button("Lưu gói nháp",async()=>{syncName();const p=policy.validate(pack);const cmd=base?{type:"policy_replace_draft",id:base.id,expectedRevision:base.revision,pack:p}:{type:"policy_import",pack:p};if(await mutate({...cmd,synthetic:true})){const v=draft();setPack(v.pack,{id:v.id,revision:v.revision??1})}}),button("Xuất JSON",()=>{syncName();download("policy-demo.json",JSON.stringify(policy.validate(pack),null,2),"application/json")}),button("Xác nhận thử nghiệm",async()=>{if(rowDirty||dirty||!base)throw Error("Lưu và mở bản nháp trước");if(await mutate({type:"policy_confirm",id:base.id,expectedRevision:base.revision,effective:effective.value,ref:ref.value,synthetic:true})){setPack(blank(),null)}}),button("Hủy bản nháp đã lưu",async()=>{const v=draft();if(!v||!confirm("Hủy bản nháp và các chỉnh sửa chưa lưu?"))return;if(await mutate({type:"policy_discard",id:v.id,ref:ref.value,synthetic:true})){setPack(blank(),null)}}),button("Gắn phiên bản vào tháng",()=>mutate({type:"policy_bind",month:getMonth(),ref:ref.value,synthetic:true})),button("Xuất kết quả tháng",()=>download("policy-results-"+getMonth()+".json",JSON.stringify(policy.report(getState(),getMonth(),getDay()),null,2),"application/json")));
@@ -88,7 +124,7 @@ export function mountPolicy({getState,getMonth,getDay,mutate,show,download}){
   pack=next;dirty=true;table="templates";tabs.value=table;selected=template.id;drawList();renderEditor();show("Đã thêm mẫu vào bản nháp. Điều chỉnh kiểu trường và lưu gói; chưa xác nhận áp dụng.");
  }
  importPanel.append(el("legend","Nhập mẫu Office / PDF — DEMO"),label("Tài liệu giả lập",scanFile),label("Xác nhận chỉ sử dụng tài liệu giả lập",scanConsent),button("Quét mẫu",scanTemplate),scanOutput,label("Mã mẫu mới",scanId),label("Tên mẫu",scanTitle),button("Làm mới danh mục lựa chọn",fillScanOptions),label("Chuyên ngành",scanDomain),label("Căn cứ",scanSource),label("Phạm vi",scanScope),button("Thêm mẫu đã đối chiếu vào bản nháp",addImportedTemplate),button("Xuất báo cáo nhận diện",()=>{if(!scanReport||!scanConsent.checked)throw Error("Chưa quét mẫu.");download("template-discovery-demo.json",JSON.stringify(scanReport,null,2),"application/json")}));
- root.append(el("h2","Quản trị cấu hình nghiệp vụ — DEMO"),el("p","Chỉ dữ liệu giả lập. Không tự chấm điểm hoặc xếp loại cá nhân."),status,history,toolbar,label("Nhập gói JSON",file),label("Tên gói",name),label("Danh mục",tabs),listing,editor,label("Tháng áp dụng",effective),label("Căn cứ xác nhận",ref),actions,preview,syncPanel,importPanel);
- function render(){const s=getState(),m=getMonth();status.textContent="Tháng "+m+" | Phiên bản gắn: "+(policy.bound(s,m)?.id||"chưa gắn")+" | Bản nháp: "+(draft()?.id||"chưa có");history.replaceChildren(...s.policy.versions.map(v=>el("p",v.id+" · "+v.pack.name+" · "+({draft:"Nháp",confirmed_demo:"Đã xác nhận thử nghiệm",discarded:"Đã hủy"}[v.status]||v.status)+(v.effective?" · Áp dụng "+v.effective:"")+(v.ref?" · "+v.ref:""))));const v=policy.bound(s,m);syncStatus.textContent=v?"Phiên bản "+v.id+" · "+(v.pack.flows??[]).length+" luồng":"Chưa gắn phiên bản.";syncRows.replaceChildren(...(v?.pack.flows??[]).map(f=>el("p",f.name+" · "+f.from+" → "+f.to+" · "+f.map.length+" trường")));if(!effective.value)effective.value=m}
+ root.append(el("h2","Quản trị cấu hình nghiệp vụ — DEMO"),el("p","Chỉ dữ liệu giả lập. Không tự chấm điểm hoặc xếp loại cá nhân."),suggestionPanel,status,history,toolbar,label("Nhập gói JSON",file),label("Tên gói",name),label("Danh mục",tabs),listing,editor,label("Tháng áp dụng",effective),label("Căn cứ xác nhận",ref),actions,preview,syncPanel,importPanel);
+ function render(){const s=getState(),m=getMonth();refreshRecommendations(policy.bound(s,m));status.textContent="Tháng "+m+" | Phiên bản gắn: "+(policy.bound(s,m)?.id||"chưa gắn")+" | Bản nháp: "+(draft()?.id||"chưa có");history.replaceChildren(...s.policy.versions.map(v=>el("p",v.id+" · "+v.pack.name+" · "+({draft:"Nháp",confirmed_demo:"Đã xác nhận thử nghiệm",discarded:"Đã hủy"}[v.status]||v.status)+(v.effective?" · Áp dụng "+v.effective:"")+(v.ref?" · "+v.ref:""))));const v=policy.bound(s,m);syncStatus.textContent=v?"Phiên bản "+v.id+" · "+(v.pack.flows??[]).length+" luồng":"Chưa gắn phiên bản.";syncRows.replaceChildren(...(v?.pack.flows??[]).map(f=>el("p",f.name+" · "+f.from+" → "+f.to+" · "+f.map.length+" trường")));if(!effective.value)effective.value=m}
  setPack(blank(),null);return {render,hasUnsaved:()=>dirty||rowDirty};
 }

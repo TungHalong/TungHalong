@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {policy} from './policy.mjs';
+import {wardDraft,recommendations} from './role-suggestions.mjs';
+const pack=policy.validate(wardDraft());
+assert.equal(pack.roles.length,12);
+assert.equal(pack.products.length,14);
+assert.equal(recommendations(pack,'vt_07').length,2);
+assert.deepEqual(recommendations(pack,'vt_08'),[]);
+pack.duties[0].roles=['vt_08'];
+assert.deepEqual(recommendations(pack,'vt_08'),[{title:pack.duties[0].name,output:pack.products[0].name}]);
