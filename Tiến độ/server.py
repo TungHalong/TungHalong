@@ -39,7 +39,8 @@ def scan_request(body):
         raise ValueError("Template empty or larger than 2 MiB")
     # No path or command is supplied by the caller. Separate process and timeout.
     try:
-        proc = subprocess.run([sys.executable, "-c", SCAN_WORKER, kind],
+        command = [sys.executable, "--scan-worker", kind] if getattr(sys, "frozen", False) else [sys.executable, "-c", SCAN_WORKER, kind]
+        proc = subprocess.run(command,
                               input=data, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                               cwd=ROOT, timeout=15, check=False)
     except subprocess.TimeoutExpired:
