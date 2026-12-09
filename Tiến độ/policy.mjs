@@ -33,11 +33,29 @@ export const policy = (() => {
   const products=rows(raw.products,3000,x=>{object(x,["id","name","source","duty","unit","acceptance"]);return {...common(x),duty:ref(duties,x.duty),unit:text(x.unit,80),acceptance:text(x.acceptance,600)}});
   const criteria=rows(raw.criteria,300,x=>{object(x,["id","name","source","scope","domain","mode"]);const sc=scope(x.scope);assert(x.mode==="manual_evidence"||(sc==="collective"&&x.mode==="work_summary"),"Only collective work summaries or manual evidence");return {...common(x),scope:sc,domain:ref(domains,x.domain),mode:x.mode}});
   const templates=rows(raw.templates,100,x=>{
-   object(x,["id","name","source","scope","domain","criteria","fields"]);const sc=scope(x.scope),dom=ref(domains,x.domain);
-   const fields=list(x.fields,100).map(f=>{object(f,["key","label","section","subsection","type","required","options"]);assert(["text","textarea","number","integer","percent","date","boolean","select","multiselect"].includes(f.type)&&typeof f.required==="boolean","Invalid field");const choice=["select","multiselect"].includes(f.type);const options=choice?unique(list(f.options,50).map(v=>text(v,100))):[];assert(!choice||options.length,"Options required");return {key:id(f.key),label:text(f.label,120),section:text(f.section,120),subsection:text(f.subsection,120),type:f.type,required:f.required,options}});
-   unique(fields.map(f=>f.key));assert(fields.length,"Empty form");
+   object(x,["id","name","source","scope","domain","criteria","fields","importInfo"]);const sc=scope(x.scope),dom=ref(domains,x.domain);
+   let importInfo;
+   if(own(x,"importInfo")){
+    const i=object(x.importInfo,["kind","sha256","status"]);
+    assert(["docx","xlsx","pdf"].includes(i.kind)&&typeof i.sha256==="string"&&/^[0-9a-f]{64}$/.test(i.sha256)&&i.status==="draft_unverified","Invalid template provenance");
+    importInfo={kind:i.kind,sha256:i.sha256,status:i.status};
+   }
+   const fields=list(x.fields,100).map(f=>{object(f,["key","label","section","subsection","type","required","options","sourceField"]);assert(["text","textarea","number","integer","percent","date","boolean","select","multiselect"].includes(f.type)&&typeof f.required==="boolean","Invalid field");const choice=["select","multiselect"].includes(f.type);const options=choice?unique(list(f.options,50).map(v=>text(v,100))):[];assert(!choice||options.length,"Options required");let sourceField;
+    if(own(f,"sourceField")){
+     assert(importInfo,"Field provenance needs template provenance");
+     const o=object(f.sourceField,["candidateKey","kind","marker","locations"]);
+     assert(["explicit_marker","blank_label_hint"].includes(o.kind),"Invalid detection kind");
+     const candidateKey=id(o.candidateKey),locations=unique(list(o.locations,2000).map(l=>text(l,300)));
+     assert(locations.length,"Source location required");
+     if(o.kind==="explicit_marker"){assert(typeof o.marker==="string"&&/^[A-Z][A-Z0-9_]{0,39}$/.test(o.marker)&&o.marker.toLowerCase()===candidateKey,"Invalid source marker")}
+     else assert(o.marker===null,"Hints have no confirmed marker");
+     sourceField={candidateKey,kind:o.kind,marker:o.marker,locations};
+    }
+    return {key:id(f.key),label:text(f.label,120),section:text(f.section,120),subsection:text(f.subsection,120),type:f.type,required:f.required,options,...(sourceField?{sourceField}:{})}
+   });
+   unique(fields.map(f=>f.key));unique(fields.filter(f=>f.sourceField).map(f=>f.sourceField.candidateKey));assert(fields.length,"Empty form");
    const cs=unique(list(x.criteria,300).map(k=>{ref(criteria,k);const c=criteria.find(y=>y.id===k);assert(c.scope===sc&&c.domain===dom,"Criterion scope/domain mismatch");return k}));
-   return {...common(x),scope:sc,domain:dom,criteria:cs,fields};
+   return {...common(x),scope:sc,domain:dom,criteria:cs,fields,...(importInfo?{importInfo}:{})};
   });
   const rules=rows(raw.rules,300,x=>{
    object(x,["id","name","source","criterion","products","metric"]);ref(criteria,x.criterion);const c=criteria.find(y=>y.id===x.criterion);assert(c.scope==="collective"&&c.mode==="work_summary","No automatic individual evaluation");assert(["accepted_count","accepted_pct","ontime_pct"].includes(x.metric),"Unsupported metric");
