@@ -21,7 +21,15 @@ jobs:
       - run: python -m unittest -q test_backup test_integration
       - run: python build_offline.py
       - run: python smoke_binary.py dist/ARMY_KPI/ARMY_KPI.exe
+      - name: Build installer and verify installed program
+        run: |
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" windows.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $target = "$env:RUNNER_TEMP\installed"
+          $p = Start-Process installer\ARMY_KPI_Windows_x64_Setup.exe -ArgumentList "/VERYSILENT","/SUPPRESSMSGBOXES","/DIR=`"$target`"" -PassThru -Wait
+          if ($p.ExitCode -ne 0) { exit $p.ExitCode }
+          python smoke_binary.py "$target\ARMY_KPI.exe"
       - uses: actions/upload-artifact@v4
         with:
           name: ARMY_KPI_Windows_x64_RC
-          path: Tiến độ/dist/ARMY_KPI/
+          path: Tiến độ/installer/*.exe
