@@ -1,3 +1,4 @@
+import {migratePackage} from './migration.mjs';
 import {mountPreview} from './template-preview.mjs';
 import {policy} from './policy.mjs';
 const cp=x=>JSON.parse(JSON.stringify(x));
@@ -46,7 +47,7 @@ export function mountPolicy({getState,getMonth,getDay,mutate,show,download}){
  function drawList(){listing.replaceChildren();if(!pack)return;for(const x of pack[table]){const r=el("div");r.className="compact";r.append(el("span",x.id+" — "+(x.name||x.number)),button("Sửa",()=>{if(!abandon())return;selected=x.id;renderEditor()}),button("Bỏ khỏi bản nháp",()=>{if(!abandon()||!confirm("Bỏ mục "+x.id+" khỏi gói nháp?"))return;pack[table]=pack[table].filter(y=>y.id!==x.id);dirty=true;selected=null;drawList();renderEditor()}));listing.append(r)}}
  function setPack(p,b){pack=cp(p);pack.flows??=[];base=b;dirty=false;rowDirty=false;preview.textContent="";name.value=pack.name;selected=null;drawList();renderEditor()}
  const tabs=choose(Object.entries(tables),table);tabs.onchange=()=>{if(!abandon()){tabs.value=table;return}table=tabs.value;selected=null;drawList();renderEditor()};name.oninput=()=>{if(pack)dirty=true};
- const file=el("input");file.type="file";file.accept=".json,application/json";file.onchange=async()=>{try{if((dirty||rowDirty)&&!confirm("Bỏ chỉnh sửa chưa lưu?"))return;const f=file.files[0];if(!f||f.size>1000000)throw Error("Tệp quá lớn");setPack(policy.validate(JSON.parse(await f.text())),null)}catch(e){show(e.message)}finally{file.value=""}};
+ const file=el("input");file.type="file";file.accept=".json,application/json";file.onchange=async()=>{try{if((dirty||rowDirty)&&!confirm("Bỏ chỉnh sửa chưa lưu?"))return;const f=file.files[0];if(!f||f.size>1000000)throw Error("Tệp quá lớn");const result=migratePackage(JSON.parse(await f.text()));setPack(result.pack,null);show(result.changes.length?"Đã chuyển cấu hình vào bản nháp. "+result.changes.join(", "):"Đã nhập cấu hình vào bản nháp.")}catch(e){show(e.message)}finally{file.value=""}};
  const draft=()=>getState().policy.versions.find(v=>v.status==="draft");
  toolbar.append(button("Gói mới",()=>{if(!(dirty||rowDirty)||confirm("Bỏ chỉnh sửa chưa lưu?"))setPack(blank(),null)}),button("Mở bản nháp",()=>{if((dirty||rowDirty)&&!confirm("Bỏ chỉnh sửa chưa lưu?"))return;const v=draft();if(!v)throw Error("Chưa có bản nháp");setPack(v.pack,{id:v.id,revision:v.revision??1})}),button("Sao từ phiên bản đã xác nhận",()=>{if((dirty||rowDirty)&&!confirm("Bỏ chỉnh sửa chưa lưu?"))return;const v=getState().policy.versions.filter(x=>x.status==="confirmed_demo").at(-1);if(!v)throw Error("Chưa có phiên bản");setPack(v.pack,null)}),button("+ Mục mới",()=>{if(!abandon())return;selected=null;renderEditor()}));
  const actions=el("div");actions.className="compact";

@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {migratePackage} from './migration.mjs';
+import {demoPack} from './tests-policy.mjs';
+const old = demoPack();
+delete old.flows;
+const migrated = migratePackage(old);
+assert.deepEqual(migrated.pack.flows, []);
+assert.equal(Object.hasOwn(old,'flows'), false);
+assert.equal(migrated.changes.length, 1);
+assert.deepEqual(migratePackage(migrated.pack).pack, migrated.pack);
+assert.throws(() => migratePackage({...old,schema:9}));
+console.log('PASS migration and repeat import');
