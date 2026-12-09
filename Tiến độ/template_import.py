@@ -74,6 +74,88 @@ def candidates(blocks):
     return list(fields.values())
 
 
+def office_structure(data, kind):
+    """Structural inventory only. No formula evaluation or layout rendering."""
+    from studio.office_templates import archive, xml, W, S, text_group
+    _, parts = archive(data)
+    result = {"tables": [], "sheets": [], "headings": [], "truncated": False}
+    budget = 1500
+    if kind == "docx":
+        root = xml(parts["word/document.xml"])
+        ns = {"w": W}
+        for idx, p in enumerate(root.iter(f"{{{W}}}p"), 1):
+            style = p.find(f"{{{W}}}pPr/{{{W}}}pStyle")
+            value = style.get(f"{{{W}}}val", "") if style is not None else ""
+            if value.lower().startswith(("heading", "title")):
+                result["headings"].append({"paragraph": idx, "style": value,
+                    "text": text_group(p.xpath(".//w:t", namespaces=ns))[:200]})
+                if len(result["headings"]) >= 100:
+                    result["truncated"] = True
+                    break
+        for ti, table in enumerate(root.iter(f"{{{W}}}tbl"), 1):
+            if ti > 50 or budget <= 0:
+                result["truncated"] = True
+                break
+            rows = []
+            for ri, row in enumerate(table.findall(f"{{{W}}}tr"), 1):
+                if ri > 100 or budget <= 0:
+                    result["truncated"] = True
+                    break
+                before = row.find(f"{{{W}}}trPr/{{{W}}}gridBefore")
+                col = 1 + (int(before.get(f"{{{W}}}val", "0")) if before is not None else 0)
+                cells = []
+                for cell in row.findall(f"{{{W}}}tc"):
+                    if budget <= 0:
+                        result["truncated"] = True
+                        break
+                    span = cell.find(f"{{{W}}}tcPr/{{{W}}}gridSpan")
+                    width = int(span.get(f"{{{W}}}val", "1")) if span is not None else 1
+                    if not 1 <= width <= 1000:
+                        raise ValueError("Invalid Word grid span")
+                    vm = cell.find(f"{{{W}}}tcPr/{{{W}}}vMerge")
+                    cells.append({"column": col, "span": width,
+                        "verticalMerge": vm.get(f"{{{W}}}val", "continue") if vm is not None else None,
+                        "text": text_group(cell.xpath("./w:p//w:t", namespaces=ns))[:200]})
+                    col += width
+                    budget -= 1
+                rows.append({"row": ri, "cells": cells})
+            result["tables"].append({"index": ti, "rows": rows})
+    elif kind == "xlsx":
+        ns = {"s": S}
+        shared = []
+        if "xl/sharedStrings.xml" in parts:
+            root = xml(parts["xl/sharedStrings.xml"])
+            shared = [text_group(x.xpath("./s:t|./s:r/s:t", namespaces=ns)) for x in root.findall(f"{{{S}}}si")]
+        for name in sorted(parts):
+            if not re.fullmatch(r"xl/worksheets/sheet\d+\.xml", name):
+                continue
+            if len(result["sheets"]) >= 30 or budget <= 0:
+                result["truncated"] = True
+                break
+            root = xml(parts[name])
+            merges = [m.get("ref", "") for m in root.xpath("./s:mergeCells/s:mergeCell", namespaces=ns)]
+            cells = []
+            for c in root.xpath(".//s:sheetData/s:row/s:c", namespaces=ns):
+                if budget <= 0:
+                    result["truncated"] = True
+                    break
+                value = c.findtext(f"{{{S}}}v") or ""
+                if c.get("t") == "s":
+                    index = int(value)
+                    if not 0 <= index < len(shared):
+                        raise ValueError("Invalid shared string index")
+                    value = shared[index]
+                elif c.get("t") == "inlineStr":
+                    value = text_group(c.xpath("./s:is/s:t|./s:is/s:r/s:t", namespaces=ns))
+                cells.append({"address": c.get("r", ""), "type": c.get("t", "n"),
+                    "text": value[:200], "hasFormula": c.find(f"{{{S}}}f") is not None})
+                budget -= 1
+            result["sheets"].append({"part": name, "merges": merges[:500], "cells": cells})
+            if len(merges) > 500:
+                result["truncated"] = True
+    return result
+
+
 def scan_template(data, kind, *, synthetic=False):
     if synthetic is not True:
         raise ValueError("Synthetic templates only")
@@ -84,8 +166,10 @@ def scan_template(data, kind, *, synthetic=False):
         from studio.office_templates import scan
         info = scan(data, kind)
         blocks, empty = info["blocks"], []
+        structure = office_structure(data, kind)
     elif kind == "pdf":
         blocks, empty = pdf_blocks(data)
+        structure = {"tables": [], "sheets": [], "headings": [], "truncated": False}
     else:
         raise ValueError("Use DOCX, XLSX or PDF")
     fields = candidates(blocks)
@@ -100,7 +184,7 @@ def scan_template(data, kind, *, synthetic=False):
     return {"schema": 1, "kind": kind, "sha256": hashlib.sha256(data).hexdigest(),
             "status": "draft_unverified", "candidates": fields,
             "blocks": blocks[:500], "blocksTruncated": len(blocks) > 500,
-            "pagesWithoutText": empty, "warnings": warnings}
+            "pagesWithoutText": empty, "warnings": warnings, "structure": structure}
 
 
 def draft_fields(report, selected):
