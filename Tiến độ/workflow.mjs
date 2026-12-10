@@ -1,11 +1,22 @@
+import {initSources,applySourceCommand,sourceRegistrationCommands} from './source-registry.mjs';
 import {policy} from './policy.mjs';
 import {review} from './review.mjs';
 import {forms} from './forms.mjs';
 export const workflow = (function makeWorkflow(policy,review,forms){
  const cp=x=>JSON.parse(JSON.stringify(x));
- function init(s){return policy.init(review.init(forms.init(s)))}
+ function init(s){return initSources(policy.init(review.init(forms.init(s))))}
  function apply(state,c,d){
   const s=init(cp(state));
+  if(["source_import","source_verify","source_discard","source_withdraw"].includes(c.type))return applySourceCommand(s,c,d);
+  if(c.type==="source_register_batch"){
+   const rows=sourceRegistrationCommands(s,c,d);let next=s;
+   for(const row of rows){
+    next=apply(next,row.command,d).state;
+    const task=next.tasks.at(-1);task.sourceRegistration=row.provenance;
+    next.events.push({seq:++next.sequence,day:d,type:"source_register_link",task:task.id,details:cp(row.provenance)});
+   }
+   return {state:next,result:{created:rows.length,updated:0,skipped:0}};
+  }
   if(c.type==="bank_register_batch"){
    if(c.synthetic!==true||c.confirmed!==true||c.expectedSequence!==s.sequence)throw Error("Phiếu chưa xác nhận hoặc dữ liệu đã thay đổi.");
    if(!Array.isArray(c.rows)||!c.rows.length||c.rows.length>30)throw Error("Chọn từ 1 đến 30 nhiệm vụ.");
