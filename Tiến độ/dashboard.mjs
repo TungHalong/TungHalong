@@ -2,7 +2,7 @@ import {mountAssignment} from './assign.mjs';
 import {readRegistration,columns} from './registration.mjs';
 import {templateURL} from './registration-template.mjs';
 const el=(tag,value)=>{const n=document.createElement(tag);if(value!=null)n.textContent=value;return n};
-const moduleNames={board:'Tổng quan',seats:'Theo chức danh',assign:'Giao nhiệm vụ',register:'Tự đăng ký',tasks:'Sổ nhiệm vụ',kpi:'Phân tích KPI',forms:'Biểu mẫu',policy:'Quản trị',history:'Chốt kỳ và nhật ký'};
+const moduleNames={board:'CQ00 · Tổng quan',bank:'DMNV00 · Ngân hàng nhiệm vụ',seats:'Theo chức danh',assign:'Giao nhiệm vụ',register:'Tự đăng ký',tasks:'Sổ nhiệm vụ',kpi:'Phân tích KPI',forms:'Biểu mẫu',policy:'Quản trị',history:'Chốt kỳ và nhật ký'};
 const nav=el('nav');nav.className='module-nav';nav.setAttribute('aria-label','Phân hệ');
 export function navigate(key){
  if(key.startsWith('seats/'))key='seats';
@@ -14,6 +14,7 @@ export function setupBoard({month,mutate,show}){
  const main=document.querySelector('main'),sections=[...main.querySelectorAll(':scope > section')];
  const panelKeys=['board','policy','kpi','register','tasks','forms','forms','forms','history','history'];
  sections.forEach((s,i)=>s.dataset.panel=panelKeys[i]);
+ const bankPanel=el('section');bankPanel.id='bankPanel';bankPanel.dataset.panel='bank';main.append(bankPanel);
  mountAssignment(main,mutate,month,show);
  const seatPanel=el('section');seatPanel.id='seatPanel';seatPanel.dataset.panel='seats';main.append(seatPanel);
  const ownerList=el('datalist');ownerList.id='seatOwners';main.append(ownerList);

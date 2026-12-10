@@ -6,6 +6,21 @@ export const workflow = (function makeWorkflow(policy,review,forms){
  function init(s){return policy.init(review.init(forms.init(s)))}
  function apply(state,c,d){
   const s=init(cp(state));
+  if(c.type==="bank_register"){
+   const version=policy.bound(s,c.month);
+   if(!version||version.id!==c.version)throw Error("Danh mục chưa được xác nhận và gắn đúng kỳ.");
+   const product=version.pack.products.find(p=>p.id===c.product);
+   const duty=version.pack.duties.find(x=>x.id===product?.duty);
+   const role=version.pack.roles.find(x=>x.id===c.role);
+   if(!role||!duty?.roles.includes(role.id))throw Error("Sản phẩm chưa gắn chức danh đã chọn.");
+   const command={type:"register",month:c.month,title:duty.name,output:product.name,owner:role.id,
+    kind:"planned",quantity:c.quantity,coefficient:c.coefficient,source:c.source,due:c.due,
+    milestones:[{title:product.name,due:c.due,weight:100}]};
+   const registered=review.apply(s,command,d).state;
+   const task=registered.tasks.at(-1);
+   task.definitionRef={id:duty.id,version:version.id,role:role.id,product:product.id};
+   return policy.apply(registered,{type:"policy_link",synthetic:true,month:c.month,task:task.id,product:product.id,ref:c.source},d);
+  }
   if(c.type==="assign"){
    const issuer=typeof c.issuer==="string"?c.issuer.trim():"";
    if(!issuer||issuer.length>160)throw Error("Cần ghi rõ người giao việc.");

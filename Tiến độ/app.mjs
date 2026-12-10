@@ -1,3 +1,4 @@
+import {drawBank} from './bank.mjs';
 import {drawSeats} from './seats.mjs';
 import {setupBoard,drawBoard,navigate} from './dashboard.mjs';
 import {core} from './core.mjs';
@@ -24,6 +25,7 @@ async function mutate(command){
 function render(){
  const r=core.report(state,month(),day());$('day').value=day();
  renderSeats();
+ drawBank(state,month(),mutate);
  drawBoard(state,month(),day(),r);
  const stats=$('stats');stats.replaceChildren();
  for(const [label,val] of [['Đã duyệt đăng ký',r.totalTasks],['Chờ duyệt đăng ký',r.drafts],['Đã nghiệm thu',r.acceptedTasks],['Quá hạn chưa xong',r.overdue],['Chờ kiểm tra',r.pendingReview],['Kế hoạch / thực tế',fmt(r.planPct)+' / '+fmt(r.actualPct)],['Đạt mốc đến hạn',fmt(r.dueMilestonePct)],['Đúng hạn nghiệm thu',fmt(r.onTimePct)]]){

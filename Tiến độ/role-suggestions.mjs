@@ -13,6 +13,7 @@ const proposals=[
  ['Nhân viên văn thư kiêm CNTT','Đối chiếu sổ văn bản đến và đi','Danh mục văn bản cần hoàn thiện hồ sơ','Tổng hợp yêu cầu hỗ trợ CNTT','Sổ yêu cầu và kết quả xử lý'],
 
 ];
+const proposalOrder=[0,2,1,3,4,4,5,6,9,8,10,7];
 export function roleDisplay(role,roles){
  return roles.some(other=>other.id!==role.id && other.name===role.name)
   ? role.name+' · '+role.id : role.name;
@@ -21,9 +22,8 @@ export function wardDraft(){
  const source='de_xuat',domain='hanh_chinh';
  const pack={schema:1,name:'Gợi ý chức trách Ban CHQS phường',sources:[{id:source,number:'DEMO',issuer:'Dự án ARMY KPI',clause:'Đề xuất thử nghiệm, đối chiếu phân công trước khi dùng'}],domains:[{id:domain,name:'Hành chính',source,parent:null}],roles:[],duties:[],products:[],criteria:[],templates:[],rules:[],flows:[]};
  for(let i=0;i<12;i++){
-  const id='vt_'+String(i+1).padStart(2,'0'),entry=proposals[i===11?4:i];
-  pack.roles.push({id,name:entry?.[0]??('Vị trí '+(i+1)+' · chờ xác minh'),source});
-  if(!entry)continue;
+  const code='BC'+String(i+1).padStart(2,'0'),id=code.toLowerCase(),entry=proposals[proposalOrder[i]];
+  pack.roles.push({id,name:code+' · '+entry[0]+(i===4?' 1':i===5?' 2':''),source});
   for(let k=1;k<entry.length;k+=2){
    const duty=id+'_'+k;
    pack.duties.push({id:duty,name:entry[k],roles:[id],source,domain});

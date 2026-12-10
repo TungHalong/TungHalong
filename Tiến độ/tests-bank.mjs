@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {workflow} from './workflow.mjs';
+import {core} from './core.mjs';
+import {wardDraft} from './role-suggestions.mjs';
+const month='2027-01',day=month+'-01',pack=wardDraft();
+let state=workflow.init(core.blank());
+const run=c=>workflow.apply(state,c,day).state;
+const draft={type:'bank_register',role:'bc05',product:'bc05_1_sp',version:'P1',month,quantity:2,coefficient:1,source:'DEMO',due:month+'-24'};
+assert.throws(()=>run(draft));
+for(const c of [{type:'policy_import',pack},{type:'policy_confirm',id:'P1',effective:month},{type:'policy_bind',month}])state=run({...c,ref:'DEMO',synthetic:true});
+assert.throws(()=>run({...draft,role:'bc06'}));
+assert.throws(()=>run({...draft,version:'P2'}));
+state=run(draft);
+assert.equal(state.tasks[0].stage,'draft');
+assert.equal(state.policy.links[0].task,state.tasks[0].id);
+assert.deepEqual(state.tasks[0].definitionRef,{id:'bc05_1',version:'P1',role:'bc05',product:'bc05_1_sp'});
+assert.throws(()=>run(draft));
+assert.equal(state.tasks.length,1);
