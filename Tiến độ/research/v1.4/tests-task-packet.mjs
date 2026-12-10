@@ -1,0 +1,34 @@
+import { buildDraftPacket } from './task-packet.mjs';
+function runTests(build) {
+  const results=[];
+  const ok=(condition)=>{if(!condition)throw Error("assertion failed")};
+  const rejects=(f,pattern)=>{let e;try{f()}catch(err){e=err}ok(e&&pattern.test(e.message))};
+  const test=(name,f)=>{f();results.push(name)};
+  const task=(id,extra={})=>({id,month:"2027-01",title:"Đối chiếu bảng biểu giả lập "+id,owner:"bc01",output:"Bảng tổng hợp",due:"2027-01-20",stage:"active",sources:["DEMO-A"],...extra});
+  const inp=(tasks,extra={})=>({synthetic:true,month:"2027-01",revision:3,expectedRevision:3,closed:[],tasks,...extra});
+  test("single task appears once in shared agency",()=>ok(build(inp([task("T1")])).counts.agency===1));
+  test("registration and followup reference same task ID",()=>{const x=build(inp([task("T1")]));ok(x.forms.registration[0].taskId===x.forms.followup[0].taskId)});
+  test("all 12 stable workspaces present",()=>ok(Object.keys(build(inp([])).workspaces).length===12));
+  test("accepted excluded from followup and included in acceptance",()=>{const x=build(inp([task("T1",{stage:"accepted"})]));ok(x.counts.followup===0&&x.counts.acceptance===1)});
+  test("draft not treated as active",()=>{const x=build(inp([task("T1",{stage:"draft"})]));ok(x.counts.registration===1&&x.counts.followup===0)});
+  test("canceled retained in agency count but excluded from forms",()=>{const x=build(inp([task("T1",{stage:"canceled"})]));ok(x.counts.agency===1&&x.counts.registration===0)});
+  test("other month excluded",()=>ok(build(inp([task("T1",{month:"2027-02"})])).counts.agency===0));
+  test("duplicate task IDs rejected",()=>rejects(()=>build(inp([task("T1"),task("T1")])),/Duplicate task ID/));
+  test("possible duplicate warning, no silent merge",()=>{const x=build(inp([task("T1",{title:"Cùng việc"}),task("T2",{title:" cùng   việc "})]));ok(x.counts.agency===2&&x.warnings.some(w=>w.kind==="possible_duplicate"))});
+  test("same title in two roles not automatically duplicate",()=>{const x=build(inp([task("T1",{title:"Cùng việc"}),task("T2",{title:"Cùng việc",owner:"bc02"})]));ok(x.warnings.length===0)});
+  test("multiple sources preserved without duplicate refs",()=>ok(build(inp([task("T1",{sources:["DEMO-A","DEMO-B","DEMO-A"]})])).forms.registration[0].values.sources.length===2));
+  test("source lineage records stable ID and revision",()=>{const p=build(inp([task("T1")])).forms.followup[0].lineage.due;ok(p.id==="T1"&&p.field==="due"&&p.revision===3)});
+  test("unknown owner unresolved rather than guessed",()=>{const x=build(inp([task("T1",{owner:"UNKNOWN"})]));ok(x.unresolved[0]==="T1"&&x.warnings[0].kind==="unresolved_role")});
+  test("explicit extension role recognized",()=>ok(build(inp([task("T1",{owner:"ext1"})],{configuredRoles:["ext1"]})).workspaces.ext1[0]==="T1"));
+  test("locked month cannot be reprojected",()=>rejects(()=>build(inp([],{closed:["2027-01"]})),/Closed month/));
+  test("stale revision rejected",()=>rejects(()=>build(inp([],{expectedRevision:2})),/Stale revision/));
+  test("invalid date rejected",()=>rejects(()=>build(inp([task("T1",{due:"2027-02-30"})])),/Invalid task/));
+  test("missing sources rejected",()=>rejects(()=>build(inp([task("T1",{sources:[]})])),/Missing source/));
+  test("non-synthetic flag rejected",()=>rejects(()=>build(inp([],{synthetic:false})),/Synthetic/));
+  test("original task unchanged and no automatic rating",()=>{const t=task("T1");const before=JSON.stringify(t);const x=build(inp([t]));ok(JSON.stringify(t)===before&&x.officialRating===null&&x.status==="draft_only")});
+  test("stable ordering by due date then ID",()=>{const x=build(inp([task("T2"),task("T1")]));ok(x.forms.registration.map(r=>r.taskId).join(",")==="T1,T2")});
+  return results;
+}
+const passed=runTests(buildDraftPacket);
+for(const name of passed) console.log('PASS '+name);
+console.log(passed.length+'/'+passed.length+' tests passed');
