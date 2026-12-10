@@ -49,6 +49,7 @@ function render(){
  $('selected').textContent=t?t.id+' — '+t.title+(t.assignment?' · '+t.assignment.issuer+' giao cho '+t.assignment.recipient+' ngày '+t.assignment.day:''):'Chọn một nhiệm vụ';
  $('milestoneText').textContent=t?t.milestones.map(m=>m.id+': '+m.title+' ('+m.weight+'%, '+m.due+', '+(m.verified?'đã xác nhận':'chưa xác nhận')+')').join(' • ')+(t.sourceRegistration?' · Nguồn: '+t.sourceRegistration.sourceRefs.map(x=>x.reference+' v'+x.revision+' '+x.locator).join('; '):''):'';
  $('taskSpecSummary').textContent=t?'Chỉ tiêu: '+(t.taskSpec?.target??'Chưa ghi nhận')+' · Biện pháp: '+(t.taskSpec?.measure??'Chưa ghi nhận'):'';
+ $('wordingSummary').textContent=t?(t.wordingReview?'Rà soát câu chữ lúc đăng ký ('+t.wordingReview.version+'): '+t.wordingReview.issues.filter(x=>x.level==='review').length+' nội dung cần đối chiếu; không phải điểm KPI.':'Hồ sơ cũ chưa có bản rà soát câu chữ.'):'';
  $('action').querySelector('button').disabled=!t||state.closed.includes(month());
  $('register').querySelector('button[type=submit]').disabled=state.closed.includes(month());
  $('snapshots').replaceChildren(...state.snapshots.filter(x=>x.month===month()).map(x=>text('div',x.label+' · '+x.day+' · KH '+fmt(x.data.planPct)+' · TH '+fmt(x.data.actualPct)+' · '+x.ref,'entry')));
@@ -62,8 +63,7 @@ function render(){
 }
 function fmt(v){return v==null?'—':v+'%'}
 $('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));try{
- const issues=specCheck.check();if(issues.length&&!confirm('Rà soát trước khi lưu nháp:\n'+issues.join('\n')+'\nXác nhận đây là nội dung giả lập đã kiểm tra?'))return;
- if(!confirm('Xác nhận nội dung phiếu, chỉ tiêu và biện pháp (nếu có). Chỉ lưu nháp, chưa phê duyệt?'))return;
+ const issues=specCheck.check();if(!confirm((issues.length?'Nội dung cần rà soát:\n'+issues.join('\n')+'\n\n':'')+'Xác nhận nội dung giả lập đã kiểm tra. Chỉ lưu nháp, chưa phê duyệt?'))return;
  const lines=f.milestones.trim().split('\n').filter(x=>x.trim());const ms=lines.length?lines.map(x=>{const p=x.split('|').map(y=>y.trim());if(p.length!==3)throw Error('Mỗi dòng mốc cần đúng 3 trường');return {title:p[0],due:p[1],weight:Number(p[2])}}):[{title:'Sản phẩm cuối',due:f.due,weight:100}];
  mutate({...f,type:'register',month:month(),quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:ms,taskSpec:{target:f.target||null,measure:f.measure||null,confirmed:true},knowledgeRefs:knowledgeUI?.references(),formValues:designer.registrationValues()});
  }catch(err){show(err.message)}};

@@ -1,3 +1,4 @@
+import {fieldReview,wordingLabels} from './wording-review.mjs';
 import {policy} from './policy.mjs';
 import {wardDraft,roleDisplay,resolveWorkspaceRole} from './role-suggestions.mjs';
 const fold=x=>String(x??'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replaceAll('đ','d');
@@ -79,7 +80,7 @@ export function mountQuickRegistration(form,{getState,getMonth,mutate,show}){
  function drawRows(){
   choices.replaceChildren();for(const r of current.rows){
    const card=el('article');card.className='quick-card';const c=el('input');c.type='checkbox';c.checked=selected.has(key(r));c.disabled=!current.canSave;const l=el('label');l.className='quick-title';l.append(c,' '+r.title);card.append(l,el('p','Sản phẩm: '+r.output));
-   const details=el('details');details.append(el('summary','Căn cứ danh mục và tiêu chuẩn'),el('p',r.sources.map(s=>s.number+' · '+s.issuer+' · '+s.clause).join('; ')),el('p',r.acceptance));card.append(details);
+   const details=el('details');details.append(el('summary','Căn cứ danh mục và tiêu chuẩn'),el('p',r.sources.map(s=>s.number+' · '+s.issuer+' · '+s.clause).join('; ')),el('p',r.acceptance));for(const k of ['title','output'])for(const x of fieldReview(k,r))details.append(el('p',wordingLabels[k]+': '+x.message));card.append(details);
    if(r.existing.length){const d=el('input');d.type='checkbox';d.checked=ack.has(key(r));const warn=el('label');warn.append(d,' Hồ sơ tương tự: '+r.existing.join(', ')+' — đã rà soát, là việc khác');card.append(warn);d.onchange=()=>{d.checked?ack.add(key(r)):ack.delete(key(r));clearConfirm()}}
    c.onchange=()=>{if(c.checked&&selected.size>=30){c.checked=false;status.textContent='Tối đa 30 nhiệm vụ mỗi nhóm.';return}c.checked?selected.add(key(r)):selected.delete(key(r));clearConfirm()};choices.append(card)
   }

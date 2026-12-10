@@ -1,3 +1,4 @@
+import {fieldReview,wordingGuides} from './wording-review.mjs';
 import {contextualChoices} from './registration-modes.mjs';
 import {policy} from './policy.mjs';
 import {wardDraft,roleDisplay,recommendations} from './role-suggestions.mjs';
@@ -66,6 +67,7 @@ export function attachFieldRibbons(form,state,month){
    const values=()=>Object.fromEntries(new FormData(form));
    const context=isRegister&&!control.options?contextualChoices({key,values:values(),state,month,day:document.getElementById('day').value,custom:!!control.dataset.field}):null;
    const options=context?context.items:suggestions({key,form,pack,state,month,control});
+   if(isRegister&&wordingGuides[key]){const g=document.createElement('p');g.textContent=wordingGuides[key];choices.append(g);if(control.value)for(const issue of fieldReview(key,values(),{month})){const p=document.createElement('p');p.textContent=issue.message;choices.append(p)}}
    if(context?.message){const note=document.createElement('p');note.textContent=context.message;choices.append(note)}
    if(context?.sourceRoute){const link=document.createElement('button');link.type='button';link.textContent='Mở đăng ký theo nguồn đã xác nhận';link.onclick=()=>form.dispatchEvent(new Event('registration:source'));choices.append(link)}
    if(!options.length&&!context?.message)choices.textContent='Chưa có mục phù hợp trong cấu hình kỳ này.';

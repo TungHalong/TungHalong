@@ -1,3 +1,4 @@
+import {wordingReview,wordingLabels,reviewMessages} from './wording-review.mjs';
 import {knowledgeChoices} from './knowledge.mjs';
 import {policy} from './policy.mjs';
 import {wardDraft,roleDisplay,resolveWorkspaceRole} from './role-suggestions.mjs';
@@ -86,7 +87,11 @@ export function registrationIssues({values,state,month,day}){
  return out;
 }
 export function mountSpecificationCheck(form,getContext){
- const p=document.createElement('p');p.className='spec-check';p.setAttribute('role','status');form.querySelector('button[type=submit]').before(p);
- const check=()=>{const ctx=getContext(),values=Object.fromEntries(new FormData(form)),issues=registrationIssues({...ctx,values});p.textContent=issues.length?issues.join(' '):'Đối chiếu danh mục: chưa phát hiện mâu thuẫn rõ ràng. Không thay thế xác nhận nghiệp vụ.';return issues};
- form.addEventListener('input',check);form.addEventListener('change',check);return {check};
+ const p=document.createElement('p');p.className='spec-check';p.setAttribute('role','status');
+ const details=document.createElement('details');details.className='wording-check';const summary=document.createElement('summary');summary.textContent='Rà soát câu chữ và độ đầy đủ';const body=document.createElement('div');details.append(summary,body);form.querySelector('button[type=submit]').before(p,details);
+ const view=()=>({ctx:getContext(),values:Object.fromEntries(new FormData(form))});
+ function draw(){body.replaceChildren();if(!details.open)return;const {ctx,values}=view(),r=wordingReview(values,{month:ctx.month});const n=document.createElement('p');n.textContent='Quy tắc '+r.version+'; không phải điểm KPI hoặc xác nhận pháp lý.';body.append(n);if(!r.issues.length){const q=document.createElement('p');q.textContent='Chưa phát hiện vấn đề theo bộ quy tắc hiện tại.';body.append(q)}for(const x of r.issues){const q=document.createElement('p');q.textContent=wordingLabels[x.field]+': '+x.message;body.append(q)}}
+ function refresh(){const {ctx,values}=view(),issues=registrationIssues({...ctx,values});p.textContent=issues.length?issues.join(' '):'Đối chiếu danh mục: chưa phát hiện mâu thuẫn rõ ràng. Không thay thế xác nhận nghiệp vụ.';if(details.open)draw();return issues}
+ const check=()=>{const {ctx,values}=view();return [...refresh(),...reviewMessages(values,{month:ctx.month})]};
+ details.ontoggle=draw;form.addEventListener('input',refresh);form.addEventListener('change',refresh);return {check,refresh};
 }
