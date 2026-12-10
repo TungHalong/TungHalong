@@ -39,3 +39,8 @@
 #assignForm summary{cursor:pointer}
 #assignSummary{border-left:3px solid #148070;padding:.6rem;color:#28544b}
 #assignForm button{justify-self:start;background:#126959}
+.suggest-field{min-width:0}
+.suggest-field>details,#assignForm .suggest-field>details{background:transparent;padding:0;margin:.25rem 0 .5rem}
+.suggest-field summary{cursor:pointer;color:#175d51;font-size:.9rem;width:fit-content;padding:.25rem .4rem}
+.suggest-field details>div{display:grid;gap:.3rem;padding:.4rem;border-left:2px solid #9bc9bc;max-height:15rem;overflow:auto}
+.suggest-field details button,#assignForm .suggest-field details button{background:#edf6f3;color:#16483e;text-align:left;white-space:normal;overflow-wrap:anywhere}

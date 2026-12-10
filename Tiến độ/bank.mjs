@@ -1,3 +1,4 @@
+import {attachFieldRibbons} from './field-ribbon.mjs';
 import {policy} from './policy.mjs';
 import {wardDraft} from './role-suggestions.mjs';
 
@@ -36,6 +37,8 @@ export function drawBank(state,month,mutate){
     const due=field(form,'Hạn hoàn thành',element('input'));due.type='date';due.required=true;
     const quantity=field(form,'Số lượng',element('input'));Object.assign(quantity,{type:'number',min:'1',max:'10000',required:true});
     const coefficient=field(form,'Hệ số thử nghiệm',element('input'));Object.assign(coefficient,{type:'number',min:'0.1',max:'100',step:'.01',required:true});
+    for(const [name,control] of Object.entries({source,due,quantity,coefficient}))control.name=name;
+    attachFieldRibbons(form,state,month);
     form.append(element('button','Lưu đăng ký nháp'));
     form.onsubmit=async event=>{
      event.preventDefault();

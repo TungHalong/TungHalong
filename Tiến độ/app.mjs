@@ -1,3 +1,4 @@
+import {attachFieldRibbons} from './field-ribbon.mjs';
 import {drawBank} from './bank.mjs';
 import {drawSeats} from './seats.mjs';
 import {setupBoard,drawBoard,navigate} from './dashboard.mjs';
@@ -41,10 +42,11 @@ function render(){
  $('selected').textContent=t?t.id+' — '+t.title+(t.assignment?' · '+t.assignment.issuer+' giao cho '+t.assignment.recipient+' ngày '+t.assignment.day:''):'Chọn một nhiệm vụ';
  $('milestoneText').textContent=t?t.milestones.map(m=>m.id+': '+m.title+' ('+m.weight+'%, '+m.due+', '+(m.verified?'đã xác nhận':'chưa xác nhận')+')').join(' • '):'';
  $('action').querySelector('button').disabled=!t||state.closed.includes(month());
- $('register').querySelector('button').disabled=state.closed.includes(month());
+ $('register').querySelector('button[type=submit]').disabled=state.closed.includes(month());
  $('snapshots').replaceChildren(...state.snapshots.filter(x=>x.month===month()).map(x=>text('div',x.label+' · '+x.day+' · KH '+fmt(x.data.planPct)+' · TH '+fmt(x.data.actualPct)+' · '+x.ref,'entry')));
  $('events').replaceChildren(...state.events.slice(-50).reverse().map(e=>text('div',e.day+' · '+e.type+' · '+(e.task||'Kỳ')+' · '+JSON.stringify(e.details),'entry')));
  designer.render(selected);
+ for(const id of ['register','assignForm'])attachFieldRibbons($(id),state,month());
  kpiUI.render();
  policyUI.render();
 }
