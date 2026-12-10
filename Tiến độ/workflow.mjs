@@ -6,6 +6,18 @@ export const workflow = (function makeWorkflow(policy,review,forms){
  function init(s){return policy.init(review.init(forms.init(s)))}
  function apply(state,c,d){
   const s=init(cp(state));
+  if(c.type==="bank_register_batch"){
+   if(c.synthetic!==true||c.confirmed!==true||c.expectedSequence!==s.sequence)throw Error("Phiếu chưa xác nhận hoặc dữ liệu đã thay đổi.");
+   if(!Array.isArray(c.rows)||!c.rows.length||c.rows.length>30)throw Error("Chọn từ 1 đến 30 nhiệm vụ.");
+   const role=c.rows[0]?.role,seen=new Set();let next=s;
+   for(const [i,row] of c.rows.entries()){
+    if(!row||row.role!==role||seen.has(row.product))throw Error("Dòng "+(i+1)+": chức danh hoặc sản phẩm trùng/sai.");
+    seen.add(row.product);
+    try{next=apply(next,{type:"bank_register",month:c.month,version:c.version,role:row.role,product:row.product,source:row.source,due:row.due,quantity:row.quantity,coefficient:row.coefficient},d).state}
+    catch(e){throw Error("Dòng "+(i+1)+": "+e.message)}
+   }
+   return {state:next,result:{created:c.rows.length,updated:0,skipped:0}};
+  }
   if(c.type==="bank_register"){
    const version=policy.bound(s,c.month);
    if(!version||version.id!==c.version)throw Error("Danh mục chưa được xác nhận và gắn đúng kỳ.");
