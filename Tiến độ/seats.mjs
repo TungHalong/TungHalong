@@ -48,7 +48,7 @@ export function drawSeats({state,month,day,openTask}){
     const f=document.getElementById('register').elements;
     if([f.title,f.owner,f.source,f.output].some(x=>x.value.trim())&&!confirm('Thay nội dung, sản phẩm, căn cứ và đầu mối trên phiếu đang nhập?'))return;
     f.title.value=item.title;f.output.value=item.output;f.owner.value=r.id;f.source.value='';
-    picker.hidden=true;location.hash='register';setTimeout(()=>f.source.focus(),0);
+    picker.hidden=true;document.getElementById('register').dispatchEvent(new Event('registration:manual'));location.hash='register';setTimeout(()=>f.source.focus(),0);
    };choices.append(b);
   }
  }
@@ -80,7 +80,7 @@ export function drawSeats({state,month,day,openTask}){
   button.onclick=()=>{
    const field=document.getElementById('register').elements.owner;
    if(field.value&&field.value!==title&&!confirm('Đổi đầu mối trên phiếu đang nhập?'))return;
-   field.value=role.id;location.hash='register';
+   field.value=role.id;document.getElementById('register').dispatchEvent(new Event('registration:manual'));location.hash='register';
   };detail.append(button);
  }
  if(rows.length){

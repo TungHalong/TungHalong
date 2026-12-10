@@ -43,7 +43,7 @@ export function setupBoard({month,mutate,show,openTask}){
  shortcut('Tự đăng ký',()=>{
   const current=location.hash.startsWith('#seats/')?document.querySelector('.seat-detail button'):null;
   if(current?.dataset.registerSeat){current.click();return}
-  location.hash='register';navigate('register');document.querySelector('#register [name=title]').focus();
+  location.hash='register';navigate('register');document.getElementById('register').dispatchEvent(new Event('registration:manual'));document.querySelector('#register [name=title]').focus();
  });
  shortcut('Chọn việc gợi ý',()=>{
   const picker=document.getElementById('ribbonSuggestions');picker.hidden=!picker.hidden;

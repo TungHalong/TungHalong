@@ -1,3 +1,4 @@
+import {mountRegistrationModes} from './registration-modes.mjs';
 import {mountSourceUI} from './source-ui.mjs';
 import {mountQuickRegistration} from './quick-registration.mjs';
 import {mountAssistant} from './assistant.mjs';
@@ -26,7 +27,7 @@ async function mutate(command){
   try{const {state:next,result}=workflow.apply(state,command,day());const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;try{render()}catch(e){loaded=false;show('Đã lưu nhưng lỗi hiển thị: '+e.message+'. Tải lại trước khi tiếp tục.');return true}show('Đã lưu thao tác. Luồng: '+(result?.created??0)+' mới, '+(result?.updated??0)+' cập nhật, '+(result?.skipped??0)+' không tương thích phiên bản.');return true}
   catch(e){show('Không lưu: '+e.message);return false}finally{busy=false}
 }
-let quickRegistration=null,sourceUI=null;
+let quickRegistration=null,sourceUI=null,registrationModes=null;
 function render(){
  const r=core.report(state,month(),day());$('day').value=day();
  renderSeats();
@@ -53,8 +54,7 @@ function render(){
  for(const id of ['register','assignForm'])attachFieldRibbons($(id),state,month());
  kpiUI.render();
  policyUI.render();
- quickRegistration?.render();
- sourceUI?.render();
+ registrationModes?.render();
 }
 function fmt(v){return v==null?'—':v+'%'}
 $('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));try{
@@ -80,4 +80,5 @@ setupBoard({month,mutate,show,openTask:(id,taskMonth)=>{const task=state.tasks.f
 for(const id of ['register','assignForm'])mountAssistant($(id),()=>state,month);
 quickRegistration=mountQuickRegistration($('register'),{getState:()=>state,getMonth:month,mutate,show});
 sourceUI=mountSourceUI($('register'),{getState:()=>state,getMonth:month,getDay:day,mutate,show});
+registrationModes=mountRegistrationModes($('register'),{sourceUI,quickRegistration});
 load();

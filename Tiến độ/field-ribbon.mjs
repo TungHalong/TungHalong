@@ -1,3 +1,4 @@
+import {contextualChoices} from './registration-modes.mjs';
 import {policy} from './policy.mjs';
 import {wardDraft,roleDisplay,recommendations} from './role-suggestions.mjs';
 import {resolveSeat} from './seats.mjs';
@@ -54,18 +55,26 @@ export function attachFieldRibbons(form,state,month){
    menu.append(summary,document.createElement('div'));wrapper.append(menu);
   }
   const menu=wrapper.lastElementChild,choices=menu.lastElementChild;
+  const isRegister=form.id==='register';
+  if(isRegister&&!control.dataset.contextClick&&!control.options){control.dataset.contextClick='1';control.addEventListener('click',()=>{if(form.dataset.registrationMode==='semi'&&!control.disabled)menu.open=true})}
   menu.open=false;
   menu.ontoggle=()=>{
-   if(!menu.open)return;
+   if(!menu.open){choices.replaceChildren();return}
+   if(isRegister&&form.dataset.registrationMode==='auto'){menu.open=false;return}
    for(const other of form.querySelectorAll('.suggest-field > details[open]'))if(other!==menu)other.open=false;
    choices.replaceChildren();
-   const options=suggestions({key,form,pack,state,month,control});
-   if(!options.length)choices.textContent=key==='prior'?'Chọn loại Chuyển tiếp để xem các nhiệm vụ kỳ trước đủ điều kiện.':key==='milestones'?'Chọn hạn hoàn thành trong kỳ để tạo mốc 100%.':'Chưa có mục phù hợp trong cấu hình kỳ này.';
-   for(const {value,label} of options){
-    const button=document.createElement('button');button.type='button';button.textContent=label;
-    button.onclick=()=>{control.value=value;control.dispatchEvent(new Event('input',{bubbles:true}));control.dispatchEvent(new Event('change',{bubbles:true}));menu.open=false;control.focus()};
+   const values=()=>Object.fromEntries(new FormData(form));
+   const context=isRegister&&!control.options?contextualChoices({key,values:values(),state,month,day:document.getElementById('day').value,custom:!!control.dataset.field}):null;
+   const options=context?context.items:suggestions({key,form,pack,state,month,control});
+   if(context?.message){const note=document.createElement('p');note.textContent=context.message;choices.append(note)}
+   if(context?.sourceRoute){const link=document.createElement('button');link.type='button';link.textContent='Mở đăng ký theo nguồn đã xác nhận';link.onclick=()=>form.dispatchEvent(new Event('registration:source'));choices.append(link)}
+   if(!options.length&&!context?.message)choices.textContent='Chưa có mục phù hợp trong cấu hình kỳ này.';
+   for(const {value,label,note} of options){
+    const button=document.createElement('button');button.type='button';button.textContent=label+(note?' · '+note:'');
+    button.onclick=()=>{if(!menu.open)return;if(control.value&&control.value!==value&&!confirm('Thay nội dung của riêng trường này?'))return;control.value=value;control.dispatchEvent(new Event('input',{bubbles:true}));control.dispatchEvent(new Event('change',{bubbles:true}));menu.open=false;control.focus()};
     choices.append(button);
    }
+   if(isRegister&&['title','output'].includes(key)&&options.length>1){const ai=document.createElement('button');ai.type='button';ai.textContent='AI nội bộ xếp gợi ý';const result=document.createElement('p');result.setAttribute('role','status');choices.append(ai,result);ai.onclick=async()=>{const list=options.slice(0,8),snapshot=JSON.stringify(values()),query=[values().owner,values().title,values().output].filter(Boolean).join(' ').slice(0,500);if(!query){result.textContent='Chọn ngữ cảnh trước.';return}ai.disabled=true;try{const r=await fetch('/api/assistant/rank',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query,items:list.map(x=>x.label.slice(0,450))})});const a=await r.json();if(!menu.open||!choices.contains(ai)||JSON.stringify(values())!==snapshot||document.getElementById('month').value!==month)return;result.textContent=r.ok&&a.status==='ok'&&Number.isInteger(a.choice)&&a.choice>=1&&a.choice<=list.length?'AI ưu tiên: '+list[a.choice-1].label+' · Chọn nút tương ứng nếu phù hợp.':'AI không có lựa chọn tin cậy; dùng danh mục.'}catch{if(menu.open&&choices.contains(ai))result.textContent='AI cục bộ chưa sẵn sàng; vẫn chọn thủ công.'}finally{ai.disabled=false}}}
   };
  }
  if(!form.dataset.suggestionListeners){
