@@ -1,3 +1,4 @@
+import {mountQuickRegistration} from './quick-registration.mjs';
 import {mountAssistant} from './assistant.mjs';
 import {attachFieldRibbons} from './field-ribbon.mjs';
 import {drawBank} from './bank.mjs';
@@ -24,6 +25,7 @@ async function mutate(command){
   try{const {state:next,result}=workflow.apply(state,command,day());const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;try{render()}catch(e){loaded=false;show('Đã lưu nhưng lỗi hiển thị: '+e.message+'. Tải lại trước khi tiếp tục.');return true}show('Đã lưu thao tác. Luồng: '+(result?.created??0)+' mới, '+(result?.updated??0)+' cập nhật, '+(result?.skipped??0)+' không tương thích phiên bản.');return true}
   catch(e){show('Không lưu: '+e.message);return false}finally{busy=false}
 }
+let quickRegistration=null;
 function render(){
  const r=core.report(state,month(),day());$('day').value=day();
  renderSeats();
@@ -50,6 +52,7 @@ function render(){
  for(const id of ['register','assignForm'])attachFieldRibbons($(id),state,month());
  kpiUI.render();
  policyUI.render();
+ quickRegistration?.render();
 }
 function fmt(v){return v==null?'—':v+'%'}
 $('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));try{
@@ -73,4 +76,5 @@ window.addEventListener('hashchange',()=>{if(loaded&&location.hash.startsWith('#
 const kpiUI=mountKPI({getState:()=>state,getMonth:month,getDay:day,mutate,download,show,selectTask:id=>{selected=id;location.hash='tasks';navigate('tasks');render();$('selected').scrollIntoView({block:'center'})}});
 setupBoard({month,mutate,show,openTask:(id,taskMonth)=>{const task=state.tasks.find(t=>t.id===id&&t.month===taskMonth);if(!task){show('Không tìm thấy hồ sơ. Tải lại dữ liệu.');return}if(month()!==taskMonth){$('month').value=taskMonth;$('month').dispatchEvent(new Event('change'))}openSeatTask(id)}});
 for(const id of ['register','assignForm'])mountAssistant($(id),()=>state,month);
+quickRegistration=mountQuickRegistration($('register'),{getState:()=>state,getMonth:month,mutate,show});
 load();
