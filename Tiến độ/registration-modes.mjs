@@ -69,6 +69,7 @@ export function mountRegistrationModes(form,{sourceUI,quickRegistration,knowledg
  function refresh(){const v=modeLayout(mode,autoRoute);if(v.source)sourceUI.render();if(v.catalog)quickRegistration.render();if(v.library)knowledgeUI?.render()}
  form.addEventListener('registration:manual',()=>{if(mode==='auto')setMode('semi')});
  form.addEventListener('registration:source',()=>{autoRoute='source';setMode('auto')});
+ form.addEventListener('registration:open',e=>{const {route,role}=e.detail??{};if(route==='source'){if(sourceUI.selectScope(role)===false)return;autoRoute='source';setMode('auto')}else if(['semi','pro'].includes(route)){setMode(route);if(role&&!form.elements.owner.value){form.elements.owner.value=role;form.elements.owner.dispatchEvent(new Event('input',{bubbles:true}))}form.elements.title.focus()}});
  apply();return {render:refresh,setMode};
 }
 

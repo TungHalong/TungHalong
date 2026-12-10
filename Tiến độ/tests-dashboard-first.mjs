@@ -1,0 +1,33 @@
+import * as B from './calendar-ui.mjs';
+import * as U from './source-ui.mjs';
+function test(B,U){
+ const checks=[],ok=(n,v)=>{if(!v)throw Error(n);checks.push(n)};
+ const m='2027-01',day=m+'-10',task=(i,stage,due,owner='bc11')=>({id:'DEMO-'+i,title:'Hồ sơ mẫu '+i,owner,output:'Bảng mẫu',source:'DEMO-PLAN',month:m,kind:'planned',created:m+'-02',due:m+'-'+due,stage,original:stage==='draft'?null:{day:m+'-03',due:m+'-'+due},accepted:stage==='accepted'?{day:m+'-08'}:null,submission:['submitted','accepted'].includes(stage)?{day:m+'-07'}:null,milestones:[{id:'M1',title:'Bảng mẫu',due:m+'-'+due,weight:100,verified:stage==='accepted'?{day:m+'-06'}:null}]});
+ const s={tasks:[task(1,'draft','09'),task(2,'active','12'),task(3,'submitted','11'),task(4,'submitted','08'),task(5,'accepted','09'),task(6,'canceled','12'),task(7,'active','20','bc08')],closed:[]};
+ const view=(role='all',filter='all',mode='month',q='')=>B.boardView(s,day,mode,day,role,filter,q);
+ const v=view(),n=k=>v.cards.find(c=>c.k===k).n;
+ ok('all records counted once',v.summary.total===7&&n('all')===7&&v.distribution.reduce((x,a)=>x+a.n,0)===7);
+ ok('draft and pending separated',n('draft')===1&&n('pending')===1);
+ ok('overdue precedence over submitted',n('late')===1&&view('all','late').visible[0].id==='DEMO-4');
+ ok('accepted not due soon',v.soon===2&&view('all','soon').visible.map(x=>x.id).sort().join(',')==='DEMO-2,DEMO-3');
+ ok('draft not considered overdue',view('all','draft').visible[0].id==='DEMO-1');
+ ok('canceled excluded from soon',view('all','other').visible[0].id==='DEMO-6');
+ ok('role filter coherent',view('bc11').summary.total===6&&view('bc08').summary.total===1);
+ ok('role counts sum to scoped universe',v.roleCounts.reduce((sum,r)=>sum+r.summary.total,0)===7);
+ ok('search only affects visible rows',view('all','all','month','DEMO-2').visible.length===1&&view('all','all','month','DEMO-2').summary.total===7);
+ ok('four calendar views preserve task identity',['day','week','month','year'].every(mode=>view('all','all',mode).visible.some(x=>x.id==='DEMO-2')));
+ ok('current scope never changes entry month',B.registrationScope('bc11','2027-02').month==='2027-02'&&B.registrationScope('bc11','2027-02').role==='bc11');
+ ok('all and unresolved do not invent owner',B.registrationScope('all',m).role===''&&B.registrationScope('__unresolved',m).role==='');
+ ok('closed records excluded from due soon',B.boardView({...s,closed:[m]},day,'month',day).soon===0);
+ const empty=B.boardView({tasks:[],closed:[]},day,'month',day);ok('empty denominator unavailable',empty.summary.acceptedRate===null&&empty.distribution.every(x=>x.n===0&&x.pct===0));
+ const before=JSON.stringify(s);view();ok('dashboard is read only',JSON.stringify(s)===before);
+ const row=(id,over={})=>({id,role:'bc11',ready:true,similar:[],registered:[],conflict:false,...over});
+ const rows=[row('A'),row('A'),row('B',{similar:['X']}),row('C',{conflict:true}),row('D',{registered:['X']}),row('E',{ready:false}),row('F',{role:'bc08'}),row('G')];
+ ok('bulk selects only unique ready, non-similar unregistered rows',U.bulkReadyRows(rows,'bc11').join(',')==='A,G');
+ ok('no role no group selection',U.bulkReadyRows(rows,'').length===0);
+ ok('group limit thirty',U.bulkReadyRows(Array.from({length:50},(_,i)=>row(String(i))),'bc11').length===30);
+ ok('invalid group limit rejected',U.bulkReadyRows(rows,'bc11',31).length===0);
+ ok('bulk selection is read only',rows[0].id==='A'&&rows.length===8);
+ return checks;
+}
+for(const n of test(B,U))console.log('PASS',n);

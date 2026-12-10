@@ -54,7 +54,10 @@ export function setupBoard({month,mutate,show,openTask}){
  addEventListener('hashchange',()=>navigate(location.hash.slice(1)));
  navigate(location.hash.slice(1));
  overview.querySelector('h2').textContent='Tổng quan công việc';
- const charts=el('div');charts.id='boardCharts';overview.classList.add('board-shell');document.getElementById('stats').hidden=true;overview.append(charts);calendarUI=createCalendarUI(charts,{openTask});
+ const charts=el('div');charts.id='boardCharts';overview.classList.add('board-shell');document.getElementById('stats').hidden=true;overview.append(charts);calendarUI=createCalendarUI(charts,{openTask,openRegistration:(route,scope)=>{
+  if(month()!==scope.month){show('Kỳ nhập đã đổi; kiểm tra lại.');return}
+  location.hash='register';navigate('register');document.getElementById('register').dispatchEvent(new CustomEvent('registration:open',{detail:{route,role:scope.role}}));
+ }});
  const form=document.getElementById('register'),panel=el('section');
  form.before(panel);panel.className='word-upload';panel.append(el('h3','Đăng ký theo mẫu Word'));
  const link=el('a','Tải mẫu DOCX');link.href=templateURL;link.download='Mau_dang_ky_nhiem_vu.docx';
