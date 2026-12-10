@@ -90,7 +90,7 @@ class Handler(BaseHTTPRequestHandler):
                 rev,payload=con.execute("SELECT revision,payload FROM state WHERE id=1").fetchone()
             return self.send_json(200,{"revision":rev,"state":json.loads(payload) if payload else None})
         assets={"/":("index.html","text/html; charset=utf-8"),"/app.mjs":("app.mjs","text/javascript; charset=utf-8"),"/core.mjs":("core.mjs","text/javascript; charset=utf-8"),"/style.css":("style.css","text/css; charset=utf-8"),"/forms.mjs":("forms.mjs","text/javascript; charset=utf-8"),"/forms-ui.mjs":("forms-ui.mjs","text/javascript; charset=utf-8"),"/kpi.mjs":("kpi.mjs","text/javascript; charset=utf-8"),"/kpi-ui.mjs":("kpi-ui.mjs","text/javascript; charset=utf-8")}
-        for module in ("field-ribbon.mjs","bank.mjs","assign.mjs","seats.mjs","dashboard.mjs","registration.mjs","registration-template.mjs","role-suggestions.mjs","migration.mjs","template-preview.mjs","policy.mjs","policy-ui.mjs","review.mjs","workflow.mjs"):
+        for module in ("assistant.mjs","field-ribbon.mjs","bank.mjs","assign.mjs","seats.mjs","dashboard.mjs","registration.mjs","registration-template.mjs","role-suggestions.mjs","migration.mjs","template-preview.mjs","policy.mjs","policy-ui.mjs","review.mjs","workflow.mjs"):
             assets["/"+module]=(module,"text/javascript; charset=utf-8")
         if p not in assets:
             return self.send_json(404,{"error":"Not found"})
@@ -99,12 +99,15 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.host_ok() or self.headers.get("Origin")!=f"http://127.0.0.1:{self.server.server_port}":
             return self.send_json(403,{"error":"Origin denied"})
-        if self.path not in ("/api/state", "/api/template/scan", "/api/template/render") or self.headers.get("Content-Type","").split(";")[0]!="application/json":
+        if self.path not in ("/api/state", "/api/assistant/rank", "/api/template/scan", "/api/template/render") or self.headers.get("Content-Type","").split(";")[0]!="application/json":
             return self.send_json(400,{"error":"Bad request"})
         try:
             n=int(self.headers.get("Content-Length","0"))
             if not 0<n<=MAX: raise ValueError("size")
             body=json.loads(self.rfile.read(n))
+            if self.path == "/api/assistant/rank":
+                from local_assistant import rank_selection
+                return self.send_json(200, rank_selection(body))
             if self.path == "/api/template/scan":
                 try:
                     report = scan_request(body)

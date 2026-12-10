@@ -1,3 +1,4 @@
+import {mountAssistant} from './assistant.mjs';
 import {attachFieldRibbons} from './field-ribbon.mjs';
 import {drawBank} from './bank.mjs';
 import {drawSeats} from './seats.mjs';
@@ -71,4 +72,5 @@ function renderSeats(){drawSeats({state,month:month(),day:day(),openTask:openSea
 window.addEventListener('hashchange',()=>{if(loaded&&location.hash.startsWith('#seats'))renderSeats()});
 const kpiUI=mountKPI({getState:()=>state,getMonth:month,getDay:day,mutate,download,show,selectTask:id=>{selected=id;location.hash='tasks';navigate('tasks');render();$('selected').scrollIntoView({block:'center'})}});
 setupBoard({month,mutate,show});
+for(const id of ['register','assignForm'])mountAssistant($(id),()=>state,month);
 load();

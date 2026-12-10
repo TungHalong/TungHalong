@@ -35,3 +35,9 @@ Bản mẫu lưu snapshot toàn trạng thái, kiểm tra quy tắc ở client; 
 
 ## KPI V0.5 (thử nghiệm)
 Màn hình điều hành KPI tập thể, khóa kế hoạch tháng, chia tuần theo lịch, chốt tuần bằng căn cứ, đôn đốc theo khâu thực hiện/kiểm tra, tách kế hoạch gốc và nhiệm vụ phát sinh/chuyển tiếp, báo cáo JSON. Dùng giao diện tại cổng 8765, không cần AI. Ngưỡng nhắc 2 ngày lịch chỉ là mặc định thử nghiệm. Chưa kiểm thử DOM/Python/SQLite đầu cuối, chưa thẩm định quy định hoặc bảo mật. Không dùng để tự động đánh giá, xếp loại cá nhân. Xem KPI_TESTS.md.
+
+### Trợ lý soạn phiếu ngoại tuyến
+
+Trong Tự đăng ký hoặc Giao nhiệm vụ, nhập mô tả giả lập rồi chọn **Đề xuất phiếu** để tra danh mục theo kỳ và chức danh. **Nhờ AI trên máy chọn** dùng mô hình cục bộ để chọn trong danh sách ứng viên. Kiểm tra từng ô trước khi áp dụng. Lệnh lưu nháp hoặc giao việc vẫn thực hiện riêng.
+
+Mô hình và llama.cpp được cung cấp riêng trên máy. Ứng dụng tìm chương trình `llama-server` trong PATH hoặc thư mục Homebrew trên Mac ARM64. Có thể đặt biến môi trường `ARMY_KPI_MODEL` tới tệp GGUF cục bộ tương thích Qwen3. Cấu hình mặc định trên Mac dùng `~/AI_WORKSTATION/models/Qwen3-4B-GGUF/Qwen3-4B-Q4_K_M.gguf`. Khi mô hình chưa sẵn sàng, ứng dụng tiếp tục cho chọn theo từ khóa. Trợ lý chỉ đề xuất nội dung hành chính thử nghiệm. Căn cứ giao việc do người lập phiếu cung cấp.
