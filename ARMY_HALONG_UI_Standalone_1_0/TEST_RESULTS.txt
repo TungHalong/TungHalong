@@ -1,0 +1,117 @@
+PASS 112 assertions
+PASS: nvqs: fixed profile + 104 themes
+PASS: nvqs: 104 theme changes preserve snapshot
+PASS: nvqs: workspace renderer registry
+PASS: nvqs: no page overflow at 768px
+PASS: nvqs: no page overflow at 390px
+PASS: nvqs: navigation section restricts displayed items
+PASS: dqtv: fixed profile + 104 themes
+PASS: dqtv: 104 theme changes preserve snapshot
+PASS: dqtv: workspace renderer registry
+PASS: dqtv: no page overflow at 768px
+PASS: dqtv: no page overflow at 390px
+PASS: dqtv: navigation section restricts displayed items
+PASS: dbdv: fixed profile + 104 themes
+PASS: dbdv: 104 theme changes preserve snapshot
+PASS: dbdv: workspace renderer ledger
+PASS: dbdv: no page overflow at 768px
+PASS: dbdv: no page overflow at 390px
+PASS: dbdv: navigation section restricts displayed items
+PASS: kpi: fixed profile + 104 themes
+PASS: kpi: 104 theme changes preserve snapshot
+PASS: kpi: workspace renderer board
+PASS: kpi: no page overflow at 768px
+PASS: kpi: no page overflow at 390px
+PASS: kpi: navigation section restricts displayed items
+PASS: doc: fixed profile + 104 themes
+PASS: doc: 104 theme changes preserve snapshot
+PASS: doc: workspace renderer document
+PASS: doc: no page overflow at 768px
+PASS: doc: no page overflow at 390px
+PASS: doc: navigation section restricts displayed items
+PASS: ctct: fixed profile + 104 themes
+PASS: ctct: 104 theme changes preserve snapshot
+PASS: ctct: workspace renderer editorial
+PASS: ctct: no page overflow at 768px
+PASS: ctct: no page overflow at 390px
+PASS: ctct: navigation section restricts displayed items
+PASS: medical: fixed profile + 104 themes
+PASS: medical: 104 theme changes preserve snapshot
+PASS: medical: workspace renderer registry
+PASS: medical: no page overflow at 768px
+PASS: medical: no page overflow at 390px
+PASS: medical: navigation section restricts displayed items
+PASS: policy: fixed profile + 104 themes
+PASS: policy: 104 theme changes preserve snapshot
+PASS: policy: workspace renderer registry
+PASS: policy: no page overflow at 768px
+PASS: policy: no page overflow at 390px
+PASS: policy: navigation section restricts displayed items
+PASS: civil: fixed profile + 104 themes
+PASS: civil: 104 theme changes preserve snapshot
+PASS: civil: workspace renderer calendar
+PASS: civil: no page overflow at 768px
+PASS: civil: no page overflow at 390px
+PASS: civil: navigation section restricts displayed items
+PASS: office: fixed profile + 104 themes
+PASS: office: 104 theme changes preserve snapshot
+PASS: office: workspace renderer document
+PASS: office: no page overflow at 768px
+PASS: office: no page overflow at 390px
+PASS: office: navigation section restricts displayed items
+PASS: education: fixed profile + 104 themes
+PASS: education: 104 theme changes preserve snapshot
+PASS: education: workspace renderer portal
+PASS: education: no page overflow at 768px
+PASS: education: no page overflow at 390px
+PASS: education: navigation section restricts displayed items
+PASS: studio: fixed profile + 104 themes
+PASS: studio: 104 theme changes preserve snapshot
+PASS: studio: workspace renderer editorial
+PASS: studio: no page overflow at 768px
+PASS: studio: no page overflow at 390px
+PASS: studio: navigation section restricts displayed items
+PASS: starter: fixed profile + 104 themes
+PASS: starter: 104 theme changes preserve snapshot
+PASS: starter: workspace renderer dashboard
+PASS: starter: no page overflow at 768px
+PASS: starter: no page overflow at 390px
+PASS: starter: navigation section restricts displayed items
+PASS: registry search
+PASS: registry detail
+PASS: host action callback
+PASS: filter zero results
+PASS: overview charts
+PASS: invalid theme rejected
+PASS: no cross-module navigation
+PASS: photo changes independent of banner
+PASS: banner changes independent of photo
+PASS: pause photo only
+PASS: clock simulation independent
+PASS: focus hides media
+PASS: focus restores media
+PASS: independent minutes/hour config
+PASS: reset media defaults
+PASS: destroy removes root and timer-owned interface
+PASS: nvqs: production entry empty
+PASS: dqtv: production entry empty
+PASS: dbdv: production entry empty
+PASS: kpi: production entry empty
+PASS: doc: production entry empty
+PASS: ctct: production entry empty
+PASS: medical: production entry empty
+PASS: policy: production entry empty
+PASS: civil: production entry empty
+PASS: office: production entry empty
+PASS: education: production entry empty
+PASS: studio: production entry empty
+PASS: starter: production entry empty
+PASS: host data escaped and enum/progress normalized
+PASS: reject duplicate identifiers
+PASS: recover after invalid data
+PASS: no uncaught JS errors
+PASS: no network request from embedded test
+LIMIT: file:// and direct HTTP navigation blocked by environment. Chromium used inlined source with asset path resolver replaced by equivalent embedded data URLs. Actual filesystem paths and asset copies checked separately; native file access and storage persistence not verified.
+
+STATIC PASS: 13 independent ZIP CRC checks; required files, HTML relative dependencies, asset byte equality, profile IDs, JS syntax and production entry absence of demo adapter.
+GENERATOR PASS: created separate calendar package, verified configuration and local assets.
