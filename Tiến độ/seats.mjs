@@ -1,25 +1,20 @@
 import {policy} from './policy.mjs';
 import {core} from './core.mjs';
-import {wardDraft,roleDisplay,recommendations} from './role-suggestions.mjs';
+import {wardDraft,roleDisplay,recommendations,resolveWorkspaceRole,projectWorkspaces} from './role-suggestions.mjs';
 const defaults=wardDraft();
 const node=(tag,text)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;return e};
-const norm=s=>String(s??'').normalize('NFC').trim().toLocaleLowerCase('vi');
 export function resolveSeat(owner,roles){
- const value=norm(owner);
- const exact=roles.find(r=>norm(r.id)===value);
- if(exact)return exact.id;
- const matches=roles.filter(r=>norm(roleDisplay(r,roles))===value);
- return matches.length===1?matches[0].id:null;
+ const id=resolveWorkspaceRole(owner,{roles});
+ return roles.some(r=>r.id===id)?id:null;
 }
 export function drawSeats({state,month,day,openTask}){
  const panel=document.getElementById('seatPanel');
  if(!panel)return;
- const pack=policy.bound(state,month)?.pack??defaults;
- const roles=pack.roles, tasks=state.tasks.filter(t=>t.month===month);
+ const version=policy.bound(state,month),pack=version?.pack??defaults;
+ const view=projectWorkspaces(state,month,version),roles=view.roles;
  const options=document.getElementById('seatOwners');
  options.replaceChildren(...roles.map(r=>{const o=node('option');o.value=roleDisplay(r,roles);return o}));
- const buckets=new Map(roles.map(r=>[r.id,[]])),unassigned=[];
- for(const t of tasks)(buckets.get(resolveSeat(t.owner,roles))??unassigned).push(t);
+ const buckets=new Map(roles.map(r=>[r.id,r.tasks])),unassigned=view.unresolved.tasks;
  const closeMonth=state.closed.includes(month);
  const tree=document.getElementById('seatTree');
  const opened=new Set([...tree.querySelectorAll('details[open]')].map(x=>x.dataset.id));
@@ -27,7 +22,7 @@ export function drawSeats({state,month,day,openTask}){
  function branch(id,label,items){
   const group=node('details');group.dataset.id=id;group.open=opened.has(id)||location.hash==='#seats/'+id;
   const summary=node('summary',label+' ('+items.length+')');group.append(summary);
-  const overview=node('a','Theo dõi vị trí');overview.href='#seats/'+id;group.append(overview);
+  const overview=node('a','Mở phân hệ');overview.href='#seats/'+id;group.append(overview);
   for(const task of items){
    const b=node('button',task.title);b.type='button';b.title=task.id+' · '+task.due;b.onclick=()=>openTask(task.id);group.append(b);
   }
@@ -52,13 +47,13 @@ export function drawSeats({state,month,day,openTask}){
    b.onclick=()=>{
     const f=document.getElementById('register').elements;
     if([f.title,f.owner,f.source,f.output].some(x=>x.value.trim())&&!confirm('Thay nội dung, sản phẩm, căn cứ và đầu mối trên phiếu đang nhập?'))return;
-    f.title.value=item.title;f.output.value=item.output;f.owner.value=roleDisplay(r,roles);f.source.value='';
+    f.title.value=item.title;f.output.value=item.output;f.owner.value=r.id;f.source.value='';
     picker.hidden=true;location.hash='register';setTimeout(()=>f.source.focus(),0);
    };choices.append(b);
   }
  }
  select.onchange=listSuggestions;listSuggestions();
- panel.replaceChildren(node('h2','Theo dõi theo chức danh'));
+ panel.replaceChildren(node('h2','Phân hệ chức danh'),node('p','12 phân hệ gốc · Kỳ '+month+' · Cấu hình '+(view.version??'chưa gắn')+' · Nhiệm vụ toàn cơ quan: '+view.agency.total));
  const menu=node('div');menu.className='seat-menu';panel.append(menu);
  function link(key,title,count){
   const a=node('a',title);a.href='#seats/'+key;
@@ -72,7 +67,10 @@ export function drawSeats({state,month,day,openTask}){
  const rows=role?buckets.get(key):unassigned;
  const title=role?roleDisplay(role,roles):'Chưa khớp chức danh';
  const detail=node('article');detail.className='seat-detail';panel.append(detail);
- detail.append(node('h3',title+' · '+month));
+ detail.append(node('h3',(role?.moduleId??'Chưa phân loại')+' · '+title+' · '+month));
+ if(role?.staffingStatus==='pending_official_staffing')detail.append(node('p','Chính trị viên: chưa đối chiếu biểu biên chế chính thức.'));
+ if(role&&!role.configured)detail.append(node('p','Chưa có cấu hình chức trách được gắn cho vị trí này trong kỳ; không tự suy diễn.'));
+ if(!role)detail.append(node('p','Cần đối chiếu mã đầu mối; không tự gán sang chức danh khác.'));
  const closed=state.closed.includes(month);
  const accepted=rows.filter(t=>t.stage==='accepted').length;
  const late=rows.filter(t=>['active','rework','submitted'].includes(t.stage)&&t.due<day).length;
@@ -82,7 +80,7 @@ export function drawSeats({state,month,day,openTask}){
   button.onclick=()=>{
    const field=document.getElementById('register').elements.owner;
    if(field.value&&field.value!==title&&!confirm('Đổi đầu mối trên phiếu đang nhập?'))return;
-   field.value=title;location.hash='register';
+   field.value=role.id;location.hash='register';
   };detail.append(button);
  }
  if(rows.length){
@@ -95,6 +93,6 @@ export function drawSeats({state,month,day,openTask}){
  }else detail.append(node('p','Chưa có nhiệm vụ trong tháng đã chọn.'));
  if(role){
   const list=node('ul');for(const item of recommendations(pack,key))list.append(node('li',item.title+' · '+item.output));
-  if(list.children.length)detail.append(node('h4','Gợi ý nhiệm vụ và sản phẩm'),list);
+  if(list.children.length)detail.append(node('h4',version?'Danh mục nhiệm vụ và sản phẩm theo cấu hình':'Gợi ý nghiên cứu chưa xác nhận'),list);
  }
 }
