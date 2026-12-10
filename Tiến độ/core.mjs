@@ -1,3 +1,4 @@
+import {taskProjection} from './task-projection.mjs';
 // Tien do prototype - original implementation, no upstream code copied.
 export const core = (function createCore(){
   const copy=x=>JSON.parse(JSON.stringify(x));
@@ -28,7 +29,7 @@ export const core = (function createCore(){
     month(m);date(day);
     const all=s.tasks.filter(t=>t.month===m);
     const ts=all.filter(t=>!["draft","canceled"].includes(t.stage));
-    const rows=ts.map(t=>({id:t.id,title:t.title,owner:t.owner,source:t.source,kind:t.kind,output:t.output,due:t.due,originalDue:t.original.due,plan:planned(t,day),actual:progress(t),dueActual:dueProgress(t,day),status:status(t,day),submitted:t.submission?.day??null,accepted:t.accepted?.day??null,reworks:t.reworks,coefficient:t.coefficient,quantity:t.quantity}));
+    const rows=ts.map(t=>({id:t.id,title:t.title,owner:t.owner,source:t.source,kind:t.kind,output:t.output,due:t.due,originalDue:t.original.due,plan:planned(t,day),actual:progress(t),dueActual:dueProgress(t,day),status:status(t,day),submitted:t.submission?.day??null,accepted:t.accepted?.day??null,reworks:t.reworks,coefficient:t.coefficient,quantity:t.quantity,...taskProjection(t),source_refs_json:t.sourceRegistration?JSON.stringify(t.sourceRegistration.sourceRefs):null}));
     const weight=t=>t.coefficient*t.quantity;
     const sum=(xs,f)=>xs.reduce((a,t)=>a+f(t),0);
     const total=sum(ts,weight);

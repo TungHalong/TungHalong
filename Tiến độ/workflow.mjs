@@ -15,7 +15,8 @@ export const workflow = (function makeWorkflow(policy,review,forms){
     const task=next.tasks.at(-1);task.sourceRegistration=row.provenance;
     next.events.push({seq:++next.sequence,day:d,type:"source_register_link",task:task.id,details:cp(row.provenance)});
    }
-   return {state:next,result:{created:rows.length,updated:0,skipped:0}};
+   const synced=review.apply(next,{type:"form_sync"},d);
+   return {state:synced.state,result:{created:rows.length,updated:synced.result.updated,skipped:synced.result.skipped}};
   }
   if(c.type==="bank_register_batch"){
    if(c.synthetic!==true||c.confirmed!==true||c.expectedSequence!==s.sequence)throw Error("Phiếu chưa xác nhận hoặc dữ liệu đã thay đổi.");

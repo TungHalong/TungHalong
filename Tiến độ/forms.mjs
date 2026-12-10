@@ -1,3 +1,4 @@
+import {specificationFields,taskProjection} from './task-projection.mjs';
 // Dynamic versioned forms; original implementation.
 export const forms = (function makeForms(){
   const copy=x=>JSON.parse(JSON.stringify(x));
@@ -15,7 +16,8 @@ export const forms = (function makeForms(){
   const version=(t,n)=>{const v=t?.versions.find(x=>x.version===n);ok(v,"Không tìm thấy phiên bản mẫu");return v};
   const latest=t=>t?.versions.at(-1);
   const template=(s,id)=>{const t=s.forms.templates.find(t=>t.id===id);ok(t,"Không tìm thấy mẫu");return t};
-  const fieldList=(s,id,v)=>{const t=template(s,id);return [...(id==="task"?fixed:[]),...version(t,v).fields]};
+  const taskFields=fields=>[...fixed,...specificationFields.filter(f=>!fields.some(x=>x.key===f.key)),...fields];
+  const fieldList=(s,id,v)=>{const fields=version(template(s,id),v).fields;return id==="task"?taskFields(fields):fields};
   const init=s=>{
     if(!s.forms)s.forms={schema:1,next:1,templates:[{id:"task",versions:[{version:1,name:"Đăng ký nhiệm vụ (mở rộng)",fields:[]}]},{id:"reminder",versions:[{version:1,name:"Sổ đôn đốc",fields:copy(reminder)}]}],rules:[{id:"task__reminder",from:"task",to:"reminder",enabled:true,revisions:[{version:1,map:reminder.filter(x=>x.key!=="note").map(x=>({from:x.key,to:x.key}))}]}],taskMeta:[],records:[],audit:[],snapshots:[]};
     ok(s.forms.schema===1,"Phiên bản mẫu không hỗ trợ");
@@ -68,14 +70,14 @@ export const forms = (function makeForms(){
     const id=key(c.id),name=label(c.name),fields=normalizeFields(c.fields);
     let t=s.forms.templates.find(x=>x.id===id);
     ok(t||s.forms.templates.length<40,"Tối đa 40 mẫu");
-    if(id==="task")ok(fields.every(x=>!fixed.some(y=>y.key===x.key)),"Không được thay đổi trường hệ thống");
+    if(id==="task")ok(fields.every(x=>!fixed.some(y=>y.key===x.key)&&(!specificationFields.some(y=>y.key===x.key)||latest(t)?.fields.some(y=>y.key===x.key))),"Không được dùng mã trường hệ thống; giữ nguyên trường trùng đã tồn tại từ mẫu cũ");
     else ok(fields.length>0,"Mẫu cần ít nhất một trường");
     // Protect all previously published mapping keys; labels and section order may change.
     if(t){
       for(const r of s.forms.rules){
         const cur=r.revisions.at(-1);
         if(!r.enabled)continue;
-        const sf=r.from===id?[...(id==="task"?fixed:[]),...fields]:fieldList(s,r.from,latest(template(s,r.from)).version);
+        const sf=r.from===id?(id==="task"?taskFields(fields):fields):fieldList(s,r.from,latest(template(s,r.from)).version);
         const tf=r.to===id?fields:fieldList(s,r.to,latest(template(s,r.to)).version);
         if(r.from===id||r.to===id)checkMap(sf,tf,cur.map);
       }
@@ -98,7 +100,8 @@ export const forms = (function makeForms(){
   function src(s,id,core,day){
     if(id==="task")return s.tasks.map(t=>{
       const meta=s.forms.taskMeta.find(m=>m.id===t.id);
-      return {id:t.id,month:t.month,version:meta.version,values:{...meta.values,task_id:t.id,title:t.title,owner:t.owner,source:t.source,output:t.output,due:t.due,status:core.status(t,day),progress:core.progress(t),quantity:t.quantity,coefficient:t.coefficient,stage:t.stage}};
+      const custom=version(template(s,"task"),meta.version).fields;const projected=Object.fromEntries(Object.entries(taskProjection(t)).filter(([k])=>!custom.some(f=>f.key===k)));
+      return {id:t.id,month:t.month,version:meta.version,values:{...projected,...meta.values,task_id:t.id,title:t.title,owner:t.owner,source:t.source,output:t.output,due:t.due,status:core.status(t,day),progress:core.progress(t),quantity:t.quantity,coefficient:t.coefficient,stage:t.stage}};
     });
     return s.forms.records.filter(r=>r.form===id);
   }

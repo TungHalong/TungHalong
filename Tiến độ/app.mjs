@@ -1,3 +1,4 @@
+import {exportReport,reportCSV} from './task-projection.mjs';
 import {mountRegistrationModes,mountSpecificationCheck} from './registration-modes.mjs';
 import {mountSourceUI} from './source-ui.mjs';
 import {mountQuickRegistration} from './quick-registration.mjs';
@@ -69,7 +70,7 @@ $('snapshot').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new For
 $('month').onchange=()=>{selected=null;$('action').reset();render()};$('reload').onclick=load;
 function download(name,content,mime){const b=new Blob([content],{type:mime}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 function csv(v){let s=String(v??'');if(/^\s*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
-$('csv').onclick=()=>{const r=core.report(state,month(),day());const cols=['id','title','owner','source','kind','output','due','originalDue','plan','actual','status','submitted','accepted','reworks'];download('KPI-DEMO-'+month()+'.csv','\ufeff'+[cols,...r.rows.map(x=>cols.map(k=>x[k]))].map(row=>row.map(csv).join(',')).join('\r\n'),'text/csv;charset=utf-8')};
+$('csv').onclick=()=>{try{const r=exportReport(state,month(),day(),core);download('KPI-DEMO-'+month()+(r.locked?'-chot':'')+'.csv',reportCSV(r),'text/csv;charset=utf-8');if(r.legacy)show('Bản chốt cũ chưa có trường mở rộng; giữ nguyên dữ liệu, không suy diễn bổ sung.')}catch(e){show(e.message)}};
 $('json').onclick=()=>download('KPI-DEMO-backup.json',JSON.stringify(state,null,2),'application/json');
 if(!$('policyPanel')){const panel=document.createElement('section');panel.id='policyPanel';$('kpiPanel').before(panel)}
 const policyUI=mountPolicy({getState:()=>state,getMonth:month,getDay:day,mutate,show,download});
