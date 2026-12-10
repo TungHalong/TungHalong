@@ -1,3 +1,4 @@
+import {mountSourceUI} from './source-ui.mjs';
 import {mountQuickRegistration} from './quick-registration.mjs';
 import {mountAssistant} from './assistant.mjs';
 import {attachFieldRibbons} from './field-ribbon.mjs';
@@ -25,7 +26,7 @@ async function mutate(command){
   try{const {state:next,result}=workflow.apply(state,command,day());const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;try{render()}catch(e){loaded=false;show('Đã lưu nhưng lỗi hiển thị: '+e.message+'. Tải lại trước khi tiếp tục.');return true}show('Đã lưu thao tác. Luồng: '+(result?.created??0)+' mới, '+(result?.updated??0)+' cập nhật, '+(result?.skipped??0)+' không tương thích phiên bản.');return true}
   catch(e){show('Không lưu: '+e.message);return false}finally{busy=false}
 }
-let quickRegistration=null;
+let quickRegistration=null,sourceUI=null;
 function render(){
  const r=core.report(state,month(),day());$('day').value=day();
  renderSeats();
@@ -43,7 +44,7 @@ function render(){
  }
  const t=state.tasks.find(t=>t.id===selected&&t.month===month());
  $('selected').textContent=t?t.id+' — '+t.title+(t.assignment?' · '+t.assignment.issuer+' giao cho '+t.assignment.recipient+' ngày '+t.assignment.day:''):'Chọn một nhiệm vụ';
- $('milestoneText').textContent=t?t.milestones.map(m=>m.id+': '+m.title+' ('+m.weight+'%, '+m.due+', '+(m.verified?'đã xác nhận':'chưa xác nhận')+')').join(' • '):'';
+ $('milestoneText').textContent=t?t.milestones.map(m=>m.id+': '+m.title+' ('+m.weight+'%, '+m.due+', '+(m.verified?'đã xác nhận':'chưa xác nhận')+')').join(' • ')+(t.sourceRegistration?' · Nguồn: '+t.sourceRegistration.sourceRefs.map(x=>x.reference+' v'+x.revision+' '+x.locator).join('; '):''):'';
  $('action').querySelector('button').disabled=!t||state.closed.includes(month());
  $('register').querySelector('button[type=submit]').disabled=state.closed.includes(month());
  $('snapshots').replaceChildren(...state.snapshots.filter(x=>x.month===month()).map(x=>text('div',x.label+' · '+x.day+' · KH '+fmt(x.data.planPct)+' · TH '+fmt(x.data.actualPct)+' · '+x.ref,'entry')));
@@ -53,6 +54,7 @@ function render(){
  kpiUI.render();
  policyUI.render();
  quickRegistration?.render();
+ sourceUI?.render();
 }
 function fmt(v){return v==null?'—':v+'%'}
 $('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));try{
@@ -77,4 +79,5 @@ const kpiUI=mountKPI({getState:()=>state,getMonth:month,getDay:day,mutate,downlo
 setupBoard({month,mutate,show,openTask:(id,taskMonth)=>{const task=state.tasks.find(t=>t.id===id&&t.month===taskMonth);if(!task){show('Không tìm thấy hồ sơ. Tải lại dữ liệu.');return}if(month()!==taskMonth){$('month').value=taskMonth;$('month').dispatchEvent(new Event('change'))}openSeatTask(id)}});
 for(const id of ['register','assignForm'])mountAssistant($(id),()=>state,month);
 quickRegistration=mountQuickRegistration($('register'),{getState:()=>state,getMonth:month,mutate,show});
+sourceUI=mountSourceUI($('register'),{getState:()=>state,getMonth:month,getDay:day,mutate,show});
 load();
