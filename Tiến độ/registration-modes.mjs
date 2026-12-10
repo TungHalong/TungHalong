@@ -4,7 +4,7 @@ import {sourceProposals} from './source-registry.mjs';
 const norm=x=>String(x??'').normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('vi');
 const fold=x=>norm(x).normalize('NFD').replace(/\p{M}/gu,'').replaceAll('đ','d');
 const dateOk=(x,m)=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&x.startsWith(m+'-')&&Number.isFinite(Date.parse(x+'T00:00:00Z'))&&new Date(x+'T00:00:00Z').toISOString().slice(0,10)===x;
-export const sourceFilters=[['all','Tất cả nguồn'],['resolution','Nghị quyết'],['year','Kế hoạch năm'],['quarter','Kế hoạch quý'],['month','Kế hoạch tháng'],['week','Kế hoạch tuần'],['annual','Thường niên']];
+export const sourceFilters=[['all','Tất cả nguồn'],['resolution','Nghị quyết'],['year','Kế hoạch năm'],['quarter','Kế hoạch quý'],['month','Kế hoạch tháng'],['week','Kế hoạch tuần'],['day','Kế hoạch ngày'],['duty','Chức trách định kỳ'],['annual','Thường niên']];
 export function filterProposals(view,type='all',role='',query=''){
  if(!sourceFilters.some(x=>x[0]===type))throw Error('Loại nguồn không hợp lệ');
  const tokens=fold(query).split(/\s+/).filter(Boolean);
@@ -30,8 +30,9 @@ export function contextualChoices({key,values,state,month,day,custom=false}){
  else if(key==='output'){items=make(products.map(p=>p.name));message='Chọn tên nhiệm vụ trong danh mục hoặc nhập sản phẩm thực tế.'}
  else if(key==='prior'){items=values.kind==='carry'?options(state.tasks.filter(t=>t.month<month&&state.closed.includes(t.month)&&!['accepted','draft','canceled'].includes(t.stage)&&!state.tasks.some(x=>x.prior===t.id&&x.stage!=='canceled')).map(t=>({value:t.id,label:t.id+' · '+t.title,note:'Hồ sơ kỳ trước chưa hoàn thành'}))):[];message='Chọn loại Chuyển tiếp để xem hồ sơ đủ điều kiện.'}
  else if(key==='milestones'){if(dateOk(values.due,month)&&norm(values.output))items=options([{value:String(values.output).replace(/[|\r\n]/g,' ')+' | '+values.due+' | 100',note:'Mốc cuối đề xuất; trọng số thử nghiệm, cần kiểm tra'}]);message='Xác định sản phẩm và hạn trước.'}
- else if(['source','due','quantity','coefficient'].includes(key)){
+ else if(['source','due','quantity','coefficient','target','measure'].includes(key)){
   const matches=role&&exact.length&&out.length?sourceProposals(state,month,day).rows.filter(r=>r.ready&&!r.conflict&&r.role===role&&norm(r.title)===norm(values.title)&&norm(r.output)===norm(values.output)):[],hint='Có '+matches.length+' đề xuất nguồn đã xác nhận giả lập. Dùng Tự động → Nguồn nhiệm vụ để giữ đầy đủ liên kết, không tạo lại hồ sơ.';
+  if(key==='target'||key==='measure')return {items:options(matches.filter(r=>r[key]).map(r=>({value:r[key],note:r.specRefs[key].map(f=>f.reference+' v'+f.revision+' · '+f.locator).join('; ')}))),message:matches.some(r=>r[key])?hint:'Chưa có nội dung đã xác nhận; không tự tạo chỉ tiêu hoặc biện pháp.'};
   if(key==='source'){
    items=options(state.tasks.filter(t=>t.month===month&&t.original&&t.stage!=='canceled'&&role&&resolveWorkspaceRole(t.owner,pack)===role&&norm(t.title)===norm(values.title)&&t.source&&!t.sourceRegistration&&!String(t.source).startsWith('DEMO-SRC:')).map(t=>({value:t.source,note:'Căn cứ từng ghi nhận ở '+t.id+'; kiểm tra lại trước khi dùng'})));
    return {items,message:matches.length?hint:'Không tự tạo căn cứ. Nhập hoặc chọn căn cứ thực sự phù hợp đã kiểm tra.',sourceRoute:matches.length>0};
@@ -67,4 +68,24 @@ export function mountRegistrationModes(form,{sourceUI,quickRegistration}){
  form.addEventListener('registration:manual',()=>{if(mode==='auto')setMode('semi')});
  form.addEventListener('registration:source',()=>{autoRoute='source';setMode('auto')});
  apply();return {render:refresh,setMode};
+}
+
+export function registrationIssues({values,state,month,day}){
+ const v=state.policy?policy.bound(state,month):null,pack=v?.pack??wardDraft(),role=resolveWorkspaceRole(values.owner,pack),out=[];
+ const duties=pack.duties.filter(d=>norm(d.name)===norm(values.title));
+ if(duties.length&&(!role||!duties.some(d=>d.roles.includes(role))))out.push('Nhiệm vụ không khớp chức danh trong danh mục.');
+ const known=pack.products.filter(p=>norm(p.name)===norm(values.output));
+ if(duties.length&&known.length&&!known.some(p=>duties.some(d=>d.id===p.duty&&d.roles.includes(role))))out.push('Sản phẩm không khớp nhiệm vụ/chức danh.');
+ const matches=sourceProposals(state,month,day).rows.filter(r=>r.role===role&&norm(r.title)===norm(values.title)&&norm(r.output)===norm(values.output));
+ if(matches.some(r=>r.conflict))out.push('Nguồn nhiệm vụ đang có mâu thuẫn; cần đối chiếu.');
+ if(matches.some(r=>r.ready))out.push('Có đề xuất đã xác nhận; ưu tiên luồng Tự động để giữ liên kết nguồn và tránh trùng hồ sơ.');
+ if(matches.some(r=>r.registered.length))out.push('Đã có lần thực hiện liên kết nguồn; kiểm tra không tạo bản trùng.');
+ if(matches.length&&values.due&&!matches.some(r=>r.due===values.due))out.push('Hạn nhập khác hạn nguồn.');
+ for(const k of ['target','measure'])if(values[k]&&matches.some(r=>r[k])&&!matches.some(r=>norm(r[k])===norm(values[k])))out.push(k==='target'?'Chỉ tiêu nhập khác nội dung nguồn.':'Biện pháp nhập khác nội dung nguồn.');
+ return out;
+}
+export function mountSpecificationCheck(form,getContext){
+ const p=document.createElement('p');p.className='spec-check';p.setAttribute('role','status');form.querySelector('button[type=submit]').before(p);
+ const check=()=>{const ctx=getContext(),values=Object.fromEntries(new FormData(form)),issues=registrationIssues({...ctx,values});p.textContent=issues.length?issues.join(' '):'Đối chiếu danh mục: chưa phát hiện mâu thuẫn rõ ràng. Không thay thế xác nhận nghiệp vụ.';return issues};
+ form.addEventListener('input',check);form.addEventListener('change',check);return {check};
 }

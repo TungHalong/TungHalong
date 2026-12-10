@@ -57,9 +57,16 @@ export const core = (function createCore(){
       req(!s.tasks.some(t=>t.month===m&&t.source.toLowerCase()===source.toLowerCase()&&t.title.toLowerCase()===title.toLowerCase()&&t.stage!=="canceled"),"Nhiệm vụ trùng");
       let prior=null;
       if(c.kind==="carry"){prior=s.tasks.find(t=>t.id===c.prior);req(prior&&prior.month<m&&s.closed.includes(prior.month)&&!["accepted","draft","canceled"].includes(prior.stage),"Nguồn chuyển tiếp không hợp lệ");req(!s.tasks.some(t=>t.prior===prior.id&&t.stage!=="canceled"),"Nhiệm vụ đã được chuyển tiếp")}
+      let taskSpec=null;
+      if(c.taskSpec!=null){
+       req(typeof c.taskSpec==="object"&&!Array.isArray(c.taskSpec)&&Object.keys(c.taskSpec).every(k=>["target","measure","confirmed"].includes(k)),"Cấu trúc chỉ tiêu/biện pháp sai");
+       req(c.taskSpec.confirmed===true,"Cần xác nhận nội dung chỉ tiêu, biện pháp");
+       const optional=(x,label)=>{if(x==null||x==="")return null;req(typeof x==="string"&&x.trim()&&x.length<=2000,"Nội dung "+label+" không hợp lệ");return x.trim()};
+       taskSpec={target:optional(c.taskSpec.target,"chỉ tiêu"),measure:optional(c.taskSpec.measure,"biện pháp"),reviewedOn:day,synthetic:true};
+      }
       const milestones=validMilestones(c.milestones,m,due);
-      const t={id:"NV-"+(s.sequence+1),month:m,title,owner,source,output,quantity:c.quantity,coefficient:c.coefficient,kind:c.kind,prior:prior?.id??null,due,milestones,stage:"draft",original:null,reworks:0,submission:null,accepted:null,created:day};
-      s.tasks.push(t);event(t,{title,owner,source,due,kind:c.kind});return s;
+      const t={id:"NV-"+(s.sequence+1),month:m,title,owner,source,output,quantity:c.quantity,coefficient:c.coefficient,kind:c.kind,prior:prior?.id??null,due,milestones,stage:"draft",original:null,reworks:0,submission:null,accepted:null,created:day,...(taskSpec?{taskSpec}:{} )};
+      s.tasks.push(t);event(t,{title,owner,source,due,kind:c.kind,...(taskSpec?{taskSpec}:{} )});return s;
     }
     if(type==="snapshot"||type==="close"){
       const m=month(c.month);ensureOpen(m);

@@ -38,7 +38,7 @@ export const workflow = (function makeWorkflow(policy,review,forms){
    if(!role||!duty?.roles.includes(role.id))throw Error("Sản phẩm chưa gắn chức danh đã chọn.");
    const command={type:"register",month:c.month,title:duty.name,output:product.name,owner:role.id,
     kind:"planned",quantity:c.quantity,coefficient:c.coefficient,source:c.source,due:c.due,
-    milestones:[{title:product.name,due:c.due,weight:100}]};
+    milestones:[{title:product.name,due:c.due,weight:100}],...(c.taskSpec?{taskSpec:c.taskSpec}:{})};
    const registered=review.apply(s,command,d).state;
    const task=registered.tasks.at(-1);
    task.definitionRef={id:duty.id,version:version.id,role:role.id,product:product.id};

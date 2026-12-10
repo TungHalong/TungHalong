@@ -26,7 +26,8 @@ export function mountSourceUI(form,{getState,getMonth,getDay,mutate,show}){
   list.replaceChildren();for(const r of subset.filter(x=>x.role===role.value)){
    const card=el('article');card.className='quick-card';const box=el('input');box.type='checkbox';box.checked=selected.has(r.id);box.disabled=!r.ready||busy;const title=el('label');title.className='quick-title';title.append(box,' '+r.title);
    card.append(title,el('p','Sản phẩm: '+r.output),el('p','Hạn '+r.due+' · SL '+r.quantity+' · HS '+r.coefficient+' (thử nghiệm)'),el('p',r.refs.length+' nguồn liên kết'));
-   const details=el('details');details.append(el('summary','Xem căn cứ và xác nhận'));for(const a of r.refs)details.append(el('p',a.title+' · '+a.reference+' · v'+a.revision+' · '+a.locator+' · '+a.evidence));if(r.acceptance)details.append(el('p',r.acceptance));card.append(details);
+   card.append(el('p','Chỉ tiêu: '+(r.target??'Chưa có nội dung nguồn thống nhất')),el('p','Biện pháp: '+(r.measure??'Chưa có nội dung nguồn thống nhất')));
+   const details=el('details');details.append(el('summary','Xem căn cứ và xác nhận'));for(const a of r.refs)details.append(el('p',a.title+' · '+a.reference+' · v'+a.revision+' · '+a.locator+' · '+a.evidence));if(r.acceptance)details.append(el('p',r.acceptance));for(const k of ['target','measure'])for(const f of r.specRefs[k])details.append(el('p',(k==='target'?'Chỉ tiêu':'Biện pháp')+': '+f[k]+' · '+f.reference+' v'+f.revision+' · '+f.locator));card.append(details);
    if(r.reasons.length)card.append(el('p',r.reasons.join('; ')));
    if(r.similar.length){const c=el('input');c.type='checkbox';c.checked=ack.has(r.id);const l=el('label');l.append(c,' Đã rà soát hồ sơ tương tự: '+r.similar.join(', '));c.onchange=()=>{c.checked?ack.add(r.id):ack.delete(r.id);invalidate()};card.append(l)}
    box.onchange=()=>{if(box.checked&&selected.size>=30){box.checked=false;return}box.checked?selected.add(r.id):selected.delete(r.id);invalidate()};list.append(card);

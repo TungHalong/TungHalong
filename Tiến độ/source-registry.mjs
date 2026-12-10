@@ -18,13 +18,14 @@ function planRange(c,from,to){
  if(c==='year')req(from===y+'-01-01'&&to===y+'-12-31','Kế hoạch năm phải đủ năm lịch');
  else if(c==='quarter')req([1,4,7,10].includes(m)&&from===y+'-'+pad(m)+'-01'&&to===endMonth(y,m+2),'Kế hoạch quý sai khoảng');
  else if(c==='month')req(from.endsWith('-01')&&to===endMonth(y,m),'Kế hoạch tháng sai khoảng');
+ else if(c==='day')req(from===to,'Kế hoạch ngày phải đúng một ngày');
  else if(c==='week')req(new Date(from+'T00:00:00Z').getUTCDay()===1&&to===add(from,6),'Kế hoạch tuần từ thứ Hai đến Chủ nhật');
  else throw Error('Loại kỳ kế hoạch không hợp lệ');
 }
 export function validateSource(raw){
  req(raw&&typeof raw==='object'&&!Array.isArray(raw),'Nguồn không hợp lệ');
  const id=token(raw.id);demo(id);const kind=raw.kind,cycle=raw.cycle,issued=date(raw.issued),from=date(raw.from),to=date(raw.to);
- req(['resolution','plan','annual'].includes(kind)&&from<=to,'Loại hoặc khoảng nguồn sai');
+ req(['resolution','plan','annual','duty'].includes(kind)&&from<=to,'Loại hoặc khoảng nguồn sai');
  if(kind==='plan')planRange(cycle,from,to);else req(cycle===kind,'Chu kỳ nguồn không phù hợp');
  req(Array.isArray(raw.entries)&&raw.entries.length>=1&&raw.entries.length<=100,'Mỗi nguồn cần 1–100 nội dung');
  const seen=new Set();
@@ -34,11 +35,14 @@ export function validateSource(raw){
   const role=token(e.role),product=token(e.product),locator=txt(e.locator,160),quantity=integer(e.quantity,1,10000,'Số lượng sai'),coefficient=e.coefficient;
   req(Number.isFinite(coefficient)&&coefficient>=.1&&coefficient<=100&&Math.abs(coefficient*100-Math.round(coefficient*100))<1e-8,'Hệ số thử nghiệm sai');
   let out={workKey,role,product,locator,quantity,coefficient};
+  for(const key of ['target','measure'])if(e[key]!=null&&e[key]!=='')out[key]=txt(e[key],2000);
   if(kind==='annual'){
    const m=integer(e.month,1,12,'Tháng lặp sai'),d=integer(e.day,1,31,'Ngày lặp sai');
    req(d<=+endMonth(2000,m).slice(8),'Ngày thường niên không tồn tại');
    req(['skip','last_day'].includes(e.leap),'Chọn cách xử lý năm không nhuận');
    out={...out,month:m,day:d,leap:e.leap};
+  }else if(kind==='duty'){
+   const d=integer(e.day,1,31,'Ngày chức trách định kỳ sai');req(['skip','last_day'].includes(e.leap),'Chọn xử lý tháng thiếu ngày');out={...out,day:d,leap:e.leap};
   }else{
    const due=date(e.due),occurrence=token(e.occurrence);
    req(due>=from&&due<=to,'Hạn nằm ngoài phạm vi nguồn');
@@ -83,7 +87,8 @@ export function activeSources(state,asOf){
  // A withdrawn latest revision is not replaced by an older revision.
  return [...latest.values()].filter(d=>!d.withdrawnOn||d.withdrawnOn>asOf);
 }
-function occurrence(d,e,y){
+function occurrence(d,e,y,m){
+ if(d.kind==='duty'){const last=+endMonth(y,+m.slice(5,7)).slice(8);if(e.day>last&&e.leap==='skip')return null;const due=m+'-'+pad(Math.min(last,e.day));return due<d.from||due>d.to?null:{due,occurrence:m}}
  if(d.kind!=='annual')return {due:e.due,occurrence:e.occurrence};
  const last=+endMonth(y,e.month).slice(8);
  if(e.day>last&&e.leap==='skip')return null;
@@ -94,20 +99,22 @@ export function sourceProposals(state,m,asOf){
  month(m);date(asOf);
  const v=state.policy?policy.bound(state,m):null,pack=v?.pack??null,locked=state.closed.includes(m),baselineLocked=!!state.kpi?.baselines?.some(b=>b.month===m);
  const groups=new Map(),y=+m.slice(0,4);
- for(const d of activeSources(state,asOf))for(const e of d.entries){const o=occurrence(d,e,y);if(!o)continue;
+ for(const d of activeSources(state,asOf))for(const e of d.entries){const o=occurrence(d,e,y,m);if(!o)continue;
   const id=e.workKey+'/'+o.occurrence;if(!groups.has(id))groups.set(id,[]);
-  groups.get(id).push({role:e.role,product:e.product,due:o.due,quantity:e.quantity,coefficient:e.coefficient,ref:{id:d.id,revision:d.revision,kind:d.kind,cycle:d.cycle,title:d.title,reference:d.reference,issuer:d.issuer,locator:e.locator,issued:d.issued,verifiedOn:d.verifiedOn,reviewer:d.reviewer,evidence:d.evidence,due:o.due}});
+  groups.get(id).push({role:e.role,product:e.product,due:o.due,quantity:e.quantity,coefficient:e.coefficient,target:e.target??null,measure:e.measure??null,ref:{id:d.id,revision:d.revision,kind:d.kind,cycle:d.cycle,title:d.title,reference:d.reference,issuer:d.issuer,locator:e.locator,issued:d.issued,verifiedOn:d.verifiedOn,reviewer:d.reviewer,evidence:d.evidence,due:o.due,target:e.target??null,measure:e.measure??null}});
  }
  const rows=[];
  for(const [id,items] of groups){
   if(!items.some(x=>x.due.startsWith(m+'-')))continue;
-  const a=items[0],sign=x=>JSON.stringify([x.role,x.product,x.due,x.quantity,x.coefficient]),conflict=items.some(x=>sign(x)!==sign(a));
+  const a=items[0],sign=x=>JSON.stringify([x.role,x.product,x.due,x.quantity,x.coefficient]),baseConflict=items.some(x=>sign(x)!==sign(a));
+  const fields=Object.fromEntries(['target','measure'].map(k=>{const provided=items.filter(x=>x[k]);const distinct=[...new Set(provided.map(x=>norm(x[k])))];return [k,{value:distinct.length===1?provided[0][k]:null,conflict:distinct.length>1,refs:provided.map(x=>x.ref)}]}));
+  const conflict=baseConflict||fields.target.conflict||fields.measure.conflict;
   const product=pack?.products.find(x=>x.id===a.product),duty=pack?.duties.find(x=>x.id===product?.duty),role=pack?.roles.find(x=>x.id===a.role);
   const mapped=!!role&&!!duty?.roles.includes(role.id);
   const registered=state.tasks.filter(t=>t.sourceRegistration?.occurrenceId===id).map(t=>({id:t.id,stage:t.stage}));
   const similar=mapped?state.tasks.filter(t=>t.month===m&&t.stage!=='canceled'&&!registered.some(r=>r.id===t.id)&&resolveWorkspaceRole(t.owner,pack)===a.role&&norm(t.title)===norm(duty.name)).map(t=>t.id):[];
-  const reasons=[];if(conflict)reasons.push('Mâu thuẫn nguồn: đầu mối, sản phẩm, hạn hoặc khối lượng');if(!mapped)reasons.push('Chưa ánh xạ danh mục đã xác nhận của kỳ');if(registered.length)reasons.push('Lần thực hiện đã có hồ sơ');if(locked||baselineLocked)reasons.push('Kỳ hoặc kế hoạch gốc đã khóa');
-  rows.push({id,role:a.role,roleName:role?.name??a.role,product:a.product,title:duty?.name??id,output:product?.name??a.product,acceptance:product?.acceptance??null,due:a.due,quantity:a.quantity,coefficient:a.coefficient,refs:items.map(x=>x.ref),conflict,registered,similar,reasons,ready:reasons.length===0&&v?.status==='confirmed_demo'});
+  const reasons=[];if(baseConflict)reasons.push('Mâu thuẫn nguồn: đầu mối, sản phẩm, hạn hoặc khối lượng');if(fields.target.conflict)reasons.push('Chỉ tiêu giữa các nguồn khác nhau; rà soát mã lần thực hiện');if(fields.measure.conflict)reasons.push('Biện pháp giữa các nguồn khác nhau; rà soát mã lần thực hiện');if(!mapped)reasons.push('Chưa ánh xạ danh mục đã xác nhận của kỳ');if(registered.length)reasons.push('Lần thực hiện đã có hồ sơ');if(locked||baselineLocked)reasons.push('Kỳ hoặc kế hoạch gốc đã khóa');
+  rows.push({id,role:a.role,roleName:role?.name??a.role,product:a.product,title:duty?.name??id,output:product?.name??a.product,acceptance:product?.acceptance??null,due:a.due,quantity:a.quantity,coefficient:a.coefficient,refs:items.map(x=>x.ref),target:fields.target.value,measure:fields.measure.value,specRefs:{target:fields.target.refs,measure:fields.measure.refs},conflict,registered,similar,reasons,ready:reasons.length===0&&v?.status==='confirmed_demo'});
  }
  rows.sort((a,b)=>a.due.localeCompare(b.due)||a.id.localeCompare(b.id));
  return {month:m,asOf,version:v?.id??null,locked,baselineLocked,rows};
@@ -121,7 +128,7 @@ export function sourceRegistrationCommands(state,c,day){
   const r=v.rows.find(x=>x.id===sel.id);req(r?.ready,'Đề xuất không còn đủ điều kiện: '+sel.id);roles.add(r.role);req(roles.size===1,'Mỗi nhóm chỉ đăng ký một chức danh');
   req(!r.similar.length||sel.confirmSimilar===true,'Cần kiểm tra hồ sơ tương tự: '+r.id);
   const source='DEMO-SRC:'+r.id;
-  out.push({command:{type:'bank_register',month:c.month,version:v.version,role:r.role,product:r.product,source,due:r.due,quantity:r.quantity,coefficient:r.coefficient},provenance:{occurrenceId:r.id,sourceRefs:cp(r.refs),sourceDue:r.due,policyVersion:v.version,confirmedOn:day,synthetic:true}});
+  out.push({command:{type:'bank_register',month:c.month,version:v.version,role:r.role,product:r.product,source,due:r.due,quantity:r.quantity,coefficient:r.coefficient,taskSpec:{target:r.target,measure:r.measure,confirmed:true}},provenance:{occurrenceId:r.id,sourceRefs:cp(r.refs),sourceDue:r.due,specRefs:cp(r.specRefs),policyVersion:v.version,confirmedOn:day,synthetic:true}});
  }
  return out;
 }
