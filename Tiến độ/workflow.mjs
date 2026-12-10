@@ -1,12 +1,15 @@
+import {initKnowledge,applyKnowledge,validateKnowledgeRefs} from './knowledge.mjs';
 import {initSources,applySourceCommand,sourceRegistrationCommands} from './source-registry.mjs';
 import {policy} from './policy.mjs';
 import {review} from './review.mjs';
 import {forms} from './forms.mjs';
 export const workflow = (function makeWorkflow(policy,review,forms){
  const cp=x=>JSON.parse(JSON.stringify(x));
- function init(s){return initSources(policy.init(review.init(forms.init(s))))}
+ function init(s){return initKnowledge(initSources(policy.init(review.init(forms.init(s)))))}
  function apply(state,c,d){
   const s=init(cp(state));
+  if(["knowledge_capture","knowledge_approve","knowledge_withdraw"].includes(c.type))return applyKnowledge(s,c,d);
+  if(c.type==="register"&&c.knowledgeRefs!=null){const refs=validateKnowledgeRefs(s,c,d),out=review.apply(s,c,d);if(refs.length){const t=out.state.tasks.at(-1);t.knowledgeRefs=refs;out.state.events.push({seq:++out.state.sequence,day:d,type:"knowledge_use",task:t.id,details:cp(refs)})}return out;}
   if(["source_import","source_verify","source_discard","source_withdraw"].includes(c.type))return applySourceCommand(s,c,d);
   if(c.type==="source_register_batch"){
    const rows=sourceRegistrationCommands(s,c,d);let next=s;

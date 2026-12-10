@@ -1,3 +1,4 @@
+import {mountKnowledge} from './knowledge-ui.mjs';
 import {exportReport,reportCSV} from './task-projection.mjs';
 import {mountRegistrationModes,mountSpecificationCheck} from './registration-modes.mjs';
 import {mountSourceUI} from './source-ui.mjs';
@@ -28,7 +29,7 @@ async function mutate(command){
   try{const {state:next,result}=workflow.apply(state,command,day());const r=await fetch('/api/state',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({revision,state:next})});const j=await r.json();if(!r.ok)throw Error(j.error||'Lỗi lưu');state=next;revision=j.revision;try{render()}catch(e){loaded=false;show('Đã lưu nhưng lỗi hiển thị: '+e.message+'. Tải lại trước khi tiếp tục.');return true}show('Đã lưu thao tác. Luồng: '+(result?.created??0)+' mới, '+(result?.updated??0)+' cập nhật, '+(result?.skipped??0)+' không tương thích phiên bản.');return true}
   catch(e){show('Không lưu: '+e.message);return false}finally{busy=false}
 }
-let quickRegistration=null,sourceUI=null,registrationModes=null;
+let quickRegistration=null,sourceUI=null,registrationModes=null,knowledgeUI=null;
 function render(){
  const r=core.report(state,month(),day());$('day').value=day();
  renderSeats();
@@ -56,6 +57,7 @@ function render(){
  for(const id of ['register','assignForm'])attachFieldRibbons($(id),state,month());
  kpiUI.render();
  policyUI.render();
+ knowledgeUI?.render();
  registrationModes?.render();
 }
 function fmt(v){return v==null?'—':v+'%'}
@@ -63,7 +65,7 @@ $('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new For
  const issues=specCheck.check();if(issues.length&&!confirm('Rà soát trước khi lưu nháp:\n'+issues.join('\n')+'\nXác nhận đây là nội dung giả lập đã kiểm tra?'))return;
  if(!confirm('Xác nhận nội dung phiếu, chỉ tiêu và biện pháp (nếu có). Chỉ lưu nháp, chưa phê duyệt?'))return;
  const lines=f.milestones.trim().split('\n').filter(x=>x.trim());const ms=lines.length?lines.map(x=>{const p=x.split('|').map(y=>y.trim());if(p.length!==3)throw Error('Mỗi dòng mốc cần đúng 3 trường');return {title:p[0],due:p[1],weight:Number(p[2])}}):[{title:'Sản phẩm cuối',due:f.due,weight:100}];
- mutate({...f,type:'register',month:month(),quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:ms,taskSpec:{target:f.target||null,measure:f.measure||null,confirmed:true},formValues:designer.registrationValues()});
+ mutate({...f,type:'register',month:month(),quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:ms,taskSpec:{target:f.target||null,measure:f.measure||null,confirmed:true},knowledgeRefs:knowledgeUI?.references(),formValues:designer.registrationValues()});
  }catch(err){show(err.message)}};
 $('action').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));if(selected)mutate({...f,id:selected,moveLast:f.moveLast==='on'})};
 $('snapshot').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));mutate({...f,type:e.submitter?.value||'snapshot',month:month()})};
@@ -84,6 +86,7 @@ setupBoard({month,mutate,show,openTask:(id,taskMonth)=>{const task=state.tasks.f
 for(const id of ['register','assignForm'])mountAssistant($(id),()=>state,month);
 quickRegistration=mountQuickRegistration($('register'),{getState:()=>state,getMonth:month,mutate,show});
 sourceUI=mountSourceUI($('register'),{getState:()=>state,getMonth:month,getDay:day,mutate,show});
-registrationModes=mountRegistrationModes($('register'),{sourceUI,quickRegistration});
+knowledgeUI=mountKnowledge($('register'),$('policyPanel'),{getState:()=>state,getMonth:month,getDay:day,mutate,show});
+registrationModes=mountRegistrationModes($('register'),{sourceUI,quickRegistration,knowledgeUI});
 const specCheck=mountSpecificationCheck($('register'),()=>({state,month:month(),day:day()}));
 load();
