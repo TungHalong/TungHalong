@@ -1,3 +1,4 @@
+import {taskWording} from './wording-review.mjs';
 import {taskProjection} from './task-projection.mjs';
 // Tien do prototype - original implementation, no upstream code copied.
 export const core = (function createCore(){
@@ -67,6 +68,7 @@ export const core = (function createCore(){
       }
       const milestones=validMilestones(c.milestones,m,due);
       const t={id:"NV-"+(s.sequence+1),month:m,title,owner,source,output,quantity:c.quantity,coefficient:c.coefficient,kind:c.kind,prior:prior?.id??null,due,milestones,stage:"draft",original:null,reworks:0,submission:null,accepted:null,created:day,...(taskSpec?{taskSpec}:{} )};
+      t.wordingReview={...taskWording(t),checkedOn:day,synthetic:true};
       s.tasks.push(t);event(t,{title,owner,source,due,kind:c.kind,...(taskSpec?{taskSpec}:{} )});return s;
     }
     if(type==="snapshot"||type==="close"){
