@@ -35,3 +35,71 @@ export function wardDraft(){
 export function recommendations(pack,role){
  return pack.duties.filter(d=>d.roles.includes(role)).flatMap(d=>pack.products.filter(p=>p.duty===d.id).map(p=>({title:d.name,output:p.name})));
 }
+
+/* V1.3: stable workspace registry, independent of a particular policy package.
+ * Names below are user-supplied configuration, not verified official staffing.
+ * Projection is a UI/data boundary, not an authentication mechanism.
+ */
+const workspaceTitles=[
+ 'Chỉ huy trưởng – Chi ủy viên',
+ 'Chính trị viên – Phó Bí thư Chi bộ',
+ 'Phó Chỉ huy trưởng',
+ 'Chính trị viên phó',
+ 'Trợ lý Tác huấn 1',
+ 'Trợ lý Tác huấn 2',
+ 'Trợ lý Quân lực',
+ 'Trợ lý Chính trị',
+ 'Nhân viên hậu cần tài chính kiêm nấu ăn',
+ 'Nhân viên quân lực, quân khí kiêm thủ kho',
+ 'Nhân viên văn thư kiêm công nghệ thông tin',
+ 'Nhân viên lái xe'
+];
+const normal=v=>String(v??'').normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('vi');
+export function workspaceRoles(pack=null){
+ const legacy=wardDraft().roles;
+ const configured=Array.isArray(pack?.roles)?pack.roles:[];
+ const base=legacy.map((r,i)=>{
+  const match=configured.find(x=>x.id===r.id);
+  const code=r.id.toUpperCase();
+  const name=code+' · '+workspaceTitles[i];
+  return {id:r.id,code,moduleId:'PH-'+code,name,configured:!!match,
+   staffingStatus:i===1?'pending_official_staffing':'user_supplied_unverified',
+   aliases:[r.name,workspaceTitles[i],name,...(match?[match.name]:[])],
+   source:match?.source??null};
+ });
+ const extension=configured.filter(x=>!base.some(r=>r.id===x.id)).map(r=>({
+  id:r.id,code:r.id,moduleId:'PH-EXT-'+r.id,name:r.name,configured:true,
+  staffingStatus:'configuration_extension',aliases:[r.name],source:r.source
+ }));
+ return [...base,...extension];
+}
+export function resolveWorkspaceRole(owner,pack=null){
+ const value=normal(owner);
+ if(!value)return null;
+ const roles=workspaceRoles(pack);
+ const exact=roles.filter(r=>normal(r.id)===value||normal(r.moduleId)===value);
+ if(exact.length===1)return exact[0].id;
+ const matches=roles.filter(r=>r.aliases.some(a=>normal(a)===value));
+ return matches.length===1?matches[0].id:null;
+}
+export function projectWorkspaces(state,month,version=null){
+ if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month))throw Error('Kỳ không hợp lệ');
+ const pack=version?.pack??null,roles=workspaceRoles(pack),buckets=new Map(roles.map(r=>[r.id,[]]));
+ const rows=state.tasks.filter(t=>t.month===month),seen=new Set(),unresolved=[];
+ for(const t of rows){
+  if(seen.has(t.id))throw Error('Trùng mã nhiệm vụ '+t.id);
+  seen.add(t.id);
+  // Current owner controls the workspace. A definitionRef records history, not current ownership.
+  const key=resolveWorkspaceRole(t.owner,pack);
+  (buckets.get(key)??unresolved).push(JSON.parse(JSON.stringify(t)));
+ }
+ const counts=ts=>({total:ts.length,draft:ts.filter(t=>t.stage==='draft').length,
+  active:ts.filter(t=>['active','rework'].includes(t.stage)).length,
+  pending:ts.filter(t=>t.stage==='submitted').length,accepted:ts.filter(t=>t.stage==='accepted').length,
+  canceled:ts.filter(t=>t.stage==='canceled').length});
+ return {month,version:version?.id??null,locked:state.closed.includes(month),
+  agency:{id:'CQ00',...counts(rows)},
+  bank:{id:'DMNV00',version:version?.id??null,definitions:pack?.duties?.length??0,products:pack?.products?.length??0},
+  roles:roles.map(r=>({...r,...counts(buckets.get(r.id)),tasks:buckets.get(r.id)})),
+  unresolved:{...counts(unresolved),tasks:unresolved},officialRating:null};
+}
