@@ -1,4 +1,4 @@
-// UAV ACADEMY V0.5: dependency-free regression suite; mock DOM, not a real browser.
+// UAV ACADEMY V0.6: dependency-free regression suite; mock DOM, not a real browser.
 import {readFileSync} from "node:fs";
 function runChecks(html){
  const checks=[],check=(name,condition)=>checks.push({name,pass:Boolean(condition)});
@@ -21,8 +21,17 @@ function runChecks(html){
  check("offline_no_fetch",!/\bfetch\s*\(/.test(script));
  check("csp_images_local",html.includes("img-src data:"));
  check("quiz_key_valid",data.quiz.every(q=>Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length));
- check("quiz_count",data.quiz.length===27);
- check("lesson_count",data.lessons.length===14);
+ check("quiz_count",data.quiz.length===35);
+ check("lesson_count",data.lessons.length===18);
+ check("history_count",data.history.length===15);
+ check("history_unique_ids",new Set(data.history.map(h=>h.id)).size===data.history.length);
+ check("history_source_integrity",data.history.every(h=>data.sources[h.source_id]&&data.sources[h.source_id][1].startsWith("https://")));
+ check("history_date_precision",data.history.every(h=>({year:4,month:7,day:10}[h.precision]===h.event_date.length)&&/^\d{4}(-\d{2}(-\d{2})?)?$/.test(h.event_date)));
+ check("history_chronology",data.history.every((h,i,a)=>i===0||h.event_date>=a[i-1].event_date));
+ check("history_publication_unknown_allowed",data.history.some(h=>h.published_on===null)&&data.history.every(h=>h.published_on===null||/^\d{4}-\d{2}-\d{2}$/.test(h.published_on)));
+ check("history_distinct_dates",data.history.find(h=>h.id==="H09").event_date!==data.history.find(h=>h.id==="H09").published_on);
+ check("history_civil_links",data.history.every(h=>h.related_record_ids.every(id=>data.records.some(r=>r.id===id&&r.domain==="civil"))));
+ check("history_scope",data.history.every(h=>h.scope==="public_education"&&h.source_status==="source_reviewed"));
  class El{
  constructor(tag){this.tagName=tag;this.children=[];this._text="";this.value="";this.attrs={};this.className="";this.classList={toggle:(k,on)=>{const s=new Set(this.className.split(/\s+/).filter(Boolean));if(on)s.add(k);else s.delete(k);this.className=[...s].join(" ")}}}
  set textContent(x){this._text=String(x??"");this.children=[]}get textContent(){return this._text+this.children.map(c=>typeof c==="string"?c:c.textContent).join("")}
@@ -32,12 +41,12 @@ function runChecks(html){
  const nodes={view:new El("section"),nav:new El("nav"),stats:new El("section")};
  const doc={getElementById:id=>nodes[id],createElement:t=>new El(t),createElementNS:(ns,t)=>new El(t),createTextNode:s=>String(s)};
  let app;
- try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
+ try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy,historyFind,historyDetail};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
  const all=(el,p)=>[...(typeof el==="object"&&p(el)?[el]:[]),...(typeof el==="object"?el.children.flatMap(c=>all(c,p)):[])];
  const clickTab=label=>{const b=nodes.nav.children.find(x=>x.textContent===label);if(!b)throw Error("Missing "+label);b.click()};
  try{
  check("initial_catalog",nodes.view.textContent.includes("130 hồ sơ"));
- check("nav_count",nodes.nav.children.length===10);
+ check("nav_count",nodes.nav.children.length===11);
  const navLabels=nodes.nav.children.map(b=>b.textContent);
  for(const name of navLabels){clickTab(name);check("tab_"+name,nodes.view.children.length>0)}
  clickTab("Thư viện ảnh");const imgs=all(nodes.view,n=>n.tagName==="img");check("gallery_12_images",imgs.length===12&&imgs.every(x=>x.src.startsWith("data:image/svg+xml;")&&x.alt));
@@ -47,7 +56,19 @@ function runChecks(html){
  q.value="";q.oninput();const sel=all(nodes.view,n=>n.tagName==="select")[0];sel.value="Cấu tạo";sel.onchange();check("gallery_category",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.category==="Cấu tạo").length);
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem học liệu")[0].click();check("gallery_detail",nodes.view.textContent.includes("không phải ảnh model cụ thể")&&all(nodes.view,n=>n.tagName==="img").length===1);all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Quay lại thư viện")[0].click();check("gallery_return",all(nodes.view,n=>n.tagName==="img").length===12);
  clickTab("Cấu tạo");all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Camera")[0].click();check("anatomy_related",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.related_parts.includes("Camera")).length);
- clickTab("Kiểm tra");const radios=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");for(let i=0;i<data.quiz.length;i++)radios[i*3+data.quiz[i][2]].onchange();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm")[0].click();check("quiz_perfect_ui",nodes.view.textContent.includes("27/27 câu đúng"));
+ clickTab("Kiểm tra");const radios=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");for(let i=0;i<data.quiz.length;i++)radios[i*3+data.quiz[i][2]].onchange();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm")[0].click();check("quiz_perfect_ui",nodes.view.textContent.includes("35/35 câu đúng"));
+ clickTab("Lịch sử");check("history_initial",nodes.view.textContent.includes("15 mốc lịch sử"));
+ const hq=all(nodes.view,n=>n.tagName==="input")[0],hs=all(nodes.view,n=>n.tagName==="select");
+ hq.value="sao hoa";hq.oninput();check("history_accent_search",nodes.view.textContent.includes("2 mốc lịch sử"));
+ hq.value="";hq.oninput();hs[1].value="2016";hs[1].onchange();check("history_year_filter",nodes.view.textContent.includes("3 mốc lịch sử"));
+ hs[1].value="";hs[1].onchange();hs[0].value="Cộng đồng";hs[0].onchange();check("history_category_filter",nodes.view.textContent.includes("3 mốc lịch sử"));
+ hs[0].value="";hs[0].onchange();hs[2].value="desc";hs[2].onchange();check("history_reverse_order",all(nodes.view,n=>n.tagName==="time")[0].textContent==="18/01/2024");
+ hq.value="__none__";hq.oninput();check("history_empty",nodes.view.textContent.includes("Không có mốc phù hợp."));
+ hq.value="";hq.oninput();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem sự kiện H09")[0].click();check("history_detail_source",nodes.view.textContent.includes("28/09/2016")&&all(nodes.view,n=>n.tagName==="a").some(a=>a.href===data.sources.hist_mavic[1]));
+ all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem hồ sơ DJI Mavic Pro")[0].click();check("history_product_link",nodes.view.textContent.includes("DJI Mavic Pro")&&all(nodes.view,n=>n.tagName==="input")[0].value==="DJI Mavic Pro");
+ clickTab("Lịch sử");all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem sự kiện H03")[0].click();check("history_unknown_publication",nodes.view.textContent.includes("Ngày xuất bản tài liệu nguồn: Chưa xác minh"));
+ all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Quay lại dòng thời gian")[0].click();check("history_return",nodes.view.textContent.includes("15 mốc lịch sử"));
+ check("history_search_order",app.historyFind("","", "", "desc")[0].id==="H15");
  clickTab("Dân sự");check("catalog_search",app.api.search("mavic 2","civil").length===3);check("domain_separation",app.api.search("DJI","military").length===0);check("grade_blank",app.api.grade({})===0);
  }catch(err){check("mock_dom_interactions",false);return {checks,error:String(err)}}
  return {checks};
