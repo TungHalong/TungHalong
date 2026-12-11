@@ -1,0 +1,27 @@
+name: UAV Academy browser smoke test
+on:
+  push:
+    branches: [uav-academy-v0.1]
+    paths: ['.github/workflows/uav-academy-browser.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node UAV_ACADEMY/scripts/build-unified.mjs
+      - run: git diff --exit-code -- UAV_ACADEMY/index.html
+      - run: node UAV_ACADEMY/tests/check.mjs
+      - run: node UAV_ACADEMY/tests/check-unified.mjs
+      - run: python -m pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python UAV_ACADEMY/tests/browser_check.py
