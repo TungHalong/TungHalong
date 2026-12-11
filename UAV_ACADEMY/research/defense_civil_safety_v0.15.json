@@ -1,0 +1,746 @@
+{
+  "version": "0.15-defense-education",
+  "date": "2026-12-11",
+  "base": "0.14.0",
+  "review_status": "pending_specialist_review",
+  "sources": {
+    "P15": {
+      "title": "VNMAC/KVMAP – Nguyên nhân và cách phòng tránh tai nạn bom mìn và vật liệu chưa nổ",
+      "url": "https://kvmap.vnmac.gov.vn/tuyen-truyen-va-giao-duc/nguyen-nhan-va-cach-phong-tranh-tai-nan-bom-min-va-vat-lieu-chua-no-7762.html",
+      "type": "safety",
+      "rights": "link_only",
+      "checked_on": "2026-12-11"
+    },
+    "P16": {
+      "title": "UNICEF – Mine risk awareness and safe behaviors",
+      "url": "https://www.unicef.org/armenia/en/reports/mine-risk-awareness-and-safe-behaviors",
+      "type": "safety",
+      "rights": "link_only",
+      "checked_on": "2026-12-11"
+    },
+    "P17": {
+      "title": "Báo Chính phủ – Tổ chức và hoạt động Cổng thông tin Ban Chỉ đạo Phòng thủ dân sự quốc gia",
+      "url": "https://baochinhphu.vn/to-chuc-va-hoat-dong-cua-cong-thong-tin-dien-tu-ban-chi-dao-phong-thu-dan-su-quoc-gia-102251104170007927.htm",
+      "type": "government",
+      "rights": "link_only",
+      "checked_on": "2026-12-11"
+    },
+    "H8": {
+      "title": "National Army Museum – Tư liệu diễn tập xử lý vật nổ năm 2014",
+      "url": "https://collection.nam.ac.uk/detail.php?acc=2018-01-79-226",
+      "type": "museum",
+      "rights": "link_only",
+      "checked_on": "2026-12-11"
+    }
+  },
+  "defense": [
+    {
+      "id": "D23",
+      "domain": "UAV",
+      "name": "Thiết bị bay bị rơi sau sự cố",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Khu dân cư",
+      "summary": "Một thiết bị rơi có thể gây chấn thương hoặc có thành phần chưa rõ mức nguy hiểm; không kết luận từ vẻ ngoài.",
+      "action": "Không chạm vào, không tự thu gom; nếu đường đi an toàn thì rời khu vực và báo cơ quan chức năng.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D24",
+      "domain": "UAV",
+      "name": "Mảnh vỡ phương tiện bay",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Sân trường",
+      "summary": "Một mảnh vỡ riêng lẻ không đủ căn cứ để xác định nguồn gốc hoặc tình trạng an toàn.",
+      "action": "Giữ học sinh tránh khu vực, báo nhà trường và cơ quan có thẩm quyền.",
+      "source": "P16",
+      "safety_source": "P16",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D25",
+      "domain": "UAV",
+      "name": "Thiết bị chưa rõ nguồn gốc trên mái nhà",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Hộ gia đình",
+      "summary": "Việc lên mái nhà kiểm tra vật lạ có thể phát sinh thêm nguy cơ té ngã và tiếp xúc thiết bị.",
+      "action": "Không leo lên kiểm tra. Tránh khu vực có nguy cơ, gọi trợ giúp từ nơi an toàn.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D26",
+      "domain": "UAV",
+      "name": "Khu vực có thông báo hạn chế tiếp cận",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Khách du lịch",
+      "summary": "Cảnh báo của lực lượng có thẩm quyền có giá trị hơn phỏng đoán của người xem về thiết bị.",
+      "action": "Tuân thủ giới hạn tiếp cận và hướng dẫn sơ tán hoặc trú ẩn.",
+      "source": "P17",
+      "safety_source": "P17",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D27",
+      "domain": "UGV",
+      "name": "Robot chuyên trách trong khu vực xử lý sự cố",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Cộng đồng",
+      "summary": "Robot giúp nhân viên được đào tạo giảm tiếp xúc trực tiếp với môi trường nguy hiểm.",
+      "action": "Không cản trở công tác chuyên môn; tuân thủ khu vực phong tỏa.",
+      "source": "H8",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D28",
+      "domain": "UGV",
+      "name": "Vật thể chưa rõ tính chất ven đường",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Người đi đường",
+      "summary": "Không thể biết vật thể có an toàn hay không chỉ qua hình dạng hoặc việc nó không chuyển động.",
+      "action": "Không tới gần. Nếu có lối đi an toàn, tránh khu vực và báo cơ quan chức năng.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D29",
+      "domain": "UGV",
+      "name": "Thiết bị bỏ lại tại khu vực hạn chế",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Người thu gom phế liệu",
+      "summary": "Thiết bị bị bỏ lại không mặc nhiên là phế liệu an toàn.",
+      "action": "Không thu gom hoặc tháo bán; tuân thủ biển cảnh báo và báo người có thẩm quyền.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D30",
+      "domain": "UGV",
+      "name": "Trẻ em gặp vật thể lạ khi vui chơi",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Học sinh",
+      "summary": "Trẻ có thể nhầm vật thể chưa rõ nguồn gốc với đồ chơi.",
+      "action": "Không chạm, không rủ bạn đến xem; báo người lớn đáng tin cậy từ nơi an toàn.",
+      "source": "P16",
+      "safety_source": "P16",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D31",
+      "domain": "USV",
+      "name": "Phương tiện lạ mắc cạn",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Người dân ven biển",
+      "summary": "Không mặc định một phương tiện mắc cạn là tài sản vô chủ hoặc an toàn.",
+      "action": "Không tiếp cận để kéo, đẩy hay thu hồi; báo cơ quan chức năng.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D32",
+      "domain": "USV",
+      "name": "Vật thể lạ dạt vào bãi tắm",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Khách du lịch",
+      "summary": "Vật thể trôi nổi chưa rõ nguồn gốc cần được xử lý bởi lực lượng có thẩm quyền.",
+      "action": "Báo nhân viên cứu hộ, quản lý bãi tắm từ nơi an toàn; thực hiện hướng dẫn tránh khu vực.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D33",
+      "domain": "USV",
+      "name": "Khu vực bến cảng đang phong tỏa",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Người làm việc trên tàu",
+      "summary": "Khu vực hạn chế có thể được thiết lập để bảo vệ an toàn trong quá trình xử lý sự cố.",
+      "action": "Tuân thủ thông báo của cơ quan quản lý và người chỉ huy ứng phó.",
+      "source": "P17",
+      "safety_source": "P17",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D34",
+      "domain": "USV",
+      "name": "Thông tin chưa kiểm chứng về phương tiện trên nước",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Cộng đồng ven biển",
+      "summary": "Video không đủ căn cứ xác nhận chức năng hay mức nguy hiểm của phương tiện.",
+      "action": "Theo dõi thông báo chính thức; khi có nguy cơ thực tế, báo cơ quan có thẩm quyền từ nơi an toàn.",
+      "source": "P17",
+      "safety_source": "P17",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D35",
+      "domain": "UUV",
+      "name": "Vật thể nghi nguy hiểm vướng lưới",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Ngư dân",
+      "summary": "Một vật thể dưới nước chưa rõ tính chất có thể gây nguy hiểm nếu bị tiếp xúc hoặc thu hồi.",
+      "action": "Không tiếp tục kéo, mở hay tự tháo vật thể; liên hệ cơ quan chức năng từ nơi an toàn và làm theo hướng dẫn.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D36",
+      "domain": "UUV",
+      "name": "Vật thể lạ khi lặn",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Người lặn",
+      "summary": "Thời gian ngâm nước không chứng minh một vật thể nghi nguy hiểm đã mất nguy cơ.",
+      "action": "Không chạm hoặc lặn lại tìm kiếm; kết thúc việc tiếp cận theo quy trình an toàn lặn đã được đào tạo và báo người phụ trách.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D37",
+      "domain": "UUV",
+      "name": "Vật thể bị phát hiện khi sửa chữa công trình",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Người lao động",
+      "summary": "Công việc dưới nước có thể tình cờ gặp vật thể chưa xác định; việc đánh giá thuộc trách nhiệm chuyên môn.",
+      "action": "Dừng công việc tiếp cận khi an toàn, thông báo người phụ trách và cơ quan có thẩm quyền.",
+      "source": "P15",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "D38",
+      "domain": "UUV",
+      "name": "Hoạt động thu hồi dưới nước của lực lượng chuyên trách",
+      "category": "Phòng tránh theo tình huống",
+      "audience": "Cộng đồng",
+      "summary": "Tư liệu bảo tàng cho thấy phương tiện dưới nước có vai trò thu hồi và nghiên cứu; không hướng dẫn người dân tự vận hành.",
+      "action": "Tuân thủ khu vực hạn chế và hướng dẫn của cơ quan quản lý.",
+      "source": "H7",
+      "safety_source": "P15",
+      "kind": "general_awareness",
+      "notice": "Không xác định model hoặc mức nguy hiểm từ hình dáng; hướng dẫn dự thảo cần thẩm định.",
+      "review_status": "pending_specialist_review"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "S13",
+      "domain": "UAV",
+      "audience": "Khu dân cư",
+      "title": "Thiết bị bay bị rơi sau sự cố",
+      "action": "Không chạm vào, không tự thu gom; nếu đường đi an toàn thì rời khu vực và báo cơ quan chức năng.",
+      "avoid": "Tự mang về, bật nguồn hoặc mở vỏ.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D23"
+    },
+    {
+      "id": "S14",
+      "domain": "UAV",
+      "audience": "Sân trường",
+      "title": "Mảnh vỡ phương tiện bay",
+      "action": "Giữ học sinh tránh khu vực, báo nhà trường và cơ quan có thẩm quyền.",
+      "avoid": "Cho học sinh nhặt mảnh vỡ hoặc tổ chức xem gần.",
+      "source": "P16",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D24"
+    },
+    {
+      "id": "S15",
+      "domain": "UAV",
+      "audience": "Hộ gia đình",
+      "title": "Thiết bị chưa rõ nguồn gốc trên mái nhà",
+      "action": "Không leo lên kiểm tra. Tránh khu vực có nguy cơ, gọi trợ giúp từ nơi an toàn.",
+      "avoid": "Dùng thang, gậy hoặc dây kéo vật thể xuống.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D25"
+    },
+    {
+      "id": "S16",
+      "domain": "UAV",
+      "audience": "Khách du lịch",
+      "title": "Khu vực có thông báo hạn chế tiếp cận",
+      "action": "Tuân thủ giới hạn tiếp cận và hướng dẫn sơ tán hoặc trú ẩn.",
+      "avoid": "Vượt rào để quan sát hoặc quay phim.",
+      "source": "P17",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D26"
+    },
+    {
+      "id": "S17",
+      "domain": "UGV",
+      "audience": "Cộng đồng",
+      "title": "Robot chuyên trách trong khu vực xử lý sự cố",
+      "action": "Không cản trở công tác chuyên môn; tuân thủ khu vực phong tỏa.",
+      "avoid": "Thử điều khiển hoặc hỗ trợ di chuyển thiết bị khi chưa được yêu cầu.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D27"
+    },
+    {
+      "id": "S18",
+      "domain": "UGV",
+      "audience": "Người đi đường",
+      "title": "Vật thể chưa rõ tính chất ven đường",
+      "action": "Không tới gần. Nếu có lối đi an toàn, tránh khu vực và báo cơ quan chức năng.",
+      "avoid": "Đá, lật, kéo hoặc thử mở vật thể.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D28"
+    },
+    {
+      "id": "S19",
+      "domain": "UGV",
+      "audience": "Người thu gom phế liệu",
+      "title": "Thiết bị bỏ lại tại khu vực hạn chế",
+      "action": "Không thu gom hoặc tháo bán; tuân thủ biển cảnh báo và báo người có thẩm quyền.",
+      "avoid": "Cưa, đục, tháo lấy linh kiện hoặc vận chuyển.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D29"
+    },
+    {
+      "id": "S20",
+      "domain": "UGV",
+      "audience": "Học sinh",
+      "title": "Trẻ em gặp vật thể lạ khi vui chơi",
+      "action": "Không chạm, không rủ bạn đến xem; báo người lớn đáng tin cậy từ nơi an toàn.",
+      "avoid": "Nhặt vật thể làm đồ chơi hoặc mang về.",
+      "source": "P16",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D30"
+    },
+    {
+      "id": "S21",
+      "domain": "USV",
+      "audience": "Người dân ven biển",
+      "title": "Phương tiện lạ mắc cạn",
+      "action": "Không tiếp cận để kéo, đẩy hay thu hồi; báo cơ quan chức năng.",
+      "avoid": "Kéo lên bãi hoặc mở khoang để tìm chủ sở hữu.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D31"
+    },
+    {
+      "id": "S22",
+      "domain": "USV",
+      "audience": "Khách du lịch",
+      "title": "Vật thể lạ dạt vào bãi tắm",
+      "action": "Báo nhân viên cứu hộ, quản lý bãi tắm từ nơi an toàn; thực hiện hướng dẫn tránh khu vực.",
+      "avoid": "Tổ chức vớt hoặc đưa vật thể về nơi đông người.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D32"
+    },
+    {
+      "id": "S23",
+      "domain": "USV",
+      "audience": "Người làm việc trên tàu",
+      "title": "Khu vực bến cảng đang phong tỏa",
+      "action": "Tuân thủ thông báo của cơ quan quản lý và người chỉ huy ứng phó.",
+      "avoid": "Đi vào khu vực hạn chế vì muốn quan sát hoặc rút ngắn đường đi.",
+      "source": "P17",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D33"
+    },
+    {
+      "id": "S24",
+      "domain": "USV",
+      "audience": "Cộng đồng ven biển",
+      "title": "Thông tin chưa kiểm chứng về phương tiện trên nước",
+      "action": "Theo dõi thông báo chính thức; khi có nguy cơ thực tế, báo cơ quan có thẩm quyền từ nơi an toàn.",
+      "avoid": "Tự kết luận hoặc phát tán tin chưa xác minh.",
+      "source": "P17",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D34"
+    },
+    {
+      "id": "S25",
+      "domain": "UUV",
+      "audience": "Ngư dân",
+      "title": "Vật thể nghi nguy hiểm vướng lưới",
+      "action": "Không tiếp tục kéo, mở hay tự tháo vật thể; liên hệ cơ quan chức năng từ nơi an toàn và làm theo hướng dẫn.",
+      "avoid": "Mang vật thể lên bờ hoặc tự xử lý dây, lưới đang vướng.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D35"
+    },
+    {
+      "id": "S26",
+      "domain": "UUV",
+      "audience": "Người lặn",
+      "title": "Vật thể lạ khi lặn",
+      "action": "Không chạm hoặc lặn lại tìm kiếm; kết thúc việc tiếp cận theo quy trình an toàn lặn đã được đào tạo và báo người phụ trách.",
+      "avoid": "Đưa vật thể lên hoặc chụp ảnh cận cảnh bằng cách áp sát.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D36"
+    },
+    {
+      "id": "S27",
+      "domain": "UUV",
+      "audience": "Người lao động",
+      "title": "Vật thể bị phát hiện khi sửa chữa công trình",
+      "action": "Dừng công việc tiếp cận khi an toàn, thông báo người phụ trách và cơ quan có thẩm quyền.",
+      "avoid": "Tự cắt, di chuyển hoặc đưa vật thể khỏi khu vực.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D37"
+    },
+    {
+      "id": "S28",
+      "domain": "UUV",
+      "audience": "Cộng đồng",
+      "title": "Hoạt động thu hồi dưới nước của lực lượng chuyên trách",
+      "action": "Tuân thủ khu vực hạn chế và hướng dẫn của cơ quan quản lý.",
+      "avoid": "Tự lặn xuống để hỗ trợ hoặc tìm vật thể.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "awareness_id": "D38"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "Q23",
+      "question": "Tình huống: Thiết bị bay bị rơi sau sự cố. Nên làm gì?",
+      "options": [
+        "Không chạm vào, không tự thu gom; nếu đường đi an toàn thì rời khu vực và báo cơ quan chức năng.",
+        "Tự mang về, bật nguồn hoặc mở vỏ.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên an toàn: Không chạm vào, không tự thu gom; nếu đường đi an toàn thì rời khu vực và báo cơ quan chức năng.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S13"
+    },
+    {
+      "id": "Q24",
+      "question": "Tình huống: Mảnh vỡ phương tiện bay. Nên làm gì?",
+      "options": [
+        "Cho học sinh nhặt mảnh vỡ hoặc tổ chức xem gần.",
+        "Giữ học sinh tránh khu vực, báo nhà trường và cơ quan có thẩm quyền.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 1,
+      "explanation": "Ưu tiên an toàn: Giữ học sinh tránh khu vực, báo nhà trường và cơ quan có thẩm quyền.",
+      "source": "P16",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S14"
+    },
+    {
+      "id": "Q25",
+      "question": "Tình huống: Thiết bị chưa rõ nguồn gốc trên mái nhà. Nên làm gì?",
+      "options": [
+        "Dùng thang, gậy hoặc dây kéo vật thể xuống.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị.",
+        "Không leo lên kiểm tra. Tránh khu vực có nguy cơ, gọi trợ giúp từ nơi an toàn."
+      ],
+      "answer": 2,
+      "explanation": "Ưu tiên an toàn: Không leo lên kiểm tra. Tránh khu vực có nguy cơ, gọi trợ giúp từ nơi an toàn.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S15"
+    },
+    {
+      "id": "Q26",
+      "question": "Tình huống: Khu vực có thông báo hạn chế tiếp cận. Nên làm gì?",
+      "options": [
+        "Tuân thủ giới hạn tiếp cận và hướng dẫn sơ tán hoặc trú ẩn.",
+        "Vượt rào để quan sát hoặc quay phim.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên an toàn: Tuân thủ giới hạn tiếp cận và hướng dẫn sơ tán hoặc trú ẩn.",
+      "source": "P17",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S16"
+    },
+    {
+      "id": "Q27",
+      "question": "Tình huống: Robot chuyên trách trong khu vực xử lý sự cố. Nên làm gì?",
+      "options": [
+        "Thử điều khiển hoặc hỗ trợ di chuyển thiết bị khi chưa được yêu cầu.",
+        "Không cản trở công tác chuyên môn; tuân thủ khu vực phong tỏa.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 1,
+      "explanation": "Ưu tiên an toàn: Không cản trở công tác chuyên môn; tuân thủ khu vực phong tỏa.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S17"
+    },
+    {
+      "id": "Q28",
+      "question": "Tình huống: Vật thể chưa rõ tính chất ven đường. Nên làm gì?",
+      "options": [
+        "Đá, lật, kéo hoặc thử mở vật thể.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị.",
+        "Không tới gần. Nếu có lối đi an toàn, tránh khu vực và báo cơ quan chức năng."
+      ],
+      "answer": 2,
+      "explanation": "Ưu tiên an toàn: Không tới gần. Nếu có lối đi an toàn, tránh khu vực và báo cơ quan chức năng.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S18"
+    },
+    {
+      "id": "Q29",
+      "question": "Tình huống: Thiết bị bỏ lại tại khu vực hạn chế. Nên làm gì?",
+      "options": [
+        "Không thu gom hoặc tháo bán; tuân thủ biển cảnh báo và báo người có thẩm quyền.",
+        "Cưa, đục, tháo lấy linh kiện hoặc vận chuyển.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên an toàn: Không thu gom hoặc tháo bán; tuân thủ biển cảnh báo và báo người có thẩm quyền.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S19"
+    },
+    {
+      "id": "Q30",
+      "question": "Tình huống: Trẻ em gặp vật thể lạ khi vui chơi. Nên làm gì?",
+      "options": [
+        "Nhặt vật thể làm đồ chơi hoặc mang về.",
+        "Không chạm, không rủ bạn đến xem; báo người lớn đáng tin cậy từ nơi an toàn.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 1,
+      "explanation": "Ưu tiên an toàn: Không chạm, không rủ bạn đến xem; báo người lớn đáng tin cậy từ nơi an toàn.",
+      "source": "P16",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S20"
+    },
+    {
+      "id": "Q31",
+      "question": "Tình huống: Phương tiện lạ mắc cạn. Nên làm gì?",
+      "options": [
+        "Kéo lên bãi hoặc mở khoang để tìm chủ sở hữu.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị.",
+        "Không tiếp cận để kéo, đẩy hay thu hồi; báo cơ quan chức năng."
+      ],
+      "answer": 2,
+      "explanation": "Ưu tiên an toàn: Không tiếp cận để kéo, đẩy hay thu hồi; báo cơ quan chức năng.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S21"
+    },
+    {
+      "id": "Q32",
+      "question": "Tình huống: Vật thể lạ dạt vào bãi tắm. Nên làm gì?",
+      "options": [
+        "Báo nhân viên cứu hộ, quản lý bãi tắm từ nơi an toàn; thực hiện hướng dẫn tránh khu vực.",
+        "Tổ chức vớt hoặc đưa vật thể về nơi đông người.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên an toàn: Báo nhân viên cứu hộ, quản lý bãi tắm từ nơi an toàn; thực hiện hướng dẫn tránh khu vực.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S22"
+    },
+    {
+      "id": "Q33",
+      "question": "Tình huống: Khu vực bến cảng đang phong tỏa. Nên làm gì?",
+      "options": [
+        "Đi vào khu vực hạn chế vì muốn quan sát hoặc rút ngắn đường đi.",
+        "Tuân thủ thông báo của cơ quan quản lý và người chỉ huy ứng phó.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 1,
+      "explanation": "Ưu tiên an toàn: Tuân thủ thông báo của cơ quan quản lý và người chỉ huy ứng phó.",
+      "source": "P17",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S23"
+    },
+    {
+      "id": "Q34",
+      "question": "Tình huống: Thông tin chưa kiểm chứng về phương tiện trên nước. Nên làm gì?",
+      "options": [
+        "Tự kết luận hoặc phát tán tin chưa xác minh.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị.",
+        "Theo dõi thông báo chính thức; khi có nguy cơ thực tế, báo cơ quan có thẩm quyền từ nơi an toàn."
+      ],
+      "answer": 2,
+      "explanation": "Ưu tiên an toàn: Theo dõi thông báo chính thức; khi có nguy cơ thực tế, báo cơ quan có thẩm quyền từ nơi an toàn.",
+      "source": "P17",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S24"
+    },
+    {
+      "id": "Q35",
+      "question": "Tình huống: Vật thể nghi nguy hiểm vướng lưới. Nên làm gì?",
+      "options": [
+        "Không tiếp tục kéo, mở hay tự tháo vật thể; liên hệ cơ quan chức năng từ nơi an toàn và làm theo hướng dẫn.",
+        "Mang vật thể lên bờ hoặc tự xử lý dây, lưới đang vướng.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên an toàn: Không tiếp tục kéo, mở hay tự tháo vật thể; liên hệ cơ quan chức năng từ nơi an toàn và làm theo hướng dẫn.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S25"
+    },
+    {
+      "id": "Q36",
+      "question": "Tình huống: Vật thể lạ khi lặn. Nên làm gì?",
+      "options": [
+        "Đưa vật thể lên hoặc chụp ảnh cận cảnh bằng cách áp sát.",
+        "Không chạm hoặc lặn lại tìm kiếm; kết thúc việc tiếp cận theo quy trình an toàn lặn đã được đào tạo và báo người phụ trách.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 1,
+      "explanation": "Ưu tiên an toàn: Không chạm hoặc lặn lại tìm kiếm; kết thúc việc tiếp cận theo quy trình an toàn lặn đã được đào tạo và báo người phụ trách.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S26"
+    },
+    {
+      "id": "Q37",
+      "question": "Tình huống: Vật thể bị phát hiện khi sửa chữa công trình. Nên làm gì?",
+      "options": [
+        "Tự cắt, di chuyển hoặc đưa vật thể khỏi khu vực.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị.",
+        "Dừng công việc tiếp cận khi an toàn, thông báo người phụ trách và cơ quan có thẩm quyền."
+      ],
+      "answer": 2,
+      "explanation": "Ưu tiên an toàn: Dừng công việc tiếp cận khi an toàn, thông báo người phụ trách và cơ quan có thẩm quyền.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S27"
+    },
+    {
+      "id": "Q38",
+      "question": "Tình huống: Hoạt động thu hồi dưới nước của lực lượng chuyên trách. Nên làm gì?",
+      "options": [
+        "Tuân thủ khu vực hạn chế và hướng dẫn của cơ quan quản lý.",
+        "Tự lặn xuống để hỗ trợ hoặc tìm vật thể.",
+        "Tiếp cận gần hơn để xác định chính xác tên thiết bị."
+      ],
+      "answer": 0,
+      "explanation": "Ưu tiên an toàn: Tuân thủ khu vực hạn chế và hướng dẫn của cơ quan quản lý.",
+      "source": "P15",
+      "review_status": "pending_specialist_review",
+      "scenario_id": "S28"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "L21",
+      "title": "UAV: an toàn khi có thiết bị rơi",
+      "body": "Không cần xác định loại UAV để tránh vật thể nghi nguy hiểm. Không chạm vào hoặc thu hồi mảnh vỡ. Báo tin từ vị trí an toàn.",
+      "source": "P15",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "L22",
+      "title": "UGV: không can thiệp phương tiện lạ",
+      "body": "Không tự tác động lên phương tiện chưa rõ tính chất hoặc phương tiện do lực lượng chuyên trách sử dụng; tôn trọng rào chắn và hướng dẫn.",
+      "source": "P15",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "L23",
+      "title": "USV: an toàn bãi tắm và bến cảng",
+      "body": "Không tự vớt, kéo hoặc mở vật thể nghi nguy hiểm trên nước. Báo quản lý khu vực hoặc cơ quan chức năng từ nơi an toàn.",
+      "source": "P15",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "L24",
+      "title": "UUV: an toàn hoạt động dưới nước",
+      "body": "Không tự thu hồi vật thể nghi nguy hiểm; khi đang lặn hoặc làm việc dưới nước, tuân thủ quy trình an toàn đã được đào tạo để dừng tiếp cận và báo sự việc.",
+      "source": "P15",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "L25",
+      "title": "Trẻ em: nói không với vật lạ",
+      "body": "Dùng câu chuyện và bài tập lựa chọn hành vi; nhắc trẻ không chạm vật lạ và báo người lớn. Không diễn tập bằng vật thể thật nghi nguy hiểm.",
+      "source": "P16",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "L26",
+      "title": "Báo tin mà không tăng nguy cơ",
+      "body": "Khi an toàn, trình bày cho tổng đài 112 điều mình đã biết, địa điểm sự cố và nhu cầu trợ giúp. Không quay lại để bổ sung chi tiết.",
+      "source": "P10",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "L27",
+      "title": "Học qua tư liệu quốc phòng",
+      "body": "Tư liệu về robot hỗ trợ xử lý vật nổ và thu hồi dưới nước giúp hiểu vai trò người có chuyên môn. Không sử dụng hình ảnh lịch sử như bảng nhận diện phương tiện hiện tại.",
+      "source": "H8",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "L28",
+      "title": "Đánh giá hiệu quả giáo dục nguy cơ",
+      "body": "Tập trung khả năng lựa chọn hành vi giảm nguy hiểm, phù hợp từng nhóm dân cư; cán bộ chuyên môn cần rà soát thông điệp trước khi phổ biến.",
+      "source": "P4",
+      "review_status": "pending_specialist_review"
+    }
+  ],
+  "history": [
+    {
+      "id": "H13",
+      "name": "Cutlass – tư liệu diễn tập xử lý vật nổ",
+      "domain": "UGV",
+      "period": "2014 (ảnh lưu trữ)",
+      "summary": "Tư liệu bảo tàng ghi nhận robot hỗ trợ nhân viên chuyên trách trong một buổi diễn tập xử lý vật nổ. Chỉ giới thiệu bối cảnh giáo dục lịch sử.",
+      "source": "H8",
+      "kind": "historical_context",
+      "review_status": "source_metadata_reviewed"
+    }
+  ],
+  "policy": "Dữ liệu giáo dục dân sự, không dùng để nhận diện mục tiêu, suy luận khả năng tác chiến, chỉ dẫn tháo gỡ hay can thiệp thiết bị. Không có thông số vận hành, hình học chi tiết hoặc dữ liệu vị trí. Chỉ tham chiếu trang nguồn; không nhập ảnh hay video chưa rõ quyền.",
+  "notes": "Các tình huống là kịch bản giáo dục do dự án biên soạn dựa trên nguyên tắc tránh tiếp xúc và báo tin; không phải sự kiện đã xảy ra hoặc hướng dẫn xử lý được cơ quan nhà nước phê chuẩn.",
+  "validation": {
+    "unique_ids": true,
+    "domains": true,
+    "scenario_links": true,
+    "quiz_links": true,
+    "review_pending": true,
+    "rights": true
+  }
+}
