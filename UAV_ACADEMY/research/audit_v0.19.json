@@ -17,8 +17,8 @@
     "scenarios": 36,
     "lessons": 61,
     "quiz": 92,
-    "sourceEntries": 182,
-    "uniqueSourceUrls": 174,
+    "sourceEntries": 183,
+    "uniqueSourceUrls": 175,
     "tracks": 5,
     "domains": {
       "UAV": 216,
@@ -39,5 +39,6 @@
     "failed": [],
     "error": null
   },
-  "method": "Deterministic build function executed with GitHub source text; existing Node test functions executed with synthetic DOM in JavaScript runtime. Not real-browser E2E."
+  "method": "Deterministic build function executed with GitHub source text; existing Node test functions executed with synthetic DOM in JavaScript runtime. Not real-browser E2E.",
+  "source_review": "Rechecked manufacturer pages on 2026-12-11; documented AQUA dimensional discrepancy; corrected direct source URLs."
 }

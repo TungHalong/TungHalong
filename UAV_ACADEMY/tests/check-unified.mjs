@@ -15,7 +15,7 @@ function runUnified(html){
  check("four_domains",JSON.stringify(counts.domains)===JSON.stringify({UAV:216,UGV:7,USV:5,UUV:24}));
  check("catalog_total",counts.civil===252);check("historical_separated",counts.history===17);check("awareness_and_scenarios",counts.awareness===38&&counts.scenarios===36);
  check("lesson_quiz_counts",counts.lessons===61&&counts.quiz===92);check("tracks",counts.tracks===5&&valid.tracks);
- check("index_unique",valid.ids);check("source_integrity",valid.sources);check("source_dedup",counts.sourceEntries===182&&counts.uniqueSourceUrls===174);
+ check("index_unique",valid.ids);check("source_integrity",valid.sources);check("source_dedup",counts.sourceEntries===183&&counts.uniqueSourceUrls===175);
  check("index_count",counts.search===475);check("profile_count",quality.profiles===252);
  check("metadata_completeness",quality.commonComplete===140&&quality.gaps.metadata===112);
  check("verified_specs",quality.specProfiles===216&&quality.specCovered===31&&quality.specValues===165&&quality.specSlots===1944);

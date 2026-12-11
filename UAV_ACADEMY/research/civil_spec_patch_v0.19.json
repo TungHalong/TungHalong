@@ -5,7 +5,7 @@
   "sources": {
     "sp19_mini3pro": [
       "DJI – Mini 3 Pro, hỗ trợ sản phẩm",
-      "https://www.dji.com/mini-3-pro/faq"
+      "https://www.dji.com/mini-3-pro?from=homepage&site=brandsite"
     ],
     "sp19_mini2": [
       "DJI – Mini 2, hỗ trợ sản phẩm",
@@ -21,11 +21,11 @@
     ],
     "sp19_hoverx1": [
       "HOVERAir – X1, thông số sản phẩm",
-      "https://eu.hoverair.com/products/hoverair-x1-self-flying-camera-combo"
+      "https://eu.hoverair.com/products/hoverair-x1-self-flying-camera-combo?variant=49427494764829"
     ],
     "sp19_hoverpro": [
       "HOVERAir – X1 PRO / PROMAX, thông số",
-      "https://hoverair.com/en-gb/pages/x1-pro-and-promax"
+      "https://next.hoverair.com/pages/x1-pro-and-promax"
     ],
     "sp19_versa": [
       "HOVERAir – VERSA, trang sản phẩm",
@@ -34,6 +34,10 @@
     "sp19_atomlt": [
       "Potensic – ATOM LT, thông số",
       "https://www.potensic.com/atom-lt-specs.html"
+    ],
+    "sp19_aqua": [
+      "HOVERAir – AQUA, trang thông số riêng",
+      "https://global.hoverair.com/products/hoverair-aqua?variant=53534307811509"
     ]
   },
   "rows": [
@@ -168,10 +172,10 @@
     },
     {
       "name": "HOVERAir AQUA",
-      "source_id": "sp_hover",
+      "source_id": "sp19_aqua",
       "fields": {
         "weight": "249 g",
-        "dimensions": "202×206×62 mm; không gập"
+        "dimensions": "7,95 × 8,11 × 2,46 inch (dài × rộng × cao); xấp xỉ 202 × 206 × 62,5 mm"
       },
       "record_id": "C108"
     },
@@ -203,6 +207,7 @@
   "notes": [
     "Chỉ điền trường đang null; không ghi đè trường đã có dữ liệu.",
     "HOVERAir VERSA: thông tin khối lượng không nhất quán giữa trang sản phẩm và trang so sánh; giữ null. HOVERAir X1 dùng trang riêng sản phẩm để đối chiếu kích thước.",
-    "Không sao chép thông số từ biến thể khác; chỉ sử dụng thông số được công bố đúng tên model."
+    "Không sao chép thông số từ biến thể khác; chỉ sử dụng thông số được công bố đúng tên model.",
+    "AQUA: trang so sánh của hãng không nhất quán giữa chiều cao 62 và 64 mm; sử dụng kích thước theo inch trên trang thông số riêng và ghi giá trị quy đổi xấp xỉ. Mini 3 Pro, X1 và X1 PRO/PROMAX: cập nhật đường dẫn trang đã đối chiếu."
   ]
 }
