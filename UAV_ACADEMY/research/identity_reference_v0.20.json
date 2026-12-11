@@ -1,0 +1,1740 @@
+{
+  "schema": "academy-identity-reference/1",
+  "version": "0.20.0",
+  "source": "Danh_sach_216_UAV_day_du_thong_so_va_Viet_Nam.csv",
+  "source_kind": "user_supplied_csv",
+  "verified": false,
+  "source_row_count": 216,
+  "notice": "Danh mục định danh tham chiếu từ tài liệu do người dùng cung cấp. Tên và nguồn gốc là thông tin khai báo, chưa được kiểm chứng. Không đồng nhất dòng dữ liệu với một mẫu UAV đã xác minh.",
+  "scope": "Tên tham chiếu, nguồn gốc khai báo và trạng thái rà soát; không nhập các trường hiệu năng hoặc tác chiến.",
+  "records": [
+    {
+      "id": "REF-001",
+      "source_row": 1,
+      "label": "Shahed-136",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-002",
+      "source_row": 2,
+      "label": "Geran-2",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-003",
+      "source_row": 3,
+      "label": "Shahed-131",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-004",
+      "source_row": 4,
+      "label": "Geran-1",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-005",
+      "source_row": 5,
+      "label": "Shahed-238",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-006",
+      "source_row": 6,
+      "label": "Geran-3",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-007",
+      "source_row": 7,
+      "label": "Geran-5",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-008",
+      "source_row": 8,
+      "label": "IAI Harop",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-009",
+      "source_row": 9,
+      "label": "IAI Harpy",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-010",
+      "source_row": 10,
+      "label": "IAI Mini Harpy",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-011",
+      "source_row": 11,
+      "label": "An-196 Liutyi",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-012",
+      "source_row": 12,
+      "label": "UJ-22 Airborne",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-013",
+      "source_row": 13,
+      "label": "UJ-25 Skyline",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-014",
+      "source_row": 14,
+      "label": "UJ-26 Beaver (Bober)",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-015",
+      "source_row": 15,
+      "label": "AQ-400 Scythe",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-016",
+      "source_row": 16,
+      "label": "FP-1",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-017",
+      "source_row": 17,
+      "label": "Palianytsia",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-018",
+      "source_row": 18,
+      "label": "Peklo",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-019",
+      "source_row": 19,
+      "label": "Rubaka",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-020",
+      "source_row": 20,
+      "label": "Morok",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-021",
+      "source_row": 21,
+      "label": "Samad-2",
+      "origin_claim": "Yemen (Houthi)",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-022",
+      "source_row": 22,
+      "label": "Samad-3",
+      "origin_claim": "Yemen (Houthi)",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-023",
+      "source_row": 23,
+      "label": "Wa'id",
+      "origin_claim": "Yemen (Houthi)",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-024",
+      "source_row": 24,
+      "label": "Shahed-101",
+      "origin_claim": "Iran / Houthi",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-025",
+      "source_row": 25,
+      "label": "Arash-2",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-026",
+      "source_row": 26,
+      "label": "Karrar",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-027",
+      "source_row": 27,
+      "label": "Meraj-532",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-028",
+      "source_row": 28,
+      "label": "Ababil-2 (Qasef-1/2K)",
+      "origin_claim": "Iran / Houthi",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-029",
+      "source_row": 29,
+      "label": "Sunflower-200",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-030",
+      "source_row": 30,
+      "label": "ASN-301",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-031",
+      "source_row": 31,
+      "label": "NCSIST Chien Hsiang",
+      "origin_claim": "Đài Loan",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-032",
+      "source_row": 32,
+      "label": "Italmas (Izdeliye 54)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-033",
+      "source_row": 33,
+      "label": "Garpia-A1",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-034",
+      "source_row": 34,
+      "label": "Gerbera",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-035",
+      "source_row": 35,
+      "label": "Parodiya",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-036",
+      "source_row": 36,
+      "label": "ZALA Lancet-3 (Izdeliye 52)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-037",
+      "source_row": 37,
+      "label": "ZALA Lancet-1 (Izdeliye 51)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-038",
+      "source_row": 38,
+      "label": "ZALA Izdeliye 53",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-039",
+      "source_row": 39,
+      "label": "KUB-BLA",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-040",
+      "source_row": 40,
+      "label": "KUB-10E",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-041",
+      "source_row": 41,
+      "label": "Scalpel",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-042",
+      "source_row": 42,
+      "label": "Privet-82",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-043",
+      "source_row": 43,
+      "label": "Molniya-1",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-044",
+      "source_row": 44,
+      "label": "Molniya-2",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-045",
+      "source_row": 45,
+      "label": "Switchblade 300",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-046",
+      "source_row": 46,
+      "label": "Switchblade 600",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-047",
+      "source_row": 47,
+      "label": "Phoenix Ghost",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-048",
+      "source_row": 48,
+      "label": "ALTIUS-600M",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-049",
+      "source_row": 49,
+      "label": "ALTIUS-700M",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-050",
+      "source_row": 50,
+      "label": "Coyote Block 2/3",
+      "origin_claim": "Mỹ",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-051",
+      "source_row": 51,
+      "label": "HERO-30",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-052",
+      "source_row": 52,
+      "label": "HERO-120",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-053",
+      "source_row": 53,
+      "label": "HERO-400EC",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-054",
+      "source_row": 54,
+      "label": "UVision HERO-90",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-055",
+      "source_row": 55,
+      "label": "IAI Rotem L",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-056",
+      "source_row": 56,
+      "label": "Elbit SkyStriker",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-057",
+      "source_row": 57,
+      "label": "WB Electronics Warmate",
+      "origin_claim": "Ba Lan",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-058",
+      "source_row": 58,
+      "label": "Warmate 2",
+      "origin_claim": "Ba Lan",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-059",
+      "source_row": 59,
+      "label": "STM Kargu",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-060",
+      "source_row": 60,
+      "label": "STM Alpagu",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-061",
+      "source_row": 61,
+      "label": "STM Boyga",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-062",
+      "source_row": 62,
+      "label": "RAM II",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-063",
+      "source_row": 63,
+      "label": "RAM X",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-064",
+      "source_row": 64,
+      "label": "Perun",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-065",
+      "source_row": 65,
+      "label": "Bulava",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-066",
+      "source_row": 66,
+      "label": "Darts",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-067",
+      "source_row": 67,
+      "label": "Nagastra-1",
+      "origin_claim": "Ấn Độ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-068",
+      "source_row": 68,
+      "label": "ALS-50",
+      "origin_claim": "Ấn Độ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-069",
+      "source_row": 69,
+      "label": "CH-901",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-070",
+      "source_row": 70,
+      "label": "FH-901",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-071",
+      "source_row": 71,
+      "label": "WS-43",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-072",
+      "source_row": 72,
+      "label": "CM-501XA",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-073",
+      "source_row": 73,
+      "label": "Helsing HX-2",
+      "origin_claim": "Đức",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-074",
+      "source_row": 74,
+      "label": "Rheinmetall FV-014",
+      "origin_claim": "Đức",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-075",
+      "source_row": 75,
+      "label": "STARK Virtus",
+      "origin_claim": "Đức",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-076",
+      "source_row": 76,
+      "label": "Colibri (Larinae)",
+      "origin_claim": "Pháp",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-077",
+      "source_row": 77,
+      "label": "Q-SLAM-40",
+      "origin_claim": "Tây Ban Nha",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-078",
+      "source_row": 78,
+      "label": "Gavran 145",
+      "origin_claim": "Serbia",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-079",
+      "source_row": 79,
+      "label": "UBAK-25 Chekan",
+      "origin_claim": "Belarus",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-080",
+      "source_row": 80,
+      "label": "HRESH",
+      "origin_claim": "Armenia",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-081",
+      "source_row": 81,
+      "label": "Upyr (Ghoul)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-082",
+      "source_row": 82,
+      "label": "Hortensia (Gortenzia)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-083",
+      "source_row": 83,
+      "label": "Piranha-7 / Piranha-10",
+      "origin_claim": "Nga",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-084",
+      "source_row": 84,
+      "label": "VT-40 (Sudoplatov)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-085",
+      "source_row": 85,
+      "label": "Boomerang",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-086",
+      "source_row": 86,
+      "label": "Prince Vandal Novgorodsky (KVN)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-087",
+      "source_row": 87,
+      "label": "Ovod",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-088",
+      "source_row": 88,
+      "label": "Joker-10",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-089",
+      "source_row": 89,
+      "label": "Gastello",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-090",
+      "source_row": 90,
+      "label": "Sparrow (Vorobey)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-091",
+      "source_row": 91,
+      "label": "Shrike (Sorokoput)",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-092",
+      "source_row": 92,
+      "label": "Queen Hornets",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-093",
+      "source_row": 93,
+      "label": "Wild Hornets (Dyki Shershni)",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-094",
+      "source_row": 94,
+      "label": "Escadrone Pegasus",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-095",
+      "source_row": 95,
+      "label": "Vyriy",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-096",
+      "source_row": 96,
+      "label": "General Chereshnia",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-097",
+      "source_row": 97,
+      "label": "Backfire",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-098",
+      "source_row": 98,
+      "label": "Stalker",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-099",
+      "source_row": 99,
+      "label": "Molfar",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-100",
+      "source_row": 100,
+      "label": "Khizhák (Predator)",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-101",
+      "source_row": 101,
+      "label": "Neros Archer",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-102",
+      "source_row": 102,
+      "label": "Skydio X10D",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-103",
+      "source_row": 103,
+      "label": "DJI Mavic 3 / 3T",
+      "origin_claim": "Trung Quốc",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-104",
+      "source_row": 104,
+      "label": "DJI Matrice 30T / 300 RTK",
+      "origin_claim": "Trung Quốc",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-105",
+      "source_row": 105,
+      "label": "Autel EVO II Dual 640T",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-106",
+      "source_row": 106,
+      "label": "MQ-9 Reaper",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-107",
+      "source_row": 107,
+      "label": "MQ-1 Predator",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-108",
+      "source_row": 108,
+      "label": "MQ-1C Gray Eagle",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-109",
+      "source_row": 109,
+      "label": "MQ-20 Avenger",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-110",
+      "source_row": 110,
+      "label": "MQ-25 Stingray",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-111",
+      "source_row": 111,
+      "label": "MQ-22 Swift (Vanilla)",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-112",
+      "source_row": 112,
+      "label": "Bayraktar TB2",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-113",
+      "source_row": 113,
+      "label": "Bayraktar TB3",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-114",
+      "source_row": 114,
+      "label": "Bayraktar Akıncı",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-115",
+      "source_row": 115,
+      "label": "Bayraktar Kızılelma",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-116",
+      "source_row": 116,
+      "label": "TAI Anka-S",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-117",
+      "source_row": 117,
+      "label": "TAI Aksungur",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-118",
+      "source_row": 118,
+      "label": "TAI Anka-3",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-119",
+      "source_row": 119,
+      "label": "Forpost-RU",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-120",
+      "source_row": 120,
+      "label": "Orion (Inokhodets)",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-121",
+      "source_row": 121,
+      "label": "S-70 Okhotnik-B",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-122",
+      "source_row": 122,
+      "label": "Altius-U",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-123",
+      "source_row": 123,
+      "label": "Wing Loong I (GJ-1)",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-124",
+      "source_row": 124,
+      "label": "Wing Loong II (GJ-2)",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-125",
+      "source_row": 125,
+      "label": "Wing Loong-3",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-126",
+      "source_row": 126,
+      "label": "CH-4 (Caihong-4)",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-127",
+      "source_row": 127,
+      "label": "CH-5 (Caihong-5)",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-128",
+      "source_row": 128,
+      "label": "GJ-11 Sharp Sword",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-129",
+      "source_row": 129,
+      "label": "Tengden TB-001 (Twin-Tailed Scorpion)",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-130",
+      "source_row": 130,
+      "label": "Elbit Hermes 450",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-131",
+      "source_row": 131,
+      "label": "Elbit Hermes 900 (Kochav)",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-132",
+      "source_row": 132,
+      "label": "IAI Heron TP (Eitan)",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-133",
+      "source_row": 133,
+      "label": "Shahed-129",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-134",
+      "source_row": 134,
+      "label": "Shahed-149 Gaza",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-135",
+      "source_row": 135,
+      "label": "Mohajer-6",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-136",
+      "source_row": 136,
+      "label": "Kaman-22",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-137",
+      "source_row": 137,
+      "label": "Punisher",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-138",
+      "source_row": 138,
+      "label": "Baba Yaga (Vampire / Kazhan / Nemesis)",
+      "origin_claim": "Ukraine",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-139",
+      "source_row": 139,
+      "label": "R18",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-140",
+      "source_row": 140,
+      "label": "Heavy Shot",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-141",
+      "source_row": 141,
+      "label": "Eurodrone",
+      "origin_claim": "Châu Âu (Đức/Pháp/Ý/TBN)",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-142",
+      "source_row": 142,
+      "label": "Patroller",
+      "origin_claim": "Pháp",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-143",
+      "source_row": 143,
+      "label": "Falco Xplorer",
+      "origin_claim": "Ý",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-144",
+      "source_row": 144,
+      "label": "Tapas-BH-201",
+      "origin_claim": "Ấn Độ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-145",
+      "source_row": 145,
+      "label": "NESCOM Burraq",
+      "origin_claim": "Pakistan",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-146",
+      "source_row": 146,
+      "label": "Shahpar-II",
+      "origin_claim": "Pakistan",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-147",
+      "source_row": 147,
+      "label": "Orlan-10",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-148",
+      "source_row": 148,
+      "label": "Orlan-30",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-149",
+      "source_row": 149,
+      "label": "ZALA 421-16E",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-150",
+      "source_row": 150,
+      "label": "ZALA Z-16",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-151",
+      "source_row": 151,
+      "label": "Supercam S350",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-152",
+      "source_row": 152,
+      "label": "Eleron-3SV",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-153",
+      "source_row": 153,
+      "label": "Takhion",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-154",
+      "source_row": 154,
+      "label": "Granat-4",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-155",
+      "source_row": 155,
+      "label": "Merlin-VR",
+      "origin_claim": "Nga",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-156",
+      "source_row": 156,
+      "label": "Leleka-100",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-157",
+      "source_row": 157,
+      "label": "Furia (A1-SM)",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-158",
+      "source_row": 158,
+      "label": "PD-2",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-159",
+      "source_row": 159,
+      "label": "Shark",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-160",
+      "source_row": 160,
+      "label": "Mini Shark",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-161",
+      "source_row": 161,
+      "label": "Valkyrie (ASU-1)",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-162",
+      "source_row": 162,
+      "label": "Raybird-3 (ACS-3)",
+      "origin_claim": "Ukraine",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-163",
+      "source_row": 163,
+      "label": "Punisher / Spectre",
+      "origin_claim": "Ukraine",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-164",
+      "source_row": 164,
+      "label": "RQ-4 Global Hawk",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-165",
+      "source_row": 165,
+      "label": "MQ-4C Triton",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-166",
+      "source_row": 166,
+      "label": "RQ-170 Sentinel",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-167",
+      "source_row": 167,
+      "label": "RQ-7B Shadow",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-168",
+      "source_row": 168,
+      "label": "RQ-11B Raven",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-169",
+      "source_row": 169,
+      "label": "RQ-20 Puma",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-170",
+      "source_row": 170,
+      "label": "ScanEagle",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-171",
+      "source_row": 171,
+      "label": "Jump 20",
+      "origin_claim": "Mỹ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-172",
+      "source_row": 172,
+      "label": "Black Hornet Nano (PD-100)",
+      "origin_claim": "Na Uy",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-173",
+      "source_row": 173,
+      "label": "FlyEye",
+      "origin_claim": "Ba Lan",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-174",
+      "source_row": 174,
+      "label": "Vector (Quantum-Systems)",
+      "origin_claim": "Đức",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-175",
+      "source_row": 175,
+      "label": "Trinity Pro",
+      "origin_claim": "Đức",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-176",
+      "source_row": 176,
+      "label": "Luna NG",
+      "origin_claim": "Đức",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-177",
+      "source_row": 177,
+      "label": "Songbird",
+      "origin_claim": "Đức",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-178",
+      "source_row": 178,
+      "label": "Primoco One 150",
+      "origin_claim": "Cộng hòa Séc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-179",
+      "source_row": 179,
+      "label": "Penguin C",
+      "origin_claim": "Latvia",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-180",
+      "source_row": 180,
+      "label": "EOS C VTOL",
+      "origin_claim": "Estonia",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-181",
+      "source_row": 181,
+      "label": "Schiebel Camcopter S-100",
+      "origin_claim": "Áo",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-182",
+      "source_row": 182,
+      "label": "Watchkeeper WK450",
+      "origin_claim": "Anh",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-183",
+      "source_row": 183,
+      "label": "Bramor C4EYE",
+      "origin_claim": "Slovenia",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-184",
+      "source_row": 184,
+      "label": "IAI Searcher",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-185",
+      "source_row": 185,
+      "label": "IAI BirdEye 650D",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-186",
+      "source_row": 186,
+      "label": "Elbit Skylark I-LEX",
+      "origin_claim": "Israel",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-187",
+      "source_row": 187,
+      "label": "Bayraktar Mini UAV",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-188",
+      "source_row": 188,
+      "label": "Vestel Karayel",
+      "origin_claim": "Thổ Nhĩ Kỳ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-189",
+      "source_row": 189,
+      "label": "WZ-7 Soaring Dragon",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-190",
+      "source_row": 190,
+      "label": "WZ-8",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-191",
+      "source_row": 191,
+      "label": "BZK-005",
+      "origin_claim": "Trung Quốc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-192",
+      "source_row": 192,
+      "label": "Ababil-3",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-193",
+      "source_row": 193,
+      "label": "Yasir",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-194",
+      "source_row": 194,
+      "label": "Mohajer-4",
+      "origin_claim": "Iran",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-195",
+      "source_row": 195,
+      "label": "Sypaq Corvo PPDS",
+      "origin_claim": "Úc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-196",
+      "source_row": 196,
+      "label": "Drone 40",
+      "origin_claim": "Úc",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-197",
+      "source_row": 197,
+      "label": "SWITCH V2",
+      "origin_claim": "Ấn Độ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-198",
+      "source_row": 198,
+      "label": "NETRA V2",
+      "origin_claim": "Ấn Độ",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-199",
+      "source_row": 199,
+      "label": "Rajata",
+      "origin_claim": "Indonesia",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-200",
+      "source_row": 200,
+      "label": "Kamin-25",
+      "origin_claim": "Sudan",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-201",
+      "source_row": 201,
+      "label": "VU-C2 (Viettel)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-202",
+      "source_row": 202,
+      "label": "BXL-01 (Viettel / Z131)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-203",
+      "source_row": 203,
+      "label": "QXL-01 (Viettel / Z131)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-204",
+      "source_row": 204,
+      "label": "UCAV-Z113 (Nhà máy Z113)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-205",
+      "source_row": 205,
+      "label": "VTUAV-MALE (Viettel)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-206",
+      "source_row": 206,
+      "label": "VTUAV-C20 (Viettel)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-207",
+      "source_row": 207,
+      "label": "VU-R70 (Viettel)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-208",
+      "source_row": 208,
+      "label": "VU-R50 (Viettel)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-209",
+      "source_row": 209,
+      "label": "RAV-80 (Việt Nam)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-210",
+      "source_row": 210,
+      "label": "VUA-SC-3G (Việt Nam)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-211",
+      "source_row": 211,
+      "label": "HS-6L (Viện Hàn lâm KHCN VN)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-212",
+      "source_row": 212,
+      "label": "VTSPB-99 (Nhà máy Z199)",
+      "origin_claim": "Việt Nam",
+      "kind": "designation_claim",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-213",
+      "source_row": 213,
+      "label": null,
+      "origin_claim": "Việt Nam",
+      "kind": "description_only",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-214",
+      "source_row": 214,
+      "label": null,
+      "origin_claim": "Việt Nam",
+      "kind": "description_only",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-215",
+      "source_row": 215,
+      "label": null,
+      "origin_claim": "Việt Nam",
+      "kind": "description_only",
+      "review_status": "unverified_user_input"
+    },
+    {
+      "id": "REF-216",
+      "source_row": 216,
+      "label": "M-96 / M-100CT",
+      "origin_claim": "Việt Nam",
+      "kind": "possible_multiple_designations",
+      "review_status": "unverified_user_input"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.20.0",
+  "baseline": "a225461c0a23f543637bb62007f741b9d4a72d4e",
+  "source_rows": 216,
+  "named_reference_rows": 213,
+  "description_only_rows": 3,
+  "possible_multiple_designations": 8,
+  "vietnam_source_rows": 16,
+  "source_verified_rows": 0,
+  "civil_preserved": 216,
+  "civil_spec_values": 165,
+  "tests": {
+    "legacy": {
+      "passed": 157,
+      "total": 157,
+      "failed": [],
+      "error": null
+    },
+    "unified": {
+      "passed": 70,
+      "total": 70,
+      "failed": [],
+      "error": null
+    },
+    "invalid_identity_rejected": 4,
+    "invalid_identity_total": 4
+  },
+  "method": "Deterministic build and synthetic DOM tests run in JavaScript runtime; no browser E2E. Identity metadata imported from user CSV; not independently verified."
+}
