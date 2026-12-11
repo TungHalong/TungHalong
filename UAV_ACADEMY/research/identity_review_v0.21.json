@@ -1,0 +1,172 @@
+{
+  "schema": "academy-identity-review/1",
+  "version": "0.21.0",
+  "date": "2026-12-11",
+  "scope": "Chỉ đối chiếu tên định danh, phân biệt biến thể và mức độ bằng chứng; không xác minh thông số hiệu năng hay tác chiến.",
+  "sources": {
+    "faa1": {
+      "title": "FAA – Danh sách định danh thiết bị dân dụng",
+      "url": "https://uasdoc.faa.gov/listDocs?docType=rid&status=accepted",
+      "kind": "regulator"
+    },
+    "faa2": {
+      "title": "FAA – Danh sách định danh thiết bị dân dụng, trang 2",
+      "url": "https://uasdoc.faa.gov/listdocs?docType=rid&page=2",
+      "kind": "regulator"
+    },
+    "autel": {
+      "title": "RPAS Directory – EVO II Dual (640T V2)",
+      "url": "https://rpasdirectory.ca/drones/autel-evo-ii-dual/",
+      "kind": "secondary_registry_summary"
+    },
+    "smith": {
+      "title": "Smithsonian – General Atomics MQ-1L Predator A",
+      "url": "https://airandspace.si.edu/collection-objects/general-atomics-mq-1l-predator/nasm_A20040180000",
+      "kind": "museum"
+    },
+    "nm": {
+      "title": "National Museum of the USAF – RQ-4 Global Hawk",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196043/northrop-grumman-rq-4-global-hawk/",
+      "kind": "museum"
+    },
+    "baylor": {
+      "title": "Baylor University – Trinity Pro VTOL UAV",
+      "url": "https://avia.research.baylor.edu/capabilities/trinity-pro-vtol-uav",
+      "kind": "university"
+    },
+    "primoco": {
+      "title": "Aviation Pros – công bố về One 150",
+      "url": "https://www.aviationpros.com/aircraft-maintenance-technology/aircraft-technology/press-release/55280511/primoco-uav-secures-military-and-civilian-certifications-for-one-150-unmanned-aircraft",
+      "kind": "press_release_reprint"
+    },
+    "penguin": {
+      "title": "UST – Penguin C trong chương trình giáo dục",
+      "url": "https://www.unmannedsystemstechnology.com/2018/05/penguin-c-uas-selected-for-unmanned-systems-sciences-program/",
+      "kind": "trade_press"
+    },
+    "vn": {
+      "title": "VnExpress – phỏng vấn về nghiên cứu UAV Việt Nam",
+      "url": "https://vnexpress.net/viet-nam-can-noi-thu-nghiem-thiet-bi-bay-khong-nguoi-lai-5118004.html",
+      "kind": "reported_interview"
+    },
+    "vasa": {
+      "title": "Hội Hàng không Vũ trụ Việt Nam – bài phỏng vấn HS-6L",
+      "url": "https://vasa.com.vn/viet-nam-can-noi-thu-nghiem-thiet-bi-bay-khong-nguoi-lai/",
+      "kind": "interview_republication"
+    }
+  },
+  "reviews": [
+    {
+      "record_id": "REF-103",
+      "level": "variant_names_confirmed",
+      "names": [
+        "DJI Mavic 3",
+        "DJI Mavic 3T"
+      ],
+      "refs": [
+        "faa1",
+        "faa2"
+      ],
+      "note": "Hai tên dân dụng xuất hiện riêng trong danh sách FAA; không xác nhận nhận định về cải hoán.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-104",
+      "level": "variant_names_confirmed",
+      "names": [
+        "DJI Matrice 30T",
+        "DJI Matrice 300 RTK"
+      ],
+      "refs": [
+        "faa2"
+      ],
+      "note": "M30T và M300 RTK là hai định danh riêng; không gộp thông số.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-105",
+      "level": "secondary_name_match",
+      "names": [
+        "Autel Robotics EVO II Dual (640T V2)"
+      ],
+      "refs": [
+        "autel"
+      ],
+      "note": "Nguồn thứ cấp dẫn danh mục Canada; cần đối chiếu chính xác thế hệ của mục CSV.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-107",
+      "level": "historical_variant_confirmed",
+      "names": [
+        "General Atomics MQ-1L Predator A"
+      ],
+      "refs": [
+        "smith"
+      ],
+      "note": "Bảo tàng Smithsonian xác nhận một biến thể lịch sử, không xác nhận toàn bộ dòng.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-164",
+      "level": "exact_name_confirmed",
+      "names": [
+        "Northrop Grumman RQ-4 Global Hawk"
+      ],
+      "refs": [
+        "nm"
+      ],
+      "note": "Định danh có trong danh mục hiện vật bảo tàng.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-175",
+      "level": "exact_name_confirmed",
+      "names": [
+        "Trinity Pro"
+      ],
+      "refs": [
+        "baylor"
+      ],
+      "note": "Định danh được cơ sở nghiên cứu đại học công bố trong ứng dụng khảo sát dân sự.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-178",
+      "level": "reported_name",
+      "names": [
+        "Primoco One 150"
+      ],
+      "refs": [
+        "primoco"
+      ],
+      "note": "Bài đăng lại thông cáo doanh nghiệp; chưa phải xác minh độc lập thông số.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-179",
+      "level": "reported_name",
+      "names": [
+        "Penguin C"
+      ],
+      "refs": [
+        "penguin"
+      ],
+      "note": "Báo chuyên ngành dẫn thông tin chương trình đào tạo; chưa đối chiếu tài liệu gốc.",
+      "checked_on": "2026-12-11"
+    },
+    {
+      "record_id": "REF-211",
+      "level": "reported_name",
+      "names": [
+        "HS-6L"
+      ],
+      "refs": [
+        "vn",
+        "vasa"
+      ],
+      "note": "Bài phỏng vấn và bản đăng lại có chung nguồn; chỉ xác nhận tên được nhắc tới, không xác nhận thông số.",
+      "checked_on": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": "0.21.0",
+  "baseline": "83b0a8296f9bc82764e8299bfdec01779c6c125e",
+  "reference_rows": 216,
+  "reviewed_name_rows": 9,
+  "independent_name_or_variant_rows": 5,
+  "secondary_or_reported_rows": 4,
+  "pending_rows": 207,
+  "civil_preserved": 216,
+  "civil_spec_values": 165,
+  "tests": {
+    "legacy": {
+      "passed": 157,
+      "total": 157,
+      "failed": [],
+      "error": null
+    },
+    "unified": {
+      "passed": 72,
+      "total": 72,
+      "failed": [],
+      "error": null
+    },
+    "review_invalid_rejected": 3,
+    "review_invalid_total": 3
+  },
+  "browser": {
+    "status": "not_run",
+    "reason": "Real-browser test script added; no browser run yet."
+  },
+  "scope": "Only non-operational identity evidence; no CSV combat parameters integrated."
+}
