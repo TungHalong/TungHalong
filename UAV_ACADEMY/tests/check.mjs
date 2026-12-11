@@ -1,0 +1,59 @@
+// UAV ACADEMY V0.5: dependency-free regression suite; mock DOM, not a real browser.
+import {readFileSync} from "node:fs";
+function runChecks(html){
+ const checks=[],check=(name,condition)=>checks.push({name,pass:Boolean(condition)});
+ const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+ check("script_found",!!script);
+ const data=JSON.parse(html.match(/const DATA=(.*?);const engine=/s)[1]);
+ check("civil_records_preserved",data.records.filter(r=>r.domain==="civil").length===130);
+ check("historical_records_preserved",data.records.filter(r=>r.domain==="military").length===5);
+ check("unique_record_ids",new Set(data.records.map(r=>r.id)).size===data.records.length);
+ check("all_record_sources",data.records.every(r=>data.sources[r.source]&&data.sources[r.name_source]));
+ check("asset_count",data.assets.length===12&&data.media_policy.embedded_count===data.assets.length);
+ check("unique_asset_ids",new Set(data.assets.map(a=>a.id)).size===data.assets.length);
+ check("asset_metadata",data.assets.every(a=>data.media_policy.required.every(k=>typeof a[k]==="string"&&a[k].length>0)));
+ check("asset_scope",data.assets.every(a=>a.status==="original_embedded"&&a.kind==="concept_diagram"&&a.model_id===null));
+ check("no_false_product_photos",data.media_policy.verified_product_photos===0);
+ check("asset_parts",data.assets.every(a=>a.related_parts.every(p=>data.parts.some(x=>x[0]===p))));
+ check("all_parts_have_diagram",data.parts.every(p=>data.assets.some(a=>a.related_parts.includes(p[0]))));
+ check("svg_safe",data.assets.every(a=>/^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"/.test(a.svg)&&/<\/svg>$/.test(a.svg)&&!/<(?:script|foreignObject|image|iframe|use)\b|\bon\w+\s*=|\bhref\s*=|url\s*\(/i.test(a.svg)));
+ check("offline_no_external_scripts",!/<script[^>]+src=/i.test(html));
+ check("offline_no_fetch",!/\bfetch\s*\(/.test(script));
+ check("csp_images_local",html.includes("img-src data:"));
+ check("quiz_key_valid",data.quiz.every(q=>Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length));
+ check("quiz_count",data.quiz.length===27);
+ check("lesson_count",data.lessons.length===14);
+ class El{
+ constructor(tag){this.tagName=tag;this.children=[];this._text="";this.value="";this.attrs={};this.className="";this.classList={toggle:(k,on)=>{const s=new Set(this.className.split(/\s+/).filter(Boolean));if(on)s.add(k);else s.delete(k);this.className=[...s].join(" ")}}}
+ set textContent(x){this._text=String(x??"");this.children=[]}get textContent(){return this._text+this.children.map(c=>typeof c==="string"?c:c.textContent).join("")}
+ append(...xs){this.children.push(...xs)}replaceChildren(...xs){this.children=xs;this._text=""}
+ setAttribute(k,v){this.attrs[k]=String(v)}get firstChild(){return this.children[0]}click(){if(this.onclick)this.onclick()}
+ }
+ const nodes={view:new El("section"),nav:new El("nav"),stats:new El("section")};
+ const doc={getElementById:id=>nodes[id],createElement:t=>new El(t),createElementNS:(ns,t)=>new El(t),createTextNode:s=>String(s)};
+ let app;
+ try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
+ const all=(el,p)=>[...(typeof el==="object"&&p(el)?[el]:[]),...(typeof el==="object"?el.children.flatMap(c=>all(c,p)):[])];
+ const clickTab=label=>{const b=nodes.nav.children.find(x=>x.textContent===label);if(!b)throw Error("Missing "+label);b.click()};
+ try{
+ check("initial_catalog",nodes.view.textContent.includes("130 hồ sơ"));
+ check("nav_count",nodes.nav.children.length===10);
+ const navLabels=nodes.nav.children.map(b=>b.textContent);
+ for(const name of navLabels){clickTab(name);check("tab_"+name,nodes.view.children.length>0)}
+ clickTab("Thư viện ảnh");const imgs=all(nodes.view,n=>n.tagName==="img");check("gallery_12_images",imgs.length===12&&imgs.every(x=>x.src.startsWith("data:image/svg+xml;")&&x.alt));
+ check("gallery_source_data",decodeURIComponent(imgs[0].src.split(",").slice(1).join(","))===data.assets[0].svg);
+ const q=all(nodes.view,n=>n.tagName==="input")[0];q.value="diem anh";q.oninput();check("gallery_accent_filter",nodes.view.textContent.includes("1 sơ đồ")&&all(nodes.view,n=>n.tagName==="img").length===1);
+ q.value="__not_found__";q.oninput();check("gallery_empty",nodes.view.textContent.includes("Không có sơ đồ phù hợp."));
+ q.value="";q.oninput();const sel=all(nodes.view,n=>n.tagName==="select")[0];sel.value="Cấu tạo";sel.onchange();check("gallery_category",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.category==="Cấu tạo").length);
+ all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem học liệu")[0].click();check("gallery_detail",nodes.view.textContent.includes("không phải ảnh model cụ thể")&&all(nodes.view,n=>n.tagName==="img").length===1);all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Quay lại thư viện")[0].click();check("gallery_return",all(nodes.view,n=>n.tagName==="img").length===12);
+ clickTab("Cấu tạo");all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Camera")[0].click();check("anatomy_related",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.related_parts.includes("Camera")).length);
+ clickTab("Kiểm tra");const radios=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");for(let i=0;i<data.quiz.length;i++)radios[i*3+data.quiz[i][2]].onchange();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm")[0].click();check("quiz_perfect_ui",nodes.view.textContent.includes("27/27 câu đúng"));
+ clickTab("Dân sự");check("catalog_search",app.api.search("mavic 2","civil").length===3);check("domain_separation",app.api.search("DJI","military").length===0);check("grade_blank",app.api.grade({})===0);
+ }catch(err){check("mock_dom_interactions",false);return {checks,error:String(err)}}
+ return {checks};
+}
+const report=runChecks(readFileSync(new URL("../index.html",import.meta.url),"utf8"));
+for(const c of report.checks)console.log((c.pass?"PASS":"FAIL")+" "+c.name);
+if(report.error)console.error(report.error);
+console.log(report.checks.filter(c=>c.pass).length+"/"+report.checks.length+" passed");
+if(report.checks.some(c=>!c.pass))process.exitCode=1;
