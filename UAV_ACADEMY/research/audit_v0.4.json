@@ -1,0 +1,400 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-11",
+  "app_commit": "22fecb3b7d0266db22db4a2affe8bebefc92a487",
+  "counts": {
+    "all": 135,
+    "civil": 130,
+    "civil_models_or_variants": 129,
+    "civil_families": 1,
+    "military": 5,
+    "new_civil": 17,
+    "brands": 9,
+    "reviewed_old": 57,
+    "name_verified_v04": 74,
+    "feature_verified_v04": 11,
+    "quiz": 21,
+    "lessons": 11,
+    "glossary": 18,
+    "sources": 37
+  },
+  "new_sources": {
+    "dji_names_v04": [
+      "DJI · Danh sách camera drone",
+      "https://support.dji.com/help/content?customId=01700006743&spaceId=17"
+    ],
+    "dji_apps_v04": [
+      "DJI · Danh sách mẫu tương thích",
+      "https://support.dji.com/help/content?customId=en-us03400006558&spaceId=34"
+    ],
+    "agras_v04": [
+      "DJI · Danh mục AGRAS được hỗ trợ",
+      "https://www.dji.com/downloads/djiapp/ag-platform"
+    ],
+    "pot_compare_v04": [
+      "Potensic · Bảng so sánh bốn dòng ATOM",
+      "https://store.potensic.com/en-de/pages/compare-drone-models"
+    ],
+    "pot_atom3_v04": [
+      "Potensic · ATOM 3, thông số camera",
+      "https://www.potensic.com/atom-3-specs.html"
+    ],
+    "pot_atom3_intro": [
+      "Potensic · ATOM 3 tại IFA 2026",
+      "https://www.potensic.com/News_Details/29.html"
+    ],
+    "dji_mini5_camera": [
+      "DJI · Mini 5 Pro, thông số camera",
+      "https://www.dji.com/uk/mini-5-pro/specs?set_region=GB&site=brandsite"
+    ],
+    "dji_mini4_camera": [
+      "DJI · Mini 4 Pro, giải đáp camera",
+      "https://www.dji.com/mini-4-pro/faq"
+    ],
+    "dji_mavic4_camera": [
+      "DJI · Mavic 4 Pro, thông số camera",
+      "https://www.dji.com/uk/mavic-4-pro/specs?set_region=GB&site=brandsite"
+    ],
+    "hs_manual_v04": [
+      "Holy Stone · Danh mục tài liệu sản phẩm",
+      "https://www.holystone.com/en/supports/Drivers.html"
+    ],
+    "parrot_legacy_v04": [
+      "Parrot · Danh mục tài liệu sản phẩm cũ",
+      "https://www.parrot.com/en/support/documentation"
+    ],
+    "parrot_bebop_v04": [
+      "Parrot · Bebop range",
+      "https://www.parrot.com/en/support/documentation/bebop-range"
+    ],
+    "parrot_ar_v04": [
+      "Parrot · AR Drone",
+      "https://www.parrot.com/en/support/documentation/ar-drone"
+    ],
+    "parrot_mambo_v04": [
+      "Parrot · Mambo range",
+      "https://www.parrot.com/en/support/documentation/mambo-range"
+    ],
+    "skydio_history_v04": [
+      "Skydio · Thông báo về sản phẩm tiêu dùng, cập nhật 25/08/2026",
+      "https://support.skydio.com/hc/en-us/articles/17737443890331-Consumer-Drone-Offering-FAQ"
+    ]
+  },
+  "reviewed_ids": [
+    "C1",
+    "C10",
+    "C11",
+    "C16",
+    "C23",
+    "C27",
+    "C30",
+    "C31",
+    "C32",
+    "C33",
+    "C34",
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "C59",
+    "C60",
+    "C61",
+    "C62",
+    "C63",
+    "C64",
+    "C65",
+    "C66",
+    "C67",
+    "C68",
+    "C69",
+    "C70",
+    "C71",
+    "C72",
+    "C73",
+    "C74",
+    "C75",
+    "C76",
+    "C77",
+    "C78",
+    "C79",
+    "C80",
+    "C81",
+    "C82",
+    "C83",
+    "C84",
+    "C85",
+    "C86",
+    "C87",
+    "C88",
+    "C89",
+    "C90",
+    "C91",
+    "C92",
+    "C93"
+  ],
+  "new_records": [
+    {
+      "id": "C114",
+      "name": "Potensic ATOM 3",
+      "source": "pot_atom3_intro",
+      "market_status": "unknown"
+    },
+    {
+      "id": "C115",
+      "name": "DJI Mavic 2 Pro",
+      "source": "dji_apps_v04",
+      "market_status": "unknown"
+    },
+    {
+      "id": "C116",
+      "name": "DJI Mavic 2 Zoom",
+      "source": "dji_apps_v04",
+      "market_status": "unknown"
+    },
+    {
+      "id": "C117",
+      "name": "Holy Stone HS710",
+      "source": "hs_manual_v04",
+      "market_status": "unknown"
+    },
+    {
+      "id": "C118",
+      "name": "Holy Stone HS700E",
+      "source": "hs_manual_v04",
+      "market_status": "unknown"
+    },
+    {
+      "id": "C119",
+      "name": "Holy Stone HS700D-2K",
+      "source": "hs_manual_v04",
+      "market_status": "unknown"
+    },
+    {
+      "id": "C120",
+      "name": "Holy Stone HS700D-4K",
+      "source": "hs_manual_v04",
+      "market_status": "unknown"
+    },
+    {
+      "id": "C121",
+      "name": "Parrot Bebop",
+      "source": "parrot_bebop_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C122",
+      "name": "Parrot Bebop 2",
+      "source": "parrot_bebop_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C123",
+      "name": "Parrot Bebop 2 Power",
+      "source": "parrot_bebop_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C124",
+      "name": "Parrot AR Drone",
+      "source": "parrot_ar_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C125",
+      "name": "Parrot AR Drone 2",
+      "source": "parrot_ar_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C126",
+      "name": "Parrot Mambo",
+      "source": "parrot_mambo_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C127",
+      "name": "Parrot Swing",
+      "source": "parrot_legacy_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C128",
+      "name": "Parrot Rolling Spider",
+      "source": "parrot_legacy_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C129",
+      "name": "Skydio 2",
+      "source": "skydio_history_v04",
+      "market_status": "legacy_documentation"
+    },
+    {
+      "id": "C130",
+      "name": "Skydio 2+",
+      "source": "skydio_history_v04",
+      "market_status": "consumer_sales_discontinued"
+    }
+  ],
+  "feature_changes": [
+    {
+      "id": "C1",
+      "old": null,
+      "new": "Camera CMOS 50 MP; quay video 4K; hỗ trợ ảnh JPEG và DNG.",
+      "source": "dji_mini5_camera"
+    },
+    {
+      "id": "C2",
+      "old": "Camera HDR, khung hình dọc",
+      "new": "Camera hỗ trợ HDR 4K/60 fps và chế độ màu D-Log M, HLG.",
+      "source": "dji_mini4_camera"
+    },
+    {
+      "id": "C16",
+      "old": null,
+      "new": "Hệ thống ba camera; camera Hasselblad có độ phân giải ảnh 100 MP.",
+      "source": "dji_mavic4_camera"
+    },
+    {
+      "id": "C30",
+      "old": "Gimbal ba trục; video 4K",
+      "new": "Camera 48 MP, video 4K; gimbal ba trục.",
+      "source": "pot_compare_v04"
+    },
+    {
+      "id": "C31",
+      "old": "Gimbal ba trục; video 4K",
+      "new": "Camera 12 MP; ổn định hình ảnh bằng gimbal ba trục.",
+      "source": "pot_compare_v04"
+    },
+    {
+      "id": "C32",
+      "old": "Ổn định hình ảnh điện tử; video 4K",
+      "new": "Camera 12 MP; ổn định hình ảnh điện tử (EIS) kết hợp một trục.",
+      "source": "pot_compare_v04"
+    },
+    {
+      "id": "C33",
+      "old": "Camera 2.5K; ổn định hình ảnh điện tử",
+      "new": "Video 2.5K; ổn định hình ảnh điện tử kết hợp một trục. Độ phân giải ảnh cần đối chiếu lại do bảng nguồn không nhất quán.",
+      "source": "pot_compare_v04"
+    },
+    {
+      "id": "C90",
+      "old": "Camera 48 MP; video 4K/30 fps; gimbal ba trục.",
+      "new": "Camera 48 MP, video 4K/30 fps; gimbal ba trục.",
+      "source": "hs"
+    },
+    {
+      "id": "C66",
+      "old": null,
+      "new": "Video 4K/30 fps; ổn định hình ảnh điện tử.",
+      "source": "hs"
+    },
+    {
+      "id": "C91",
+      "old": null,
+      "new": "Camera 48 MP, video 4K/30 fps; gimbal ba trục.",
+      "source": "hs"
+    }
+  ],
+  "checks": [
+    {
+      "name": "unique_ids",
+      "pass": true
+    },
+    {
+      "name": "unique_names",
+      "pass": true
+    },
+    {
+      "name": "original_ids_preserved",
+      "pass": true
+    },
+    {
+      "name": "sources_exist",
+      "pass": true
+    },
+    {
+      "name": "per_field_evidence",
+      "pass": true
+    },
+    {
+      "name": "no_unknown_fabrication",
+      "pass": true
+    },
+    {
+      "name": "original_pending_reviewed",
+      "pass": true
+    },
+    {
+      "name": "new_records",
+      "pass": true
+    },
+    {
+      "name": "military_count",
+      "pass": true
+    },
+    {
+      "name": "market_enum",
+      "pass": true
+    },
+    {
+      "name": "family_excluded",
+      "pass": true
+    },
+    {
+      "name": "no_media_claim",
+      "pass": true
+    },
+    {
+      "name": "skydio_distinction",
+      "pass": true
+    },
+    {
+      "name": "quiz_keys",
+      "pass": true
+    },
+    {
+      "name": "source_url",
+      "pass": true
+    },
+    {
+      "name": "data_roundtrip",
+      "pass": true
+    },
+    {
+      "name": "new_tab",
+      "pass": true
+    },
+    {
+      "name": "field_label",
+      "pass": true
+    },
+    {
+      "name": "offline_script",
+      "pass": true
+    },
+    {
+      "name": "no_network_fetch",
+      "pass": true
+    },
+    {
+      "name": "new_version",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Chỉ các trường ghi ngày V0.4 đã được rà soát trong đợt này. Không mặc định mô tả cũ đã xác minh.",
+    "Hồ sơ Mavic 2 được chuyển thành cấp dòng; không tự khẳng định toàn bộ biến thể hoặc bộ phụ kiện là mẫu độc lập.",
+    "Không kiểm chứng tình trạng bán tại Việt Nam, không tải ảnh/video, không phân tích hiệu năng hoạt động, không bổ sung hồ sơ quân sự.",
+    "Kiểm tra chạy trong JavaScript và kiểm tra tĩnh HTML, chưa chạy trên trình duyệt thực."
+  ]
+}
