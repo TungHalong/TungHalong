@@ -1,4 +1,4 @@
-// UAV ACADEMY V0.8: dependency-free regression suite; mock DOM, not a real browser.
+// UAV ACADEMY V0.9: dependency-free regression suite; mock DOM, not a real browser.
 import {readFileSync} from "node:fs";
 function runChecks(html){
  const checks=[],check=(name,condition)=>checks.push({name,pass:Boolean(condition)});
@@ -21,8 +21,8 @@ function runChecks(html){
  check("offline_no_fetch",!/\bfetch\s*\(/.test(script));
  check("csp_images_local",html.includes("img-src data:"));
  check("quiz_key_valid",data.quiz.every(q=>Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length));
- check("quiz_count",data.quiz.length===41);
- check("lesson_count",data.lessons.length===23);
+ check("quiz_count",data.quiz.length===44);
+ check("lesson_count",data.lessons.length===25);
  check("history_count",data.history.length===15);
  check("history_unique_ids",new Set(data.history.map(h=>h.id)).size===data.history.length);
  check("history_source_integrity",data.history.every(h=>data.sources[h.source_id]&&data.sources[h.source_id][1].startsWith("https://")));
@@ -40,7 +40,7 @@ function runChecks(html){
  check("spec_verified_field_count",Object.values(data.spec_profiles).reduce((n,p)=>n+Object.values(p.fields).filter(f=>f.value!==null).length,0)===122);
  check("spec_unknown_not_guessed",data.spec_profiles[data.records.find(r=>r.name==="DJI Neo 2").id].fields.video.value===null);
  check("spec_video_modes_separated",data.spec_profiles[data.records.find(r=>r.name==="DJI Mini 5 Pro").id].fields.slow.value.includes("quay chậm"));
- check("3d_templates",data.models3d.templates.length===2&&data.models3d.parts.length===10);
+ check("3d_templates",data.models3d.templates.length===8&&data.models3d.parts.length===10);
  check("3d_educational_only",data.models3d.kind==="original_educational_virtual_geometry"&&data.models3d.scale==="dimensionless");
  check("vn_models_count",Object.keys(data.vietnam.models).length===20);
  check("vn_model_distinction",Object.values(data.vietnam.models).filter(x=>data.records.find(r=>r.id===x.record_id).record_kind!=="family").length===19);
@@ -52,6 +52,10 @@ function runChecks(html){
  check("vn_market_not_domestic",data.vietnam.market_examples.every(x=>data.records.some(r=>r.id===x.record_id&&r.brand==="DJI")&&!data.vietnam.models[x.record_id]));
  check("vn_pending_specs",Object.keys(data.vietnam.models).every(id=>data.spec_profiles[id].status==="pending_review"&&Object.values(data.spec_profiles[id].fields).every(f=>f.value===null)));
  check("vn_no_military_profiles_added",data.records.filter(r=>r.domain==="military").length===5);
+ check("3d_unique_templates",new Set(data.models3d.templates.map(t=>t.id)).size===8);
+ check("3d_visual_scope",data.models3d.visual_policy.model_specific===false&&data.models3d.visual_policy.physical_assembly===false);
+ check("3d_exterior_only",data.models3d.templates.filter(t=>t.mode==="exterior").length===2);
+ check("3d_vn_links",Object.keys(data.models3d.vn_learning_links).length===17&&Object.entries(data.models3d.vn_learning_links).every(([id,t])=>data.vietnam.models[id]&&data.models3d.templates.some(m=>m.id===t)));
  class El{
  constructor(tag){this.tagName=tag;this.children=[];this._text="";this.value="";this.attrs={};this.className="";this.classList={toggle:(k,on)=>{const s=new Set(this.className.split(/\s+/).filter(Boolean));if(on)s.add(k);else s.delete(k);this.className=[...s].join(" ")}}}
  set textContent(x){this._text=String(x??"");this.children=[]}get textContent(){return this._text+this.children.map(c=>typeof c==="string"?c:c.textContent).join("")}
@@ -61,13 +65,13 @@ function runChecks(html){
  const nodes={view:new El("section"),nav:new El("nav"),stats:new El("section")};
  const doc={getElementById:id=>nodes[id],createElement:t=>new El(t),createElementNS:(ns,t)=>new El(t),createTextNode:s=>String(s)};
  let app;
- try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy,historyFind,historyDetail,modelFaces,modelMeshes,specCount,vnFind};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
+ try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy,historyFind,historyDetail,modelFaces,modelMeshes,specCount,vnFind,modelGroups,modelMeta};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
  const all=(el,p)=>[...(typeof el==="object"&&p(el)?[el]:[]),...(typeof el==="object"?el.children.flatMap(c=>all(c,p)):[])];
  const clickTab=label=>{const b=nodes.nav.children.find(x=>x.textContent===label);if(!b)throw Error("Missing "+label);b.click()};
  try{
  check("initial_vietnam",nodes.view.textContent.includes("20 hồ sơ sản phẩm Việt Nam"));
  clickTab("Dân sự");check("initial_catalog",nodes.view.textContent.includes("150 hồ sơ"));
- check("nav_count",nodes.nav.children.length===14);
+ check("nav_count",nodes.nav.children.length===15);
  const navLabels=nodes.nav.children.map(b=>b.textContent);
  for(const name of navLabels){clickTab(name);check("tab_"+name,nodes.view.children.length>0)}
  clickTab("Thư viện ảnh");const imgs=all(nodes.view,n=>n.tagName==="img");check("gallery_12_images",imgs.length===12&&imgs.every(x=>x.src.startsWith("data:image/svg+xml;")&&x.alt));
@@ -77,7 +81,7 @@ function runChecks(html){
  q.value="";q.oninput();const sel=all(nodes.view,n=>n.tagName==="select")[0];sel.value="Cấu tạo";sel.onchange();check("gallery_category",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.category==="Cấu tạo").length);
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem học liệu")[0].click();check("gallery_detail",nodes.view.textContent.includes("không phải ảnh model cụ thể")&&all(nodes.view,n=>n.tagName==="img").length===1);all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Quay lại thư viện")[0].click();check("gallery_return",all(nodes.view,n=>n.tagName==="img").length===12);
  clickTab("Cấu tạo");all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Camera")[0].click();check("anatomy_related",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.related_parts.includes("Camera")).length);
- clickTab("Kiểm tra");const radios=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");for(let i=0;i<data.quiz.length;i++)radios[i*3+data.quiz[i][2]].onchange();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm")[0].click();check("quiz_perfect_ui",nodes.view.textContent.includes("41/41 câu đúng"));
+ clickTab("Kiểm tra");const radios=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");for(let i=0;i<data.quiz.length;i++)radios[i*3+data.quiz[i][2]].onchange();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm")[0].click();check("quiz_perfect_ui",nodes.view.textContent.includes("44/44 câu đúng"));
  clickTab("Lịch sử");check("history_initial",nodes.view.textContent.includes("15 mốc lịch sử"));
  const hq=all(nodes.view,n=>n.tagName==="input")[0],hs=all(nodes.view,n=>n.tagName==="select");
  hq.value="sao hoa";hq.oninput();check("history_accent_search",nodes.view.textContent.includes("2 mốc lịch sử"));
@@ -106,6 +110,21 @@ function runChecks(html){
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Hãng nước ngoài tại Việt Nam")[0].click();check("vn_market",nodes.view.textContent.includes("2 ví dụ phân phối")&&nodes.view.textContent.includes("không phải sản phẩm Việt Nam"));
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Sản phẩm Việt Nam")[0].click();vq=all(nodes.view,n=>n.tagName==="input")[0];vq.value="TB01";vq.oninput();all(nodes.view,n=>n.tagName==="button"&&n.textContent.startsWith("Xem thông số C"))[0].click();check("vn_spec_detail",nodes.view.textContent.includes("MAJ TB01")&&nodes.view.textContent.includes("Chưa xác minh"));
  check("vn_queries",app.vnFind("models","demeter","VN01").length===4&&app.vnFind("cases","viettel").length===2);
+ clickTab("Thư viện 3D");check("3d_gallery",all(nodes.view,n=>n.tagName==="svg").length===8);
+ check("3d_gallery_buttons",all(nodes.view,n=>n.tagName==="button"&&n.textContent.startsWith("Mở mô hình ")).length===8);
+ all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Mở mô hình fold")[0].click();check("3d_open_template",all(nodes.view,n=>n.tagName==="select")[0].value==="fold");
+ const press9=label=>all(nodes.view,n=>n.tagName==="button"&&n.textContent===label)[0].click();
+ press9("Camera");press9("Hiện nhãn bộ phận");check("3d_label",all(nodes.view,n=>n.tagName==="text"&&n.attrs["data-model-label"]==="camera").length===1);
+ press9("Ẩn nhãn bộ phận");check("3d_hide_label",all(nodes.view,n=>n.tagName==="text"&&n.attrs["data-model-label"]).length===0);
+ press9("Bài tập nhận biết");press9("Camera");press9("Kiểm tra lựa chọn");check("3d_study_correct",nodes.view.textContent.includes("Chính xác: Camera"));
+ press9("Câu tiếp theo");press9("Camera");press9("Kiểm tra lựa chọn");check("3d_study_wrong",nodes.view.textContent.includes("Chưa đúng"));press9("Kết thúc bài tập");
+ const chooser=all(nodes.view,n=>n.tagName==="select")[0];chooser.value="agri";chooser.onchange();check("3d_exterior_state",nodes.view.textContent.includes("Chỉ quan sát dáng ngoài")&&all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Tách cụm đã chọn")[0].disabled===true&&all(nodes.view,n=>n.tagName==="input"&&n.attrs["aria-label"]==="Tách lớp tổng thể")[0].disabled===true);
+ chooser.value="wing";chooser.onchange();check("3d_wing_exterior",all(nodes.view,n=>n.tagName==="polygon").length>0&&app.modelGroups("wing").length===2);
+ chooser.value="camera";chooser.onchange();check("3d_restore_learning",all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Tách cụm đã chọn")[0].disabled===false);
+ const ms9={yaw:32,pitch:48,zoom:1,explode:0,detached:[],selected:"frame",isolate:false};check("3d_all_models_finite",data.models3d.templates.every(t=>app.modelFaces(t.id,ms9).length>0&&app.modelFaces(t.id,ms9).every(f=>!f.points.includes("NaN")&&!f.points.includes("Infinity"))));
+ check("3d_distinct_shapes",new Set(data.models3d.templates.map(t=>app.modelFaces(t.id,ms9).map(f=>f.points+f.color).join(";"))).size===8);
+ check("3d_exterior_no_internal",["agri","wing"].every(t=>app.modelGroups(t).every(p=>!["battery","electronics","memory"].includes(p[0]))));
+ clickTab("UAV Việt Nam");const q9=all(nodes.view,n=>n.tagName==="input")[0];q9.value="demeter vs20p";q9.oninput();press9("Học 3D theo chủ đề");check("3d_vietnam_link",nodes.view.textContent.includes("MiSmart DEMETER VS20P")&&nodes.view.textContent.includes("không phải mô hình chính xác")&&all(nodes.view,n=>n.tagName==="select")[0].value==="agri");
  clickTab("Dân sự");check("catalog_search",app.api.search("mavic 2","civil").length===3);check("domain_separation",app.api.search("DJI","military").length===0);check("grade_blank",app.api.grade({})===0);
  }catch(err){check("mock_dom_interactions",false);return {checks,error:String(err)}}
  return {checks};
