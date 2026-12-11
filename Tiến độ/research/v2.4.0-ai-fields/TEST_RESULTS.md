@@ -1,0 +1,37 @@
+# Results
+34/34 synthetic logic checks executed in JavaScript Code Mode, not native Node or CI.
+- PASS all registry fields covered
+- PASS all fields report a status
+- PASS semi only requested field
+- PASS pro only requested field
+- PASS unknown field rejected
+- PASS non-demo context rejected
+- PASS source reference retained
+- PASS missing data asks clarification
+- PASS no invented event values
+- PASS all received fields read only
+- PASS unverified excluded
+- PASS wrong occurrence excluded
+- PASS wrong month excluded
+- PASS inactive excluded
+- PASS invalid due excluded
+- PASS invalid quantity excluded
+- PASS conflict visible
+- PASS same value merges refs
+- PASS dynamic field supported
+- PASS prior conditional
+- PASS invalid prior excluded
+- PASS valid prior accepted
+- PASS model id allowlist
+- PASS model cannot resolve conflict
+- PASS explicit confirmation required
+- PASS stale revision rejected
+- PASS same revision changed context rejected
+- PASS select one field only
+- PASS event write blocked
+- PASS complete synthetic form ready only for human review
+- PASS generic product fails
+- PASS missing acceptance fails
+- PASS related fields flagged, not overwritten
+- PASS bad milestones flagged
+No actual LLM, RAG, receipt workflow, browser, SQLite or integration test. Readiness is structural and heuristic, not legal or substantive approval. Source assertions are trusted fixtures, not verified signatures. Dependencies conservatively mark related populated fields for human review; no resolution UI implemented. Same-value selection currently also marks dependents. Run node tests-field-assistant.mjs locally.
