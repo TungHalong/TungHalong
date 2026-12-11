@@ -1,4 +1,4 @@
-// UAV ACADEMY V0.10: dependency-free regression suite; mock DOM, not a real browser.
+// UAV ACADEMY V0.11: dependency-free regression suite; mock DOM, not a real browser.
 import {readFileSync} from "node:fs";
 function runChecks(html){
  const checks=[],check=(name,condition)=>checks.push({name,pass:Boolean(condition)});
@@ -59,6 +59,8 @@ function runChecks(html){
  check("video_count",data.video_library.length===21&&data.video_library.filter(x=>x.kind==="single").length===13);
  check("video_integrity",new Set(data.video_library.map(x=>x.id)).size===21&&data.video_library.every(x=>data.sources[x.source_id]?.[1]===x.url&&x.record_ids.every(id=>data.records.some(r=>r.id===id&&r.domain==="civil"))));
  check("video_link_only",data.video_library.every(x=>x.rights==="link_only"&&x.local_file===null));
+ check("encyclopedia_track_integrity",data.encyclopedia.tracks.every(t=>t.lessons.every(i=>data.lessons[i])&&t.questions.every(i=>data.quiz[i])));
+ check("encyclopedia_image_links_only",data.encyclopedia.image_sources.every(x=>x.rights==="link_only"&&data.records.some(r=>r.id===x.record_id)));
  class El{
  constructor(tag){this.tagName=tag;this.children=[];this._text="";this.value="";this.attrs={};this.className="";this.classList={toggle:(k,on)=>{const s=new Set(this.className.split(/\s+/).filter(Boolean));if(on)s.add(k);else s.delete(k);this.className=[...s].join(" ")}}}
  set textContent(x){this._text=String(x??"");this.children=[]}get textContent(){return this._text+this.children.map(c=>typeof c==="string"?c:c.textContent).join("")}
@@ -68,13 +70,13 @@ function runChecks(html){
  const nodes={view:new El("section"),nav:new El("nav"),stats:new El("section")};
  const doc={getElementById:id=>nodes[id],createElement:t=>new El(t),createElementNS:(ns,t)=>new El(t),createTextNode:s=>String(s)};
  let app;
- try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy,historyFind,historyDetail,modelFaces,modelMeshes,specCount,vnFind,modelGroups,modelMeta,videoFind};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
+ try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy,historyFind,historyDetail,modelFaces,modelMeshes,specCount,vnFind,modelGroups,modelMeta,videoFind,encycloSearch,encycloResources};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
  const all=(el,p)=>[...(typeof el==="object"&&p(el)?[el]:[]),...(typeof el==="object"?el.children.flatMap(c=>all(c,p)):[])];
  const clickTab=label=>{const b=nodes.nav.children.find(x=>x.textContent===label);if(!b)throw Error("Missing "+label);b.click()};
  try{
- check("initial_vietnam",nodes.view.textContent.includes("21 hồ sơ sản phẩm Việt Nam"));
+ check("initial_encyclopedia",nodes.view.textContent.includes("216 hồ sơ bách khoa"));clickTab("UAV Việt Nam");check("initial_vietnam",nodes.view.textContent.includes("21 hồ sơ sản phẩm Việt Nam"));
  clickTab("Dân sự");check("initial_catalog",nodes.view.textContent.includes("216 hồ sơ"));
- check("nav_count",nodes.nav.children.length===16);
+ check("nav_count",nodes.nav.children.length===18);
  const navLabels=nodes.nav.children.map(b=>b.textContent);
  for(const name of navLabels){clickTab(name);check("tab_"+name,nodes.view.children.length>0)}
  clickTab("Thư viện ảnh");const imgs=all(nodes.view,n=>n.tagName==="img");check("gallery_12_images",imgs.length===12&&imgs.every(x=>x.src.startsWith("data:image/svg+xml;")&&x.alt));
@@ -135,6 +137,11 @@ function runChecks(html){
  vq10.value="atom 3";vq10.oninput();check("video_search",nodes.view.textContent.includes("2 liên kết học liệu"));
  vq10.value="__none__";vq10.oninput();check("video_empty",nodes.view.textContent.includes("Không có video phù hợp."));
  check("video_model_link",app.videoFind("","","","",data.records.find(r=>r.name==="Potensic ATOM 2").id).length===3);
+ clickTab("Bách khoa");check("encyclopedia_count",nodes.view.textContent.includes("216 hồ sơ bách khoa"));
+ const eq=all(nodes.view,n=>n.tagName==="input")[0],es=all(nodes.view,n=>n.tagName==="select")[0];es.value="vn";es.onchange();check("encyclopedia_vn",nodes.view.textContent.includes("21 hồ sơ bách khoa"));es.value="all";es.onchange();eq.value="Potensic ATOM 3";eq.oninput();check("encyclopedia_search",nodes.view.textContent.includes("1 hồ sơ bách khoa"));all(nodes.view,n=>n.tagName==="button"&&n.textContent.startsWith("Mở hồ sơ "))[0].click();check("encyclopedia_detail",nodes.view.textContent.includes("Potensic ATOM 3")&&nodes.view.textContent.includes("Official Launch")&&nodes.view.textContent.includes("Ảnh thật nhúng offline: chưa có"));
+ check("encyclopedia_no_military",data.records.filter(r=>r.domain==="military").every(r=>app.encycloResources(r.id)===null));
+ check("encyclopedia_resources",data.records.filter(r=>r.domain==="civil").every(r=>app.encycloResources(r.id)));
+ clickTab("Giáo trình");all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Học intro")[0].click();for(let i=0;i<5;i++)all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Bài tiếp theo")[0].click();const lr=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");data.encyclopedia.tracks[0].questions.forEach((i,j)=>lr[j*3+data.quiz[i][2]].onchange());all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm lộ trình")[0].click();check("learning_track_grade",nodes.view.textContent.includes("5/5 câu đúng"));
  clickTab("Dân sự");check("catalog_search",app.api.search("mavic 2","civil").length===3);check("domain_separation",app.api.search("DJI","military").length===0);check("grade_blank",app.api.grade({})===0);
  }catch(err){check("mock_dom_interactions",false);return {checks,error:String(err)}}
  return {checks};
