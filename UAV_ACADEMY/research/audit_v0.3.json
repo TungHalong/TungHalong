@@ -1,0 +1,675 @@
+{
+  "version": "0.3.0",
+  "date": "2026-12-11",
+  "app_commit": "f256903d4217a8253b792682b80ce24a1a0fd37e",
+  "counts": {
+    "old_records": 50,
+    "new_civil": 68,
+    "civil": 113,
+    "military": 5,
+    "brands": [
+      "DJI",
+      "Potensic",
+      "Holy Stone",
+      "FIMI",
+      "HOVERAir",
+      "Autel Robotics",
+      "Parrot",
+      "Ryze"
+    ],
+    "brand_counts": {
+      "DJI": 54,
+      "Potensic": 4,
+      "Holy Stone": 35,
+      "FIMI": 10,
+      "HOVERAir": 6,
+      "Autel Robotics": 2,
+      "Parrot": 1,
+      "Ryze": 1
+    },
+    "stage_matched": 34,
+    "stage_total": 34,
+    "verified_names": 91,
+    "glossary": 18,
+    "lessons": 9,
+    "quiz": 18,
+    "embedded_media": 0
+  },
+  "new_sources": {
+    "dji_center": [
+      "DJI · Danh mục tài liệu sản phẩm",
+      "https://www.dji.com/downloads"
+    ],
+    "hs": [
+      "Holy Stone · Danh mục UAV dân dụng",
+      "https://www.holystone.com/en/Drones/"
+    ],
+    "hs900": [
+      "Holy Stone · HS900",
+      "https://www.holystone.com/en/Drones/Premium/HS900.html"
+    ],
+    "fimi": [
+      "FIMI · Danh mục sản phẩm",
+      "https://www.fimi.com/"
+    ],
+    "hover": [
+      "HOVERAir · Danh mục camera bay",
+      "https://support.hoverair.com/hc/en-us/articles/44558370815257-Which-HOVERAir-Is-Right-for-You-Comparing-the-X1-Smart-X1-X1-PRO-PROMAX-AQUA-VERSA"
+    ],
+    "hoverpro": [
+      "HOVERAir · X1 PRO và PROMAX",
+      "https://hoverair.com/pages/x1-pro-and-promax"
+    ],
+    "autel": [
+      "Autel Robotics · EVO Nano/Lite",
+      "https://shop.autelrobotics.com/collections/autel-evo-nano-series"
+    ],
+    "parrot": [
+      "Parrot · ANAFI range documentation",
+      "https://www.parrot.com/en/support/documentation/anafi"
+    ],
+    "ryze": [
+      "Ryze · Tello",
+      "https://www.ryzerobotics.com/tello/"
+    ],
+    "ryzecamera": [
+      "Ryze · Tello camera specifications",
+      "https://www.ryzerobotics.com/tello/specs"
+    ],
+    "nasa": [
+      "NASA · UAS Educator Guide",
+      "https://www.nasa.gov/stem-content/unmanned-aircraft-systems-educator-guide/"
+    ],
+    "commons": [
+      "Wikimedia Commons · Quy định tái sử dụng",
+      "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia"
+    ]
+  },
+  "added_records": [
+    {
+      "id": "C46",
+      "name": "DJI Mavic Pro",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C47",
+      "name": "DJI Mavic Pro Platinum",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C48",
+      "name": "DJI Mavic 2",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C49",
+      "name": "DJI Mavic Air",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C50",
+      "name": "DJI Inspire 1",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C51",
+      "name": "DJI Phantom 4",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C52",
+      "name": "DJI Phantom 4 Advanced",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C53",
+      "name": "DJI Phantom 4 Pro V2.0",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C54",
+      "name": "DJI Phantom 3 Standard",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C55",
+      "name": "DJI Phantom 3 Advanced",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C56",
+      "name": "DJI Phantom 3 Professional",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C57",
+      "name": "DJI Phantom 3 SE",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C58",
+      "name": "DJI FPV",
+      "source": "dji_center",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C59",
+      "name": "Holy Stone HS280D",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C60",
+      "name": "Holy Stone HS290",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C61",
+      "name": "Holy Stone HS430",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C62",
+      "name": "Holy Stone HS440",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C63",
+      "name": "Holy Stone HS110D",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C64",
+      "name": "Holy Stone HS110G",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C65",
+      "name": "Holy Stone HS175D",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C66",
+      "name": "Holy Stone HS175G",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C67",
+      "name": "Holy Stone HS360D",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C68",
+      "name": "Holy Stone HS360E",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C69",
+      "name": "Holy Stone HS360S",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C70",
+      "name": "Holy Stone HS320",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C71",
+      "name": "Holy Stone HS180",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C72",
+      "name": "Holy Stone HS190",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C73",
+      "name": "Holy Stone HS210",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C74",
+      "name": "Holy Stone HS210P",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C75",
+      "name": "Holy Stone HS210T",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C76",
+      "name": "Holy Stone HS420",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C77",
+      "name": "Holy Stone HS200P",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C78",
+      "name": "Holy Stone HS175Dplus",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C79",
+      "name": "Holy Stone HS440D",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C80",
+      "name": "Holy Stone H4831",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C81",
+      "name": "Holy Stone HS210FS",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C82",
+      "name": "Holy Stone HS370S",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C83",
+      "name": "Holy Stone HS600",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C84",
+      "name": "Holy Stone HS600D",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C85",
+      "name": "Holy Stone HS720",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C86",
+      "name": "Holy Stone HS720E",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C87",
+      "name": "Holy Stone HS720G",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C88",
+      "name": "Holy Stone HS720R",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C89",
+      "name": "Holy Stone HS790",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C90",
+      "name": "Holy Stone HS900",
+      "source": "hs900",
+      "feature_source": "hs900",
+      "aliases": []
+    },
+    {
+      "id": "C91",
+      "name": "Holy Stone HS900 PRO",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": [
+        "HS900PRO"
+      ]
+    },
+    {
+      "id": "C92",
+      "name": "Holy Stone HS360G",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C93",
+      "name": "Holy Stone T60A",
+      "source": "hs",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C94",
+      "name": "FIMI X8 SE",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C95",
+      "name": "FIMI X8 SE 2020",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C96",
+      "name": "FIMI X8 SE 2022",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C97",
+      "name": "FIMI X8 Pro",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C98",
+      "name": "FIMI X8 Pro 2025",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C99",
+      "name": "FIMI X8 Mini",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C100",
+      "name": "FIMI X8 Mini V2",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C101",
+      "name": "FIMI Mini 3",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C102",
+      "name": "FIMI Mini 3 SE",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C103",
+      "name": "FIMI A3",
+      "source": "fimi",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C104",
+      "name": "HOVERAir X1 Smart",
+      "source": "hover",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C105",
+      "name": "HOVERAir X1",
+      "source": "hover",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C106",
+      "name": "HOVERAir X1 PRO",
+      "source": "hoverpro",
+      "feature_source": "hoverpro",
+      "aliases": []
+    },
+    {
+      "id": "C107",
+      "name": "HOVERAir X1 PROMAX",
+      "source": "hoverpro",
+      "feature_source": "hoverpro",
+      "aliases": []
+    },
+    {
+      "id": "C108",
+      "name": "HOVERAir AQUA",
+      "source": "hover",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C109",
+      "name": "HOVERAir VERSA",
+      "source": "hover",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C110",
+      "name": "Autel Robotics EVO Nano+",
+      "source": "autel",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C111",
+      "name": "Autel Robotics EVO Lite+",
+      "source": "autel",
+      "feature_source": null,
+      "aliases": []
+    },
+    {
+      "id": "C112",
+      "name": "Parrot ANAFI",
+      "source": "parrot",
+      "feature_source": null,
+      "aliases": [
+        "ANAFI Extended",
+        "ANAFI FPV",
+        "ANAFI Work"
+      ]
+    },
+    {
+      "id": "C113",
+      "name": "Ryze Tello",
+      "source": "ryze",
+      "feature_source": "ryzecamera",
+      "aliases": []
+    }
+  ],
+  "deduplication": "Chuẩn hóa tiền tố hãng ở staging DJI DJI FPV; các tên liên quan ANAFI lưu cùng hồ sơ chờ tách khi có bằng chứng.",
+  "tests": [
+    {
+      "name": "original_preserved",
+      "pass": true
+    },
+    {
+      "name": "unique_ids",
+      "pass": true
+    },
+    {
+      "name": "unique_names",
+      "pass": true
+    },
+    {
+      "name": "source_integrity",
+      "pass": true
+    },
+    {
+      "name": "civil_count",
+      "pass": true
+    },
+    {
+      "name": "military_unchanged",
+      "pass": true
+    },
+    {
+      "name": "stage_match",
+      "pass": true
+    },
+    {
+      "name": "brand_filter",
+      "pass": true
+    },
+    {
+      "name": "alias_lookup",
+      "pass": true
+    },
+    {
+      "name": "accent_lookup",
+      "pass": true
+    },
+    {
+      "name": "empty_result",
+      "pass": true
+    },
+    {
+      "name": "verified_filter",
+      "pass": true
+    },
+    {
+      "name": "unknown_fields",
+      "pass": true
+    },
+    {
+      "name": "quiz_full",
+      "pass": true
+    },
+    {
+      "name": "quiz_blank",
+      "pass": true
+    },
+    {
+      "name": "quiz_valid",
+      "pass": true
+    },
+    {
+      "name": "source_https",
+      "pass": true
+    },
+    {
+      "name": "media_pending",
+      "pass": true
+    },
+    {
+      "name": "html_data_roundtrip",
+      "pass": true
+    },
+    {
+      "name": "offline_no_external_script",
+      "pass": true
+    },
+    {
+      "name": "new_nav",
+      "pass": true
+    },
+    {
+      "name": "no_network_fetch",
+      "pass": true
+    },
+    {
+      "name": "catalog_filter",
+      "pass": true
+    }
+  ],
+  "limits": [
+    "Chỉ đối chiếu tên và một số mô tả camera; chưa kiểm chứng tồn kho hoặc thị trường Việt Nam.",
+    "22 tên dân sự kế thừa chưa đối chiếu lại trong V0.3; nội dung mô tả cũ không tự động được xác nhận.",
+    "HOVERAir VERSA xuất hiện trong danh mục, không suy ra đã bán.",
+    "Chưa kiểm thử trình duyệt thực; chỉ kiểm thử logic và kiểm tra cấu trúc tĩnh.",
+    "Không tải ảnh/video, chưa nhập dữ liệu nguồn bên thứ ba.",
+    "5 hồ sơ quân sự giữ nội dung cũ phục vụ lịch sử."
+  ]
+}
