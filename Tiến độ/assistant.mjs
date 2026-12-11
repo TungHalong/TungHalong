@@ -95,4 +95,5 @@ export function mountAssistant(form,getState,getMonth){
   };
  }
  btn.onclick=()=>suggest(false);local.onclick=()=>suggest(true);
+ return {hasUnsaved:()=>!!input.value.trim(),discardDraft(){input.value='';clear()}};
 }

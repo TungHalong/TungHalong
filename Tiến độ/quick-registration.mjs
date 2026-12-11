@@ -102,5 +102,6 @@ export function mountQuickRegistration(form,{getState,getMonth,mutate,show}){
    busy=true;update();if(await mutate(command)){refresh(true);show('Đã lưu '+command.rows.length+' nhiệm vụ nháp. Chưa phê duyệt.');location.hash='tasks'}
   }catch(e){status.textContent=e.message;show(e.message)}finally{busy=false;update()}
  }
- return {render:()=>refresh(false),open:()=>{refresh(false);panel.scrollIntoView({block:'start'});role.focus()}};
+ function discardDraft(){generation++;selected.clear();ack.clear();source.value=due.value=query.value='';quantity.value=coefficient.value='1';agree.checked=false;update()}
+ return {render:()=>refresh(false),open:()=>{refresh(false);panel.scrollIntoView({block:'start'});role.focus()},hasUnsaved:()=>selected.size>0||!!source.value||!!due.value||quantity.value!=='1'||coefficient.value!=='1',discardDraft};
 }

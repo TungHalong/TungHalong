@@ -1,3 +1,4 @@
+import {draftSignature,mayClearSaved,clearFormDraft} from './draft-session.mjs';
 export function mountAssignment(main,mutate,month,show){
  const section=document.createElement('section');
  section.dataset.panel='assign';
@@ -23,11 +24,11 @@ export function mountAssignment(main,mutate,month,show){
  form.oninput=summary;summary();
  form.onsubmit=async e=>{
   e.preventDefault();if(submit.disabled)return;
-  const f=Object.fromEntries(new FormData(form));
+  const f=Object.fromEntries(new FormData(form)),signature=draftSignature(form);
   submit.disabled=true;
   try{
    if(await mutate({...f,type:'assign',month:month(),quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:[{title:'Sản phẩm cuối',due:f.due,weight:100}]})){
-    form.reset();summary();location.hash='tasks';show('Đã giao nhiệm vụ cho '+f.owner+'.');
+    if(mayClearSaved(form,signature,true)){clearFormDraft(form);summary();location.hash='tasks'}show('Đã giao nhiệm vụ cho '+f.owner+'.');
    }
   }finally{submit.disabled=false}
  };

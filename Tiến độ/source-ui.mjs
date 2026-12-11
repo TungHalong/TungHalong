@@ -47,5 +47,6 @@ export function mountSourceUI(form,{getState,getMonth,getDay,mutate,show}){
  async function register(){if(busy||!agree.checked)return;try{if(state!==getState()||month!==getMonth()||day!==getDay()){render();throw Error('Nguồn hoặc kỳ đã thay đổi; kiểm tra lại.')}const rows=view.rows.filter(r=>selected.has(r.id)).map(r=>({id:r.id,confirmSimilar:ack.has(r.id)}));if(await execute({type:'source_register_batch',month,version:view.version,rows})){show('Đã lưu '+rows.length+' hồ sơ nháp từ nguồn; chưa phê duyệt.');location.hash='tasks'}}catch(e){show(e.message);status.textContent=e.message}}
  const changeFilter=()=>{selected.clear();ack.clear();invalidate();render()};role.onchange=type.onchange=query.oninput=changeFilter;agree.onchange=update;
  function selectScope(id=''){if(busy){show('Đang lưu; chưa đổi phạm vi.');return false}if(id!==role.value||type.value!=='all'||query.value){if(selected.size&&!confirm('Đổi phạm vi lựa chọn? Danh sách chưa lưu sẽ được bỏ chọn.'))return false;selected.clear();ack.clear();agree.checked=false;type.value='all';query.value='';if(id&&![...role.options].some(o=>o.value===id))option(role,id,id);role.value=id}render();return true}
- return {render,selectScope};
+ function discardDraft(){selected.clear();ack.clear();agree.checked=false;invalidate()}
+ return {render,selectScope,hasUnsaved:()=>selected.size>0,discardDraft};
 }

@@ -1,3 +1,4 @@
+import {draftSignature,hasDraft,periodDecision,mayClearSaved,clearFormDraft} from './draft-session.mjs';
 import {mountKnowledge} from './knowledge-ui.mjs';
 import {exportReport,reportCSV} from './task-projection.mjs';
 import {mountRegistrationModes,mountSpecificationCheck} from './registration-modes.mjs';
@@ -22,7 +23,7 @@ const text=(tag,value,cls)=>{const e=document.createElement(tag);e.textContent=v
 const day=()=>today();
 const month=()=>$('month').value;
 const designer=mountDesigner({getState:()=>state,getMonth:month,mutate,show});
-$('day').value=day();$('month').value=day().slice(0,7);
+$('day').value=day();$('month').value=day().slice(0,7);let entryMonth=month();
 async function load(){if(busy||loading){show('Đang tải hoặc lưu.');return}loading=true;loaded=false;try{const r=await fetch('/api/state');if(!r.ok)throw Error('Không tải được dữ liệu');const j=await r.json();state=workflow.init(j.state||core.blank());revision=j.revision;loaded=true;render();show('Dữ liệu cục bộ đã tải.');const projected=forms.integrate(state,{type:'form_sync'},day(),core);if(projected.result.created||projected.result.updated)await mutate({type:'form_sync'})}catch(e){loaded=false;show(e.message)}finally{loading=false}}
 async function mutate(command){
   if(busy||!loaded){show('Chưa sẵn sàng hoặc đang lưu');return false}busy=true;
@@ -62,14 +63,24 @@ function render(){
  registrationModes?.render();
 }
 function fmt(v){return v==null?'—':v+'%'}
-$('register').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));try{
+$('register').onsubmit=async e=>{e.preventDefault();if(busy||!loaded){show('Chưa sẵn sàng hoặc đang lưu');return}const form=e.target,f=Object.fromEntries(new FormData(form)),signature=draftSignature(form);try{
  const issues=specCheck.check();if(!confirm((issues.length?'Nội dung cần rà soát:\n'+issues.join('\n')+'\n\n':'')+'Xác nhận nội dung giả lập đã kiểm tra. Chỉ lưu nháp, chưa phê duyệt?'))return;
  const lines=f.milestones.trim().split('\n').filter(x=>x.trim());const ms=lines.length?lines.map(x=>{const p=x.split('|').map(y=>y.trim());if(p.length!==3)throw Error('Mỗi dòng mốc cần đúng 3 trường');return {title:p[0],due:p[1],weight:Number(p[2])}}):[{title:'Sản phẩm cuối',due:f.due,weight:100}];
- mutate({...f,type:'register',month:month(),quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:ms,taskSpec:{target:f.target||null,measure:f.measure||null,confirmed:true},knowledgeRefs:knowledgeUI?.references(),formValues:designer.registrationValues()});
+ const saved=await mutate({...f,type:'register',month:entryMonth,quantity:Number(f.quantity),coefficient:Number(f.coefficient),milestones:ms,taskSpec:{target:f.target||null,measure:f.measure||null,confirmed:true},knowledgeRefs:knowledgeUI?.references(),formValues:designer.registrationValues()});if(mayClearSaved(form,signature,saved)){clearFormDraft(form);specCheck.refresh()}
  }catch(err){show(err.message)}};
 $('action').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));if(selected)mutate({...f,id:selected,moveLast:f.moveLast==='on'})};
 $('snapshot').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));mutate({...f,type:e.submitter?.value||'snapshot',month:month()})};
-$('month').onchange=()=>{selected=null;$('action').reset();render()};$('reload').onclick=load;
+function pendingDrafts(){return hasDraft($('register'))||hasDraft($('assignForm'))||quickRegistration?.hasUnsaved()||sourceUI?.hasUnsaved()||boardUI?.hasUnsaved()||assistantUIs.some(u=>u.hasUnsaved())}
+$('month').onchange=e=>{
+ const requested=month(),dirty=!!pendingDrafts();let decision=periodDecision(entryMonth,requested,{busy:busy||loading,dirty});
+ if(decision.reason==='confirm'&&confirm('Đổi tháng nhập liệu sẽ bỏ các phiếu và lựa chọn nhiệm vụ chưa lưu của kỳ hiện tại. Tiếp tục?'))decision=periodDecision(entryMonth,requested,{dirty,confirmed:true,busy:busy||loading});
+ if(!decision.allow){$('month').value=entryMonth;e.stopImmediatePropagation();if(decision.reason!=='same')show(decision.reason==='busy'?'Đang tải hoặc lưu; giữ nguyên tháng.':'Giữ nguyên tháng nhập liệu và nội dung chưa lưu.');return}
+ entryMonth=requested;selected=null;
+ clearFormDraft($('register'));clearFormDraft($('assignForm'));$('action').reset();
+ quickRegistration?.discardDraft();sourceUI?.discardDraft();boardUI?.discardDraft();for(const u of assistantUIs)u.discardDraft();
+ render();
+};
+$('reload').onclick=load;
 function download(name,content,mime){const b=new Blob([content],{type:mime}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 function csv(v){let s=String(v??'');if(/^\s*[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
 $('csv').onclick=()=>{try{const r=exportReport(state,month(),day(),core);download('KPI-DEMO-'+month()+(r.locked?'-chot':'')+'.csv',reportCSV(r),'text/csv;charset=utf-8');if(r.legacy)show('Bản chốt cũ chưa có trường mở rộng; giữ nguyên dữ liệu, không suy diễn bổ sung.')}catch(e){show(e.message)}};
@@ -77,13 +88,13 @@ $('json').onclick=()=>download('KPI-DEMO-backup.json',JSON.stringify(state,null,
 if(!$('policyPanel')){const panel=document.createElement('section');panel.id='policyPanel';$('kpiPanel').before(panel)}
 const policyUI=mountPolicy({getState:()=>state,getMonth:month,getDay:day,mutate,show,download});
 const feedback=document.createElement('p');feedback.id='policyFeedback';feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');$('policyPanel').prepend(feedback);
-window.addEventListener('beforeunload',e=>{if(busy||policyUI.hasUnsaved?.()){e.preventDefault();e.returnValue=''}});
+window.addEventListener('beforeunload',e=>{if(busy||policyUI.hasUnsaved?.()||pendingDrafts()){e.preventDefault();e.returnValue=''}});
 function openSeatTask(id){if(selected!==id)$('action').reset();selected=id;location.hash='tasks';navigate('tasks');render();$('selected').scrollIntoView({block:'center'})}
 function renderSeats(){drawSeats({state,month:month(),day:day(),openTask:openSeatTask})}
 window.addEventListener('hashchange',()=>{if(loaded&&location.hash.startsWith('#seats'))renderSeats()});
 const kpiUI=mountKPI({getState:()=>state,getMonth:month,getDay:day,mutate,download,show,selectTask:id=>{selected=id;location.hash='tasks';navigate('tasks');render();$('selected').scrollIntoView({block:'center'})}});
-setupBoard({month,mutate,show,openTask:(id,taskMonth)=>{const task=state.tasks.find(t=>t.id===id&&t.month===taskMonth);if(!task){show('Không tìm thấy hồ sơ. Tải lại dữ liệu.');return}if(month()!==taskMonth){$('month').value=taskMonth;$('month').dispatchEvent(new Event('change'))}openSeatTask(id)}});
-for(const id of ['register','assignForm'])mountAssistant($(id),()=>state,month);
+const boardUI=setupBoard({month,mutate,show,openTask:(id,taskMonth)=>{const task=state.tasks.find(t=>t.id===id&&t.month===taskMonth);if(!task){show('Không tìm thấy hồ sơ. Tải lại dữ liệu.');return}if(month()!==taskMonth){$('month').value=taskMonth;$('month').dispatchEvent(new Event('change'));if(month()!==taskMonth)return}openSeatTask(id)}});
+const assistantUIs=['register','assignForm'].map(id=>mountAssistant($(id),()=>state,month));
 quickRegistration=mountQuickRegistration($('register'),{getState:()=>state,getMonth:month,mutate,show});
 sourceUI=mountSourceUI($('register'),{getState:()=>state,getMonth:month,getDay:day,mutate,show});
 knowledgeUI=mountKnowledge($('register'),$('policyPanel'),{getState:()=>state,getMonth:month,getDay:day,mutate,show});

@@ -84,6 +84,7 @@ export function setupBoard({month,mutate,show,openTask}){
  save.onclick=async()=>{if(!rows.length||!consent.checked||month()!==periodRead)return;save.disabled=true;
   if(await mutate({type:'register_batch',month:periodRead,rows})){clear();show('Đã lưu nhiệm vụ nháp. Mở Sổ nhiệm vụ để duyệt.')}else save.disabled=false;
  };
+ return {hasUnsaved:()=>rows.length>0,discardDraft:clear};
 }
 export function drawBoard(state,month,day,report){
  if(periodSummary)periodSummary.textContent='Kỳ nhập liệu '+month+' · Tải lại / xuất dữ liệu';
