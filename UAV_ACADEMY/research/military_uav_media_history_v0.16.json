@@ -1,0 +1,1004 @@
+{
+  "version": "0.16-historical-media-research",
+  "date": "2026-12-11",
+  "base": {
+    "unified_blob": "6e0622c9673e1498f26fd94b0899a6f309427392",
+    "extension_blob": "3e31e6add45bc5182a6664c5711253f920731bf6",
+    "prior_research_blob": "17138cab128eed7c5c7024c2c1a01b4208e91963"
+  },
+  "scope": "Tư liệu lịch sử UAV quân sự, tên và bối cảnh công khai; không lưu thông số vận hành, dữ liệu triển khai, hướng dẫn tác nghiệp hoặc nhận diện mục tiêu.",
+  "counts": {
+    "records": 29,
+    "sources": 19,
+    "by_primary_source_type": {
+      "museum_catalog": 13,
+      "history_archive": 1,
+      "specialist_journal": 1,
+      "specialist_magazine": 3,
+      "science_history": 2,
+      "museum_association": 1,
+      "aviation_enthusiast_site": 1,
+      "specialist_blog": 7
+    },
+    "previous_committed_historical_or_defense_catalog": 18,
+    "potential_total_after_review": 47
+  },
+  "policy": {
+    "source_acceptance": [
+      "Tạp chí chuyên ngành",
+      "Blog và trang cộng đồng công khai",
+      "Bảo tàng",
+      "Nguồn khoa học và lưu trữ"
+    ],
+    "minimum": "Có URL công khai và tên được nguồn nhắc tới; không yêu cầu xác minh độc lập ở bước thu thập.",
+    "tiers": {
+      "reported_not_independently_verified": "Đã thấy thông tin do nguồn đăng; chưa xác minh độc lập.",
+      "draft_reference": "Chỉ kho nghiên cứu, chưa xuất bản như kiến thức xác nhận.",
+      "search_excerpt_only": "Mới xem trích yếu tìm kiếm; không diễn giải ngoài phần nhìn thấy."
+    },
+    "civil_safety": "Chỉ dùng học liệu phòng thủ dân sự đã được thẩm định cho hướng dẫn hành động; thông tin từ blog không thay cho cảnh báo chính thức.",
+    "dedup": "So khớp tên chuẩn hóa; cần rà soát thủ công alias và dòng/biến thể trước hợp nhất."
+  },
+  "sources": {
+    "MS01": {
+      "title": "Air & Space/Smithsonian – A Brief History of Unmanned Aircraft",
+      "url": "https://www.smithsonianmag.com/air-space-magazine/a-brief-history-of-unmanned-aircraft-174072843/",
+      "type": "specialist_magazine",
+      "published": "2011-05-17",
+      "access": "article_read",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS02": {
+      "title": "Air & Space Forces Magazine – On the Horizon: Unmanned Aerial Vehicles",
+      "url": "https://www.airandspaceforces.com/article/1088uav/",
+      "type": "specialist_magazine",
+      "published": "1988-10-01",
+      "access": "article_read",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS03": {
+      "title": "Naval History Magazine – The Pioneering Pioneer",
+      "url": "https://www.usni.org/magazines/naval-history-magazine/2013/september/historic-aircraft-pioneering-pioneer",
+      "type": "specialist_magazine",
+      "published": "2013-09",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS04": {
+      "title": "Australian Aviation – Aircraft of the ADF: N11 GAF Jindivik",
+      "url": "https://australianaviation.com.au/1996/05/aircraft-of-the-adf-n11-gaf-jindivik",
+      "type": "specialist_magazine",
+      "published": "1996-05",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS05": {
+      "title": "Think Defence – Watchkeeper (historical section)",
+      "url": "https://www.thinkdefence.co.uk/docs/watchkeeper/",
+      "type": "specialist_blog",
+      "published": null,
+      "access": "search_excerpt_only",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS06": {
+      "title": "The Flying Zone – Reportage Fête de l'aviation Albert 2025",
+      "url": "https://www.flying-zone.be/reportages/2026/2_rep_2026_FeteA_Albert25.php",
+      "type": "aviation_enthusiast_site",
+      "published": "2026",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS07": {
+      "title": "Newark Air Museum – Aircraft of the Week: GAF Jindivik",
+      "url": "https://www.newarkairmuseum.org/on-the-radar/aircraft-of-the-week/gaf-jindivik-mk-103b-a92-708-nahr-awaiting-classification",
+      "type": "museum_blog",
+      "published": "2026-04-12",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS08": {
+      "title": "USAF Museum – Fact Sheets, page 90",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/?Page=90",
+      "type": "museum_catalog",
+      "published": "2015-05-29",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS09": {
+      "title": "USAF Museum – G-3 Target Glider",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198049/g-3-target-glider/",
+      "type": "museum_catalog",
+      "published": null,
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS10": {
+      "title": "USAF Museum – Radioplane OQ-14",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195786/radioplane-oq-14/",
+      "type": "museum_catalog",
+      "published": null,
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS11": {
+      "title": "USAF Museum – Radioplane/Northrop MQM-57 Falconer",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195784/radioplanenorthrop-mqm-57-falconer/",
+      "type": "museum_catalog",
+      "published": null,
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS12": {
+      "title": "USAF Museum – RQ-3 DarkStar",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195774/AFmuseum/lockheed-martin-rq-3-darkstar/",
+      "type": "museum_catalog",
+      "published": null,
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS13": {
+      "title": "USAF Museum – Research and Development Gallery",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/R-and-D-Gallery/USAFmuseum/",
+      "type": "museum_catalog",
+      "published": null,
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS14": {
+      "title": "NASA – X-36 research aircraft",
+      "url": "https://www.nasa.gov/aeronautics/x-36-tailless-fighter/",
+      "type": "science_history",
+      "published": "2014-02-28",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS15": {
+      "title": "NASA – X-45",
+      "url": "https://www.nasa.gov/aeronautics/x-45/",
+      "type": "science_history",
+      "published": "2009-10-28",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS16": {
+      "title": "Museums Victoria – GAF Jindivik historical narrative",
+      "url": "https://collections.museumsvictoria.com.au/articles/3668",
+      "type": "museum_catalog",
+      "published": null,
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS17": {
+      "title": "Ailes Anciennes Toulouse – SNCAN CT.20",
+      "url": "https://aatlse.org/en/appareils/sncan-ct-20/",
+      "type": "museum_association",
+      "published": null,
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS18": {
+      "title": "U.S. Naval History and Heritage Command – Navy’s Use of Unmanned Aerial Vehicles",
+      "url": "https://www.history.navy.mil/content/history/nhhc/browse-by-topic/exploration-and-innovation/unmanned-aerial-vehicles.html",
+      "type": "history_archive",
+      "published": null,
+      "access": "search_excerpt_only",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "MS19": {
+      "title": "U.S. Army Communicator – Radio-Controlled Drones: Origins of UAS Program",
+      "url": "https://www.lineofdeparture.army.mil/Journals/Army-Communicator/Archive/Fall-Winter-2025/Radio-Controlled-Drones-Origins-of-UAS/",
+      "type": "specialist_journal",
+      "published": "2025",
+      "access": "search_excerpt",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    }
+  },
+  "records": [
+    {
+      "id": "MH001",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "G-3 Target Glider",
+      "country_context": "Hoa Kỳ",
+      "period": "Thập niên 1920",
+      "category": "Thiết bị bay huấn luyện lịch sử",
+      "aliases": [],
+      "source": "MS09",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH002",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Curtiss N2C-2 (phiên bản không người lái)",
+      "country_context": "Hoa Kỳ",
+      "period": "Cuối thập niên 1930",
+      "category": "Máy bay chuyển đổi trong lịch sử",
+      "aliases": [],
+      "source": "MS18",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Máy bay chuyển đổi trong lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH003",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Radioplane OQ-14",
+      "country_context": "Hoa Kỳ",
+      "period": "Sau Chiến tranh thế giới thứ hai",
+      "category": "Thiết bị bay huấn luyện lịch sử",
+      "aliases": [],
+      "source": "MS10",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH004",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Radioplane OQ-19D",
+      "country_context": "Hoa Kỳ",
+      "period": "Giai đoạn sau 1945",
+      "category": "Thiết bị bay huấn luyện lịch sử",
+      "aliases": [],
+      "source": "MS08",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH005",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Ryan BQM-34 Firebee",
+      "country_context": "Hoa Kỳ",
+      "period": "Thời kỳ Chiến tranh lạnh",
+      "category": "Thiết bị bay huấn luyện lịch sử",
+      "aliases": [],
+      "source": "MS08",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH006",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Ryan AQM-34N",
+      "country_context": "Hoa Kỳ",
+      "period": "Thập niên 1960",
+      "category": "Hồ sơ hàng không quân sự lịch sử",
+      "aliases": [],
+      "source": "MS08",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Hồ sơ hàng không quân sự lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH007",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Teledyne-Ryan AQM-91A Compass Arrow",
+      "country_context": "Hoa Kỳ",
+      "period": "Cuối thập niên 1960",
+      "category": "Chương trình hàng không lịch sử",
+      "aliases": [],
+      "source": "MS08",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình hàng không lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH008",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Northrop BQM-74C",
+      "country_context": "Hoa Kỳ",
+      "period": "Cuối thập niên 1970",
+      "category": "Thiết bị bay huấn luyện lịch sử",
+      "aliases": [],
+      "source": "MS08",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH009",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Radioplane/Northrop MQM-57 Falconer",
+      "country_context": "Hoa Kỳ",
+      "period": "Thập niên 1950",
+      "category": "Hồ sơ hàng không quân sự lịch sử",
+      "aliases": [
+        "RP-71",
+        "SD-1"
+      ],
+      "source": "MS11",
+      "additional_sources": [
+        "MS01",
+        "MS19"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Hồ sơ hàng không quân sự lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH010",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "SD-2",
+      "country_context": "Hoa Kỳ",
+      "period": "1959 (tư liệu công bố)",
+      "category": "Chương trình hàng không lịch sử",
+      "aliases": [],
+      "source": "MS19",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình hàng không lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH011",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Aquila",
+      "country_context": "Hoa Kỳ",
+      "period": "Được tạp chí đề cập năm 1988",
+      "category": "Chương trình đã hủy được báo chí ghi nhận",
+      "aliases": [],
+      "source": "MS02",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình đã hủy được báo chí ghi nhận.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "article_read",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH012",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "RQ-2 Pioneer",
+      "country_context": "Hoa Kỳ / Israel (bối cảnh lịch sử)",
+      "period": "Thập niên 1980",
+      "category": "Hồ sơ hàng không quân sự lịch sử",
+      "aliases": [],
+      "source": "MS01",
+      "additional_sources": [
+        "MS02",
+        "MS03"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Hồ sơ hàng không quân sự lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "article_read",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH013",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "RQ-5 Hunter",
+      "country_context": "Hoa Kỳ / Israel (bối cảnh lịch sử)",
+      "period": "Cuối thế kỷ XX",
+      "category": "Hồ sơ hàng không quân sự lịch sử",
+      "aliases": [],
+      "source": "MS01",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Hồ sơ hàng không quân sự lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "article_read",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH014",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "RQ-3 DarkStar",
+      "country_context": "Hoa Kỳ",
+      "period": "Thập niên 1990",
+      "category": "Chương trình thử nghiệm đã kết thúc",
+      "aliases": [],
+      "source": "MS12",
+      "additional_sources": [
+        "MS13"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình thử nghiệm đã kết thúc.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH015",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Ryan BQM-34F Firebee II",
+      "country_context": "Hoa Kỳ",
+      "period": null,
+      "category": "Biến thể trong bộ sưu tập nghiên cứu hàng không",
+      "aliases": [],
+      "source": "MS13",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Biến thể trong bộ sưu tập nghiên cứu hàng không.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH016",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Teledyne Ryan XAQM-81A Firebolt",
+      "country_context": "Hoa Kỳ",
+      "period": null,
+      "category": "Hiện vật nghiên cứu hàng không",
+      "aliases": [],
+      "source": "MS13",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Hiện vật nghiên cứu hàng không.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH017",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Boeing YQM-94A Compass Cope B",
+      "country_context": "Hoa Kỳ",
+      "period": null,
+      "category": "Hiện vật nghiên cứu hàng không",
+      "aliases": [],
+      "source": "MS13",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Hiện vật nghiên cứu hàng không.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH018",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "NASA/Boeing X-36",
+      "country_context": "Hoa Kỳ",
+      "period": "1997",
+      "category": "Phương tiện thử nghiệm nghiên cứu hàng không",
+      "aliases": [],
+      "source": "MS14",
+      "additional_sources": [
+        "MS13"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Phương tiện thử nghiệm nghiên cứu hàng không.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH019",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Boeing X-45A",
+      "country_context": "Hoa Kỳ",
+      "period": "Đầu thập niên 2000",
+      "category": "Phương tiện trình diễn công nghệ lịch sử",
+      "aliases": [],
+      "source": "MS15",
+      "additional_sources": [
+        "MS13"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Phương tiện trình diễn công nghệ lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH020",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "GAF Jindivik",
+      "country_context": "Australia",
+      "period": "Thập niên 1950",
+      "category": "Thiết bị bay huấn luyện lịch sử",
+      "aliases": [],
+      "source": "MS16",
+      "additional_sources": [
+        "MS04",
+        "MS07"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH021",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "SNCAN/Nord CT.20",
+      "country_context": "Pháp",
+      "period": "Cuối thập niên 1950",
+      "category": "Thiết bị bay huấn luyện lịch sử",
+      "aliases": [
+        "CT-20"
+      ],
+      "source": "MS17",
+      "additional_sources": [
+        "MS06"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH022",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Aérospatiale C-22",
+      "country_context": "Pháp",
+      "period": "Thập niên 1980 (theo bài giới thiệu)",
+      "category": "Thiết bị bay huấn luyện được giới thiệu tại triển lãm",
+      "aliases": [],
+      "source": "MS06",
+      "additional_sources": [
+        "MS17"
+      ],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Thiết bị bay huấn luyện được giới thiệu tại triển lãm.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH023",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Canadair CL-89 Midge",
+      "country_context": "Canada",
+      "period": "Lịch sử thế kỷ XX",
+      "category": "Chương trình hàng không lịch sử",
+      "aliases": [
+        "CL-89",
+        "Midge"
+      ],
+      "source": "MS05",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình hàng không lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH024",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Canadair CL-289",
+      "country_context": "Canada",
+      "period": "Lịch sử thế kỷ XX",
+      "category": "Chương trình hàng không lịch sử",
+      "aliases": [
+        "AN/USD-502"
+      ],
+      "source": "MS05",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình hàng không lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH025",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Canadair CL-227 Sentinel",
+      "country_context": "Canada",
+      "period": "Lịch sử thế kỷ XX",
+      "category": "Chương trình hàng không lịch sử",
+      "aliases": [
+        "CL-227"
+      ],
+      "source": "MS05",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình hàng không lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH026",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Westland Mote",
+      "country_context": "Vương quốc Anh",
+      "period": "Thập niên 1970 (theo blog)",
+      "category": "Phương tiện thử nghiệm lịch sử",
+      "aliases": [],
+      "source": "MS05",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Phương tiện thử nghiệm lịch sử.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH027",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Shorts Skyspy",
+      "country_context": "Vương quốc Anh",
+      "period": "Lịch sử thế kỷ XX",
+      "category": "Phương tiện thử nghiệm được blog nhắc tới",
+      "aliases": [],
+      "source": "MS05",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Phương tiện thử nghiệm được blog nhắc tới.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH028",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Westland Wisp",
+      "country_context": "Vương quốc Anh",
+      "period": "Lịch sử thế kỷ XX",
+      "category": "Chương trình nghiên cứu được blog nhắc tới",
+      "aliases": [],
+      "source": "MS05",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình nghiên cứu được blog nhắc tới.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    },
+    {
+      "id": "MH029",
+      "domain": "UAV",
+      "kind": "historical_context",
+      "name": "Westland Wideye",
+      "country_context": "Vương quốc Anh",
+      "period": "Thập niên 1970 (theo blog)",
+      "category": "Chương trình nghiên cứu được blog nhắc tới",
+      "aliases": [],
+      "source": "MS05",
+      "additional_sources": [],
+      "summary": "Tên phương tiện được ghi nhận trong tài liệu giới thiệu lịch sử hàng không. Chương trình nghiên cứu được blog nhắc tới.",
+      "claim_status": "reported_not_independently_verified",
+      "source_access": "search_excerpt_only",
+      "publication_status": "draft_reference",
+      "current_service_status": "not_assessed",
+      "media_status": "link_only_no_import",
+      "civil_safety_lesson_ids": [
+        "L4",
+        "L7",
+        "L8"
+      ],
+      "note": "Không dùng tên hoặc hình ảnh để kết luận vật thể thực tế an toàn. Chưa xác minh độc lập, không sử dụng cho nhận diện hoặc xử lý thực địa."
+    }
+  ],
+  "validation": [
+    {
+      "name": "count",
+      "pass": true
+    },
+    {
+      "name": "record_ids",
+      "pass": true
+    },
+    {
+      "name": "names_unique",
+      "pass": true
+    },
+    {
+      "name": "no_exact_duplicate_existing",
+      "pass": true
+    },
+    {
+      "name": "source_integrity",
+      "pass": true
+    },
+    {
+      "name": "source_unique_urls",
+      "pass": true
+    },
+    {
+      "name": "unverified_not_published",
+      "pass": true
+    },
+    {
+      "name": "no_current_service_claim",
+      "pass": true
+    },
+    {
+      "name": "safety_links",
+      "pass": true
+    },
+    {
+      "name": "media_rights",
+      "pass": true
+    },
+    {
+      "name": "period_unknown_allowed",
+      "pass": true
+    },
+    {
+      "name": "snippet_flagged",
+      "pass": true
+    },
+    {
+      "name": "field_allowlist",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Không truy cập nhóm kín, không tải nội dung từ tài khoản cá nhân; chưa thu thập nhóm mạng xã hội cụ thể trong lượt này.",
+    "Nguồn được đọc ở mức bài hoặc trích yếu như đã ghi; không xác minh độc lập từng tên, niên đại, nguồn gốc hay trạng thái hiện tại.",
+    "Tên dòng/biến thể không mặc nhiên là thiết bị độc lập; tổng chỉ là số hồ sơ nghiên cứu, chưa nghiệm thu.",
+    "Không tải ảnh, video hay thông số kỹ thuật; chưa tích hợp gói V0.15 hoặc V0.16 vào giao diện V0.14."
+  ]
+}
