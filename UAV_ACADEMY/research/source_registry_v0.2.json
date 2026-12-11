@@ -1,0 +1,663 @@
+{
+  "project": "UAV ACADEMY",
+  "research_version": "0.2",
+  "date": "2026-12-11",
+  "purpose": "Phổ cập kiến thức UAV và flycam cho cộng đồng; UAV quân sự chỉ ở mức lịch sử, xã hội, bảo tàng.",
+  "search_log": [
+    {
+      "query": "\"drone\" \"catalog\"",
+      "returned": 15
+    },
+    {
+      "query": "\"drone\" \"database\"",
+      "returned": 15
+    },
+    {
+      "query": "\"camera drone\"",
+      "returned": 15
+    },
+    {
+      "query": "\"flycam\"",
+      "returned": 15
+    },
+    {
+      "query": "\"UAV\" \"education\"",
+      "returned": 15
+    },
+    {
+      "query": "\"unmanned aircraft\" \"glossary\"",
+      "returned": 0
+    },
+    {
+      "query": "\"aircraft\" \"database\" \"open data\"",
+      "returned": 0
+    },
+    {
+      "query": "\"drone\" \"manuals\"",
+      "returned": 15
+    },
+    {
+      "query": "\"drone\" \"product catalog\"",
+      "returned": 4
+    },
+    {
+      "query": "\"drone\" \"comparison\"",
+      "returned": 10
+    },
+    {
+      "query": "\"drone\" \"specifications\" \"catalog\"",
+      "returned": 0
+    },
+    {
+      "query": "\"drone\" \"ecommerce\"",
+      "returned": 10
+    },
+    {
+      "query": "\"flycam\" \"shop\"",
+      "returned": 0
+    },
+    {
+      "query": "\"UAV\" \"STEM\"",
+      "returned": 8
+    },
+    {
+      "query": "\"aviation\" \"glossary\"",
+      "returned": 10
+    },
+    {
+      "query": "\"Wikimedia Commons\" \"metadata\"",
+      "returned": 10
+    },
+    {
+      "query": "\"Wikidata\" \"aircraft\"",
+      "returned": 2
+    },
+    {
+      "query": "\"drone\" \"photography\" \"education\"",
+      "returned": 0
+    }
+  ],
+  "search_returned_total": 144,
+  "source_registry": [
+    {
+      "id": "S01",
+      "name": "DroneCompare",
+      "url": "https://dronecompare.org/data/",
+      "kind": "catalog",
+      "license": "CC-BY-4.0",
+      "status": "confirmed_documentation",
+      "scope": "Danh mục thương mại: chỉ chọn tên, hãng, nhóm sản phẩm và thuộc tính học tập về camera. Chưa tải JSON; không nhập thông số phục vụ nhiệm vụ hoặc định vị."
+    },
+    {
+      "id": "S02",
+      "name": "Smithsonian Open Access",
+      "url": "https://www.si.edu/openaccess/devtools",
+      "kind": "museum",
+      "license": "CC0 for eligible metadata/media",
+      "status": "confirmed_documentation",
+      "scope": "Hiện vật lịch sử và ảnh đủ điều kiện. Kiểm tra quyền của từng hiện vật."
+    },
+    {
+      "id": "S03",
+      "name": "Smithsonian API library",
+      "url": "https://github.com/Smithsonian/smithsonian-openaccess",
+      "kind": "metadata_tools",
+      "license": "review code license separately",
+      "status": "confirmed_readme",
+      "scope": "Tham khảo truy xuất hiện vật bảo tàng theo tên; không thu thập hồ sơ hiện trường."
+    },
+    {
+      "id": "S04",
+      "name": "Aviation Flashcards",
+      "url": "https://github.com/darigovresearch/Wikipedia-Glossary-of-Aviation-Aerospace-and-Aeronautics-Flashcards",
+      "kind": "education",
+      "license": "CC-BY-SA-3.0 per README",
+      "status": "confirmed_readme",
+      "scope": "Tham khảo mô hình thẻ thuật ngữ phổ thông; nếu tái sử dụng phải tuân thủ ghi công/chia sẻ tương tự."
+    },
+    {
+      "id": "S05",
+      "name": "DroneDB",
+      "url": "https://github.com/DroneDB/DroneDB",
+      "kind": "architecture",
+      "license": "MPL-2.0 per repository",
+      "status": "confirmed_readme",
+      "scope": "Chỉ tham khảo thiết kế danh mục tài nguyên và hiển thị học liệu; không tích hợp phân tích chuyến bay hoặc dữ liệu vị trí."
+    },
+    {
+      "id": "S06",
+      "name": "UCANR-IGIS/uasimg",
+      "url": "https://github.com/UCANR-IGIS/uasimg",
+      "kind": "architecture",
+      "license": "GPL-3.0 per repository",
+      "status": "confirmed_readme",
+      "scope": "Tham khảo tổ chức danh mục ảnh, không nhập phân tích địa lý hoặc EXIF vị trí."
+    },
+    {
+      "id": "S07",
+      "name": "NASA UAS Educator Guide",
+      "url": "https://www.nasa.gov/stem-content/unmanned-aircraft-systems-educator-guide/",
+      "kind": "education",
+      "license": "review asset rights",
+      "status": "confirmed_documentation",
+      "scope": "Tham khảo nội dung khoa học phổ thông và thiết kế bài học."
+    },
+    {
+      "id": "S08",
+      "name": "NASA Advanced Air Mobility STEM Learning Module",
+      "url": "https://www.nasa.gov/stem-content/advanced-air-mobility-stem-learning-module/",
+      "kind": "education",
+      "license": "review asset rights",
+      "status": "confirmed_documentation",
+      "scope": "Tham khảo cấu trúc giáo trình hàng không dân sự."
+    },
+    {
+      "id": "S09",
+      "name": "Wikimedia Commons reuse",
+      "url": "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia",
+      "kind": "media",
+      "license": "per file",
+      "status": "confirmed_documentation",
+      "scope": "Chỉ đưa ảnh tĩnh, tư liệu có quyền tái sử dụng rõ ràng; bỏ tọa độ và thông tin cá nhân."
+    },
+    {
+      "id": "S10",
+      "name": "DJI Download Center",
+      "url": "https://www.dji.com/downloads",
+      "kind": "manufacturer",
+      "license": "reference only unless permission",
+      "status": "confirmed_documentation",
+      "scope": "Danh sách sản phẩm và liên kết hướng dẫn chính hãng."
+    },
+    {
+      "id": "S11",
+      "name": "DJI camera drones tutorials",
+      "url": "https://support.dji.com/help/content?customId=01700006876&documentType=&lang=en&paperDocType=ARTICLE&re=US&spaceId=17",
+      "kind": "manufacturer",
+      "license": "reference only unless permission",
+      "status": "confirmed_documentation",
+      "scope": "Đối chiếu tên dòng thiết bị."
+    },
+    {
+      "id": "S12",
+      "name": "Potensic compare models",
+      "url": "https://store.potensic.com/pages/compare-drone-models",
+      "kind": "manufacturer",
+      "license": "reference only unless permission",
+      "status": "confirmed_documentation",
+      "scope": "Đối chiếu tên model, tính năng ghi hình cơ bản."
+    },
+    {
+      "id": "S13",
+      "name": "Holy Stone Drones",
+      "url": "https://www.holystone.com/en/Drones/",
+      "kind": "manufacturer",
+      "license": "reference only unless permission",
+      "status": "confirmed_documentation",
+      "scope": "Đối chiếu tên model phổ thông."
+    },
+    {
+      "id": "S14",
+      "name": "FAA recreational flyers",
+      "url": "https://www.faa.gov/uas/recreational_flyers",
+      "kind": "safety",
+      "license": "review asset rights",
+      "status": "confirmed_documentation",
+      "scope": "Tham khảo cách thiết kế học liệu an toàn; chỉ áp dụng pháp luật Hoa Kỳ, không thay thế pháp luật Việt Nam."
+    }
+  ],
+  "unreviewed_leads": [
+    {
+      "repo": "dhiogoboza/drones-open-catalog",
+      "url": "https://github.com/dhiogoboza/drones-open-catalog",
+      "kind": "catalog",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "alexpach/drone-catalog",
+      "url": "https://github.com/alexpach/drone-catalog",
+      "kind": "catalog",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "mevo3d/CatalogoDrone",
+      "url": "https://github.com/mevo3d/CatalogoDrone",
+      "kind": "catalog",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "MadanKrishnan97/drone-database-etl",
+      "url": "https://github.com/MadanKrishnan97/drone-database-etl",
+      "kind": "database",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "MartinSchweinzger/CameraDrones",
+      "url": "https://github.com/MartinSchweinzger/CameraDrones",
+      "kind": "camera",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "Alos-no/DroneCompare.org",
+      "url": "https://github.com/Alos-no/DroneCompare.org",
+      "kind": "catalog",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "David-Trinh-05/uav-systems-learning-dashboard",
+      "url": "https://github.com/David-Trinh-05/uav-systems-learning-dashboard",
+      "kind": "education",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "irreligious86/UAV-Education",
+      "url": "https://github.com/irreligious86/UAV-Education",
+      "kind": "education",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "ziadshaaban1234/DroneStore-Product-Showcase",
+      "url": "https://github.com/ziadshaaban1234/DroneStore-Product-Showcase",
+      "kind": "product UI",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "gretaegan/aviation-glossary",
+      "url": "https://github.com/gretaegan/aviation-glossary",
+      "kind": "glossary",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "creative-work-metadata/creative-work-metadata",
+      "url": "https://github.com/creative-work-metadata/creative-work-metadata",
+      "kind": "media metadata",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    },
+    {
+      "repo": "RudraPatel1510/DroneX-Website",
+      "url": "https://github.com/RudraPatel1510/DroneX-Website",
+      "kind": "product UI",
+      "status": "search_hit_only",
+      "license": null,
+      "import_allowed": false
+    }
+  ],
+  "civil_model_staging": [
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS280D",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS290",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS430",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS440",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS110D",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS110G",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS175D",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS175G",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS360D",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS360E",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS360S",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS600",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS600D",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS720",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS720E",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS720G",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS720R",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS790",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS900",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS900 PRO",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "Holy Stone",
+      "model": "HS320",
+      "domain": "civil",
+      "source_id": "S13",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Mavic Pro",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Mavic Pro Platinum",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Mavic 2",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Mavic Air",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Inspire 1",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Phantom 4",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Phantom 4 Advanced",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Phantom 4 Pro V2.0",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Phantom 3 Standard",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Phantom 3 Advanced",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Phantom 3 Professional",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "Phantom 3 SE",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    },
+    {
+      "manufacturer": "DJI",
+      "model": "DJI FPV",
+      "domain": "civil",
+      "source_id": "S10",
+      "status": "manufacturer_name_confirmed",
+      "description": null
+    }
+  ],
+  "additional_search_keywords": {
+    "identity": [
+      "UAV",
+      "UAS",
+      "drone",
+      "flycam",
+      "camera drone",
+      "unmanned aircraft",
+      "RPAS",
+      "multirotor",
+      "quadcopter",
+      "máy bay không người lái",
+      "tàu bay không người lái",
+      "thiết bị bay không người lái"
+    ],
+    "catalog": [
+      "consumer drone catalog",
+      "camera drone product list",
+      "drone manufacturer directory",
+      "drone model names",
+      "official product manual",
+      "discontinued camera drone",
+      "drone open data JSON",
+      "drone product taxonomy"
+    ],
+    "education": [
+      "UAS STEM education",
+      "aeronautics glossary",
+      "aviation museum collections",
+      "aircraft exhibit",
+      "aircraft history educational",
+      "drone safety education",
+      "drone flashcards"
+    ],
+    "media": [
+      "product photo license",
+      "Wikimedia Commons license",
+      "museum open access media",
+      "3D exhibit metadata",
+      "image attribution metadata"
+    ],
+    "data_management": [
+      "product schema JSON",
+      "multilingual catalog",
+      "SQLite FTS5",
+      "JSON Schema validation",
+      "data provenance",
+      "deduplication",
+      "offline media catalog"
+    ]
+  },
+  "review_rules": [
+    "Không tự xác nhận mọi nội dung từ kết quả tìm kiếm.",
+    "Nguồn hãng ưu tiên cho tên model; xác minh từng trường và ghi ngày, nguồn, giấy phép.",
+    "Hồ sơ lịch sử quân sự chỉ dùng tên, bối cảnh lịch sử và tài liệu bảo tàng; không tạo hệ thống nhận diện thực địa, năng lực chiến đấu hoặc cơ sở dữ liệu chiến thuật.",
+    "Không tải nguyên bộ dữ liệu chưa rà soát; chỉ nhập trường phù hợp giáo dục, không thu thập dữ liệu cá nhân, tọa độ hay mã định danh thiết bị của người dùng.",
+    "Ảnh có quyền rõ ràng hoặc chỉ dẫn link. Chưa tải ảnh, chưa đồng bộ các model staging vào app.",
+    "Nguồn giấy phép không rõ: chỉ dẫn liên kết, không sao chép."
+  ],
+  "limitations": "Kết quả GitHub trả về tên và liên kết, không đủ để xác minh README của mọi kho. Truy cập README qua connector bị từ chối đối với endpoint đã thử; dùng các trang công khai đã đọc cho nguồn confirmed. 144 là lượt kết quả, không phải số kho duy nhất. Chưa tải JSON từ DroneCompare, chưa chạy mã nguồn bên thứ ba.",
+  "validation": [
+    {
+      "name": "search_total",
+      "passed": true
+    },
+    {
+      "name": "unique_source_ids",
+      "passed": true
+    },
+    {
+      "name": "model_source_integrity",
+      "passed": true
+    },
+    {
+      "name": "no_duplicate_model",
+      "passed": true
+    },
+    {
+      "name": "no_unreviewed_import",
+      "passed": true
+    }
+  ]
+}
