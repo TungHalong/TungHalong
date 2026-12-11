@@ -1,0 +1,620 @@
+{
+  "version": "0.7.0",
+  "date": "2026-12-11",
+  "app_commit": "84f79e30a9359d5e3b21497cdfe05183851355f9",
+  "test_commit": "89ad77cdfd9e67275148c866ef04a7db6a9472c4",
+  "counts": {
+    "records": 135,
+    "civil": 130,
+    "military": 5,
+    "spec_profiles": 130,
+    "profiles_with_verified_fields": 27,
+    "pending_profiles": 103,
+    "verified_field_values": 122,
+    "spec_field_types": 9,
+    "history": 15,
+    "diagrams": 12,
+    "model_templates": 2,
+    "virtual_part_groups": 10,
+    "lessons": 20,
+    "quiz": 38,
+    "sources": 71
+  },
+  "sources": {
+    "sp_mini5": [
+      "DJI Mini 5 Pro – Specs",
+      "https://www.dji.com/se/mini-5-pro/specs?set_region=SE"
+    ],
+    "sp_mini4": [
+      "DJI Mini 4 Pro – Specs",
+      "https://www.dji.com/mini-4-pro/specs?pbc=mF6h4ZTt"
+    ],
+    "sp_mini3": [
+      "DJI Mini 3 – Specs",
+      "https://www.dji.com/mini-3/specs"
+    ],
+    "sp_mini2se": [
+      "DJI Mini 4K / Mini 2 SE – Specs",
+      "https://www.dji.com/mini-2-se/specs"
+    ],
+    "sp_air3": [
+      "DJI Air 3 – Specs",
+      "https://www.dji.com/air-3/specs"
+    ],
+    "sp_air3s": [
+      "DJI Air 3S – Specs",
+      "https://www.dji.com/air-3s/specs?set_region=US"
+    ],
+    "sp_air2s": [
+      "DJI Air 2S – Specs",
+      "https://www.dji.com/air-2s/specs"
+    ],
+    "sp_mavic4": [
+      "DJI Mavic 4 Pro – Specs",
+      "https://www.dji.com/au/mavic-4-pro/specs"
+    ],
+    "sp_mavic3cmp": [
+      "DJI Mavic 3 series – Camera comparison",
+      "https://ent-store.dji.com/content/mavic-3-pro-vs-mavic-3-vs-mavic-3-classic?from=store_homepage"
+    ],
+    "sp_mavic3classic": [
+      "DJI Mavic 3 Classic – Specs",
+      "https://www.dji.com/mavic-3-classic/specs"
+    ],
+    "sp_neo": [
+      "DJI Neo – Specs",
+      "https://www.dji.com/neo/specs"
+    ],
+    "sp_flip": [
+      "DJI Flip – Specs",
+      "https://www.dji.com/au/flip/specs"
+    ],
+    "sp_avata2": [
+      "DJI Avata 2 – Specs",
+      "https://www.dji.com/avata-2/specs"
+    ],
+    "sp_pot_cmp": [
+      "Potensic – Compare Drone Models",
+      "https://store.potensic.com/pages/compare-drone-models"
+    ],
+    "sp_pot_old": [
+      "Potensic – Compare ATOM and ATOM SE",
+      "https://store.potensic.com/pages/which-drone-is-best-for-you"
+    ],
+    "sp_atom3": [
+      "Potensic ATOM 3 – Specs",
+      "https://www.potensic.com/atom-3-specs.html"
+    ],
+    "sp_hover": [
+      "HOVERAir – Product comparison",
+      "https://support.hoverair.com/hc/en-us/articles/44558370815257-Which-HOVERAir-Is-Right-for-You-Comparing-the-X1-Smart-X1-X1-PRO-PROMAX-AQUA-VERSA"
+    ],
+    "sp_tello": [
+      "Ryze Tello – Specs",
+      "https://www.ryzerobotics.com/tello/specs"
+    ]
+  },
+  "verified_profiles": [
+    {
+      "record_id": "C1",
+      "name": "DJI Mini 5 Pro",
+      "verified_fields": 6
+    },
+    {
+      "record_id": "C2",
+      "name": "DJI Mini 4 Pro",
+      "verified_fields": 7
+    },
+    {
+      "record_id": "C3",
+      "name": "DJI Mini 3",
+      "verified_fields": 6
+    },
+    {
+      "record_id": "C5",
+      "name": "DJI Mini 4K",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C6",
+      "name": "DJI Mini 2 SE",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C12",
+      "name": "DJI Air 3S",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C13",
+      "name": "DJI Air 3",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C14",
+      "name": "DJI Air 2S",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C16",
+      "name": "DJI Mavic 4 Pro",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C17",
+      "name": "DJI Mavic 3 Pro",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C18",
+      "name": "DJI Mavic 3 Classic",
+      "verified_fields": 9
+    },
+    {
+      "record_id": "C19",
+      "name": "DJI Mavic 3",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C22",
+      "name": "DJI Neo",
+      "verified_fields": 6
+    },
+    {
+      "record_id": "C24",
+      "name": "DJI Flip",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C25",
+      "name": "DJI Avata 2",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C30",
+      "name": "Potensic ATOM 2",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C31",
+      "name": "Potensic ATOM",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C32",
+      "name": "Potensic ATOM SE",
+      "verified_fields": 5
+    },
+    {
+      "record_id": "C33",
+      "name": "Potensic ATOM LT",
+      "verified_fields": 4
+    },
+    {
+      "record_id": "C104",
+      "name": "HOVERAir X1 Smart",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C105",
+      "name": "HOVERAir X1",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C106",
+      "name": "HOVERAir X1 PRO",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C107",
+      "name": "HOVERAir X1 PROMAX",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C108",
+      "name": "HOVERAir AQUA",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C109",
+      "name": "HOVERAir VERSA",
+      "verified_fields": 2
+    },
+    {
+      "record_id": "C113",
+      "name": "Ryze Tello",
+      "verified_fields": 6
+    },
+    {
+      "record_id": "C114",
+      "name": "Potensic ATOM 3",
+      "verified_fields": 7
+    }
+  ],
+  "checks": [
+    {
+      "name": "script_found",
+      "pass": true
+    },
+    {
+      "name": "civil_records_preserved",
+      "pass": true
+    },
+    {
+      "name": "historical_records_preserved",
+      "pass": true
+    },
+    {
+      "name": "unique_record_ids",
+      "pass": true
+    },
+    {
+      "name": "all_record_sources",
+      "pass": true
+    },
+    {
+      "name": "asset_count",
+      "pass": true
+    },
+    {
+      "name": "unique_asset_ids",
+      "pass": true
+    },
+    {
+      "name": "asset_metadata",
+      "pass": true
+    },
+    {
+      "name": "asset_scope",
+      "pass": true
+    },
+    {
+      "name": "no_false_product_photos",
+      "pass": true
+    },
+    {
+      "name": "asset_parts",
+      "pass": true
+    },
+    {
+      "name": "all_parts_have_diagram",
+      "pass": true
+    },
+    {
+      "name": "svg_safe",
+      "pass": true
+    },
+    {
+      "name": "offline_no_external_scripts",
+      "pass": true
+    },
+    {
+      "name": "offline_no_fetch",
+      "pass": true
+    },
+    {
+      "name": "csp_images_local",
+      "pass": true
+    },
+    {
+      "name": "quiz_key_valid",
+      "pass": true
+    },
+    {
+      "name": "quiz_count",
+      "pass": true
+    },
+    {
+      "name": "lesson_count",
+      "pass": true
+    },
+    {
+      "name": "history_count",
+      "pass": true
+    },
+    {
+      "name": "history_unique_ids",
+      "pass": true
+    },
+    {
+      "name": "history_source_integrity",
+      "pass": true
+    },
+    {
+      "name": "history_date_precision",
+      "pass": true
+    },
+    {
+      "name": "history_chronology",
+      "pass": true
+    },
+    {
+      "name": "history_publication_unknown_allowed",
+      "pass": true
+    },
+    {
+      "name": "history_distinct_dates",
+      "pass": true
+    },
+    {
+      "name": "history_civil_links",
+      "pass": true
+    },
+    {
+      "name": "history_scope",
+      "pass": true
+    },
+    {
+      "name": "spec_every_civil",
+      "pass": true
+    },
+    {
+      "name": "spec_no_military",
+      "pass": true
+    },
+    {
+      "name": "spec_fields",
+      "pass": true
+    },
+    {
+      "name": "spec_unknown_integrity",
+      "pass": true
+    },
+    {
+      "name": "spec_verified_profile_count",
+      "pass": true
+    },
+    {
+      "name": "spec_verified_field_count",
+      "pass": true
+    },
+    {
+      "name": "spec_unknown_not_guessed",
+      "pass": true
+    },
+    {
+      "name": "spec_video_modes_separated",
+      "pass": true
+    },
+    {
+      "name": "3d_templates",
+      "pass": true
+    },
+    {
+      "name": "3d_educational_only",
+      "pass": true
+    },
+    {
+      "name": "script_compiles_and_boots",
+      "pass": true
+    },
+    {
+      "name": "initial_catalog",
+      "pass": true
+    },
+    {
+      "name": "nav_count",
+      "pass": true
+    },
+    {
+      "name": "tab_Dân sự",
+      "pass": true
+    },
+    {
+      "name": "tab_Thông số",
+      "pass": true
+    },
+    {
+      "name": "tab_Quân sự",
+      "pass": true
+    },
+    {
+      "name": "tab_Lịch sử",
+      "pass": true
+    },
+    {
+      "name": "tab_Cấu tạo",
+      "pass": true
+    },
+    {
+      "name": "tab_Mô hình 3D",
+      "pass": true
+    },
+    {
+      "name": "tab_Thư viện ảnh",
+      "pass": true
+    },
+    {
+      "name": "tab_Bài học",
+      "pass": true
+    },
+    {
+      "name": "tab_Từ điển",
+      "pass": true
+    },
+    {
+      "name": "tab_Bản quyền ảnh",
+      "pass": true
+    },
+    {
+      "name": "tab_Chất lượng dữ liệu",
+      "pass": true
+    },
+    {
+      "name": "tab_Kiểm tra",
+      "pass": true
+    },
+    {
+      "name": "tab_Nguồn",
+      "pass": true
+    },
+    {
+      "name": "gallery_12_images",
+      "pass": true
+    },
+    {
+      "name": "gallery_source_data",
+      "pass": true
+    },
+    {
+      "name": "gallery_accent_filter",
+      "pass": true
+    },
+    {
+      "name": "gallery_empty",
+      "pass": true
+    },
+    {
+      "name": "gallery_category",
+      "pass": true
+    },
+    {
+      "name": "gallery_detail",
+      "pass": true
+    },
+    {
+      "name": "gallery_return",
+      "pass": true
+    },
+    {
+      "name": "anatomy_related",
+      "pass": true
+    },
+    {
+      "name": "quiz_perfect_ui",
+      "pass": true
+    },
+    {
+      "name": "history_initial",
+      "pass": true
+    },
+    {
+      "name": "history_accent_search",
+      "pass": true
+    },
+    {
+      "name": "history_year_filter",
+      "pass": true
+    },
+    {
+      "name": "history_category_filter",
+      "pass": true
+    },
+    {
+      "name": "history_reverse_order",
+      "pass": true
+    },
+    {
+      "name": "history_empty",
+      "pass": true
+    },
+    {
+      "name": "history_detail_source",
+      "pass": true
+    },
+    {
+      "name": "history_product_link",
+      "pass": true
+    },
+    {
+      "name": "history_unknown_publication",
+      "pass": true
+    },
+    {
+      "name": "history_return",
+      "pass": true
+    },
+    {
+      "name": "history_search_order",
+      "pass": true
+    },
+    {
+      "name": "spec_initial",
+      "pass": true
+    },
+    {
+      "name": "spec_verified_filter",
+      "pass": true
+    },
+    {
+      "name": "spec_pending_filter",
+      "pass": true
+    },
+    {
+      "name": "spec_search",
+      "pass": true
+    },
+    {
+      "name": "spec_detail",
+      "pass": true
+    },
+    {
+      "name": "3d_projection",
+      "pass": true
+    },
+    {
+      "name": "3d_rotate",
+      "pass": true
+    },
+    {
+      "name": "3d_explode",
+      "pass": true
+    },
+    {
+      "name": "3d_detach",
+      "pass": true
+    },
+    {
+      "name": "3d_no_double_detach",
+      "pass": true
+    },
+    {
+      "name": "3d_isolation",
+      "pass": true
+    },
+    {
+      "name": "3d_reattach",
+      "pass": true
+    },
+    {
+      "name": "3d_reset_assembly",
+      "pass": true
+    },
+    {
+      "name": "3d_reset_view",
+      "pass": true
+    },
+    {
+      "name": "3d_template_change",
+      "pass": true
+    },
+    {
+      "name": "3d_all_parts_present",
+      "pass": true
+    },
+    {
+      "name": "3d_stable_sort",
+      "pass": true
+    },
+    {
+      "name": "catalog_search",
+      "pass": true
+    },
+    {
+      "name": "domain_separation",
+      "pass": true
+    },
+    {
+      "name": "grade_blank",
+      "pass": true
+    }
+  ],
+  "test_environment": "V8 executed the committed regression function with a synthetic DOM; not real browser/device.",
+  "test_command": "node UAV_ACADEMY/tests/check.mjs",
+  "limitations": [
+    "Thông số được nhập theo nguồn hãng đối với các trường đã đọc; không phải đo kiểm, không phải đầy đủ mọi thuộc tính của mọi sản phẩm.",
+    "Các hồ sơ chưa có thông số giữ null. Hồ sơ quân sự không có bảng thông số kỹ thuật hoặc mô hình tháo lắp.",
+    "Hai mẫu 3D là hình học khái niệm nguyên bản, không phải CAD/model chính xác của hãng, không hướng dẫn tháo lắp thực tế, không có dữ liệu kích thước linh kiện hoặc đấu nối.",
+    "Chưa tích hợp ảnh thật, video hoặc nghiệm thu trình duyệt thật/macOS; kiểm thử DOM mô phỏng. Giữ nguyên dữ liệu V0.6."
+  ]
+}
