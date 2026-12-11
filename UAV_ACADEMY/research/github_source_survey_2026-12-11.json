@@ -1,0 +1,801 @@
+{
+  "project": "UNMANNED SYSTEMS ACADEMY",
+  "date": "2026-12-11",
+  "base_version": "0.14",
+  "purpose": "Khảo sát mã nguồn cho bách khoa phương tiện không người lái dân sự, lịch sử quốc phòng và giáo dục phòng thủ dân sự; tập trung quản trị dữ liệu, học liệu và an toàn cộng đồng.",
+  "counts": {
+    "repository_queries": 44,
+    "repository_hits": 94,
+    "failed_queries": 1,
+    "file_queries": 6,
+    "file_hits": 18,
+    "readme_and_license_reviewed": 6,
+    "search_only_leads": 33,
+    "curated_repositories": 39,
+    "imported": 0
+  },
+  "queries": [
+    {
+      "query": "\"drone\" \"catalog\" in:name,description",
+      "returned": 6,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"drone\" \"encyclopedia\"",
+      "returned": 5,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"robot\" \"encyclopedia\"",
+      "returned": 6,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"robot\" \"product catalog\"",
+      "returned": 6,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"ocean literacy\" education",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"ocean\" \"educational\" museum",
+      "returned": 0,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"aviation history\" museum",
+      "returned": 5,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"military history\" museum",
+      "returned": 2,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"disaster preparedness\" education",
+      "returned": 6,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"emergency preparedness\" offline",
+      "returned": 6,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"3d\" \"museum\" \"open access\"",
+      "returned": 6,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"interactive learning\" quiz offline",
+      "returned": 5,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:frictionlessdata/frictionless-py",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:json-schema-org/json-schema-spec",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:sqlite/sqlite",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:sql-js/sql.js",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:nextapps-de/flexsearch",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:krisk/Fuse",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:google/model-viewer",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:mrdoob/three.js",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:KhronosGroup/glTF-Sample-Assets",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:Smithsonian/smithsonian-openaccess",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:kiwix/kiwix-js",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:learningequality/kolibri",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:h5p/h5p-php-library",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:exelearning/exelearning",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:videojs/video.js",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:microsoft/playwright",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:ajv-validator/ajv",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:ggml-org/llama.cpp",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:ollama/ollama",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:IIIF/mirador",
+      "returned": 0,
+      "status": "failed",
+      "error": "HTTP 422"
+    },
+    {
+      "query": "\"drone\" \"STEM\" curriculum",
+      "returned": 0,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"robotics\" \"STEM\" curriculum",
+      "returned": 4,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"ocean science\" education",
+      "returned": 3,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"underwater\" \"ocean science\" education",
+      "returned": 0,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"giáo dục\" \"robot\"",
+      "returned": 4,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "\"emergency preparedness\" checklist",
+      "returned": 4,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:ProjectMirador/mirador",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:openseadragon/openseadragon",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:h5p/h5p-interactive-video",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:h5p/h5p-question-set",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:openrefine/openrefine",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    },
+    {
+      "query": "repo:dexie/Dexie.js",
+      "returned": 1,
+      "status": "returned",
+      "error": null
+    }
+  ],
+  "verified": [
+    {
+      "repo": "google/model-viewer",
+      "url": "https://github.com/google/model-viewer",
+      "group": "3D",
+      "purpose": "Web component hiển thị mô hình giáo dục, kiểm tra chất lượng dựng hình",
+      "license": "Apache-2.0",
+      "readme": {
+        "url": "https://github.com/google/model-viewer/blob/master/README.md",
+        "blob": "8fa28b8d583ce4edf2b3e5c3b116abebbee6c2d8"
+      },
+      "license_evidence": {
+        "url": "https://github.com/google/model-viewer/blob/master/LICENSE",
+        "blob": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      "file_matches": [
+        {
+          "path": "packages/model-viewer-effects/src/effect-composer.ts",
+          "url": "https://github.com/google/model-viewer/blob/13c3c9821c9f97b1901ed2956f4e16b9f2477dbc/packages/model-viewer-effects/src/effect-composer.ts",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "packages/model-viewer/src/model-viewer-base.ts",
+          "url": "https://github.com/google/model-viewer/blob/13c3c9821c9f97b1901ed2956f4e16b9f2477dbc/packages/model-viewer/src/model-viewer-base.ts",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "packages/model-viewer/src/features/ar.ts",
+          "url": "https://github.com/google/model-viewer/blob/13c3c9821c9f97b1901ed2956f4e16b9f2477dbc/packages/model-viewer/src/features/ar.ts",
+          "review_status": "search_match_only"
+        }
+      ],
+      "status": "readme_and_root_license_checked",
+      "integrated": false
+    },
+    {
+      "repo": "krisk/Fuse",
+      "url": "https://github.com/krisk/Fuse",
+      "group": "Search",
+      "purpose": "Tìm kiếm gần đúng cho danh mục dân sự và học liệu",
+      "license": "Apache-2.0",
+      "readme": {
+        "url": "https://github.com/krisk/Fuse/blob/main/README.md",
+        "blob": "54e206f669c6aa329bb760a6101afa36d895b8ea"
+      },
+      "license_evidence": {
+        "url": "https://github.com/krisk/Fuse/blob/main/LICENSE",
+        "blob": "453d70be27f6e2122216371027ef21b1ad723ed3"
+      },
+      "file_matches": [
+        {
+          "path": "src/search/extended/matchers.ts",
+          "url": "https://github.com/krisk/Fuse/blob/b7590957d868fcd68634b3546b893ae1633a49b1/src/search/extended/matchers.ts",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "docs/fuzzy-search.md",
+          "url": "https://github.com/krisk/Fuse/blob/b7590957d868fcd68634b3546b893ae1633a49b1/docs/fuzzy-search.md",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "docs/articles/how-fuzzy-search-works.md",
+          "url": "https://github.com/krisk/Fuse/blob/b7590957d868fcd68634b3546b893ae1633a49b1/docs/articles/how-fuzzy-search-works.md",
+          "review_status": "search_match_only"
+        }
+      ],
+      "status": "readme_and_root_license_checked",
+      "integrated": false
+    },
+    {
+      "repo": "sql-js/sql.js",
+      "url": "https://github.com/sql-js/sql.js",
+      "group": "Data",
+      "purpose": "SQLite trong trình duyệt; cần thiết kế lưu bền vững và sao lưu",
+      "license": "MIT",
+      "readme": {
+        "url": "https://github.com/sql-js/sql.js/blob/master/README.md",
+        "blob": "72f9e8df515fc1e4a818b86ab23bf72356e55238"
+      },
+      "license_evidence": {
+        "url": "https://github.com/sql-js/sql.js/blob/master/LICENSE",
+        "blob": "d5c3c98341738da8ae57423fd52e7d4b9dd9ba4c"
+      },
+      "file_matches": [
+        {
+          "path": "src/api.js",
+          "url": "https://github.com/sql-js/sql.js/blob/848ebd0a420191143abb45feba5cae2f8043d96a/src/api.js",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "README.md",
+          "url": "https://github.com/sql-js/sql.js/blob/848ebd0a420191143abb45feba5cae2f8043d96a/README.md",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "src/worker.js",
+          "url": "https://github.com/sql-js/sql.js/blob/848ebd0a420191143abb45feba5cae2f8043d96a/src/worker.js",
+          "review_status": "search_match_only"
+        }
+      ],
+      "status": "readme_and_root_license_checked",
+      "integrated": false
+    },
+    {
+      "repo": "learningequality/kolibri",
+      "url": "https://github.com/learningequality/kolibri",
+      "group": "Learning",
+      "purpose": "Tham khảo quản lý và nhập gói học liệu offline",
+      "license": "MIT",
+      "readme": {
+        "url": "https://github.com/learningequality/kolibri/blob/develop/README.md",
+        "blob": "5371f5182b5c47450509e7a58e2ca1f1e5772787"
+      },
+      "license_evidence": {
+        "url": "https://github.com/learningequality/kolibri/blob/develop/LICENSE",
+        "blob": "6506702f35f36c815395fb668e78dabb6c15ef54"
+      },
+      "file_matches": [
+        {
+          "path": "integration_testing/features/super-admin/device/super-admin-import-new-content-channel-with-token.feature",
+          "url": "https://github.com/learningequality/kolibri/blob/77216541556871abe504720ba509913e42503959/integration_testing/features/super-admin/device/super-admin-import-new-content-channel-with-token.feature",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "integration_testing/features/super-admin/device/super-admin-import-new-content-channel-from-studio.feature",
+          "url": "https://github.com/learningequality/kolibri/blob/77216541556871abe504720ba509913e42503959/integration_testing/features/super-admin/device/super-admin-import-new-content-channel-from-studio.feature",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "integration_testing/features/super-admin/device/super-admin-import-new-content-channel-from-local-drive.feature",
+          "url": "https://github.com/learningequality/kolibri/blob/77216541556871abe504720ba509913e42503959/integration_testing/features/super-admin/device/super-admin-import-new-content-channel-from-local-drive.feature",
+          "review_status": "search_match_only"
+        }
+      ],
+      "status": "readme_and_root_license_checked",
+      "integrated": false
+    },
+    {
+      "repo": "ajv-validator/ajv",
+      "url": "https://github.com/ajv-validator/ajv",
+      "group": "Data",
+      "purpose": "Kiểm tra cấu trúc và trường bắt buộc của hồ sơ",
+      "license": "MIT",
+      "readme": {
+        "url": "https://github.com/ajv-validator/ajv/blob/master/README.md",
+        "blob": "d0c4c08a5bd5ac198a84298da09d3e76a7684322"
+      },
+      "license_evidence": {
+        "url": "https://github.com/ajv-validator/ajv/blob/master/LICENSE",
+        "blob": "139162ad2c389a18d3d66e159a2821b2e40087fc"
+      },
+      "file_matches": [
+        {
+          "path": "lib/standalone/instance.ts",
+          "url": "https://github.com/ajv-validator/ajv/blob/f177fe323420ccb23e1a79445fd470cbf80aee7c/lib/standalone/instance.ts",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "lib/core.ts",
+          "url": "https://github.com/ajv-validator/ajv/blob/f177fe323420ccb23e1a79445fd470cbf80aee7c/lib/core.ts",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "spec/issues/955_removeAdditional_custom_keywords.spec.ts",
+          "url": "https://github.com/ajv-validator/ajv/blob/f177fe323420ccb23e1a79445fd470cbf80aee7c/spec/issues/955_removeAdditional_custom_keywords.spec.ts",
+          "review_status": "search_match_only"
+        }
+      ],
+      "status": "readme_and_root_license_checked",
+      "integrated": false
+    },
+    {
+      "repo": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "group": "QA",
+      "purpose": "Kiểm thử giao diện thật trên Chromium, Firefox và WebKit",
+      "license": "Apache-2.0",
+      "readme": {
+        "url": "https://github.com/microsoft/playwright/blob/main/README.md",
+        "blob": "db5e7ac20e9566f378e469d9dfb71392ad5564b9"
+      },
+      "license_evidence": {
+        "url": "https://github.com/microsoft/playwright/blob/main/LICENSE",
+        "blob": "df112373eb2e23e459bf93ec412be1764dc5a38b"
+      },
+      "file_matches": [
+        {
+          "path": "docs/src/test-cli-js.md",
+          "url": "https://github.com/microsoft/playwright/blob/010c0b19313297d37a37c7e5905677c8a844c962/docs/src/test-cli-js.md",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "docs/src/test-agents-js.md",
+          "url": "https://github.com/microsoft/playwright/blob/010c0b19313297d37a37c7e5905677c8a844c962/docs/src/test-agents-js.md",
+          "review_status": "search_match_only"
+        },
+        {
+          "path": "docs/src/test-ui-mode-js.md",
+          "url": "https://github.com/microsoft/playwright/blob/010c0b19313297d37a37c7e5905677c8a844c962/docs/src/test-ui-mode-js.md",
+          "review_status": "search_match_only"
+        }
+      ],
+      "status": "readme_and_root_license_checked",
+      "integrated": false
+    }
+  ],
+  "leads": [
+    {
+      "repo": "frictionlessdata/frictionless-py",
+      "group": "Data",
+      "purpose": "Kiểm tra gói dữ liệu",
+      "url": "https://github.com/frictionlessdata/frictionless-py",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "json-schema-org/json-schema-spec",
+      "group": "Data",
+      "purpose": "Chuẩn schema",
+      "url": "https://github.com/json-schema-org/json-schema-spec",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "sqlite/sqlite",
+      "group": "Data",
+      "purpose": "Cơ sở dữ liệu nhúng",
+      "url": "https://github.com/sqlite/sqlite",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "nextapps-de/flexsearch",
+      "group": "Search",
+      "purpose": "Tìm kiếm toàn văn",
+      "url": "https://github.com/nextapps-de/flexsearch",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "mrdoob/three.js",
+      "group": "3D",
+      "purpose": "Dựng hình giáo dục",
+      "url": "https://github.com/mrdoob/three.js",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "KhronosGroup/glTF-Sample-Assets",
+      "group": "3D",
+      "purpose": "Tài nguyên mẫu; kiểm tra từng giấy phép",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "Smithsonian/smithsonian-openaccess",
+      "group": "Media",
+      "purpose": "Dữ liệu bảo tàng",
+      "url": "https://github.com/Smithsonian/smithsonian-openaccess",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "kiwix/kiwix-js",
+      "group": "Offline",
+      "purpose": "Đọc học liệu offline",
+      "url": "https://github.com/kiwix/kiwix-js",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "h5p/h5p-php-library",
+      "group": "Learning",
+      "purpose": "Học liệu tương tác",
+      "url": "https://github.com/h5p/h5p-php-library",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "exelearning/exelearning",
+      "group": "Learning",
+      "purpose": "Soạn giáo trình",
+      "url": "https://github.com/exelearning/exelearning",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "videojs/video.js",
+      "group": "Media",
+      "purpose": "Trình phát video có quyền sử dụng",
+      "url": "https://github.com/videojs/video.js",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "ggml-org/llama.cpp",
+      "group": "AI",
+      "purpose": "Hỏi đáp offline trên tài liệu đã duyệt",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "ollama/ollama",
+      "group": "AI",
+      "purpose": "Mô hình ngôn ngữ cục bộ",
+      "url": "https://github.com/ollama/ollama",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "ProjectMirador/mirador",
+      "group": "Media",
+      "purpose": "Trình xem bộ sưu tập",
+      "url": "https://github.com/ProjectMirador/mirador",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "openseadragon/openseadragon",
+      "group": "Media",
+      "purpose": "Xem ảnh độ phân giải cao",
+      "url": "https://github.com/openseadragon/openseadragon",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "h5p/h5p-interactive-video",
+      "group": "Learning",
+      "purpose": "Video tương tác",
+      "url": "https://github.com/h5p/h5p-interactive-video",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "h5p/h5p-question-set",
+      "group": "Learning",
+      "purpose": "Bộ câu hỏi",
+      "url": "https://github.com/h5p/h5p-question-set",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "OpenRefine/OpenRefine",
+      "group": "Data",
+      "purpose": "Làm sạch dữ liệu",
+      "url": "https://github.com/OpenRefine/OpenRefine",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "dexie/Dexie.js",
+      "group": "Offline",
+      "purpose": "Lưu dữ liệu trình duyệt",
+      "url": "https://github.com/dexie/Dexie.js",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "basicxman/Vex-Robotics-Product-Catalogue",
+      "group": "UGV",
+      "purpose": "Tham khảo bố cục danh mục giáo dục",
+      "url": "https://github.com/basicxman/Vex-Robotics-Product-Catalogue",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "highlightz/robots-compare",
+      "group": "UGV",
+      "purpose": "Tham khảo tổ chức hồ sơ dân sự",
+      "url": "https://github.com/highlightz/robots-compare",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "ek77428dogggg/robot-encyclopedia",
+      "group": "UGV",
+      "purpose": "Ứng viên bách khoa; chưa duyệt nội dung",
+      "url": "https://github.com/ek77428dogggg/robot-encyclopedia",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "roberttwomey/ucsd-creative-robotics",
+      "group": "UGV",
+      "purpose": "Học liệu giáo dục; chỉ xem xét nội dung an toàn",
+      "url": "https://github.com/roberttwomey/ucsd-creative-robotics",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "shaundolk/ocean-drifter-lessons",
+      "group": "USV",
+      "purpose": "Giáo dục khoa học biển",
+      "url": "https://github.com/shaundolk/ocean-drifter-lessons",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "adatechie-cyber/Fostering-ocean-literacy-through-informal-marine-education-programs",
+      "group": "USV",
+      "purpose": "Giáo dục hiểu biết đại dương",
+      "url": "https://github.com/adatechie-cyber/Fostering-ocean-literacy-through-informal-marine-education-programs",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "tuanln/robot-edu-vn",
+      "group": "VN",
+      "purpose": "Ứng viên học liệu tiếng Việt",
+      "url": "https://github.com/tuanln/robot-edu-vn",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "ychanya/turbulenceStudio_londonAviationMuseum",
+      "group": "History",
+      "purpose": "Bố cục bảo tàng hàng không",
+      "url": "https://github.com/ychanya/turbulenceStudio_londonAviationMuseum",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "prasanthsasikumar/The-Museum-of-Flight-AR-Experience",
+      "group": "History",
+      "purpose": "Trải nghiệm bảo tàng",
+      "url": "https://github.com/prasanthsasikumar/The-Museum-of-Flight-AR-Experience",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "Aj2280/Disaster-Preparedness-and-Response-Education-System-",
+      "group": "Safety",
+      "purpose": "Tham khảo giao diện giáo dục an toàn",
+      "url": "https://github.com/Aj2280/Disaster-Preparedness-and-Response-Education-System-",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "s7xoffl/Disaster-Preparedness-Education-System",
+      "group": "Safety",
+      "purpose": "Tham khảo giáo trình ứng phó",
+      "url": "https://github.com/s7xoffl/Disaster-Preparedness-Education-System",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "karimogit/Emergency-Preparedness-Checklist",
+      "group": "Safety",
+      "purpose": "Tham khảo checklist",
+      "url": "https://github.com/karimogit/Emergency-Preparedness-Checklist",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "jacobramirezsf/open-collections",
+      "group": "Media",
+      "purpose": "Bộ sưu tập số",
+      "url": "https://github.com/jacobramirezsf/open-collections",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    },
+    {
+      "repo": "dcc-mcp/dcc-asset-smithsonian3d",
+      "group": "Media",
+      "purpose": "Ứng viên tài nguyên bảo tàng 3D",
+      "url": "https://github.com/dcc-mcp/dcc-asset-smithsonian3d",
+      "status": "search_hit_only",
+      "license": null,
+      "integrated": false
+    }
+  ],
+  "limitations": [
+    "Tìm kiếm có giới hạn số kết quả mỗi truy vấn; không phải toàn bộ GitHub. Một lô truy vấn bổ sung bị giới hạn công cụ, không tính vào số hoàn thành.",
+    "Tệp README và LICENSE gốc đã đọc cho 6 kho; 18 kết quả tìm tệp chưa được đọc đầy đủ. Giấy phép thư viện không mặc nhiên áp dụng cho ảnh, mô hình, video, dữ liệu hoặc phụ thuộc.",
+    "Chưa tải, build, tích hợp hoặc kiểm thử mã bên thứ ba. Chưa phê duyệt nội dung học liệu của các kho ứng viên.",
+    "Không thu thập mã điều khiển vũ khí, mã tác chiến, nhận diện mục tiêu hoặc dữ liệu hoạt động của phương tiện quân sự."
+  ],
+  "next_steps": [
+    "Xác minh phiên bản và giấy phép khi chốt phụ thuộc",
+    "Thử nghiệm schema Ajv và tìm kiếm Fuse trên dữ liệu dân sự hiện có",
+    "Thử nghiệm sql.js với lưu/khôi phục dữ liệu cục bộ",
+    "Kiểm thử giao diện bằng Playwright",
+    "Đánh giá gói học liệu offline và tài nguyên 3D có quyền sử dụng"
+  ]
+}
