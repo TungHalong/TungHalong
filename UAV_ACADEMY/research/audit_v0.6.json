@@ -1,0 +1,637 @@
+{
+  "version": "0.6.0",
+  "date": "2026-12-11",
+  "app_commit": "79b0c55ca730ddc6f7fb7ca2ac914211e067cf33",
+  "test_commit": "9632fcceb798274d7deffd1cf2b213506b394851",
+  "counts": {
+    "records": 135,
+    "civil": 130,
+    "military": 5,
+    "history": 15,
+    "history_categories": 6,
+    "history_civil_links": 2,
+    "lessons": 18,
+    "quiz": 35,
+    "diagrams": 12,
+    "sources": 53,
+    "photos": 0
+  },
+  "history": [
+    {
+      "id": "H01",
+      "event_date": "1995",
+      "precision": "year",
+      "category": "Khoa học",
+      "title": "Pathfinder và năng lượng mặt trời",
+      "summary": "NASA ghi nhận Pathfinder thực hiện chuyến bay nghiên cứu bằng năng lượng mặt trời. Mốc này minh họa một hướng phát triển hàng không phục vụ khoa học môi trường.",
+      "source_id": "hist_pathfinder",
+      "published_on": "2009-11-13",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "năng lượng mặt trời",
+        "nghiên cứu"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H02",
+      "event_date": "1997",
+      "precision": "year",
+      "category": "Khoa học",
+      "title": "Pathfinder phục vụ nghiên cứu khoa học",
+      "summary": "Pathfinder được sử dụng trong các chuyến bay nghiên cứu khoa học tại Hawaii. Tài liệu lịch sử của NASA ghi nhận vai trò của máy bay không người lái trong thu thập thông tin về môi trường.",
+      "source_id": "hist_solar",
+      "published_on": null,
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "môi trường",
+        "nghiên cứu"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H03",
+      "event_date": "1998-08-06",
+      "precision": "day",
+      "category": "Khoa học",
+      "title": "Pathfinder-Plus",
+      "summary": "Thế hệ Pathfinder-Plus đánh dấu bước phát triển tiếp theo của chương trình máy bay nghiên cứu sử dụng năng lượng mặt trời.",
+      "source_id": "hist_solar",
+      "published_on": null,
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "năng lượng mặt trời"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H04",
+      "event_date": "2001",
+      "precision": "year",
+      "category": "Khoa học",
+      "title": "Helios và nghiên cứu hàng không",
+      "summary": "NASA ghi nhận Helios đạt một cột mốc hàng không sử dụng năng lượng mặt trời. Đây là sự tiếp nối của chương trình Pathfinder-Plus.",
+      "source_id": "hist_solar",
+      "published_on": null,
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "năng lượng mặt trời"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H05",
+      "event_date": "2007-10-24",
+      "precision": "day",
+      "category": "Cộng đồng",
+      "title": "Hình ảnh hỗ trợ chữa cháy rừng",
+      "summary": "NASA công bố tư liệu về việc sử dụng hình ảnh thu từ máy bay không người lái nhằm hỗ trợ cơ quan chữa cháy. Bài học là vai trò của thông tin trong ứng phó thiên tai.",
+      "source_id": "hist_ikhana",
+      "published_on": "2007-10-24",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "thiên tai",
+        "cứu hộ"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H06",
+      "event_date": "2013-01-07",
+      "precision": "day",
+      "category": "Flycam dân sự",
+      "title": "DJI giới thiệu Phantom",
+      "summary": "Thông báo của DJI về Phantom dành cho người tiêu dùng là một dấu mốc phổ cập flycam thương mại. Đây là mốc giới thiệu dòng Phantom, không phải năm ra mắt của mọi biến thể Phantom.",
+      "source_id": "hist_phantom",
+      "published_on": "2013-01-07",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "DJI",
+        "Phantom"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H07",
+      "event_date": "2015-08",
+      "precision": "month",
+      "category": "An toàn hàng không",
+      "title": "Nghiên cứu quản lý giao thông UAV",
+      "summary": "NASA hoàn thành giai đoạn đầu của nghiên cứu UTM, hướng tới tích hợp tàu bay không người lái an toàn vào hệ thống hàng không. Đây là mốc nghiên cứu, không phải quy định pháp lý.",
+      "source_id": "hist_utm",
+      "published_on": null,
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "UTM",
+        "an toàn"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H08",
+      "event_date": "2016-06",
+      "precision": "month",
+      "category": "An toàn hàng không",
+      "title": "Quy định hàng không dân sự Hoa Kỳ",
+      "summary": "FAA công bố quy định đối với hệ thống tàu bay không người lái dân sự cỡ nhỏ. Đây chỉ là mốc lịch sử quản lý tại Hoa Kỳ, không áp dụng thay cho quy định Việt Nam.",
+      "source_id": "hist_faa",
+      "published_on": null,
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "FAA",
+        "Hoa Kỳ",
+        "pháp luật"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H09",
+      "event_date": "2016-09-27",
+      "precision": "day",
+      "category": "Flycam dân sự",
+      "title": "Giới thiệu DJI Mavic Pro",
+      "summary": "DJI giới thiệu mẫu flycam tiêu dùng có thiết kế gập, hướng tới nhu cầu sáng tạo hình ảnh cá nhân. Ngày sự kiện khác với ngày đăng thông báo.",
+      "source_id": "hist_mavic",
+      "published_on": "2016-09-28",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [
+        "C46"
+      ],
+      "tags": [
+        "DJI",
+        "Mavic Pro"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H10",
+      "event_date": "2016-10-14",
+      "precision": "day",
+      "category": "Cộng đồng",
+      "title": "Vận chuyển y tế tại Rwanda",
+      "summary": "Rwanda khởi động dịch vụ UAV vận chuyển sản phẩm máu phục vụ chăm sóc sức khỏe. Mốc này minh họa ứng dụng công nghệ vì lợi ích cộng đồng.",
+      "source_id": "hist_gavi",
+      "published_on": "2016-10-14",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "Rwanda",
+        "y tế"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H11",
+      "event_date": "2018-01-08",
+      "precision": "day",
+      "category": "Giáo dục STEM",
+      "title": "Công bố Ryze Tello tại CES",
+      "summary": "Ryze công bố Tello như một sản phẩm kết hợp học tập và giải trí. Ngày thông báo 8/1, ngày ra mắt được hãng nêu là 9/1; hồ sơ này ghi ngày công bố.",
+      "source_id": "hist_tello",
+      "published_on": "2018-01-08",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [
+        "C113"
+      ],
+      "tags": [
+        "Ryze",
+        "Tello",
+        "STEM"
+      ],
+      "kind": "announcement",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H12",
+      "event_date": "2018-11-14",
+      "precision": "day",
+      "category": "Giáo dục STEM",
+      "title": "Công bố Tello EDU",
+      "summary": "Ryze giới thiệu Tello EDU dành cho môi trường giáo dục khoa học và kỹ thuật. Chỉ lưu mốc giáo dục; hồ sơ model riêng chưa được nhập.",
+      "source_id": "hist_telloedu",
+      "published_on": "2018-11-14",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "Ryze",
+        "Tello EDU",
+        "STEM"
+      ],
+      "kind": "announcement",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H13",
+      "event_date": "2019-06-12",
+      "precision": "day",
+      "category": "Cộng đồng",
+      "title": "WHO giới thiệu kinh nghiệm Rwanda",
+      "summary": "WHO đăng bài về đổi mới công nghệ trong dịch vụ máu Rwanda, trong đó đề cập vai trò của UAV. Đây là ngày công bố bài viết, không phải ngày bắt đầu dịch vụ.",
+      "source_id": "hist_who",
+      "published_on": "2019-06-12",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "WHO",
+        "Rwanda",
+        "y tế"
+      ],
+      "kind": "publication",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H14",
+      "event_date": "2021-04-19",
+      "precision": "day",
+      "category": "Khám phá không gian",
+      "title": "Ingenuity bay trên Sao Hỏa",
+      "summary": "NASA xác nhận Ingenuity hoàn thành chuyến bay có động lực và được điều khiển đầu tiên trên một hành tinh khác, mở ra hướng nghiên cứu hàng không ngoài Trái Đất.",
+      "source_id": "hist_mars",
+      "published_on": "2021-04-19",
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "Ingenuity",
+        "Sao Hỏa",
+        "NASA"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    },
+    {
+      "id": "H15",
+      "event_date": "2024-01-18",
+      "precision": "day",
+      "category": "Khám phá không gian",
+      "title": "Chuyến bay cuối của Ingenuity",
+      "summary": "Hồ sơ chương trình NASA ghi nhận ngày bay cuối cùng của Ingenuity. Sự kiện kết thúc một chương trình thử nghiệm hàng không ngoài Trái Đất.",
+      "source_id": "hist_mars_end",
+      "published_on": null,
+      "reviewed_on": "2026-12-11",
+      "related_record_ids": [],
+      "tags": [
+        "Ingenuity",
+        "Sao Hỏa"
+      ],
+      "kind": "event",
+      "scope": "public_education",
+      "source_status": "source_reviewed"
+    }
+  ],
+  "source_registry": {
+    "hist_solar": [
+      "NASA · Pathfinder-Plus vào bộ sưu tập Smithsonian",
+      "https://www.nasa.gov/news-release/pathfinder-plus-solar-aircraft-lands-in-smithsonian/"
+    ],
+    "hist_pathfinder": [
+      "NASA · Pathfinder, ảnh tư liệu nghiên cứu",
+      "https://www.nasa.gov/image-article/pathfinder-flight-over-lakebed/"
+    ],
+    "hist_ikhana": [
+      "NASA · Hình ảnh hỗ trợ chữa cháy rừng năm 2007",
+      "https://www.nasa.gov/image-article/ikhana-captures-thermal-infrared-imagery-aid-firefighters/"
+    ],
+    "hist_phantom": [
+      "DJI · Thông báo giới thiệu Phantom năm 2013",
+      "https://www.dji.com/media-center/announcements/dji-launches-industry-best-easiest-to-fly-quadcopter-for-consumer-use"
+    ],
+    "hist_utm": [
+      "NASA · Lịch sử nghiên cứu quản lý giao thông UAV",
+      "https://www.nasa.gov/centers-and-facilities/ames/what-is-unmanned-aircraft-systems-traffic-management/"
+    ],
+    "hist_faa": [
+      "FAA · Bối cảnh lịch sử các quy định hàng không dân sự Hoa Kỳ",
+      "https://www.faa.gov/uas/commercial_operators/operations_over_people"
+    ],
+    "hist_mavic": [
+      "DJI · Giới thiệu Mavic Pro năm 2016",
+      "https://www.dji.com/pr/newsroom/news/dji-revolutionizes-personal-flight-with-new-mavic-pro-drone"
+    ],
+    "hist_gavi": [
+      "Gavi · Khởi động dịch vụ vận chuyển y tế tại Rwanda",
+      "https://www.gavi.org/news/media-room/rwanda-launches-worlds-first-national-drone-delivery-service-powered-zipline"
+    ],
+    "hist_tello": [
+      "Ryze · Tello tại CES 2018",
+      "https://www.ryzerobotics.com/news/launch_news_page_en"
+    ],
+    "hist_telloedu": [
+      "Ryze · Thông báo Tello EDU",
+      "https://www.ryzerobotics.com//news/announcing-the-programmable-tello-edu-drone-page"
+    ],
+    "hist_who": [
+      "WHO · Công nghệ UAV trong dịch vụ máu Rwanda",
+      "https://www.who.int/news-room/feature-stories/detail/drones-take-rwandas-national-blood-service-to-new-heights"
+    ],
+    "hist_mars": [
+      "NASA · Chuyến bay lịch sử của Ingenuity",
+      "https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/"
+    ],
+    "hist_mars_end": [
+      "NASA Science · Hồ sơ chương trình Ingenuity",
+      "https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/"
+    ]
+  },
+  "checks": [
+    {
+      "name": "script_found",
+      "pass": true
+    },
+    {
+      "name": "civil_records_preserved",
+      "pass": true
+    },
+    {
+      "name": "historical_records_preserved",
+      "pass": true
+    },
+    {
+      "name": "unique_record_ids",
+      "pass": true
+    },
+    {
+      "name": "all_record_sources",
+      "pass": true
+    },
+    {
+      "name": "asset_count",
+      "pass": true
+    },
+    {
+      "name": "unique_asset_ids",
+      "pass": true
+    },
+    {
+      "name": "asset_metadata",
+      "pass": true
+    },
+    {
+      "name": "asset_scope",
+      "pass": true
+    },
+    {
+      "name": "no_false_product_photos",
+      "pass": true
+    },
+    {
+      "name": "asset_parts",
+      "pass": true
+    },
+    {
+      "name": "all_parts_have_diagram",
+      "pass": true
+    },
+    {
+      "name": "svg_safe",
+      "pass": true
+    },
+    {
+      "name": "offline_no_external_scripts",
+      "pass": true
+    },
+    {
+      "name": "offline_no_fetch",
+      "pass": true
+    },
+    {
+      "name": "csp_images_local",
+      "pass": true
+    },
+    {
+      "name": "quiz_key_valid",
+      "pass": true
+    },
+    {
+      "name": "quiz_count",
+      "pass": true
+    },
+    {
+      "name": "lesson_count",
+      "pass": true
+    },
+    {
+      "name": "history_count",
+      "pass": true
+    },
+    {
+      "name": "history_unique_ids",
+      "pass": true
+    },
+    {
+      "name": "history_source_integrity",
+      "pass": true
+    },
+    {
+      "name": "history_date_precision",
+      "pass": true
+    },
+    {
+      "name": "history_chronology",
+      "pass": true
+    },
+    {
+      "name": "history_publication_unknown_allowed",
+      "pass": true
+    },
+    {
+      "name": "history_distinct_dates",
+      "pass": true
+    },
+    {
+      "name": "history_civil_links",
+      "pass": true
+    },
+    {
+      "name": "history_scope",
+      "pass": true
+    },
+    {
+      "name": "script_compiles_and_boots",
+      "pass": true
+    },
+    {
+      "name": "initial_catalog",
+      "pass": true
+    },
+    {
+      "name": "nav_count",
+      "pass": true
+    },
+    {
+      "name": "tab_Dân sự",
+      "pass": true
+    },
+    {
+      "name": "tab_Quân sự",
+      "pass": true
+    },
+    {
+      "name": "tab_Lịch sử",
+      "pass": true
+    },
+    {
+      "name": "tab_Cấu tạo",
+      "pass": true
+    },
+    {
+      "name": "tab_Thư viện ảnh",
+      "pass": true
+    },
+    {
+      "name": "tab_Bài học",
+      "pass": true
+    },
+    {
+      "name": "tab_Từ điển",
+      "pass": true
+    },
+    {
+      "name": "tab_Bản quyền ảnh",
+      "pass": true
+    },
+    {
+      "name": "tab_Chất lượng dữ liệu",
+      "pass": true
+    },
+    {
+      "name": "tab_Kiểm tra",
+      "pass": true
+    },
+    {
+      "name": "tab_Nguồn",
+      "pass": true
+    },
+    {
+      "name": "gallery_12_images",
+      "pass": true
+    },
+    {
+      "name": "gallery_source_data",
+      "pass": true
+    },
+    {
+      "name": "gallery_accent_filter",
+      "pass": true
+    },
+    {
+      "name": "gallery_empty",
+      "pass": true
+    },
+    {
+      "name": "gallery_category",
+      "pass": true
+    },
+    {
+      "name": "gallery_detail",
+      "pass": true
+    },
+    {
+      "name": "gallery_return",
+      "pass": true
+    },
+    {
+      "name": "anatomy_related",
+      "pass": true
+    },
+    {
+      "name": "quiz_perfect_ui",
+      "pass": true
+    },
+    {
+      "name": "history_initial",
+      "pass": true
+    },
+    {
+      "name": "history_accent_search",
+      "pass": true
+    },
+    {
+      "name": "history_year_filter",
+      "pass": true
+    },
+    {
+      "name": "history_category_filter",
+      "pass": true
+    },
+    {
+      "name": "history_reverse_order",
+      "pass": true
+    },
+    {
+      "name": "history_empty",
+      "pass": true
+    },
+    {
+      "name": "history_detail_source",
+      "pass": true
+    },
+    {
+      "name": "history_product_link",
+      "pass": true
+    },
+    {
+      "name": "history_unknown_publication",
+      "pass": true
+    },
+    {
+      "name": "history_return",
+      "pass": true
+    },
+    {
+      "name": "history_search_order",
+      "pass": true
+    },
+    {
+      "name": "catalog_search",
+      "pass": true
+    },
+    {
+      "name": "domain_separation",
+      "pass": true
+    },
+    {
+      "name": "grade_blank",
+      "pass": true
+    }
+  ],
+  "test_environment": "Executed committed regression function in JS V8 with synthetic DOM; no real browser or device test.",
+  "test_command": "node UAV_ACADEMY/tests/check.mjs",
+  "limitations": [
+    "15 mốc chọn lọc 1995–2024, không phải lịch sử đầy đủ UAV; ngày nguồn chưa xác minh để null.",
+    "Giữ nguyên 135 hồ sơ sản phẩm/lịch sử quân sự và 12 SVG V0.5, không thêm dữ liệu tác chiến.",
+    "Chưa có ảnh thật, video, 3D; chưa kiểm thử trình duyệt thực, chưa đóng gói ứng dụng native.",
+    "Chỉ hai mốc được liên kết model dân sự đã có, không tự gán model từ tên dòng."
+  ]
+}
