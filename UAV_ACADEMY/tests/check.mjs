@@ -1,11 +1,11 @@
-// UAV ACADEMY V0.9: dependency-free regression suite; mock DOM, not a real browser.
+// UAV ACADEMY V0.10: dependency-free regression suite; mock DOM, not a real browser.
 import {readFileSync} from "node:fs";
 function runChecks(html){
  const checks=[],check=(name,condition)=>checks.push({name,pass:Boolean(condition)});
  const script=html.match(/<script>([\s\S]*?)<\/script>/)?.[1];
  check("script_found",!!script);
  const data=JSON.parse(html.match(/const DATA=(.*?);const engine=/s)[1]);
- check("civil_records_preserved",data.records.filter(r=>r.domain==="civil").length===150);
+ check("civil_records_preserved",data.records.filter(r=>r.domain==="civil").length===216);
  check("historical_records_preserved",data.records.filter(r=>r.domain==="military").length===5);
  check("unique_record_ids",new Set(data.records.map(r=>r.id)).size===data.records.length);
  check("all_record_sources",data.records.every(r=>data.sources[r.source]&&data.sources[r.name_source]));
@@ -21,8 +21,8 @@ function runChecks(html){
  check("offline_no_fetch",!/\bfetch\s*\(/.test(script));
  check("csp_images_local",html.includes("img-src data:"));
  check("quiz_key_valid",data.quiz.every(q=>Number.isInteger(q[2])&&q[2]>=0&&q[2]<q[1].length));
- check("quiz_count",data.quiz.length===44);
- check("lesson_count",data.lessons.length===25);
+ check("quiz_count",data.quiz.length===46);
+ check("lesson_count",data.lessons.length===27);
  check("history_count",data.history.length===15);
  check("history_unique_ids",new Set(data.history.map(h=>h.id)).size===data.history.length);
  check("history_source_integrity",data.history.every(h=>data.sources[h.source_id]&&data.sources[h.source_id][1].startsWith("https://")));
@@ -32,7 +32,7 @@ function runChecks(html){
  check("history_distinct_dates",data.history.find(h=>h.id==="H09").event_date!==data.history.find(h=>h.id==="H09").published_on);
  check("history_civil_links",data.history.every(h=>h.related_record_ids.every(id=>data.records.some(r=>r.id===id&&r.domain==="civil"))));
  check("history_scope",data.history.every(h=>h.scope==="public_education"&&h.source_status==="source_reviewed"));
- check("spec_every_civil",Object.keys(data.spec_profiles).length===150&&data.records.filter(r=>r.domain==="civil").every(r=>data.spec_profiles[r.id]));
+ check("spec_every_civil",Object.keys(data.spec_profiles).length===216&&data.records.filter(r=>r.domain==="civil").every(r=>data.spec_profiles[r.id]));
  check("spec_no_military",data.records.filter(r=>r.domain==="military").every(r=>!data.spec_profiles[r.id]));
  check("spec_fields",Object.values(data.spec_profiles).every(p=>Object.keys(p.fields).length===9));
  check("spec_unknown_integrity",Object.values(data.spec_profiles).every(p=>Object.values(p.fields).every(f=>f.value===null?f.status==="unknown"&&f.source_id===null&&f.checked_on===null:f.status==="manufacturer_published"&&!!data.sources[f.source_id]&&f.checked_on==="2026-12-11")));
@@ -42,8 +42,8 @@ function runChecks(html){
  check("spec_video_modes_separated",data.spec_profiles[data.records.find(r=>r.name==="DJI Mini 5 Pro").id].fields.slow.value.includes("quay chậm"));
  check("3d_templates",data.models3d.templates.length===8&&data.models3d.parts.length===10);
  check("3d_educational_only",data.models3d.kind==="original_educational_virtual_geometry"&&data.models3d.scale==="dimensionless");
- check("vn_models_count",Object.keys(data.vietnam.models).length===20);
- check("vn_model_distinction",Object.values(data.vietnam.models).filter(x=>data.records.find(r=>r.id===x.record_id).record_kind!=="family").length===19);
+ check("vn_models_count",Object.keys(data.vietnam.models).length===21);
+ check("vn_model_distinction",Object.values(data.vietnam.models).filter(x=>data.records.find(r=>r.id===x.record_id).record_kind!=="family").length===20);
  check("vn_organizations_count",data.vietnam.organizations.length===12);
  check("vn_cases_count",data.vietnam.cases.length===7);
  check("vn_sources",Object.values(data.vietnam.models).every(x=>data.sources[x.source_id])&&data.vietnam.organizations.every(x=>data.sources[x.source_id])&&data.vietnam.cases.every(x=>data.sources[x.source_id]));
@@ -56,6 +56,9 @@ function runChecks(html){
  check("3d_visual_scope",data.models3d.visual_policy.model_specific===false&&data.models3d.visual_policy.physical_assembly===false);
  check("3d_exterior_only",data.models3d.templates.filter(t=>t.mode==="exterior").length===2);
  check("3d_vn_links",Object.keys(data.models3d.vn_learning_links).length===17&&Object.entries(data.models3d.vn_learning_links).every(([id,t])=>data.vietnam.models[id]&&data.models3d.templates.some(m=>m.id===t)));
+ check("video_count",data.video_library.length===21&&data.video_library.filter(x=>x.kind==="single").length===13);
+ check("video_integrity",new Set(data.video_library.map(x=>x.id)).size===21&&data.video_library.every(x=>data.sources[x.source_id]?.[1]===x.url&&x.record_ids.every(id=>data.records.some(r=>r.id===id&&r.domain==="civil"))));
+ check("video_link_only",data.video_library.every(x=>x.rights==="link_only"&&x.local_file===null));
  class El{
  constructor(tag){this.tagName=tag;this.children=[];this._text="";this.value="";this.attrs={};this.className="";this.classList={toggle:(k,on)=>{const s=new Set(this.className.split(/\s+/).filter(Boolean));if(on)s.add(k);else s.delete(k);this.className=[...s].join(" ")}}}
  set textContent(x){this._text=String(x??"");this.children=[]}get textContent(){return this._text+this.children.map(c=>typeof c==="string"?c:c.textContent).join("")}
@@ -65,13 +68,13 @@ function runChecks(html){
  const nodes={view:new El("section"),nav:new El("nav"),stats:new El("section")};
  const doc={getElementById:id=>nodes[id],createElement:t=>new El(t),createElementNS:(ns,t)=>new El(t),createTextNode:s=>String(s)};
  let app;
- try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy,historyFind,historyDetail,modelFaces,modelMeshes,specCount,vnFind,modelGroups,modelMeta};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
+ try{app=new Function("document",script+"\nreturn {DATA,api,findMedia,illustration,mediaDetail,gallery,anatomy,historyFind,historyDetail,modelFaces,modelMeshes,specCount,vnFind,modelGroups,modelMeta,videoFind};")(doc);check("script_compiles_and_boots",true)}catch(err){check("script_compiles_and_boots",false);return {checks,error:String(err)}}
  const all=(el,p)=>[...(typeof el==="object"&&p(el)?[el]:[]),...(typeof el==="object"?el.children.flatMap(c=>all(c,p)):[])];
  const clickTab=label=>{const b=nodes.nav.children.find(x=>x.textContent===label);if(!b)throw Error("Missing "+label);b.click()};
  try{
- check("initial_vietnam",nodes.view.textContent.includes("20 hồ sơ sản phẩm Việt Nam"));
- clickTab("Dân sự");check("initial_catalog",nodes.view.textContent.includes("150 hồ sơ"));
- check("nav_count",nodes.nav.children.length===15);
+ check("initial_vietnam",nodes.view.textContent.includes("21 hồ sơ sản phẩm Việt Nam"));
+ clickTab("Dân sự");check("initial_catalog",nodes.view.textContent.includes("216 hồ sơ"));
+ check("nav_count",nodes.nav.children.length===16);
  const navLabels=nodes.nav.children.map(b=>b.textContent);
  for(const name of navLabels){clickTab(name);check("tab_"+name,nodes.view.children.length>0)}
  clickTab("Thư viện ảnh");const imgs=all(nodes.view,n=>n.tagName==="img");check("gallery_12_images",imgs.length===12&&imgs.every(x=>x.src.startsWith("data:image/svg+xml;")&&x.alt));
@@ -81,7 +84,7 @@ function runChecks(html){
  q.value="";q.oninput();const sel=all(nodes.view,n=>n.tagName==="select")[0];sel.value="Cấu tạo";sel.onchange();check("gallery_category",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.category==="Cấu tạo").length);
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem học liệu")[0].click();check("gallery_detail",nodes.view.textContent.includes("không phải ảnh model cụ thể")&&all(nodes.view,n=>n.tagName==="img").length===1);all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Quay lại thư viện")[0].click();check("gallery_return",all(nodes.view,n=>n.tagName==="img").length===12);
  clickTab("Cấu tạo");all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Camera")[0].click();check("anatomy_related",all(nodes.view,n=>n.tagName==="img").length===data.assets.filter(a=>a.related_parts.includes("Camera")).length);
- clickTab("Kiểm tra");const radios=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");for(let i=0;i<data.quiz.length;i++)radios[i*3+data.quiz[i][2]].onchange();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm")[0].click();check("quiz_perfect_ui",nodes.view.textContent.includes("44/44 câu đúng"));
+ clickTab("Kiểm tra");const radios=all(nodes.view,n=>n.tagName==="input"&&n.type==="radio");for(let i=0;i<data.quiz.length;i++)radios[i*3+data.quiz[i][2]].onchange();all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Chấm điểm")[0].click();check("quiz_perfect_ui",nodes.view.textContent.includes("46/46 câu đúng"));
  clickTab("Lịch sử");check("history_initial",nodes.view.textContent.includes("15 mốc lịch sử"));
  const hq=all(nodes.view,n=>n.tagName==="input")[0],hs=all(nodes.view,n=>n.tagName==="select");
  hq.value="sao hoa";hq.oninput();check("history_accent_search",nodes.view.textContent.includes("2 mốc lịch sử"));
@@ -94,8 +97,8 @@ function runChecks(html){
  clickTab("Lịch sử");all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem sự kiện H03")[0].click();check("history_unknown_publication",nodes.view.textContent.includes("Ngày xuất bản tài liệu nguồn: Chưa xác minh"));
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Quay lại dòng thời gian")[0].click();check("history_return",nodes.view.textContent.includes("15 mốc lịch sử"));
  check("history_search_order",app.historyFind("","", "", "desc")[0].id==="H15");
- clickTab("Thông số");check("spec_initial",nodes.view.textContent.includes("150 hồ sơ thông số"));
- const sq=all(nodes.view,n=>n.tagName==="input")[0],ss=all(nodes.view,n=>n.tagName==="select")[0];ss.value="verified";ss.onchange();check("spec_verified_filter",nodes.view.textContent.includes("27 hồ sơ thông số"));ss.value="pending";ss.onchange();check("spec_pending_filter",nodes.view.textContent.includes("123 hồ sơ thông số"));
+ clickTab("Thông số");check("spec_initial",nodes.view.textContent.includes("216 hồ sơ thông số"));
+ const sq=all(nodes.view,n=>n.tagName==="input")[0],ss=all(nodes.view,n=>n.tagName==="select")[0];ss.value="verified";ss.onchange();check("spec_verified_filter",nodes.view.textContent.includes("27 hồ sơ thông số"));ss.value="pending";ss.onchange();check("spec_pending_filter",nodes.view.textContent.includes("189 hồ sơ thông số"));
  ss.value="";ss.onchange();sq.value="DJI Mini 5 Pro";sq.oninput();check("spec_search",nodes.view.textContent.includes("1 hồ sơ thông số"));all(nodes.view,n=>n.tagName==="button"&&n.textContent.startsWith("Thông số C"))[0].click();check("spec_detail",nodes.view.textContent.includes("CMOS 1 inch")&&nodes.view.textContent.includes("Chưa xác minh")&&all(nodes.view,n=>n.tagName==="a").some(a=>a.href===data.sources.sp_mini5[1]));
  clickTab("Mô hình 3D");const polys=()=>all(nodes.view,n=>n.tagName==="polygon");const partBtns=()=>all(nodes.view,n=>n.tagName==="button");const push=name=>partBtns().find(b=>b.textContent===name).click();
  check("3d_projection",polys().length>60&&polys().every(p=>!p.attrs.points.includes("NaN")&&!p.attrs.points.includes("Infinity")));const originalPoints=polys().map(p=>p.attrs.points).join(";");
@@ -105,7 +108,7 @@ function runChecks(html){
  push("Lắp lại cụm đã chọn");check("3d_reattach",nodes.view.textContent.includes("Đã tách 0/10 cụm"));push("Lắp lại toàn bộ");check("3d_reset_assembly",nodes.view.textContent.includes("Mức tách lớp 0%")&&polys().length>60);push("Đặt lại góc nhìn");check("3d_reset_view",polys().map(p=>p.attrs.points).join(";")===originalPoints);
  const type=all(nodes.view,n=>n.tagName==="select")[0];type.value="toy";type.onchange();check("3d_template_change",polys().length>app.modelFaces("camera",{yaw:32,pitch:48,zoom:1,explode:0,detached:[],selected:"frame",isolate:false}).length);
  const modelState={yaw:32,pitch:48,zoom:1,explode:0,detached:[],selected:"frame",isolate:false};check("3d_all_parts_present",data.models3d.parts.every(p=>app.modelMeshes("camera").some(b=>b.part===p[0])));check("3d_stable_sort",app.modelFaces("camera",modelState).every((f,i,a)=>i===0||f.depth>=a[i-1].depth));
- clickTab("UAV Việt Nam");check("vn_default",nodes.view.textContent.includes("20 hồ sơ sản phẩm Việt Nam"));let vq=all(nodes.view,n=>n.tagName==="input")[0],vs=all(nodes.view,n=>n.tagName==="select")[0];vq.value="thai binh";vq.oninput();check("vn_accent_alias",nodes.view.textContent.includes("1 hồ sơ sản phẩm Việt Nam")&&nodes.view.textContent.includes("MAJ TB01"));vq.value="";vq.oninput();vs.value="VN01";vs.onchange();check("vn_org_filter",nodes.view.textContent.includes("4 hồ sơ sản phẩm Việt Nam"));vs.value="";vs.onchange();vq.value="__none__";vq.oninput();check("vn_empty",nodes.view.textContent.includes("Không có hồ sơ phù hợp."));
+ clickTab("UAV Việt Nam");check("vn_default",nodes.view.textContent.includes("21 hồ sơ sản phẩm Việt Nam"));let vq=all(nodes.view,n=>n.tagName==="input")[0],vs=all(nodes.view,n=>n.tagName==="select")[0];vq.value="thai binh";vq.oninput();check("vn_accent_alias",nodes.view.textContent.includes("1 hồ sơ sản phẩm Việt Nam")&&nodes.view.textContent.includes("MAJ TB01"));vq.value="";vq.oninput();vs.value="VN01";vs.onchange();check("vn_org_filter",nodes.view.textContent.includes("4 hồ sơ sản phẩm Việt Nam"));vs.value="";vs.onchange();vq.value="__none__";vq.oninput();check("vn_empty",nodes.view.textContent.includes("Không có hồ sơ phù hợp."));
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Doanh nghiệp và viện trường")[0].click();check("vn_orgs",nodes.view.textContent.includes("12 tổ chức")&&nodes.view.textContent.includes("Viettel"));vq=all(nodes.view,n=>n.tagName==="input")[0];vq.value="viettel";vq.oninput();check("vn_viettel_org_search",nodes.view.textContent.includes("2 tổ chức"));all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Xem dự án / ứng dụng")[0].click();check("vn_viettel_case",nodes.view.textContent.includes("1 hồ sơ dự án / ứng dụng")&&nodes.view.textContent.includes("Không tính thành model thương mại."));
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Hãng nước ngoài tại Việt Nam")[0].click();check("vn_market",nodes.view.textContent.includes("2 ví dụ phân phối")&&nodes.view.textContent.includes("không phải sản phẩm Việt Nam"));
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Sản phẩm Việt Nam")[0].click();vq=all(nodes.view,n=>n.tagName==="input")[0];vq.value="TB01";vq.oninput();all(nodes.view,n=>n.tagName==="button"&&n.textContent.startsWith("Xem thông số C"))[0].click();check("vn_spec_detail",nodes.view.textContent.includes("MAJ TB01")&&nodes.view.textContent.includes("Chưa xác minh"));
@@ -125,6 +128,13 @@ function runChecks(html){
  check("3d_distinct_shapes",new Set(data.models3d.templates.map(t=>app.modelFaces(t.id,ms9).map(f=>f.points+f.color).join(";"))).size===8);
  check("3d_exterior_no_internal",["agri","wing"].every(t=>app.modelGroups(t).every(p=>!["battery","electronics","memory"].includes(p[0]))));
  clickTab("UAV Việt Nam");const q9=all(nodes.view,n=>n.tagName==="input")[0];q9.value="demeter vs20p";q9.oninput();press9("Học 3D theo chủ đề");check("3d_vietnam_link",nodes.view.textContent.includes("MiSmart DEMETER VS20P")&&nodes.view.textContent.includes("không phải mô hình chính xác")&&all(nodes.view,n=>n.tagName==="select")[0].value==="agri");
+ clickTab("Video");check("video_default",nodes.view.textContent.includes("21 liên kết học liệu"));
+ const vq10=all(nodes.view,n=>n.tagName==="input")[0],vs10=all(nodes.view,n=>n.tagName==="select");
+ vs10[0].value="Việt Nam";vs10[0].onchange();check("video_vietnam",nodes.view.textContent.includes("5 liên kết học liệu"));vs10[0].value="";vs10[0].onchange();
+ vs10[2].value="collection";vs10[2].onchange();check("video_collection",nodes.view.textContent.includes("8 liên kết học liệu"));vs10[2].value="";vs10[2].onchange();
+ vq10.value="atom 3";vq10.oninput();check("video_search",nodes.view.textContent.includes("2 liên kết học liệu"));
+ vq10.value="__none__";vq10.oninput();check("video_empty",nodes.view.textContent.includes("Không có video phù hợp."));
+ check("video_model_link",app.videoFind("","","","",data.records.find(r=>r.name==="Potensic ATOM 2").id).length===3);
  clickTab("Dân sự");check("catalog_search",app.api.search("mavic 2","civil").length===3);check("domain_separation",app.api.search("DJI","military").length===0);check("grade_blank",app.api.grade({})===0);
  }catch(err){check("mock_dom_interactions",false);return {checks,error:String(err)}}
  return {checks};
