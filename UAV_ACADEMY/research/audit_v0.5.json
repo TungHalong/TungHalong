@@ -1,0 +1,437 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-11",
+  "app_commit": "8d7d24ec12e42c40172b11cf8f8359cd5089a484",
+  "test_commit": "7cfbff7f3844f7205cd4f56391e76cc23ad54c43",
+  "counts": {
+    "records": 135,
+    "civil": 130,
+    "military": 5,
+    "diagrams": 12,
+    "real_photos": 0,
+    "lessons": 14,
+    "quiz": 27,
+    "glossary": 18,
+    "sources": 40
+  },
+  "diagrams": [
+    {
+      "id": "A01",
+      "title": "Cấu tạo flycam đa rotor",
+      "category": "Cấu tạo",
+      "description": "Thân, cánh quạt, động cơ và camera trên một mô hình flycam dân dụng khái quát.",
+      "related_parts": [
+        "Thân máy",
+        "Cánh quạt",
+        "Động cơ",
+        "Camera"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A01",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A02",
+      "title": "Camera và hình ảnh số",
+      "category": "Ghi hình",
+      "description": "Ánh sáng được camera thu nhận và chuyển thành dữ liệu hình ảnh.",
+      "related_parts": [
+        "Camera",
+        "Bộ nhớ"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A02",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A03",
+      "title": "Gimbal và ổn định ảnh",
+      "category": "Ghi hình",
+      "description": "Gimbal là bộ phận hỗ trợ ổn định hướng camera; hình chỉ minh họa khái niệm.",
+      "related_parts": [
+        "Gimbal",
+        "Camera"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A03",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A04",
+      "title": "Điểm ảnh và megapixel",
+      "category": "Ghi hình",
+      "description": "Hình minh họa ảnh số được biểu diễn bằng lưới điểm ảnh; không dùng để đánh giá một sản phẩm.",
+      "related_parts": [
+        "Camera"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A04",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A05",
+      "title": "Khung hình và FPS",
+      "category": "Ghi hình",
+      "description": "FPS là số khung hình mỗi giây. Các ô minh họa hình tĩnh nối tiếp.",
+      "related_parts": [
+        "Camera"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A05",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A06",
+      "title": "Tỷ lệ khung hình",
+      "category": "Ghi hình",
+      "description": "Hai ví dụ khung hình 16:9 và 9:16 thường gặp trong nội dung số.",
+      "related_parts": [
+        "Camera"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A06",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A07",
+      "title": "Dải sáng hình ảnh",
+      "category": "Ghi hình",
+      "description": "Minh họa vùng tối, trung gian và sáng; HDR là khái niệm dải sáng rộng.",
+      "related_parts": [
+        "Camera"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A07",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A08",
+      "title": "Nguồn điện và thiết bị",
+      "category": "Cấu tạo",
+      "description": "Minh họa vai trò chung của nguồn điện; không phải sơ đồ đấu nối hoặc lắp ráp.",
+      "related_parts": [
+        "Pin",
+        "Động cơ",
+        "Bộ điều khiển bay"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A08",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A09",
+      "title": "Cảm biến và thông tin",
+      "category": "Cấu tạo",
+      "description": "Cảm biến thu nhận thông tin, hệ thống xử lý hiển thị hoặc sử dụng thông tin đó ở mức khái niệm.",
+      "related_parts": [
+        "Cảm biến",
+        "Bộ điều khiển bay",
+        "Điều khiển từ xa"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A09",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A10",
+      "title": "Lưu trữ ảnh và video",
+      "category": "Ghi hình",
+      "description": "Ảnh và video có thể lưu thành tệp để quản lý trong thư viện cá nhân.",
+      "related_parts": [
+        "Camera",
+        "Bộ nhớ"
+      ],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A10",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A11",
+      "title": "An toàn và quyền riêng tư",
+      "category": "An toàn",
+      "description": "Giữ khoảng cách với thiết bị lạ hoặc hư hỏng; tôn trọng quyền riêng tư và quy định hàng không.",
+      "related_parts": [],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A11",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    },
+    {
+      "id": "A12",
+      "title": "Nguồn gốc học liệu",
+      "category": "Dữ liệu",
+      "description": "Mỗi tài nguyên cần có nguồn, tác giả, quyền sử dụng và trạng thái kiểm chứng.",
+      "related_parts": [],
+      "creator": "Minh họa nguyên bản tạo cho UAV ACADEMY",
+      "license": "project-original; chưa công bố giấy phép riêng",
+      "source_url": "https://github.com/TungHalong/TungHalong/blob/uav-academy-v0.1/UAV_ACADEMY/index.html",
+      "asset_url": "embedded:A12",
+      "reviewed_on": "2026-12-11",
+      "status": "original_embedded",
+      "kind": "concept_diagram",
+      "model_id": null
+    }
+  ],
+  "research_sources": [
+    [
+      "NASA · UAS Educator Guide",
+      "https://www.nasa.gov/stem-content/unmanned-aircraft-systems-educator-guide/"
+    ],
+    [
+      "Smithsonian · Open Access FAQ",
+      "https://www.si.edu/openaccess/faq"
+    ],
+    [
+      "Smithsonian · Công cụ dữ liệu mở",
+      "https://www.si.edu/openaccess/devtools"
+    ],
+    [
+      "Wikimedia Commons · Quy định tái sử dụng",
+      "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia"
+    ],
+    [
+      "Wikimedia Commons · Điều kiện giấy phép",
+      "https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/licenses/en"
+    ]
+  ],
+  "test_command": "node UAV_ACADEMY/tests/check.mjs",
+  "test_environment": "JavaScript V8, same regression function as committed Node test; synthetic DOM, not a browser",
+  "checks": [
+    {
+      "name": "script_found",
+      "pass": true
+    },
+    {
+      "name": "civil_records_preserved",
+      "pass": true
+    },
+    {
+      "name": "historical_records_preserved",
+      "pass": true
+    },
+    {
+      "name": "unique_record_ids",
+      "pass": true
+    },
+    {
+      "name": "all_record_sources",
+      "pass": true
+    },
+    {
+      "name": "asset_count",
+      "pass": true
+    },
+    {
+      "name": "unique_asset_ids",
+      "pass": true
+    },
+    {
+      "name": "asset_metadata",
+      "pass": true
+    },
+    {
+      "name": "asset_scope",
+      "pass": true
+    },
+    {
+      "name": "no_false_product_photos",
+      "pass": true
+    },
+    {
+      "name": "asset_parts",
+      "pass": true
+    },
+    {
+      "name": "all_parts_have_diagram",
+      "pass": true
+    },
+    {
+      "name": "svg_safe",
+      "pass": true
+    },
+    {
+      "name": "offline_no_external_scripts",
+      "pass": true
+    },
+    {
+      "name": "offline_no_fetch",
+      "pass": true
+    },
+    {
+      "name": "csp_images_local",
+      "pass": true
+    },
+    {
+      "name": "quiz_key_valid",
+      "pass": true
+    },
+    {
+      "name": "quiz_count",
+      "pass": true
+    },
+    {
+      "name": "lesson_count",
+      "pass": true
+    },
+    {
+      "name": "script_compiles_and_boots",
+      "pass": true
+    },
+    {
+      "name": "initial_catalog",
+      "pass": true
+    },
+    {
+      "name": "nav_count",
+      "pass": true
+    },
+    {
+      "name": "tab_Dân sự",
+      "pass": true
+    },
+    {
+      "name": "tab_Quân sự",
+      "pass": true
+    },
+    {
+      "name": "tab_Cấu tạo",
+      "pass": true
+    },
+    {
+      "name": "tab_Thư viện ảnh",
+      "pass": true
+    },
+    {
+      "name": "tab_Bài học",
+      "pass": true
+    },
+    {
+      "name": "tab_Từ điển",
+      "pass": true
+    },
+    {
+      "name": "tab_Bản quyền ảnh",
+      "pass": true
+    },
+    {
+      "name": "tab_Chất lượng dữ liệu",
+      "pass": true
+    },
+    {
+      "name": "tab_Kiểm tra",
+      "pass": true
+    },
+    {
+      "name": "tab_Nguồn",
+      "pass": true
+    },
+    {
+      "name": "gallery_12_images",
+      "pass": true
+    },
+    {
+      "name": "gallery_source_data",
+      "pass": true
+    },
+    {
+      "name": "gallery_accent_filter",
+      "pass": true
+    },
+    {
+      "name": "gallery_empty",
+      "pass": true
+    },
+    {
+      "name": "gallery_category",
+      "pass": true
+    },
+    {
+      "name": "gallery_detail",
+      "pass": true
+    },
+    {
+      "name": "gallery_return",
+      "pass": true
+    },
+    {
+      "name": "anatomy_related",
+      "pass": true
+    },
+    {
+      "name": "quiz_perfect_ui",
+      "pass": true
+    },
+    {
+      "name": "catalog_search",
+      "pass": true
+    },
+    {
+      "name": "domain_separation",
+      "pass": true
+    },
+    {
+      "name": "grade_blank",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "Chưa tích hợp ảnh thật, video hay mô hình 3D; 12 sơ đồ SVG nguyên bản nhúng trực tiếp, không phải ảnh model cụ thể.",
+    "Giấy phép riêng của học liệu nguyên bản chưa được chủ dự án công bố; không gán giấy phép CC cho tài nguyên của hãng.",
+    "Chưa chạy Node tại thiết bị người dùng hoặc kiểm thử trình duyệt thực; kiểm tra logic và DOM mô phỏng đã thực thi.",
+    "Giữ nguyên toàn bộ dữ liệu 135 hồ sơ V0.4, chưa xác minh lại dữ liệu sản phẩm trong V0.5."
+  ]
+}
