@@ -1,0 +1,208 @@
+{
+  "version": "0.19.0",
+  "date": "2026-12-11",
+  "scope": "UAV dân dụng; nhận diện ngoại hình, camera, tài liệu giáo dục. Không bổ sung hiệu năng tác chiến hoặc hồ sơ kỹ thuật UAV quân sự.",
+  "sources": {
+    "sp19_mini3pro": [
+      "DJI – Mini 3 Pro, hỗ trợ sản phẩm",
+      "https://www.dji.com/mini-3-pro/faq"
+    ],
+    "sp19_mini2": [
+      "DJI – Mini 2, hỗ trợ sản phẩm",
+      "https://www.dji.com/mini-2"
+    ],
+    "sp19_minise": [
+      "DJI – Mini SE, hỗ trợ sản phẩm",
+      "https://www.dji.com/mini-se"
+    ],
+    "sp19_mavicmini": [
+      "DJI – Mavic Mini, thông số",
+      "https://www.dji.com/mavic-mini/specs?pbc=mF6h4ZTt"
+    ],
+    "sp19_hoverx1": [
+      "HOVERAir – X1, thông số sản phẩm",
+      "https://eu.hoverair.com/products/hoverair-x1-self-flying-camera-combo"
+    ],
+    "sp19_hoverpro": [
+      "HOVERAir – X1 PRO / PROMAX, thông số",
+      "https://hoverair.com/en-gb/pages/x1-pro-and-promax"
+    ],
+    "sp19_versa": [
+      "HOVERAir – VERSA, trang sản phẩm",
+      "https://global.hoverair.com/products/versa"
+    ],
+    "sp19_atomlt": [
+      "Potensic – ATOM LT, thông số",
+      "https://www.potensic.com/atom-lt-specs.html"
+    ]
+  },
+  "rows": [
+    {
+      "name": "DJI Mini 5 Pro",
+      "source_id": "dji_mini5_camera",
+      "fields": {
+        "weight": "249,9 g (sai số công bố ±4 g; khối lượng thực tế có thể khác)",
+        "dimensions": "Gấp, không cánh: 157×95×68 mm; mở, có cánh: 304×380×91 mm",
+        "stabilization": "Gimbal cơ học 3 trục"
+      },
+      "record_id": "C1"
+    },
+    {
+      "name": "DJI Mini 4 Pro",
+      "source_id": "sp_mini4",
+      "fields": {
+        "weight": "Dưới 249 g (pin tiêu chuẩn; pin Plus có thể vượt ngưỡng này)",
+        "dimensions": "Gấp, không cánh: 148×94×64 mm; mở, có cánh: 298×373×101 mm"
+      },
+      "record_id": "C2"
+    },
+    {
+      "name": "DJI Mini 3",
+      "source_id": "sp_mini3",
+      "fields": {
+        "weight": "248 g (pin tiêu chuẩn; pin Plus khoảng 290 g)",
+        "dimensions": "Gấp, không cánh: 148×90×62 mm; mở, có cánh: 251×362×72 mm"
+      },
+      "record_id": "C3"
+    },
+    {
+      "name": "DJI Mini 3 Pro",
+      "source_id": "sp19_mini3pro",
+      "fields": {
+        "weight": "Dưới 249 g (cấu hình pin tiêu chuẩn)",
+        "dimensions": "Gấp: 145×90×62 mm; mở, có cánh: 251×362×70 mm"
+      },
+      "record_id": "C4"
+    },
+    {
+      "name": "DJI Mini 4K",
+      "source_id": "sp_mini2se",
+      "fields": {
+        "weight": "246 g (cấu hình tiêu chuẩn)",
+        "dimensions": "Gấp, không cánh: 138×81×58 mm; mở, có cánh: 245×289×56 mm"
+      },
+      "record_id": "C5"
+    },
+    {
+      "name": "DJI Mini 2 SE",
+      "source_id": "sp_mini2se",
+      "fields": {
+        "weight": "246 g (cấu hình tiêu chuẩn)",
+        "dimensions": "Gấp, không cánh: 138×81×58 mm; mở, có cánh: 245×289×56 mm"
+      },
+      "record_id": "C6"
+    },
+    {
+      "name": "DJI Mini 2",
+      "source_id": "sp19_mini2",
+      "fields": {
+        "weight": "Dưới 249 g (cấu hình công bố)",
+        "dimensions": "Gấp: 138×81×58 mm; mở, có cánh: 245×289×56 mm",
+        "stabilization": "Gimbal cơ học 3 trục"
+      },
+      "record_id": "C7"
+    },
+    {
+      "name": "DJI Mini SE",
+      "source_id": "sp19_minise",
+      "fields": {
+        "weight": "Dưới 249 g (cấu hình công bố)",
+        "dimensions": "Gấp: 138×81×58 mm; mở, có cánh: 245×289×56 mm"
+      },
+      "record_id": "C8"
+    },
+    {
+      "name": "DJI Mavic Mini",
+      "source_id": "sp19_mavicmini",
+      "fields": {
+        "weight": "249 g (cấu hình công bố)",
+        "dimensions": "Gấp: 140×81×57 mm; mở, có cánh: 245×289×55 mm"
+      },
+      "record_id": "C9"
+    },
+    {
+      "name": "HOVERAir X1 Smart",
+      "source_id": "sp_hover",
+      "fields": {
+        "weight": "99 g",
+        "dimensions": "142×114×27 mm; không gập",
+        "video": "2.7K/30 fps",
+        "stabilization": "Gimbal một trục và ổn định điện tử (EIS)"
+      },
+      "record_id": "C104"
+    },
+    {
+      "name": "HOVERAir X1",
+      "source_id": "sp19_hoverx1",
+      "fields": {
+        "weight": "125 g (gồm pin)",
+        "dimensions": "Gấp: 127×86×31 mm; mở: 127×145×30 mm",
+        "video": "2.7K/30 fps",
+        "stabilization": "Ổn định cơ học trục nghiêng kết hợp EIS",
+        "photo_format": "JPEG",
+        "video_format": "MP4; H.264"
+      },
+      "record_id": "C105"
+    },
+    {
+      "name": "HOVERAir X1 PRO",
+      "source_id": "sp19_hoverpro",
+      "fields": {
+        "weight": "192 g",
+        "dimensions": "Gấp: 105×149×34 mm; mở: 173×149×39 mm",
+        "stabilization": "Gimbal cơ học hai trục kết hợp EIS",
+        "slow": "FHD/120 fps (quay chậm)"
+      },
+      "record_id": "C106"
+    },
+    {
+      "name": "HOVERAir X1 PROMAX",
+      "source_id": "sp19_hoverpro",
+      "fields": {
+        "weight": "192 g",
+        "dimensions": "Gấp: 105×149×34 mm; mở: 173×149×39 mm",
+        "stabilization": "Gimbal cơ học hai trục kết hợp EIS",
+        "slow": "4K/120 fps (quay chậm)"
+      },
+      "record_id": "C107"
+    },
+    {
+      "name": "HOVERAir AQUA",
+      "source_id": "sp_hover",
+      "fields": {
+        "weight": "249 g",
+        "dimensions": "202×206×62 mm; không gập"
+      },
+      "record_id": "C108"
+    },
+    {
+      "name": "HOVERAir VERSA",
+      "source_id": "sp19_versa",
+      "fields": {
+        "video": "4K/60 fps"
+      },
+      "record_id": "C109"
+    },
+    {
+      "name": "Potensic ATOM LT",
+      "source_id": "sp19_atomlt",
+      "fields": {
+        "dimensions": "Gấp: 88×143×58 mm; mở có cánh: 300×242×58 mm (thứ tự theo hãng)"
+      },
+      "record_id": "C33"
+    },
+    {
+      "name": "Ryze Tello",
+      "source_id": "sp_tello",
+      "fields": {
+        "dimensions": "98×92,5×41 mm"
+      },
+      "record_id": "C113"
+    }
+  ],
+  "notes": [
+    "Chỉ điền trường đang null; không ghi đè trường đã có dữ liệu.",
+    "HOVERAir VERSA: thông tin khối lượng không nhất quán giữa trang sản phẩm và trang so sánh; giữ null. HOVERAir X1 dùng trang riêng sản phẩm để đối chiếu kích thước.",
+    "Không sao chép thông số từ biến thể khác; chỉ sử dụng thông số được công bố đúng tên model."
+  ]
+}

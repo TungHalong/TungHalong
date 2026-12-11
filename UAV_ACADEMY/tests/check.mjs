@@ -36,8 +36,8 @@ function runChecks(html){
  check("spec_no_military",data.records.filter(r=>r.domain==="military").every(r=>!data.spec_profiles[r.id]));
  check("spec_fields",Object.values(data.spec_profiles).every(p=>Object.keys(p.fields).length===9));
  check("spec_unknown_integrity",Object.values(data.spec_profiles).every(p=>Object.values(p.fields).every(f=>f.value===null?f.status==="unknown"&&f.source_id===null&&f.checked_on===null:f.status==="manufacturer_published"&&!!data.sources[f.source_id]&&f.checked_on==="2026-12-11")));
- check("spec_verified_profile_count",Object.values(data.spec_profiles).filter(p=>p.status!=="pending_review").length===27);
- check("spec_verified_field_count",Object.values(data.spec_profiles).reduce((n,p)=>n+Object.values(p.fields).filter(f=>f.value!==null).length,0)===122);
+ check("spec_verified_profile_count",Object.values(data.spec_profiles).filter(p=>p.status!=="pending_review").length===31);
+ check("spec_verified_field_count",Object.values(data.spec_profiles).reduce((n,p)=>n+Object.values(p.fields).filter(f=>f.value!==null).length,0)===165);
  check("spec_unknown_not_guessed",data.spec_profiles[data.records.find(r=>r.name==="DJI Neo 2").id].fields.video.value===null);
  check("spec_video_modes_separated",data.spec_profiles[data.records.find(r=>r.name==="DJI Mini 5 Pro").id].fields.slow.value.includes("quay chậm"));
  check("3d_templates",data.models3d.templates.length===8&&data.models3d.parts.length===10);
@@ -100,8 +100,8 @@ function runChecks(html){
  all(nodes.view,n=>n.tagName==="button"&&n.textContent==="Quay lại dòng thời gian")[0].click();check("history_return",nodes.view.textContent.includes("15 mốc lịch sử"));
  check("history_search_order",app.historyFind("","", "", "desc")[0].id==="H15");
  clickTab("Thông số");check("spec_initial",nodes.view.textContent.includes("216 hồ sơ thông số"));
- const sq=all(nodes.view,n=>n.tagName==="input")[0],ss=all(nodes.view,n=>n.tagName==="select")[0];ss.value="verified";ss.onchange();check("spec_verified_filter",nodes.view.textContent.includes("27 hồ sơ thông số"));ss.value="pending";ss.onchange();check("spec_pending_filter",nodes.view.textContent.includes("189 hồ sơ thông số"));
- ss.value="";ss.onchange();sq.value="DJI Mini 5 Pro";sq.oninput();check("spec_search",nodes.view.textContent.includes("1 hồ sơ thông số"));all(nodes.view,n=>n.tagName==="button"&&n.textContent.startsWith("Thông số C"))[0].click();check("spec_detail",nodes.view.textContent.includes("CMOS 1 inch")&&nodes.view.textContent.includes("Chưa xác minh")&&all(nodes.view,n=>n.tagName==="a").some(a=>a.href===data.sources.sp_mini5[1]));
+ const sq=all(nodes.view,n=>n.tagName==="input")[0],ss=all(nodes.view,n=>n.tagName==="select")[0];ss.value="verified";ss.onchange();check("spec_verified_filter",nodes.view.textContent.includes("31 hồ sơ thông số"));ss.value="pending";ss.onchange();check("spec_pending_filter",nodes.view.textContent.includes("185 hồ sơ thông số"));
+ ss.value="";ss.onchange();sq.value="DJI Mini 5 Pro";sq.oninput();check("spec_search",nodes.view.textContent.includes("1 hồ sơ thông số"));all(nodes.view,n=>n.tagName==="button"&&n.textContent.startsWith("Thông số C"))[0].click();check("spec_detail",nodes.view.textContent.includes("CMOS 1 inch")&&nodes.view.textContent.includes("9/9 trường có nguồn hãng")&&all(nodes.view,n=>n.tagName==="a").some(a=>a.href===data.sources.sp_mini5[1]));
  clickTab("Mô hình 3D");const polys=()=>all(nodes.view,n=>n.tagName==="polygon");const partBtns=()=>all(nodes.view,n=>n.tagName==="button");const push=name=>partBtns().find(b=>b.textContent===name).click();
  check("3d_projection",polys().length>60&&polys().every(p=>!p.attrs.points.includes("NaN")&&!p.attrs.points.includes("Infinity")));const originalPoints=polys().map(p=>p.attrs.points).join(";");
  const rot=all(nodes.view,n=>n.tagName==="input"&&n.attrs["aria-label"]==="Xoay ngang")[0];rot.value="90";rot.oninput();check("3d_rotate",polys().map(p=>p.attrs.points).join(";")!==originalPoints);

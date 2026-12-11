@@ -1,0 +1,43 @@
+{
+  "version": "0.19.0",
+  "date": "2026-12-11",
+  "baseline": "ce8a2eaa3fabe29f09ae79451ec9fc19fe8ffd3d",
+  "models": 17,
+  "fields_added": 43,
+  "covered_before": 27,
+  "covered_after": 31,
+  "values_before": 122,
+  "values_after": 165,
+  "slots": 1944,
+  "counts": {
+    "search": 475,
+    "civil": 252,
+    "history": 17,
+    "awareness": 38,
+    "scenarios": 36,
+    "lessons": 61,
+    "quiz": 92,
+    "sourceEntries": 182,
+    "uniqueSourceUrls": 174,
+    "tracks": 5,
+    "domains": {
+      "UAV": 216,
+      "UGV": 7,
+      "USV": 5,
+      "UUV": 24
+    }
+  },
+  "legacy_test": {
+    "total": 157,
+    "passed": 157,
+    "failed": [],
+    "error": null
+  },
+  "unified_test": {
+    "total": 65,
+    "passed": 65,
+    "failed": [],
+    "error": null
+  },
+  "method": "Deterministic build function executed with GitHub source text; existing Node test functions executed with synthetic DOM in JavaScript runtime. Not real-browser E2E."
+}
