@@ -1,0 +1,397 @@
+{
+  "version": "0.17-airborne-risk-education",
+  "date": "2026-12-11",
+  "project": "UNMANNED SYSTEMS ACADEMY",
+  "base_version": "0.14.0",
+  "review_status": "pending_specialist_review",
+  "source_input": {
+    "type": "user_supplied_unverified_description",
+    "technical_claims_imported": false,
+    "model_performance_table_imported": false,
+    "note": "Dữ liệu người dùng cung cấp là gợi ý chủ đề, không được sử dụng để xác nhận thông số hay mức nguy hiểm của vật thể."
+  },
+  "sources": {
+    "ICRC1": {
+      "title": "ICRC – International humanitarian law and the use of drones in armed conflict",
+      "url": "https://www.icrc.org/en/article/faq-international-humanitarian-law-drones-armed-conflict",
+      "type": "humanitarian_law",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "ICRC2": {
+      "title": "ICRC – Weapon contamination",
+      "url": "https://www.icrc.org/en/what-we-do/weapon-contamination",
+      "type": "humanitarian_safety",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "UNMAS": {
+      "title": "UNMAS – Explosive Ordnance Risk Education",
+      "url": "https://unmas.un.org/en/unmas/5-pillars-of-mine-action-explosive-ordnance-risk-education",
+      "type": "risk_education",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "VNMAC": {
+      "title": "VNMAC – Nguyên nhân và cách phòng tránh tai nạn bom mìn và vật liệu chưa nổ",
+      "url": "https://kvmap.vnmac.gov.vn/tuyen-truyen-va-giao-duc/nguyen-nhan-va-cach-phong-tranh-tai-nan-bom-min-va-vat-lieu-chua-no-7762.html",
+      "type": "national_safety",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    },
+    "VN112": {
+      "title": "Báo Chính phủ – Tổng đài 112 tiếp nhận thông tin về sự cố, thiên tai, thảm họa",
+      "url": "https://baochinhphu.vn/tong-dai-112-tiep-nhan-thong-tin-ve-su-co-thien-tai-tham-hoa-102250915184445681.htm",
+      "type": "government",
+      "checked_on": "2026-12-11",
+      "rights": "link_only"
+    }
+  },
+  "glossary": [
+    {
+      "id": "AR-G1",
+      "term": "One-way attack UAV",
+      "vi": "UAV tấn công một chiều",
+      "definition": "Nhóm phương tiện được sử dụng trong nhiệm vụ một chiều. Không phải mọi UAV đều thuộc nhóm này.",
+      "source": "ICRC1"
+    },
+    {
+      "id": "AR-G2",
+      "term": "Loitering munition",
+      "vi": "Vũ khí bay lảng vảng",
+      "definition": "Thuật ngữ chỉ một nhóm vũ khí bay có thể chờ trước khi tấn công. Có thể giao nhau với khái niệm UAV tấn công một chiều.",
+      "source": "ICRC1"
+    },
+    {
+      "id": "AR-G3",
+      "term": "Kamikaze drone",
+      "vi": "UAV cảm tử (cách gọi báo chí)",
+      "definition": "Cách gọi phổ biến, không phải tên phân loại kỹ thuật thống nhất.",
+      "source": "ICRC1"
+    },
+    {
+      "id": "AR-G4",
+      "term": "UXO",
+      "vi": "Vật liệu nổ chưa nổ",
+      "definition": "Vật liệu nổ đã được sử dụng nhưng chưa nổ; có thể tiếp tục gây nguy hiểm.",
+      "source": "UNMAS"
+    },
+    {
+      "id": "AR-G5",
+      "term": "ERW",
+      "vi": "Vật nổ còn sót lại sau chiến tranh",
+      "definition": "Nhóm nguy cơ do vật nổ chưa nổ hoặc bị bỏ lại sau xung đột.",
+      "source": "ICRC2"
+    },
+    {
+      "id": "AR-G6",
+      "term": "EORE",
+      "vi": "Giáo dục phòng tránh nguy cơ vật nổ",
+      "definition": "Học liệu nhằm giảm thương tích thông qua hành vi tránh nguy hiểm và báo tin an toàn.",
+      "source": "UNMAS"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "AR-L1",
+      "title": "Nguy cơ không kết thúc khi thiết bị rơi",
+      "body": "Thiết bị hoặc mảnh vỡ nghi có vật liệu nổ có thể còn nguy hiểm. Không dùng tình trạng đứng yên, cháy hỏng hoặc vẻ ngoài để kết luận an toàn.",
+      "source": "ICRC1",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-L2",
+      "title": "Không tiếp cận, không chạm",
+      "body": "Không tự di chuyển, tháo, thu gom hoặc đốt vật thể nghi nguy hiểm. Rời khu vực nếu có lối đi an toàn; tuân thủ cảnh báo.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-L3",
+      "title": "Bảo vệ trẻ em",
+      "body": "Nhắc trẻ không nhặt vật thể lạ và không rủ bạn đến xem. Báo cho người lớn từ nơi an toàn.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-L4",
+      "title": "Sau sự cố hoặc tiếng nổ",
+      "body": "Không quay lại nơi xảy ra sự cố để xem hoặc thu gom mảnh vỡ. Tuân thủ chỉ dẫn và hạn chế tiếp cận của lực lượng có thẩm quyền.",
+      "source": "ICRC2",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-L5",
+      "title": "Báo tin từ vị trí an toàn",
+      "body": "Khi an toàn, gọi 112 để thông báo sự cố, địa điểm đã biết, người cần hỗ trợ nếu biết và nhu cầu trợ giúp. Không quay lại để lấy thêm chi tiết.",
+      "source": "VN112",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-L6",
+      "title": "Kiểm chứng tin tức",
+      "body": "Không kết luận nguồn gốc, mức độ nguy hiểm hoặc tính năng của thiết bị từ bài đăng chưa kiểm chứng. Đối với tình huống thực tế, ưu tiên thông báo chính thức.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "AR-S1",
+      "domain": "UAV",
+      "audience": "Khu dân cư",
+      "title": "Phát hiện thiết bị nghi nguy hiểm bị rơi",
+      "action": "Không tới gần; rời khu vực bằng lối an toàn nếu có thể và báo cơ quan có thẩm quyền.",
+      "avoid": "Nhặt thiết bị hoặc mở vỏ.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    },
+    {
+      "id": "AR-S2",
+      "domain": "UAV",
+      "audience": "Sân trường",
+      "title": "Học sinh nhìn thấy vật thể lạ",
+      "action": "Không chạm vào, báo giáo viên hoặc người lớn từ nơi an toàn; thực hiện hướng dẫn của nhà trường.",
+      "avoid": "Rủ bạn đến xem.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    },
+    {
+      "id": "AR-S3",
+      "domain": "UAV",
+      "audience": "Nhà ở",
+      "title": "Phát hiện vật thể nghi nguy hiểm trên mái",
+      "action": "Không leo lên kiểm tra; tránh khu vực nguy hiểm và liên hệ cơ quan có thẩm quyền từ nơi an toàn.",
+      "avoid": "Dùng dụng cụ lấy xuống.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    },
+    {
+      "id": "AR-S4",
+      "domain": "UAV",
+      "audience": "Khu vực có sự cố",
+      "title": "Thấy mảnh vỡ sau tiếng nổ",
+      "action": "Không vào khu vực sự cố; theo dõi hướng dẫn chính thức và báo nếu cần trợ giúp.",
+      "avoid": "Quay lại thu gom mảnh vỡ.",
+      "source": "ICRC2",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    },
+    {
+      "id": "AR-S5",
+      "domain": "UAV",
+      "audience": "Bãi biển",
+      "title": "Thấy vật thể nghi nguy hiểm dạt vào bờ",
+      "action": "Không chạm hoặc tự thu hồi; báo nhân viên cứu hộ hoặc cơ quan có thẩm quyền từ nơi an toàn.",
+      "avoid": "Kéo vật thể về nơi đông người.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    },
+    {
+      "id": "AR-S6",
+      "domain": "UAV",
+      "audience": "Người thu gom phế liệu",
+      "title": "Thiết bị hỏng chưa rõ nguồn gốc",
+      "action": "Không thu gom, tháo, cắt hoặc vận chuyển vật thể nghi nguy hiểm; báo cơ quan có thẩm quyền.",
+      "avoid": "Mang đi bán phế liệu.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    },
+    {
+      "id": "AR-S7",
+      "domain": "UAV",
+      "audience": "Cộng đồng",
+      "title": "Có người cần trợ giúp ở vùng nghi nguy hiểm",
+      "action": "Gọi trợ giúp từ nơi an toàn; không tự lao vào khu vực chưa được xác định an toàn.",
+      "avoid": "Tiếp cận bất chấp nguy hiểm.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    },
+    {
+      "id": "AR-S8",
+      "domain": "UAV",
+      "audience": "Mạng xã hội",
+      "title": "Nhận ảnh và bài đăng chưa xác minh về thiết bị",
+      "action": "Không khẳng định tính chất thiết bị từ ảnh; đối chiếu thông báo của cơ quan có thẩm quyền.",
+      "avoid": "Phát tán nhận định chưa kiểm chứng.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review",
+      "synthetic": true
+    }
+  ],
+  "quiz": [
+    {
+      "id": "AR-Q1",
+      "scenario_id": "AR-S1",
+      "question": "Phát hiện thiết bị nghi nguy hiểm bị rơi: nên làm gì?",
+      "options": [
+        "Không tới gần; rời khu vực bằng lối an toàn nếu có thể và báo cơ quan có thẩm quyền.",
+        "Nhặt thiết bị hoặc mở vỏ.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm."
+      ],
+      "answer": 0,
+      "explanation": "Không tới gần; rời khu vực bằng lối an toàn nếu có thể và báo cơ quan có thẩm quyền.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-Q2",
+      "scenario_id": "AR-S2",
+      "question": "Học sinh nhìn thấy vật thể lạ: nên làm gì?",
+      "options": [
+        "Rủ bạn đến xem.",
+        "Không chạm vào, báo giáo viên hoặc người lớn từ nơi an toàn; thực hiện hướng dẫn của nhà trường.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm."
+      ],
+      "answer": 1,
+      "explanation": "Không chạm vào, báo giáo viên hoặc người lớn từ nơi an toàn; thực hiện hướng dẫn của nhà trường.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-Q3",
+      "scenario_id": "AR-S3",
+      "question": "Phát hiện vật thể nghi nguy hiểm trên mái: nên làm gì?",
+      "options": [
+        "Dùng dụng cụ lấy xuống.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm.",
+        "Không leo lên kiểm tra; tránh khu vực nguy hiểm và liên hệ cơ quan có thẩm quyền từ nơi an toàn."
+      ],
+      "answer": 2,
+      "explanation": "Không leo lên kiểm tra; tránh khu vực nguy hiểm và liên hệ cơ quan có thẩm quyền từ nơi an toàn.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-Q4",
+      "scenario_id": "AR-S4",
+      "question": "Thấy mảnh vỡ sau tiếng nổ: nên làm gì?",
+      "options": [
+        "Không vào khu vực sự cố; theo dõi hướng dẫn chính thức và báo nếu cần trợ giúp.",
+        "Quay lại thu gom mảnh vỡ.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm."
+      ],
+      "answer": 0,
+      "explanation": "Không vào khu vực sự cố; theo dõi hướng dẫn chính thức và báo nếu cần trợ giúp.",
+      "source": "ICRC2",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-Q5",
+      "scenario_id": "AR-S5",
+      "question": "Thấy vật thể nghi nguy hiểm dạt vào bờ: nên làm gì?",
+      "options": [
+        "Kéo vật thể về nơi đông người.",
+        "Không chạm hoặc tự thu hồi; báo nhân viên cứu hộ hoặc cơ quan có thẩm quyền từ nơi an toàn.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm."
+      ],
+      "answer": 1,
+      "explanation": "Không chạm hoặc tự thu hồi; báo nhân viên cứu hộ hoặc cơ quan có thẩm quyền từ nơi an toàn.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-Q6",
+      "scenario_id": "AR-S6",
+      "question": "Thiết bị hỏng chưa rõ nguồn gốc: nên làm gì?",
+      "options": [
+        "Mang đi bán phế liệu.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm.",
+        "Không thu gom, tháo, cắt hoặc vận chuyển vật thể nghi nguy hiểm; báo cơ quan có thẩm quyền."
+      ],
+      "answer": 2,
+      "explanation": "Không thu gom, tháo, cắt hoặc vận chuyển vật thể nghi nguy hiểm; báo cơ quan có thẩm quyền.",
+      "source": "VNMAC",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-Q7",
+      "scenario_id": "AR-S7",
+      "question": "Có người cần trợ giúp ở vùng nghi nguy hiểm: nên làm gì?",
+      "options": [
+        "Gọi trợ giúp từ nơi an toàn; không tự lao vào khu vực chưa được xác định an toàn.",
+        "Tiếp cận bất chấp nguy hiểm.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm."
+      ],
+      "answer": 0,
+      "explanation": "Gọi trợ giúp từ nơi an toàn; không tự lao vào khu vực chưa được xác định an toàn.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review"
+    },
+    {
+      "id": "AR-Q8",
+      "scenario_id": "AR-S8",
+      "question": "Nhận ảnh và bài đăng chưa xác minh về thiết bị: nên làm gì?",
+      "options": [
+        "Phát tán nhận định chưa kiểm chứng.",
+        "Không khẳng định tính chất thiết bị từ ảnh; đối chiếu thông báo của cơ quan có thẩm quyền.",
+        "Tự kiểm tra vật thể để xác định tên và mức độ nguy hiểm."
+      ],
+      "answer": 1,
+      "explanation": "Không khẳng định tính chất thiết bị từ ảnh; đối chiếu thông báo của cơ quan có thẩm quyền.",
+      "source": "UNMAS",
+      "review_status": "pending_specialist_review"
+    }
+  ],
+  "safetyCard": {
+    "title": "Gặp vật thể nghi nguy hiểm",
+    "steps": [
+      "Không tiếp cận hoặc chạm vào.",
+      "Không tự tháo, thu gom hay vận chuyển.",
+      "Rời khu vực nếu có lối đi an toàn; tuân thủ cảnh báo.",
+      "Gọi 112 từ nơi an toàn và làm theo hướng dẫn."
+    ],
+    "sources": [
+      "VNMAC",
+      "UNMAS",
+      "VN112"
+    ],
+    "review_status": "pending_specialist_review"
+  },
+  "limitations": [
+    "Gói học liệu nghiên cứu độc lập, chưa tích hợp vào giao diện.",
+    "Kịch bản giả lập để học hành vi an toàn; chưa được cán bộ chuyên môn duyệt.",
+    "Không chứa danh mục thông số vũ khí, dữ liệu nhận diện mục tiêu, phương thức triển khai hay xử lý vật nổ.",
+    "Không thu thập ảnh/video, không thay thế hướng dẫn khẩn cấp của cơ quan có thẩm quyền."
+  ],
+  "validation": [
+    {
+      "name": "unique_ids",
+      "pass": true
+    },
+    {
+      "name": "source_integrity",
+      "pass": true
+    },
+    {
+      "name": "quiz_links",
+      "pass": true
+    },
+    {
+      "name": "quiz_answer_bounds",
+      "pass": true
+    },
+    {
+      "name": "pending_specialist_review",
+      "pass": true
+    },
+    {
+      "name": "synthetic_scenarios",
+      "pass": true
+    },
+    {
+      "name": "link_only",
+      "pass": true
+    },
+    {
+      "name": "no_operational_import",
+      "pass": true
+    }
+  ]
+}
