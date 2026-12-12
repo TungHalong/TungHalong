@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-12",
+  "method": "JavaScript structural validation executed before commit; no network link probing beyond source retrieval",
+  "source_count": 21,
+  "candidate_count": 23,
+  "by_category": {
+    "UAV": 3,
+    "Flycam": 4,
+    "UGV": 5,
+    "USV": 3,
+    "UUV": 8
+  },
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "test": "source_count_21",
+      "passed": true
+    },
+    {
+      "test": "candidate_count_23",
+      "passed": true
+    },
+    {
+      "test": "source_id_unique",
+      "passed": true
+    },
+    {
+      "test": "source_url_unique",
+      "passed": true
+    },
+    {
+      "test": "candidate_id_unique",
+      "passed": true
+    },
+    {
+      "test": "candidate_name_unique",
+      "passed": true
+    },
+    {
+      "test": "five_categories",
+      "passed": true
+    },
+    {
+      "test": "foreign_key_integrity",
+      "passed": true
+    },
+    {
+      "test": "all_https",
+      "passed": true
+    },
+    {
+      "test": "no_media_claimed",
+      "passed": true
+    },
+    {
+      "test": "no_merged_claim",
+      "passed": true
+    },
+    {
+      "test": "no_unverified_specs",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "Original 216-item file and MVP dataset not present in inspected default-branch code search; cross-batch duplicate count unknown.",
+    "No media binaries, 3D models, or application code added.",
+    "No independent second-source validation, application build or browser tests."
+  ]
+}

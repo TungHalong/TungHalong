@@ -1,0 +1,324 @@
+[
+  {
+    "candidate_id": "CIV-001",
+    "category": "UAV",
+    "name": "WingtraOne GEN II",
+    "organization": "Wingtra",
+    "application": "Khảo sát địa hình",
+    "source_ids": [
+      "S02"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-002",
+    "category": "UAV",
+    "name": "WingtraRAY",
+    "organization": "Wingtra",
+    "application": "Lập bản đồ dân sự",
+    "source_ids": [
+      "S02"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-003",
+    "category": "UAV",
+    "name": "DJI AGRAS T25",
+    "organization": "DJI Agriculture",
+    "application": "Nông nghiệp",
+    "source_ids": [
+      "S03"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-004",
+    "category": "Flycam",
+    "name": "DJI Mini 3",
+    "organization": "DJI",
+    "application": "Ghi hình dân sự",
+    "source_ids": [
+      "S04"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-005",
+    "category": "Flycam",
+    "name": "DJI Flip",
+    "organization": "DJI",
+    "application": "Ghi hình cá nhân",
+    "source_ids": [
+      "S04"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-006",
+    "category": "Flycam",
+    "name": "DJI Neo",
+    "organization": "DJI",
+    "application": "Ghi hình cá nhân",
+    "source_ids": [
+      "S04"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-007",
+    "category": "Flycam",
+    "name": "DJI Mini 4 Pro",
+    "organization": "DJI",
+    "application": "Nhiếp ảnh trên không",
+    "source_ids": [
+      "S05"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-008",
+    "category": "UGV",
+    "name": "TurtleBot3 Burger",
+    "organization": "ROBOTIS",
+    "application": "Giáo dục robot",
+    "source_ids": [
+      "S06"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-009",
+    "category": "UGV",
+    "name": "TurtleBot3 Waffle Pi",
+    "organization": "ROBOTIS",
+    "application": "Nghiên cứu và giáo dục robot",
+    "source_ids": [
+      "S06"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-010",
+    "category": "UGV",
+    "name": "TurtleBot 4",
+    "organization": "Clearpath Robotics (nguồn danh mục)",
+    "application": "Giáo dục robot",
+    "source_ids": [
+      "S08"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-011",
+    "category": "UGV",
+    "name": "Dingo",
+    "organization": "Clearpath Robotics",
+    "application": "Nghiên cứu robot trong nhà",
+    "source_ids": [
+      "S07"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-012",
+    "category": "UGV",
+    "name": "Ridgeback",
+    "organization": "Clearpath Robotics",
+    "application": "Nghiên cứu robot trong nhà",
+    "source_ids": [
+      "S07"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-013",
+    "category": "USV",
+    "name": "Saildrone Explorer",
+    "organization": "Saildrone",
+    "application": "Nghiên cứu khí hậu đại dương",
+    "source_ids": [
+      "S10"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-014",
+    "category": "USV",
+    "name": "BlueBoat",
+    "organization": "Blue Robotics",
+    "application": "Khảo sát thủy văn dân sự",
+    "source_ids": [
+      "S11"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-015",
+    "category": "USV",
+    "name": "Saildrone Surveyor",
+    "organization": "Saildrone",
+    "application": "Khảo sát địa hình đáy biển khoa học",
+    "source_ids": [
+      "S12"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-016",
+    "category": "UUV",
+    "name": "Deep Discoverer",
+    "organization": "NOAA Ocean Exploration (đơn vị quản lý)",
+    "application": "Khám phá đại dương",
+    "source_ids": [
+      "S14"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-017",
+    "category": "UUV",
+    "name": "Jason/Medea",
+    "organization": "WHOI",
+    "application": "Nghiên cứu đáy biển",
+    "source_ids": [
+      "S13"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-018",
+    "category": "UUV",
+    "name": "Sentry",
+    "organization": "WHOI",
+    "application": "Nghiên cứu đại dương",
+    "source_ids": [
+      "S13"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-019",
+    "category": "UUV",
+    "name": "Nereid Under Ice",
+    "organization": "WHOI",
+    "application": "Nghiên cứu môi trường dưới băng",
+    "source_ids": [
+      "S13"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-020",
+    "category": "UUV",
+    "name": "Mesobot",
+    "organization": "WHOI",
+    "application": "Nghiên cứu sinh vật biển",
+    "source_ids": [
+      "S13"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-021",
+    "category": "UUV",
+    "name": "Orpheus",
+    "organization": "WHOI",
+    "application": "Nghiên cứu biển sâu",
+    "source_ids": [
+      "S13"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-022",
+    "category": "UUV",
+    "name": "Clio",
+    "organization": "WHOI",
+    "application": "Lấy mẫu khoa học nước biển",
+    "source_ids": [
+      "S13"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  },
+  {
+    "candidate_id": "CIV-023",
+    "category": "UUV",
+    "name": "AuxROV",
+    "organization": "WHOI",
+    "application": "Hỗ trợ nghiên cứu dưới nước",
+    "source_ids": [
+      "S13"
+    ],
+    "status": "identity_source_found_pending_merge_review",
+    "media_status": "not_downloaded",
+    "specifications": null,
+    "license_status": "not_cleared"
+  }
+]

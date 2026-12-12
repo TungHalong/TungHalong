@@ -1,0 +1,233 @@
+[
+  {
+    "id": "S01",
+    "publisher": "USGS",
+    "title": "Ứng dụng UAS trong khoa học và môi trường",
+    "url": "https://www.usgs.gov/faqs/how-does-usgs-use-uncrewed-aircraft-systems",
+    "kind": "education",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S02",
+    "publisher": "Wingtra",
+    "title": "WingtraOne GEN II và thế hệ WingtraRAY",
+    "url": "https://wingtra.com/wingtraone-gen-ii-drone/",
+    "kind": "product_reference",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S03",
+    "publisher": "DJI Agriculture",
+    "title": "DJI AGRAS T25",
+    "url": "https://ag.dji.com/t25",
+    "kind": "product_reference",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S04",
+    "publisher": "DJI",
+    "title": "Camera drones: Mini 3, Flip, Neo",
+    "url": "https://app-store.dji.com/selection/camera-drones?from=store_homepage",
+    "kind": "product_reference",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S05",
+    "publisher": "DJI",
+    "title": "DJI Mini 4 Pro",
+    "url": "https://www.dji.com/mini-4-pro",
+    "kind": "product_reference",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S06",
+    "publisher": "ROBOTIS",
+    "title": "TurtleBot3 models and educational features",
+    "url": "https://emanual.robotis.com/docs/en/platform/turtlebot3/features/",
+    "kind": "education",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S07",
+    "publisher": "Clearpath Robotics",
+    "title": "Research robotics platforms",
+    "url": "https://clearpathrobotics.com/robots/",
+    "kind": "product_reference",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S08",
+    "publisher": "Clearpath Robotics",
+    "title": "Robots overview",
+    "url": "https://docs.clearpathrobotics.com/docs_robots/robots/",
+    "kind": "education",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S09",
+    "publisher": "NOAA Ocean Exploration",
+    "title": "Uncrewed surface vessels",
+    "url": "https://oceanexplorer.noaa.gov/technology/usv/",
+    "kind": "education",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S10",
+    "publisher": "NOAA",
+    "title": "Saildrone Explorer ocean climate research",
+    "url": "https://www.noaa.gov/news/saildrone-research-fleet-to-circle-antarctica-for-5-years",
+    "kind": "science_article",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S11",
+    "publisher": "Blue Robotics",
+    "title": "BlueBoat scientific survey platform",
+    "url": "https://bluerobotics.com/store/boat/blueboat/blueboat/",
+    "kind": "product_reference",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S12",
+    "publisher": "NOAA OMAO",
+    "title": "Environmental observation projects",
+    "url": "https://www.omao.noaa.gov/omao/news-media/article/noaa%E2%80%99s-uncrewed-systems-operations-center-expands-environmental-observation-footprint",
+    "kind": "science_article",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S13",
+    "publisher": "WHOI",
+    "title": "Deep Submergence Lab vehicles",
+    "url": "https://www2.whoi.edu/site/deepsubmergencelab/vehicles/",
+    "kind": "science_reference",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S14",
+    "publisher": "NOAA Ocean Exploration",
+    "title": "Deep Discoverer",
+    "url": "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/",
+    "kind": "science_reference",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S15",
+    "publisher": "NOAA Ocean Exploration",
+    "title": "ROV education and exploration media",
+    "url": "https://oceanexplorer.noaa.gov/technology/subs-rovs/",
+    "kind": "education",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S16",
+    "publisher": "WHOI NDSF",
+    "title": "Research data and media policy",
+    "url": "https://ndsf.whoi.edu/data/",
+    "kind": "rights_policy",
+    "rights": "reference_only",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S17",
+    "publisher": "NOAA",
+    "title": "Digital Photo Collection usage policy",
+    "url": "https://www.noaa.gov/noaa-collections/photo-library",
+    "kind": "rights_policy",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S18",
+    "publisher": "Khronos Group",
+    "title": "glTF Sample Assets",
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+    "kind": "software_reference",
+    "rights": "review_per_asset",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S19",
+    "publisher": "Khronos Group",
+    "title": "glTF Validator",
+    "url": "https://github.com/KhronosGroup/glTF-Validator",
+    "kind": "software_reference",
+    "rights": "review_license",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S20",
+    "publisher": "Google",
+    "title": "model-viewer",
+    "url": "https://github.com/google/model-viewer",
+    "kind": "software_reference",
+    "rights": "review_license",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  },
+  {
+    "id": "S21",
+    "publisher": "Khronos Group",
+    "title": "glTF Sample Viewer",
+    "url": "https://github.com/KhronosGroup/glTF-Sample-Viewer",
+    "kind": "software_reference",
+    "rights": "review_license",
+    "reviewed_on": "2026-12-12",
+    "evidence": "page_or_repository_text_retrieved",
+    "local_asset": null
+  }
+]
