@@ -1,0 +1,31 @@
+import {readFileSync} from 'node:fs';
+import {gradeStudyPack} from './grade-study.mjs';
+const pack=JSON.parse(readFileSync(new URL('./learning-pack.json',import.meta.url),'utf8'));
+function runStudyTests(pack,grade) {
+  const results=[],check=(name,pass)=>results.push({name,passed:!!pass});
+  const ss=new Set(pack.sources.map(x=>x.id)),ls=new Set(pack.lessons.map(x=>x.id)),qs=new Set(pack.questions.map(x=>x.id));
+  check("unique_source_ids",ss.size===pack.sources.length);
+  check("unique_source_urls",new Set(pack.sources.map(x=>x.url)).size===pack.sources.length);
+  check("source_links_https",pack.sources.every(s=>s.url.startsWith("https://")));
+  check("lesson_source_integrity",pack.lessons.every(l=>l.source_ids.length&&l.source_ids.every(id=>ss.has(id))));
+  check("unique_question_ids",qs.size===pack.questions.length);
+  check("question_links",pack.questions.every(q=>ls.has(q.lesson_id)&&ss.has(q.source_id)&&pack.lessons.find(l=>l.id===q.lesson_id).source_ids.includes(q.source_id)));
+  check("keys_and_choices",pack.questions.every(q=>q.choices.length===3&&Number.isInteger(q.key)&&q.key>=0&&q.key<3));
+  check("no_asset_rights_assumed",pack.sources.every(s=>s.local_asset===null&&s.asset_rights==="review_individually"));
+  check("human_review",pack.status==="editor_review_required");
+  const full=Object.fromEntries(pack.questions.map(q=>[q.id,q.key])),wrong=Object.fromEntries(pack.questions.map(q=>[q.id,(q.key+1)%3]));
+  check("full_score",grade(pack,full).percent===100);
+  check("zero_score",grade(pack,wrong).correct===0);
+  check("unanswered",grade(pack,{}).answered===0);
+  const one=grade(pack,{[pack.questions[0].id]:pack.questions[0].key});
+  check("partial_score",one.correct===1&&one.answered===1&&one.percent===8.33);
+  check("feedback_provenance",one.items.every(x=>x.explanation&&ss.has(x.source_id)));
+  const rejects=a=>{try{grade(pack,a);return false}catch{return true}};
+  check("unknown_answer_id",rejects({Q999:0}));
+  check("invalid_choice",rejects({Q001:3}));
+  check("noninteger_choice",rejects({Q001:"0"}));
+  check("invalid_answers_type",rejects([]));
+  check("does_not_mutate",JSON.stringify(full)===JSON.stringify(Object.fromEntries(pack.questions.map(q=>[q.id,q.key]))));
+  return results;
+}
+const checks=runStudyTests(pack,gradeStudyPack);console.log(JSON.stringify(checks,null,2));if(checks.some(c=>!c.passed))process.exitCode=1;

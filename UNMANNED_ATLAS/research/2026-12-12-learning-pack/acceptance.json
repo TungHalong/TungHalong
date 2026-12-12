@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-12",
+  "base_commit": "69ced443063be419a43f30b7b590e2f171937008",
+  "scope": "civilian study pack only",
+  "sources": 8,
+  "lessons": 4,
+  "questions": 12,
+  "passed": 19,
+  "total": 19,
+  "checks": [
+    {
+      "name": "unique_source_ids",
+      "passed": true
+    },
+    {
+      "name": "unique_source_urls",
+      "passed": true
+    },
+    {
+      "name": "source_links_https",
+      "passed": true
+    },
+    {
+      "name": "lesson_source_integrity",
+      "passed": true
+    },
+    {
+      "name": "unique_question_ids",
+      "passed": true
+    },
+    {
+      "name": "question_links",
+      "passed": true
+    },
+    {
+      "name": "keys_and_choices",
+      "passed": true
+    },
+    {
+      "name": "no_asset_rights_assumed",
+      "passed": true
+    },
+    {
+      "name": "human_review",
+      "passed": true
+    },
+    {
+      "name": "full_score",
+      "passed": true
+    },
+    {
+      "name": "zero_score",
+      "passed": true
+    },
+    {
+      "name": "unanswered",
+      "passed": true
+    },
+    {
+      "name": "partial_score",
+      "passed": true
+    },
+    {
+      "name": "feedback_provenance",
+      "passed": true
+    },
+    {
+      "name": "unknown_answer_id",
+      "passed": true
+    },
+    {
+      "name": "invalid_choice",
+      "passed": true
+    },
+    {
+      "name": "noninteger_choice",
+      "passed": true
+    },
+    {
+      "name": "invalid_answers_type",
+      "passed": true
+    },
+    {
+      "name": "does_not_mutate",
+      "passed": true
+    }
+  ],
+  "execution": "Pure JavaScript in V8; no browser or Node CLI integration test",
+  "limitations": [
+    "No user-uploaded CSV contents included in repository.",
+    "No new vehicle records, no media files, no operational recognition data.",
+    "Human review pending. Source pages reviewed; individual assets not cleared."
+  ]
+}

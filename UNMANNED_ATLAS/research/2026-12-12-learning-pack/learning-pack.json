@@ -1,0 +1,319 @@
+{
+  "version": "learning-pack-03",
+  "status": "editor_review_required",
+  "scope": "civilian scientific literacy and rights literacy",
+  "sources": [
+    {
+      "id": "EDU-007",
+      "title": "Science & Technology for Exploration",
+      "publisher": "NOAA Ocean Exploration",
+      "url": "https://oceanexplorer.noaa.gov/technology/",
+      "note": "Giới thiệu công nghệ và thiết bị đo phục vụ khoa học đại dương.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    },
+    {
+      "id": "EDU-008",
+      "title": "Autonomous Underwater Vehicles",
+      "publisher": "NOAA Ocean Exploration",
+      "url": "https://oceanexplorer.noaa.gov/technology/subs-auvs/",
+      "note": "Vai trò của robot tự hành trong thu thập dữ liệu khoa học.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    },
+    {
+      "id": "EDU-009",
+      "title": "Media Kit",
+      "publisher": "NOAA Ocean Exploration",
+      "url": "https://oceanexplorer.noaa.gov/about/media-kit/",
+      "note": "Điều kiện ghi công và ngoại lệ đối với tư liệu có bản quyền.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    },
+    {
+      "id": "EDU-010",
+      "title": "Frequently Asked Questions",
+      "publisher": "NOAA Ocean Exploration",
+      "url": "https://origin.oceanexplorer.noaa.gov/faqs/",
+      "note": "Quy tắc giữ ghi công, URL gốc và metadata hình ảnh.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    },
+    {
+      "id": "EDU-011",
+      "title": "Curiosity Science Instruments",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/mission/msl-curiosity/science-instruments/",
+      "note": "Mục đích khoa học của thiết bị khảo sát địa chất Sao Hỏa.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    },
+    {
+      "id": "EDU-012",
+      "title": "FAQ — Scientific Visualization Studio",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/svs/svs-faq/",
+      "note": "Lưu ý quyền sử dụng hình ảnh khoa học và nhạc được cấp phép.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    },
+    {
+      "id": "EDU-013",
+      "title": "The CC Licenses",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/cc-licenses/",
+      "note": "Các loại điều kiện CC BY, SA, NC, ND.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    },
+    {
+      "id": "EDU-014",
+      "title": "Reusing CC-Licensed Content",
+      "publisher": "Creative Commons",
+      "url": "https://creativecommons.org/reusing-cc-licensed-content/",
+      "note": "Thực hành ghi công TASL và phân biệt CC0 với giấy phép CC.",
+      "reviewed_on": "2026-12-12",
+      "status": "page_reviewed_pending_editor_approval",
+      "asset_rights": "review_individually",
+      "local_asset": null
+    }
+  ],
+  "lessons": [
+    {
+      "id": "L01",
+      "title": "Robot và khoa học đại dương",
+      "objectives": [
+        "Hiểu mục đích nghiên cứu môi trường của robot",
+        "Giải thích giá trị của dữ liệu quan trắc"
+      ],
+      "paragraphs": [
+        "Các nền tảng robot nghiên cứu đại dương hỗ trợ quan trắc và thu thập dữ liệu để các nhà khoa học hiểu môi trường tự nhiên. Dữ liệu phải được giải thích trong bối cảnh mục tiêu nghiên cứu.",
+        "CTD là tên nhóm phép đo độ dẫn điện, nhiệt độ và độ sâu của nước. Các phép đo này hỗ trợ nghiên cứu đặc tính khối nước."
+      ],
+      "source_ids": [
+        "EDU-007",
+        "EDU-008"
+      ]
+    },
+    {
+      "id": "L02",
+      "title": "Robot khám phá hành tinh",
+      "objectives": [
+        "Hiểu nhiệm vụ khoa học của robot thám hiểm",
+        "Phân biệt quan sát hình ảnh với phân tích mẫu"
+      ],
+      "paragraphs": [
+        "Robot thám hiểm Sao Hỏa là công cụ nghiên cứu địa chất và môi trường. Thiết bị chụp ảnh ghi nhận bối cảnh; thiết bị phân tích vật liệu hỗ trợ nghiên cứu thành phần của mẫu.",
+        "Một kết luận khoa học cần liên hệ với dữ liệu và phương pháp đo, thay vì chỉ dựa vào một hình ảnh đẹp."
+      ],
+      "source_ids": [
+        "EDU-011"
+      ]
+    },
+    {
+      "id": "L03",
+      "title": "Đọc và lưu nguồn học liệu",
+      "objectives": [
+        "Giữ thông tin nguồn và người tạo tư liệu",
+        "Phân biệt đường dẫn tham khảo với tệp được phép phân phối"
+      ],
+      "paragraphs": [
+        "Khi sử dụng tài liệu NOAA, cần xem chú thích, ghi công đúng và giữ thông tin nguồn. Một số tư liệu của bên thứ ba có thể có bản quyền riêng.",
+        "Tư liệu trực quan NASA có thể kèm âm nhạc được cấp phép riêng. Không suy diễn quyền đối với âm thanh từ quyền của hình ảnh."
+      ],
+      "source_ids": [
+        "EDU-009",
+        "EDU-010",
+        "EDU-012"
+      ]
+    },
+    {
+      "id": "L04",
+      "title": "Giấy phép và ghi công",
+      "objectives": [
+        "Hiểu các ký hiệu CC cơ bản",
+        "Thực hành ghi công TASL"
+      ],
+      "paragraphs": [
+        "CC BY yêu cầu ghi công; SA liên quan điều kiện chia sẻ bản phái sinh; NC giới hạn mục đích thương mại; ND giới hạn phân phối bản đã sửa đổi. Cần đọc giấy phép cụ thể.",
+        "TASL là cách ghi công theo tiêu đề, tác giả, nguồn và giấy phép. CC0 là công cụ hiến tặng vào phạm vi công cộng; việc ghi nguồn vẫn là thực hành tốt."
+      ],
+      "source_ids": [
+        "EDU-013",
+        "EDU-014"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q001",
+      "lesson_id": "L01",
+      "prompt": "Robot nghiên cứu đại dương hỗ trợ mục tiêu nào?",
+      "choices": [
+        "Thu thập dữ liệu môi trường",
+        "Thay thế mọi phép đo",
+        "Bảo đảm mọi giả thuyết đúng"
+      ],
+      "key": 0,
+      "explanation": "Robot là công cụ hỗ trợ quan trắc; kết luận vẫn cần phân tích.",
+      "source_id": "EDU-008"
+    },
+    {
+      "id": "Q002",
+      "lesson_id": "L01",
+      "prompt": "CTD liên quan nhóm đại lượng nào?",
+      "choices": [
+        "Màu sắc, khối lượng, thời gian",
+        "Độ dẫn điện, nhiệt độ, độ sâu",
+        "Tên tệp, tác giả, ngày"
+      ],
+      "key": 1,
+      "explanation": "CTD là viết tắt của conductivity, temperature, depth.",
+      "source_id": "EDU-007"
+    },
+    {
+      "id": "Q003",
+      "lesson_id": "L01",
+      "prompt": "Khi đọc kết quả nghiên cứu, cần xem xét điều gì?",
+      "choices": [
+        "Chỉ tên thiết bị",
+        "Chỉ độ đẹp của ảnh",
+        "Mục tiêu và bối cảnh thu thập dữ liệu"
+      ],
+      "key": 2,
+      "explanation": "Dữ liệu quan trắc cần được đặt trong bối cảnh khoa học.",
+      "source_id": "EDU-008"
+    },
+    {
+      "id": "Q004",
+      "lesson_id": "L02",
+      "prompt": "Mục đích khoa học chính của thiết bị trên robot Sao Hỏa là gì?",
+      "choices": [
+        "Nghiên cứu địa chất và môi trường",
+        "Trang trí robot",
+        "Tạo quảng cáo"
+      ],
+      "key": 0,
+      "explanation": "Các thiết bị phục vụ nghiên cứu bề mặt và vật liệu hành tinh.",
+      "source_id": "EDU-011"
+    },
+    {
+      "id": "Q005",
+      "lesson_id": "L02",
+      "prompt": "Ảnh khảo sát có vai trò gì?",
+      "choices": [
+        "Tự chứng minh mọi kết luận",
+        "Ghi nhận bối cảnh quan sát",
+        "Thay cho mọi phương pháp đo"
+      ],
+      "key": 1,
+      "explanation": "Hình ảnh cung cấp bối cảnh; các phương pháp đo khác hỗ trợ phân tích.",
+      "source_id": "EDU-011"
+    },
+    {
+      "id": "Q006",
+      "lesson_id": "L02",
+      "prompt": "Muốn giải thích kết quả về thành phần vật liệu, cần căn cứ vào đâu?",
+      "choices": [
+        "Tên robot",
+        "Màu nền bài giảng",
+        "Dữ liệu và phương pháp phân tích mẫu"
+      ],
+      "key": 2,
+      "explanation": "Phân tích vật liệu phải có dữ liệu và phương pháp phù hợp.",
+      "source_id": "EDU-011"
+    },
+    {
+      "id": "Q007",
+      "lesson_id": "L03",
+      "prompt": "Ảnh từ trang NOAA có chú thích bản quyền riêng cần xử lý thế nào?",
+      "choices": [
+        "Kiểm tra và xin phép khi cần",
+        "Mặc nhiên sao chép",
+        "Xóa chú thích"
+      ],
+      "key": 0,
+      "explanation": "Tư liệu có ngoại lệ bản quyền cần được xem xét riêng.",
+      "source_id": "EDU-009"
+    },
+    {
+      "id": "Q008",
+      "lesson_id": "L03",
+      "prompt": "Khi tái sử dụng ảnh NOAA phù hợp điều kiện, cần giữ gì?",
+      "choices": [
+        "Chỉ tên thư mục",
+        "Ghi công, nguồn và metadata theo quy định",
+        "Chỉ kích thước ảnh"
+      ],
+      "key": 1,
+      "explanation": "Thông tin ghi công và nguồn phải được lưu cùng tư liệu.",
+      "source_id": "EDU-010"
+    },
+    {
+      "id": "Q009",
+      "lesson_id": "L03",
+      "prompt": "Video khoa học NASA có nhạc cấp phép riêng thì sao?",
+      "choices": [
+        "Nhạc luôn thuộc phạm vi công cộng",
+        "Được tự động phân phối toàn bộ",
+        "Kiểm tra quyền đối với phần nhạc riêng"
+      ],
+      "key": 2,
+      "explanation": "Quyền sử dụng hình ảnh không tự động bao gồm nhạc cấp phép.",
+      "source_id": "EDU-012"
+    },
+    {
+      "id": "Q010",
+      "lesson_id": "L04",
+      "prompt": "TASL gồm những thành phần nào?",
+      "choices": [
+        "Tiêu đề, tác giả, nguồn, giấy phép",
+        "Thời lượng, giá, kích cỡ, màu",
+        "Tên máy, số thứ tự, nhóm, phiên bản"
+      ],
+      "key": 0,
+      "explanation": "TASL là cách ghi công gồm Title, Author, Source, License.",
+      "source_id": "EDU-014"
+    },
+    {
+      "id": "Q011",
+      "lesson_id": "L04",
+      "prompt": "Ký hiệu NC trong giấy phép CC liên quan đến gì?",
+      "choices": [
+        "Tên quốc gia",
+        "Điều kiện sử dụng phi thương mại",
+        "Độ phân giải ảnh"
+      ],
+      "key": 1,
+      "explanation": "NC giới hạn mục đích sử dụng thương mại theo điều khoản.",
+      "source_id": "EDU-013"
+    },
+    {
+      "id": "Q012",
+      "lesson_id": "L04",
+      "prompt": "CC0 có ý nghĩa cơ bản nào?",
+      "choices": [
+        "Cấm mọi tái sử dụng",
+        "Chỉ dùng khi có tài khoản",
+        "Công cụ hiến tặng tác phẩm vào phạm vi công cộng"
+      ],
+      "key": 2,
+      "explanation": "CC0 không phải giấy phép CC thông thường; ghi nguồn vẫn là thực hành tốt.",
+      "source_id": "EDU-014"
+    }
+  ]
+}
