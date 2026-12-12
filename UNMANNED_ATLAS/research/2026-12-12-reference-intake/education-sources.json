@@ -1,0 +1,62 @@
+[
+  {
+    "id": "EDU-001",
+    "title": "Underwater Robots – Resources for Educators",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/education/underwater-robots-educators/",
+    "category": "education",
+    "rights": "reference_only",
+    "status": "pending_human_review",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "id": "EDU-002",
+    "title": "Underwater Robots",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/education/underwater-robots/",
+    "category": "education",
+    "rights": "reference_only",
+    "status": "pending_human_review",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "id": "EDU-003",
+    "title": "Rover Basics",
+    "publisher": "NASA Science",
+    "url": "https://science.nasa.gov/planetary-science/programs/mars-exploration/rover-basics/",
+    "category": "science",
+    "rights": "reference_only",
+    "status": "pending_human_review",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "id": "EDU-004",
+    "title": "My NASA Data Joins AREN to Showcase Data-rich Classroom Resources",
+    "publisher": "NASA Science",
+    "url": "https://science.nasa.gov/science-research/earth-science/data-rich-classroom-resources/",
+    "category": "education",
+    "rights": "reference_only",
+    "status": "pending_human_review",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "id": "EDU-005",
+    "title": "DataCite Metadata Schema",
+    "publisher": "DataCite",
+    "url": "https://schema.datacite.org/",
+    "category": "metadata",
+    "rights": "reference_only",
+    "status": "pending_human_review",
+    "checked_on": "2026-12-12"
+  },
+  {
+    "id": "EDU-006",
+    "title": "Professional Development Opportunities",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/professional-development-opportunities/",
+    "category": "education",
+    "rights": "reference_only",
+    "status": "pending_human_review",
+    "checked_on": "2026-12-12"
+  }
+]

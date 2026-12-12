@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-12",
+  "base_commit": "71267771f95c0c6f210aa33acdac36f5a685432d",
+  "execution": "Actual pure JavaScript execution in V8; no browser, native build or CI run",
+  "prior": {
+    "sources": 21,
+    "candidates": 23,
+    "with_single_source": 23,
+    "media_not_downloaded": 23
+  },
+  "new_educational_references": 6,
+  "upstream_repositories_reviewed": 6,
+  "unit_tests": {
+    "passed": 27,
+    "total": 27,
+    "checks": [
+      {
+        "name": "curated_manifest_accepted",
+        "passed": true
+      },
+      {
+        "name": "no_auto_publication",
+        "passed": true
+      },
+      {
+        "name": "no_media_download_claim",
+        "passed": true
+      },
+      {
+        "name": "empty_batch",
+        "passed": true
+      },
+      {
+        "name": "bom_json",
+        "passed": true
+      },
+      {
+        "name": "malformed_json",
+        "passed": true
+      },
+      {
+        "name": "nonarray_json",
+        "passed": true
+      },
+      {
+        "name": "input_size_cap",
+        "passed": true
+      },
+      {
+        "name": "row_count_cap",
+        "passed": true
+      },
+      {
+        "name": "missing_field",
+        "passed": true
+      },
+      {
+        "name": "unknown_field",
+        "passed": true
+      },
+      {
+        "name": "null_row",
+        "passed": true
+      },
+      {
+        "name": "non_string",
+        "passed": true
+      },
+      {
+        "name": "invalid_id",
+        "passed": true
+      },
+      {
+        "name": "invalid_label",
+        "passed": true
+      },
+      {
+        "name": "formula_like_label",
+        "passed": true
+      },
+      {
+        "name": "reject_unreviewed_url",
+        "passed": true
+      },
+      {
+        "name": "reject_http",
+        "passed": true
+      },
+      {
+        "name": "invalid_category",
+        "passed": true
+      },
+      {
+        "name": "no_rights_escalation",
+        "passed": true
+      },
+      {
+        "name": "no_review_bypass",
+        "passed": true
+      },
+      {
+        "name": "invalid_calendar_date",
+        "passed": true
+      },
+      {
+        "name": "duplicate_id",
+        "passed": true
+      },
+      {
+        "name": "duplicate_url",
+        "passed": true
+      },
+      {
+        "name": "unicode_nfc",
+        "passed": true
+      },
+      {
+        "name": "row_errors_isolated",
+        "passed": true
+      },
+      {
+        "name": "input_unchanged",
+        "passed": true
+      }
+    ]
+  },
+  "prior_audit": {
+    "passed": 7,
+    "total": 7,
+    "checks": [
+      {
+        "name": "previous_source_count_21",
+        "passed": true
+      },
+      {
+        "name": "previous_candidate_count_23",
+        "passed": true
+      },
+      {
+        "name": "previous_source_ids_unique",
+        "passed": true
+      },
+      {
+        "name": "previous_candidate_ids_unique",
+        "passed": true
+      },
+      {
+        "name": "previous_source_links_resolve_in_manifest",
+        "passed": true
+      },
+      {
+        "name": "previous_candidates_still_pending",
+        "passed": true
+      },
+      {
+        "name": "new_education_links_not_in_previous_source_urls",
+        "passed": true
+      }
+    ]
+  },
+  "overall_passed": 34,
+  "overall_total": 34,
+  "limitations": [
+    "Only educational bibliography metadata, no autonomous crawling or vehicle technical catalog extraction.",
+    "Original 216 CSV and MVP corpus not merged; no independent second-source verification of vehicle records.",
+    "Upstream source excerpts reviewed, not imported or built. License clearance remains incomplete.",
+    "This result does not certify the application, local media rights, or data accuracy beyond structural checks."
+  ]
+}
