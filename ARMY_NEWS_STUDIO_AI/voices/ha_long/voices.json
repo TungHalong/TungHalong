@@ -1,0 +1,34 @@
+{
+  "project": "ARMY_NEWS_STUDIO_AI",
+  "language": "vi-VN",
+  "region": "Bắc Bộ",
+  "type": "synthetic_voice_references",
+  "engine": "VieNeu-TTS v3 Turbo",
+  "ai_label": true,
+  "spoken": "Đến ngày diễn ra hội nghị, hai mươi chín thanh niên trong phường đã viết đơn tình nguyện nhập ngũ.",
+  "spoken_hash": "fbb373a3a66a8f6499342daf479d02c3c40b00315d40529dc4e5b951f8b94b53",
+  "voices": [
+    {
+      "speaker": "minh_hai",
+      "name": "Minh Hải",
+      "gender": "nam",
+      "path": "minh_hai.wav",
+      "sha256": "b0b79fbc36abed46827dcef7c8dd8a765d2d8673ac388753de358a7b9a6616c0",
+      "samples": 229920,
+      "sample_rate_hz": 48000,
+      "duration_seconds": 4.79,
+      "median_f0_hz": 130.49
+    },
+    {
+      "speaker": "minh_anh",
+      "name": "Minh Anh",
+      "gender": "nữ",
+      "path": "minh_anh.wav",
+      "sha256": "c81b4eb941787d42dc61883d221a62bc48c24d88862097237d2503f2527799d6",
+      "samples": 215040,
+      "sample_rate_hz": 48000,
+      "duration_seconds": 4.48,
+      "median_f0_hz": 224.96
+    }
+  ]
+}
