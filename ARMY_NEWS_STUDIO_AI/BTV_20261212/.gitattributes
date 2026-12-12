@@ -1,0 +1,7 @@
+parts/*.bin binary
+*.json -text
+*.hmac -text
+*.py text eol=lf
+*.command text eol=lf
+*.swift text eol=lf
+*.md text eol=lf

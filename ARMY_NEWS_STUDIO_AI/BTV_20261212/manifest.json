@@ -1,0 +1,619 @@
+{
+  "version": 1,
+  "algorithm": "AES-256-GCM",
+  "groups": {
+    "BTV": {
+      "file": "BTV_Studio_Phoi_hop_co_mat.zip",
+      "sha256": "f10ee9edcfd23ab178b0f788fcc9c0e4454291498445fa41678eabae23e913dd",
+      "size": 42716825,
+      "parts": [
+        {
+          "file": "BTV.0001.bin",
+          "bytes": 6291484,
+          "sha256": "6657bd97d6daed40010d6472eb468c76ccfa89d1dbfb4daf39ab5943afbeb7ec",
+          "git": "832f9e29f3ab05e9ca0b048857ada8d591227406"
+        },
+        {
+          "file": "BTV.0002.bin",
+          "bytes": 6291484,
+          "sha256": "efcfd50a76798c51ede2845d63f892082ea472eb64ebe5c0c3b65e06e7470f2a",
+          "git": "7cbb9257baeb1c6aa81e7c15e06c1a7ba095e062"
+        },
+        {
+          "file": "BTV.0003.bin",
+          "bytes": 6291484,
+          "sha256": "fdbf2f04e46226b4f5eff9e32082209f0217abab7859fb75572c8d434d113887",
+          "git": "f39d526c83c1ffb2049209e93829a9ab8db2cf74"
+        },
+        {
+          "file": "BTV.0004.bin",
+          "bytes": 6291484,
+          "sha256": "39d28191391efbea4b974096eabe9990f023e7f3f9041de7440fd56e7e07db41",
+          "git": "6acef2f5955035ea3586c35381219a8ecf18bad1"
+        },
+        {
+          "file": "BTV.0005.bin",
+          "bytes": 6291484,
+          "sha256": "2db7056614bc28b82eae0904a305434505c53756efb23a6b67c22495b142aa65",
+          "git": "d60eeec57d9f7a905d893180d9c635b505d6c9ea"
+        },
+        {
+          "file": "BTV.0006.bin",
+          "bytes": 6291484,
+          "sha256": "775547b0bd43fc98d8f212f8622a0620a79fa703af90c316fd241cf6377fd5d7",
+          "git": "4e40a9fc00d931e84f3ecd56614f39d494a3efd4"
+        },
+        {
+          "file": "BTV.0007.bin",
+          "bytes": 4968117,
+          "sha256": "4e41e62bbc3bf2211b0b47226f6ce7073dc8af84c0ce1b3cbfb85d877618a930",
+          "git": "2e571fdeb9e84b3a18704f22678bb26e0d2d3779"
+        }
+      ]
+    },
+    "HO_SO": {
+      "file": "Ho_so_BTV.tar.xz",
+      "sha256": "c3d17f5a3b9b4bb16685f4de68b073e6a9cf0328681145e8d19900b3167e504e",
+      "size": 25252940,
+      "parts": [
+        {
+          "file": "HO_SO.0001.bin",
+          "bytes": 6291484,
+          "sha256": "a4f8c2dceb7d760003fa6e253a6f2277dfbb4097262e7f382cbf7399844d55e8",
+          "git": "c50195c0fa4eaf8d4cf935df4bed852cba65f688"
+        },
+        {
+          "file": "HO_SO.0002.bin",
+          "bytes": 6291484,
+          "sha256": "ce251c2625c4b465a1eddb539b45ba8e7784c1698b7aa150b470c2c2aa90e7f9",
+          "git": "fb1e3fa7c24691aa7181ce9d32141290fbf0dadd"
+        },
+        {
+          "file": "HO_SO.0003.bin",
+          "bytes": 6291484,
+          "sha256": "8f132e8fadc08267f9eded92798bedfe03089f24ae144c7f23bb8152077ec4f0",
+          "git": "b121fb590beb4b100b182e676a33d4d7895cb9b3"
+        },
+        {
+          "file": "HO_SO.0004.bin",
+          "bytes": 6291484,
+          "sha256": "278d526fefadac02bf3ee48921c678ae0cd2e87fdb611a5d15b9314a7dbd5dab",
+          "git": "e23ba14117aa717909b42f28be64a80af414aa67"
+        },
+        {
+          "file": "HO_SO.0005.bin",
+          "bytes": 87144,
+          "sha256": "5526a864b363079fba5579a423db7b55fbfd3256d44ae7fc8d673a925b675467",
+          "git": "3daca4cc9f3a63e48766ea4d0b125cdc7666955b"
+        }
+      ]
+    },
+    "CAP_NHAT": {
+      "file": "Cap_nhat_BTV.tar.xz",
+      "sha256": "7f7d9d1bdf9cd5dc4c1e656b358e501761b2428f3a6d06214b0af40c7acca1e9",
+      "size": 3605080,
+      "parts": [
+        {
+          "file": "CAP_NHAT.0001.bin",
+          "bytes": 3605108,
+          "sha256": "408b05bae956aedf076f6d53095acae4073f2784a5b2d0073a7d854d9f9fedf9",
+          "git": "15989606b914907f97f42992be0313de744d5a23"
+        }
+      ]
+    },
+    "LICH_SU": {
+      "file": "Cac_phien_ban.tar.xz",
+      "sha256": "a944ba68fb19739b59094ed4dbedcf6db61bb3666ac4195065b79599c2fa3df9",
+      "size": 97030260,
+      "parts": [
+        {
+          "file": "LICH_SU.0001.bin",
+          "bytes": 6291484,
+          "sha256": "5c045c695f425f086cc4a176d57db81b291ab5ec17951a3adcaa6284a97f7f57",
+          "git": "72ffe512acefc0deb4959b3a204ab2510f5702c3"
+        },
+        {
+          "file": "LICH_SU.0002.bin",
+          "bytes": 6291484,
+          "sha256": "768f134a3422bab3cd6ed0ab933aed5e4ee1ac69043453413ad6e23ac44e0f84",
+          "git": "ef8fad83ec12bb942f57270c9783c298a1a48734"
+        },
+        {
+          "file": "LICH_SU.0003.bin",
+          "bytes": 6291484,
+          "sha256": "3c9bf433eb43c99956cbed2c66bc1e871a1045a29dbfe55e9fff7ea8bbd01b99",
+          "git": "e15c807e803c1b36af073cb16b9e85ab0bb88ca4"
+        },
+        {
+          "file": "LICH_SU.0004.bin",
+          "bytes": 6291484,
+          "sha256": "d4c461993ddf003ed90247983d0a93367a1b90f47a48d971a263b23637eda4c2",
+          "git": "236e06df2d6ccd5269896fa2a6aad3ba7a89360a"
+        },
+        {
+          "file": "LICH_SU.0005.bin",
+          "bytes": 6291484,
+          "sha256": "01f40d7faa123eb9acf9c711f8ecb226d1fb665efcbf93ddefdcc22bbec71894",
+          "git": "d2e34ab43a9d1c2eb74662e3af7ed7ef54b58dc1"
+        },
+        {
+          "file": "LICH_SU.0006.bin",
+          "bytes": 6291484,
+          "sha256": "d529d9b07fca35a239dac4cfbd3c1f64ba712cc2b1cdd6b4b2038474d052cea1",
+          "git": "84be3d8b972d24d2dfe8668966abf2bcab1b3118"
+        },
+        {
+          "file": "LICH_SU.0007.bin",
+          "bytes": 6291484,
+          "sha256": "8cb12cf8c1417c5b8db1c15f3c791d48eff47c37a976113864dd0c374dd0dee1",
+          "git": "2527302fabaeb97913030d177e26139f96ce25af"
+        },
+        {
+          "file": "LICH_SU.0008.bin",
+          "bytes": 6291484,
+          "sha256": "d91880e5d5819f36976ad137166970d9925006d0f5354a750feb0787a15729ed",
+          "git": "95bd08d1d7159b13544a2ef07216c88114bada25"
+        },
+        {
+          "file": "LICH_SU.0009.bin",
+          "bytes": 6291484,
+          "sha256": "5d10885a3a52690c7a08e0acd16b6119e66453b0e4929a07feb74d6c170a0d54",
+          "git": "b168556006e1b51b9e4550f03f58aafc1dedcb57"
+        },
+        {
+          "file": "LICH_SU.0010.bin",
+          "bytes": 6291484,
+          "sha256": "28c71afc24e936b9afed4bb72af15b4caa650f406082ffc15d51dfb4f12bc0fd",
+          "git": "8f71660fcf114c7d583f765c39e8e937f6421193"
+        },
+        {
+          "file": "LICH_SU.0011.bin",
+          "bytes": 6291484,
+          "sha256": "894da4906051c3fc3c88facf959bcfad1be5827226c09274fc6adc7c0beb9cfa",
+          "git": "79eab8dacb480988e920b0e04786692c5bff6a50"
+        },
+        {
+          "file": "LICH_SU.0012.bin",
+          "bytes": 6291484,
+          "sha256": "2d2af895974886952a37364e5b94577afc517ac17444fe6a47eef2fd95a1f36d",
+          "git": "c5c60fae4908edd73725ccb672bbac2254f984bc"
+        },
+        {
+          "file": "LICH_SU.0013.bin",
+          "bytes": 6291484,
+          "sha256": "fac5c557fc7a83c8d349f3a1c6b5229d6e4aad86f846d7115b777cc9752f7b59",
+          "git": "722969434622c248c930ea3550c204c4b1fa3f19"
+        },
+        {
+          "file": "LICH_SU.0014.bin",
+          "bytes": 6291484,
+          "sha256": "e425cae00e8fa3245dddba4d035dbaccd93067afa84cc72f28d2965c8a4e043a",
+          "git": "0184c22b3782cebcc11dd7e8948ca51da9de172d"
+        },
+        {
+          "file": "LICH_SU.0015.bin",
+          "bytes": 6291484,
+          "sha256": "940d89b1015e1de7c51ce3be1dfdaca2d1c9f0544672adf815276e8adfda249c",
+          "git": "1c01efd06e2f619b8ab2659cf691a96bc9c7dc53"
+        },
+        {
+          "file": "LICH_SU.0016.bin",
+          "bytes": 2658448,
+          "sha256": "5a2be6cffb000700cbf1a35cc41e9ca77b357c51e26b4119cd8cdde2553a2c4e",
+          "git": "eb8adc00dc8b5e76f34e6c8bd50c476fff143490"
+        }
+      ]
+    },
+    "PHIM": {
+      "file": "Cac_ban_dung.tar.xz",
+      "sha256": "f84e0126485456170bfbe82fcaa630160e5cb37701f5a758fa6efd2ad963aaae",
+      "size": 145220576,
+      "parts": [
+        {
+          "file": "PHIM.0001.bin",
+          "bytes": 6291484,
+          "sha256": "9d420b3ea1e29c6257c759116a59ef419dcd8c2acf94036c099bb9f3bac34ad9",
+          "git": "25332e047e1b9758058b16e241b852a62ff72d9f"
+        },
+        {
+          "file": "PHIM.0002.bin",
+          "bytes": 6291484,
+          "sha256": "c409da427d29c105fb85501440105053ab5b85830e8e4484d951b67b79ae45ed",
+          "git": "0eb151189c5baea512d8b339b1f81db990194f98"
+        },
+        {
+          "file": "PHIM.0003.bin",
+          "bytes": 6291484,
+          "sha256": "60b3930dafd3c3e93b6f2fb257c53d906d52c0e8e8da1b2768974af4143ed210",
+          "git": "0bcecadfed23e4edf95dc6dd85ac7ccd70685cb9"
+        },
+        {
+          "file": "PHIM.0004.bin",
+          "bytes": 6291484,
+          "sha256": "7c4642c9dd208e63a0d7af298c730cc3b0575f5aa8e58f6d9b2260b52969aad7",
+          "git": "acf55db9d5a83ca83b49d8334e1745b3cef33688"
+        },
+        {
+          "file": "PHIM.0005.bin",
+          "bytes": 6291484,
+          "sha256": "f1f88a1f5eebb560ab7e40bbef657ea3b7e6e51501fe49c48eb45c67cf6e66ec",
+          "git": "dc5f143655a90c795517390082665f7187e29536"
+        },
+        {
+          "file": "PHIM.0006.bin",
+          "bytes": 6291484,
+          "sha256": "58b096ef1910456f360ffce61d106190aa98a648e7b7e2956fb0413fd2e3086b",
+          "git": "c65e6688c9708f347c3c8bd3d370951388de6e19"
+        },
+        {
+          "file": "PHIM.0007.bin",
+          "bytes": 6291484,
+          "sha256": "7b12a96c35536a32d43c3ca271d89049cb3d0151226f247e6712aacd2bd6613d",
+          "git": "a69bc45617e9f95d663c499b8520eeb40e061246"
+        },
+        {
+          "file": "PHIM.0008.bin",
+          "bytes": 6291484,
+          "sha256": "33f29a2cb54283920d88715816bc34281a9ab3bf85e0005825d58e638a37d07d",
+          "git": "92b67088de12844ad37308713e7bcad5fcd313a0"
+        },
+        {
+          "file": "PHIM.0009.bin",
+          "bytes": 6291484,
+          "sha256": "a19a3b4a7003f3874c680fbc883c04e244b8142271a20198cb037e11b0a041b8",
+          "git": "177c7a6efd9f8b068c4127737786a7ed591513fd"
+        },
+        {
+          "file": "PHIM.0010.bin",
+          "bytes": 6291484,
+          "sha256": "bc2756f20d7541ff173abb4d2b46507c850e34901bc1a6e75dc3a3820fc9a78c",
+          "git": "bd6fbe15d0780088ac40e3c0ccea23f130e480e8"
+        },
+        {
+          "file": "PHIM.0011.bin",
+          "bytes": 6291484,
+          "sha256": "ef3777ae4716013895269dd77faca52cfe20f41eae87a031704cb45eb6f04d6d",
+          "git": "8e183bb16598c5337a16413434f14d6070ddc4e1"
+        },
+        {
+          "file": "PHIM.0012.bin",
+          "bytes": 6291484,
+          "sha256": "0852f384fe7d846a7bd84128208cb43f78fb64e633716ac1b4b9b55e9a9e251e",
+          "git": "045400858cd1870eaedf522056702f98ae7cbf48"
+        },
+        {
+          "file": "PHIM.0013.bin",
+          "bytes": 6291484,
+          "sha256": "8f7a458307a7052c4c98518c4782204d63fb6d67856dfd67fbd78a26e75c97b8",
+          "git": "63348d524136062fb22565b98d025a773d6252e0"
+        },
+        {
+          "file": "PHIM.0014.bin",
+          "bytes": 6291484,
+          "sha256": "31d52803cdc49e38b1ee384dd17b902620083d7e2b4cdb1ccacc2b962b01688d",
+          "git": "d2839edbc90c6232a75ac7b16a8a420de930f556"
+        },
+        {
+          "file": "PHIM.0015.bin",
+          "bytes": 6291484,
+          "sha256": "40bc2dc7d58f253fc71d11ee35a0597348ecfd49cb316bc0c15d65ed5fbb53a9",
+          "git": "2eb3feea9fc80832066bbeac871540bf9880a0b3"
+        },
+        {
+          "file": "PHIM.0016.bin",
+          "bytes": 6291484,
+          "sha256": "3582cabe03aa7975e98a0e57f768762443ce7edc6eaf410a73338defd98e7aa2",
+          "git": "36d090f3127522e9b63d39a16e52616561d407e5"
+        },
+        {
+          "file": "PHIM.0017.bin",
+          "bytes": 6291484,
+          "sha256": "56083a04b41fc3a0771b31b473c4f02f83a6fb69b74a93c11457d5b8bd71a5fc",
+          "git": "810826367b5b54137fdb67ec30e6e013804b0bcd"
+        },
+        {
+          "file": "PHIM.0018.bin",
+          "bytes": 6291484,
+          "sha256": "9838b176934ad39b9ce7fe00fae53f2084f5a22776a9576a859ed4e0e613b9f7",
+          "git": "3c9b8bb3255fea0de3ce3b825787ff70873a7744"
+        },
+        {
+          "file": "PHIM.0019.bin",
+          "bytes": 6291484,
+          "sha256": "ec38a759613a535a4dfef4fbee4a231e1f6952dced9ceb7bd8523f0d0ed08031",
+          "git": "8d36e0de2dd14e87b6c1cabf6867d2a2672342af"
+        },
+        {
+          "file": "PHIM.0020.bin",
+          "bytes": 6291484,
+          "sha256": "cbf97c36db866c4e7e3e07858f706f46777d2a9a9583fbd3182fd38fcf2e73c1",
+          "git": "619259993146eb57dbf2f09202110909fff813af"
+        },
+        {
+          "file": "PHIM.0021.bin",
+          "bytes": 6291484,
+          "sha256": "4da82bbf8964f2111b00b22461ca9bbc94ba8f08fbe299bf41e51630104b9064",
+          "git": "954e58e72210a85e0c57d597940f27ea84e26572"
+        },
+        {
+          "file": "PHIM.0022.bin",
+          "bytes": 6291484,
+          "sha256": "808fd92ea780d2a120e4df9a128ea9e377f391b8c34f67bc2bbfa6b70d55af51",
+          "git": "b5f064319a4189bb9ffa9c1f14fc7a0bf5d0a9a6"
+        },
+        {
+          "file": "PHIM.0023.bin",
+          "bytes": 6291484,
+          "sha256": "0dfed9e75fee705fef63a6b315c6ff4be302a165c553e9ce4c27672a7149d444",
+          "git": "ec5a74aaaf134547f90c1b9e057465e49be46039"
+        },
+        {
+          "file": "PHIM.0024.bin",
+          "bytes": 517116,
+          "sha256": "7f9a973633599872de1acbbb0dca8f056dcd6de97b189b4eed99077ac5e7b913",
+          "git": "cc03d08ac8b2d7de283714cc876e09247a534c81"
+        }
+      ]
+    },
+    "NGUON": {
+      "file": "Nguon_tham_chieu.tar.xz",
+      "sha256": "e6ee49c313038646c91380d8009406fec753de1656d959c4b352a7acc231bc6f",
+      "size": 102960116,
+      "parts": [
+        {
+          "file": "NGUON.0001.bin",
+          "bytes": 6291484,
+          "sha256": "0304bb80fd182c63a98ee44537165440b78e63a4c3ee836a00e4b0cb8d60d5d8",
+          "git": "ede86987d3eb762d95b274fcf069bdfabd829451"
+        },
+        {
+          "file": "NGUON.0002.bin",
+          "bytes": 6291484,
+          "sha256": "9576967d152761a313117d56283ab6efd68c3f385031639b12d51e62e2a9cab0",
+          "git": "479782b3fadce53fb2ba2744bc4ab44935f91ef7"
+        },
+        {
+          "file": "NGUON.0003.bin",
+          "bytes": 6291484,
+          "sha256": "8f2ec622b84bd49d7589c83c18d1109f48bf0d0ae6067c763813d6cecf822963",
+          "git": "c4bbd31deb6b10ce71d7554c813f69e5dbb71f24"
+        },
+        {
+          "file": "NGUON.0004.bin",
+          "bytes": 6291484,
+          "sha256": "335145add4a44ba5be97f7e07b015fdd9d93542f8b3b69ed57218fdc8ee5ec69",
+          "git": "df4ef69b34ed81cd1f77291da93443c9b780a403"
+        },
+        {
+          "file": "NGUON.0005.bin",
+          "bytes": 6291484,
+          "sha256": "2d9e269022e6f960ada42cf7a76bd5bd1d52a50e26b402a657fd78d9c9115295",
+          "git": "b6df9e676f0e12758ca594ec86bbb90c1fbae39e"
+        },
+        {
+          "file": "NGUON.0006.bin",
+          "bytes": 6291484,
+          "sha256": "d8d5087acea921189b6b21d2c82e55c3c96e4a3745b8f6aca497403796e2667f",
+          "git": "dee6c47ae96be3298ff02eb218f4b2711854a1c1"
+        },
+        {
+          "file": "NGUON.0007.bin",
+          "bytes": 6291484,
+          "sha256": "df9a1c9b79ff68b9ae5d0db837564bfd7bf5a37325e3d06f1ffcd844c42d77af",
+          "git": "0792d28cfa391975bd7ff96189458699ffc5b476"
+        },
+        {
+          "file": "NGUON.0008.bin",
+          "bytes": 6291484,
+          "sha256": "893eda05fa876193c47f0d910bfd6c294a7d0f52e0b0872baee485704e358875",
+          "git": "cc2723e879c5c3211a48111183444de344b85fc8"
+        },
+        {
+          "file": "NGUON.0009.bin",
+          "bytes": 6291484,
+          "sha256": "3200216725f6f97cf79c7bbb506eae755f85f2749f4659f78336265772c82694",
+          "git": "9beb2fb9d7c44c76871755d882110a420428da6a"
+        },
+        {
+          "file": "NGUON.0010.bin",
+          "bytes": 6291484,
+          "sha256": "4bf5fd0bc930c6fd558e84e1ac2334d5abfd935797987f9fa9025e4a7954766d",
+          "git": "e4d74628033a0b2db5e097867602f00df1171d5b"
+        },
+        {
+          "file": "NGUON.0011.bin",
+          "bytes": 6291484,
+          "sha256": "8e9434914dececd19a0e5e1c85cda3c0c8340a51e0ed5c761b98ace40cd3f384",
+          "git": "db47e64436b44143aafca4c43fcea468653bf40e"
+        },
+        {
+          "file": "NGUON.0012.bin",
+          "bytes": 6291484,
+          "sha256": "ff5a890c61c1675e09ed7d6515b014e6ac7d701c51f997abc614ec436629ffde",
+          "git": "3885a1ee8671cca67d5431155c852c3ea8e63f90"
+        },
+        {
+          "file": "NGUON.0013.bin",
+          "bytes": 6291484,
+          "sha256": "8af8a7cbab99cc93be85c6b59724bfc5be758f1f7759ad37fcc8fcd6d5395285",
+          "git": "d1c1194e9f1def2fcb985e9bd5b40280570e011c"
+        },
+        {
+          "file": "NGUON.0014.bin",
+          "bytes": 6291484,
+          "sha256": "99a6d578e2b02a8b3b0fb8bd39863f7d0e8e3f35f346170eb681f38f2d71ec9e",
+          "git": "19369f4f934ccfcfaf1c7b6d6689aaa567c5629f"
+        },
+        {
+          "file": "NGUON.0015.bin",
+          "bytes": 6291484,
+          "sha256": "9362bf5eb8628e33ea9fc23b28064bade74cc58823a75b3d541fd7aa2fd52c96",
+          "git": "a73f36c5f7d56677c9be70e0141332c047572b2f"
+        },
+        {
+          "file": "NGUON.0016.bin",
+          "bytes": 6291484,
+          "sha256": "1e808fb6008f95bc05f5e49cd925da912a3db32a81ae3426e5a5b45d73d496bc",
+          "git": "7d10d8c8778e9d0fc5a05fdae8688c31888ccbbb"
+        },
+        {
+          "file": "NGUON.0017.bin",
+          "bytes": 2296848,
+          "sha256": "2cd51d1903c3ccd3a38675c9de41c40b4bc58141f74fc029c36a9e9ef93e63ab",
+          "git": "c9611fe9c30df601b51e71d4fe6d2529899b2272"
+        }
+      ]
+    },
+    "WAV2LIP": {
+      "file": "wav2lip_gan.onnx",
+      "sha256": "4e67552e9bb8f981eab6d8a03ab3436fa57c3c450704512969bf51f88ccb2d28",
+      "size": 145175471,
+      "parts": [
+        {
+          "file": "WAV2LIP.0001.bin",
+          "bytes": 6291484,
+          "sha256": "3d17db303337cc7e39e17f48ee2959c6c319e63c3a15ee73f39c9772688599ad",
+          "git": "1a4b2477cf4d70d73e2c50d46d50a5575e191fa2"
+        },
+        {
+          "file": "WAV2LIP.0002.bin",
+          "bytes": 6291484,
+          "sha256": "bc5adcddfb69847df77c2531e4cf632520bdf04ababc3415f888df0daa58f5d9",
+          "git": "d86ec3067fcb7433e96e498b56f4f456c3ce80fb"
+        },
+        {
+          "file": "WAV2LIP.0003.bin",
+          "bytes": 6291484,
+          "sha256": "ececa22ca66b84cf48b6700730d1db1ff5d654b5a071d8738c4054068401a187",
+          "git": "8d7132d6ba299ffe0a9d966cd27fc0badfafcc24"
+        },
+        {
+          "file": "WAV2LIP.0004.bin",
+          "bytes": 6291484,
+          "sha256": "7a8be7cd3c45d7ddcca318cb0809c47d82703ad6ed0e0a4c2159efc2501c3d96",
+          "git": "0ccc473ca3f71235a77decf8ed7430763f5e9551"
+        },
+        {
+          "file": "WAV2LIP.0005.bin",
+          "bytes": 6291484,
+          "sha256": "0dc2e9cbde06851ce9523b3c82847ee690060e5e71249d612b52084b8dcc7b53",
+          "git": "6c5469993d466bc22ff1e3329b255c29245bb0e6"
+        },
+        {
+          "file": "WAV2LIP.0006.bin",
+          "bytes": 6291484,
+          "sha256": "c0d837aef8b309e52c0ff04d45f74df2127cabdfbbb6efa9975cde2817684cdf",
+          "git": "e84ef1dde23bd715bf597ad6611e151437915c5d"
+        },
+        {
+          "file": "WAV2LIP.0007.bin",
+          "bytes": 6291484,
+          "sha256": "0b076a111b9c78c064cfee5b2acf334336637738b26711e8be8d46728ad1cc44",
+          "git": "f3b3dda508ae01624d6a749860b8bb81ef65034a"
+        },
+        {
+          "file": "WAV2LIP.0008.bin",
+          "bytes": 6291484,
+          "sha256": "f2cb7de0b2e30546e14414c4e6432ca42d1bae3369454cb0ca892ccfaf9c5f4e",
+          "git": "0a74625ec17b4167918e18814ef817dca880603d"
+        },
+        {
+          "file": "WAV2LIP.0009.bin",
+          "bytes": 6291484,
+          "sha256": "dbcbabd12396838ae2793be2f250146ebf6382b5ade9fc6644ce79a27bba934f",
+          "git": "d7cd386136891ccb14fd8cdb7acef8f24c315aa0"
+        },
+        {
+          "file": "WAV2LIP.0010.bin",
+          "bytes": 6291484,
+          "sha256": "0685f039190143d5373dfe40bc2d0a2925b2387a51e38a60c2161250cafd3406",
+          "git": "24358f89db78bc7c5fbfe0411c3d99fe83e9234c"
+        },
+        {
+          "file": "WAV2LIP.0011.bin",
+          "bytes": 6291484,
+          "sha256": "9ed13d4d25a199df970dd35611e88b3d97829bd4d6270334b44011aa8bad6770",
+          "git": "fa2c72cf5cdc502d87ede59a9af5f29d69dbc08c"
+        },
+        {
+          "file": "WAV2LIP.0012.bin",
+          "bytes": 6291484,
+          "sha256": "2f9aabf191ddd81743b639cbf19329dcb5af5d2fb02df4c9251235ddfc58f7a0",
+          "git": "e57a5c56824af046f43d9a97c080b4a00ddc429d"
+        },
+        {
+          "file": "WAV2LIP.0013.bin",
+          "bytes": 6291484,
+          "sha256": "54f57b805642d3e2a3be5e9f268b1705b720d297116f9f3978bcc65b68fd6c8d",
+          "git": "f58686bf2d915398dabf69c446b56792728312e9"
+        },
+        {
+          "file": "WAV2LIP.0014.bin",
+          "bytes": 6291484,
+          "sha256": "d997d5b3f3379d2eadb31006f4ac62644b9921c261b0747510478d5c441409d1",
+          "git": "aea92a18dd9b8a0200371816289f86a83162e64c"
+        },
+        {
+          "file": "WAV2LIP.0015.bin",
+          "bytes": 6291484,
+          "sha256": "2521a261ddbf9239e0057f12dc4ce43c91ebff4603ae8f3f65e3dfdf73104e4f",
+          "git": "0aa0f7f1a4f486d40782c3de8825130d00f6ef99"
+        },
+        {
+          "file": "WAV2LIP.0016.bin",
+          "bytes": 6291484,
+          "sha256": "434192c9ef14365eaaa09cf6ffd98eb09ce6eca9115500bd3957e1aff33923be",
+          "git": "09684451447c78835f9d87d097494a72ef535119"
+        },
+        {
+          "file": "WAV2LIP.0017.bin",
+          "bytes": 6291484,
+          "sha256": "c2b6b14e19b81af44b5203da4c74948aba7347f4398455fe4cd0b043829ce906",
+          "git": "58aedff09d1a929ac9a620901d89d125b94f79b3"
+        },
+        {
+          "file": "WAV2LIP.0018.bin",
+          "bytes": 6291484,
+          "sha256": "1c19d52ebd079b632c3886de764d19f56226a9023f2c94edd6ad629f96544c6f",
+          "git": "2917f90da51f7b9c4648541accc6f2a087e5eaf9"
+        },
+        {
+          "file": "WAV2LIP.0019.bin",
+          "bytes": 6291484,
+          "sha256": "7f6d7f211b44b2f3ff6f6c0a407aa949f42703327eb7539e5b5d1992835143fe",
+          "git": "061a3daa3eaf8cf6fa88254e8b2e037dc1a6d69b"
+        },
+        {
+          "file": "WAV2LIP.0020.bin",
+          "bytes": 6291484,
+          "sha256": "f4680eb0a8ad75433aac064539cb1eeecb9de8260637039af1f7cf84c4aec2f7",
+          "git": "576f7517ddbc8a47de0e9ca6dabb7652af49891c"
+        },
+        {
+          "file": "WAV2LIP.0021.bin",
+          "bytes": 6291484,
+          "sha256": "c5404aa5c395ceceeb9a153214bcb5a3c6c7de6c0df95a183458e3e7b3037804",
+          "git": "1f7c0f325c1bec7128210d700b58a6d78e31abbc"
+        },
+        {
+          "file": "WAV2LIP.0022.bin",
+          "bytes": 6291484,
+          "sha256": "5a4d2c3ff0396c5f1297f938eea9ff4929d80ba3c0ff83bd9d713a11f59ca934",
+          "git": "575e0b4377152607d4c5444e4d09d9ceeb0af800"
+        },
+        {
+          "file": "WAV2LIP.0023.bin",
+          "bytes": 6291484,
+          "sha256": "88b42c67adfb3fde469618a1b4b0f09d0d2c2ec098e67add815236305ccb53fa",
+          "git": "33e6948c3c2feea17f999dc0ab495e0ce84a0925"
+        },
+        {
+          "file": "WAV2LIP.0024.bin",
+          "bytes": 472011,
+          "sha256": "49d95ef5575e7b0e3c16fa59b317842fd93252f38e013c1f67a616adf23272b1",
+          "git": "39724b9879f68e9dbebedcd56de3f195f9bdc785"
+        }
+      ]
+    }
+  }
+}
