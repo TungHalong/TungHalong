@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "version": "0.8",
+  "scope": "fixed curated non-weapon graphics assets",
+  "assets": [
+    {
+      "id": "Box",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/Box.glb",
+      "bytes": 1664,
+      "sha": "95ec886b6b92b134291fd41d34ac9d5349306e0a",
+      "license": "CC-BY-4.0",
+      "credit": "© 2017 Cesium",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Box/glTF-Binary/Box.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Box/README.md",
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "BoxVertexColors",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/BoxVertexColors.glb",
+      "bytes": 1924,
+      "sha": "875d95a9a761af7a0aa28e98d96204e8c2c89143",
+      "license": "CC0-1.0",
+      "credit": "Marco Hutter (2023)",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxVertexColors/glTF-Binary/BoxVertexColors.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxVertexColors/README.md",
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "BoxInterleaved",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/BoxInterleaved.glb",
+      "bytes": 1632,
+      "sha": "25cb4046fc4d00d40738c9289f96516b40330220",
+      "license": "CC-BY-4.0",
+      "credit": "© 2017 Cesium",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxInterleaved/glTF-Binary/BoxInterleaved.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxInterleaved/README.md",
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "AnimatedMorphCube",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/AnimatedMorphCube.glb",
+      "bytes": 6752,
+      "sha": "219d2ac524060e34f13d1253729f563cf76aca97",
+      "license": "CC0-1.0",
+      "credit": "Microsoft (2017)",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnimatedMorphCube/glTF-Binary/AnimatedMorphCube.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnimatedMorphCube/README.md",
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "OrientationTest",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.5/assets/OrientationTest.glb",
+      "bytes": 38920,
+      "sha": "f8a6b7e4fd3bd1a8596e80970c5a0d9edcefda20",
+      "license": "CC-BY-4.0",
+      "credit": "© 2017, Unknown; Khronos for Everything",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/OrientationTest/glTF-Binary/OrientationTest.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/OrientationTest/README.md",
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "Fox",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.8/assets/Fox.glb",
+      "bytes": 162852,
+      "sha": "1ef5c0d05658caea339680fe581aa2c8302b3365",
+      "license": "CC0-1.0 (model); CC-BY-4.0 (rig, animation, glTF conversion)",
+      "credit": "PixelMannen (2014, model); tomkranis (2014, rigging and animation); @AsoboStudio and @scurest (2017, glTF conversion)",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Fox/glTF-Binary/Fox.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Fox/README.md",
+      "status": "source_size_header_and_destination_blob_sha_matched_not_rendered"
+    }
+  ],
+  "totalBytes": 213744
+}

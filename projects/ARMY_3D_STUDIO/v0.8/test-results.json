@@ -1,0 +1,72 @@
+{
+  "version": "0.8",
+  "scope": "Catalog and route-planning unit tests run in JS isolate. This is not integrated runtime enforcement, a viewer, or reconstruction. New binary size, GLB2 prefix and source/destination SHA matched; no full validator or render run.",
+  "passed": 16,
+  "total": 16,
+  "tests": [
+    {
+      "name": "six unique fixed curated assets",
+      "ok": true
+    },
+    {
+      "name": "all have source and credits",
+      "ok": true
+    },
+    {
+      "name": "all have valid blob SHA shape",
+      "ok": true
+    },
+    {
+      "name": "sum bytes consistent",
+      "ok": true
+    },
+    {
+      "name": "curated asset plan available",
+      "ok": true
+    },
+    {
+      "name": "unknown asset blocked",
+      "ok": true
+    },
+    {
+      "name": "local original media plan",
+      "ok": true
+    },
+    {
+      "name": "local no runtime network",
+      "ok": true
+    },
+    {
+      "name": "local no generated geometry",
+      "ok": true
+    },
+    {
+      "name": "local no automatic publication",
+      "ok": true
+    },
+    {
+      "name": "arbitrary local asset geometry not imported",
+      "ok": true
+    },
+    {
+      "name": "reconstruction not implemented",
+      "ok": true
+    },
+    {
+      "name": "upload not implemented",
+      "ok": true
+    },
+    {
+      "name": "unknown source rejected",
+      "ok": true
+    },
+    {
+      "name": "curated planned status honest",
+      "ok": true
+    },
+    {
+      "name": "null request rejected",
+      "ok": true
+    }
+  ]
+}

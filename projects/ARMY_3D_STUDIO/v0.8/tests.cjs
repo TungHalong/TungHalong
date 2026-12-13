@@ -1,0 +1,22 @@
+const C=require("./catalog.json"),P=require("./source-policy.js");
+const runTests=function runTests(P,C){
+ const out=[],t=(name,fn)=>{try{if(!fn())throw Error("assertion");out.push({name,ok:true});}catch(e){out.push({name,ok:false,error:String(e)});}},reject=fn=>{try{fn();return false;}catch{return true;}};
+ t("six unique fixed curated assets",()=>C.assets.length===6&&new Set(C.assets.map(x=>x.id)).size===6);
+ t("all have source and credits",()=>C.assets.every(a=>a.source&&a.rights&&a.license&&a.credit));
+ t("all have valid blob SHA shape",()=>C.assets.every(a=>/^[0-9a-f]{40}$/.test(a.sha)));
+ t("sum bytes consistent",()=>C.totalBytes===C.assets.reduce((n,a)=>n+a.bytes,0));
+ t("curated asset plan available",()=>P.plan({source:"curated",operation:"view",assetId:"Fox"}).mode==="curated_view");
+ t("unknown asset blocked",()=>reject(()=>P.plan({source:"curated",operation:"view",assetId:"unlisted"})));
+ t("local original media plan",()=>P.plan({source:"local",operation:"view_original_media"}).mode==="original_media_2d");
+ t("local no runtime network",()=>P.plan({source:"local",operation:"view_original_media"}).networkAtRuntime===false);
+ t("local no generated geometry",()=>P.plan({source:"local",operation:"view_original_media"}).geometryGenerated===false);
+ t("local no automatic publication",()=>P.plan({source:"local",operation:"view_original_media"}).publicationAllowed===false);
+ t("arbitrary local asset geometry not imported",()=>reject(()=>P.plan({source:"local",operation:"view",assetId:"Fox"})));
+ t("reconstruction not implemented",()=>reject(()=>P.plan({source:"local",operation:"reconstruct"})));
+ t("upload not implemented",()=>reject(()=>P.plan({source:"local",operation:"upload"})));
+ t("unknown source rejected",()=>reject(()=>P.plan({source:"remote",operation:"view",assetId:"Fox"})));
+ t("curated planned status honest",()=>P.plan({source:"curated",operation:"view",assetId:"Fox"}).status==="planned_not_integrated");
+ t("null request rejected",()=>reject(()=>P.plan(null)));
+ return out;
+};
+const r=runTests(P,C);for(const x of r)console.log((x.ok?"PASS ":"FAIL ")+x.name);if(r.some(x=>!x.ok))process.exitCode=1;

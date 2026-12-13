@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "verified_source": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+  "reviewed_candidates": [
+    {
+      "id": "IridescenceLamp",
+      "bytes": 4083912,
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescenceLamp",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/IridescenceLamp/README.md",
+      "license": "CC-BY-4.0",
+      "credit": "© 2022 Wayfair, LLC; Eric Chadwick",
+      "status": "metadata_only_not_downloaded"
+    },
+    {
+      "id": "ChairDamaskPurplegold",
+      "bytes": 2028924,
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ChairDamaskPurplegold",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ChairDamaskPurplegold/README.md",
+      "license": "CC-BY-4.0",
+      "credit": "© 2021 Wayfair; Eric Chadwick",
+      "status": "metadata_only_not_downloaded"
+    },
+    {
+      "id": "CesiumMilkTruck",
+      "bytes": 369980,
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMilkTruck",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/CesiumMilkTruck/README.md",
+      "license": "CC-BY-4.0 plus trademark/logo notice",
+      "credit": "© 2017, 2015 Cesium",
+      "status": "metadata_only_pending_logo_rights_review"
+    }
+  ],
+  "reference_sources": [
+    {
+      "name": "Poly Haven",
+      "url": "https://polyhaven.com/license",
+      "status": "reference_only"
+    },
+    {
+      "name": "Smithsonian Open Access",
+      "url": "https://www.si.edu/openaccess/faq",
+      "status": "reference_only"
+    }
+  ]
+}
