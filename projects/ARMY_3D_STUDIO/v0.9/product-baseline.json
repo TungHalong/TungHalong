@@ -1,0 +1,83 @@
+{
+  "version": "0.9",
+  "status": "requirements_baseline_only",
+  "parent": "82521503b1c24170855f0abb7e6cd65ce79a8469",
+  "objective": "Independent offline visual presentations for teaching and explanation. Prioritize visual fidelity, clarity, provenance and usability over administrative features.",
+  "supported_scopes": [
+    {
+      "id": "non_weapon_education",
+      "examples": [
+        "globe",
+        "wooden chair",
+        "ceramic vase"
+      ],
+      "target_outputs": [
+        "overview_3d",
+        "component_illustration",
+        "exploded_illustration",
+        "benign_assembly_animation"
+      ],
+      "status": "research_target_not_implemented"
+    },
+    {
+      "id": "weapon_recognition_history_safety",
+      "target_outputs": [
+        "external_recognition_stills",
+        "non_operational_historical_media",
+        "safety_text"
+      ],
+      "status": "limited_original_media_viewer_separate_v0.6"
+    }
+  ],
+  "restrictions": [
+    "No operational weapon instruction, weapon-specific reconstruction, detailed weapon geometry, internal components, exploded views or assembly/disassembly simulation.",
+    "No generic reconstruction or assembly tool intended to process weapon-related source media.",
+    "Do not publish user media in public repository.",
+    "No automatic assertion of fidelity or official approval."
+  ],
+  "quality_gates": [
+    {
+      "id": "Q01",
+      "name": "Provenance",
+      "evidence": "Documented source, creator, rights and review scope."
+    },
+    {
+      "id": "Q02",
+      "name": "Output classification",
+      "evidence": "Original media, synthetic illustration and verified model are distinguished."
+    },
+    {
+      "id": "Q03",
+      "name": "Independent visual quality",
+      "evidence": "Neutral educational models reviewed against permitted evidence; unobserved details not described as verified."
+    },
+    {
+      "id": "Q04",
+      "name": "Runtime",
+      "evidence": "Browser render, navigation, keyboard, fullscreen and offline tests on actual machines."
+    },
+    {
+      "id": "Q05",
+      "name": "Independent delivery",
+      "evidence": "Standalone output opens on another computer without requiring authoring software or network."
+    },
+    {
+      "id": "Q06",
+      "name": "Content review",
+      "evidence": "Review of supported scope and limitations before distribution."
+    }
+  ],
+  "existing": {
+    "v06": "Local 2D media viewer",
+    "v07": "Fixed CSS illustration HTML builder",
+    "v08": "Six curated GLB assets and catalog; not integrated"
+  },
+  "not_implemented": [
+    "Photo/video-to-3D reconstruction",
+    "Real GLB rendering in builder",
+    "Exploded or assembly animation",
+    "Native installers",
+    "Integrated browser test"
+  ],
+  "acceptance": "No gate declared passed without actual evidence."
+}
