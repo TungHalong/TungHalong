@@ -1,0 +1,127 @@
+{
+  "version": "0.7",
+  "parent": "1611a7e248cc76b13e59a08cbca264c55b703d1a",
+  "scope": "JS builder tests executed in isolate; static editor checks; no browser runtime/fullscreen/download testing.",
+  "logic": [
+    {
+      "name": "two fixed neutral presets",
+      "ok": true
+    },
+    {
+      "name": "example valid",
+      "ok": true
+    },
+    {
+      "name": "unknown preset rejected",
+      "ok": true
+    },
+    {
+      "name": "prototype preset rejected",
+      "ok": true
+    },
+    {
+      "name": "empty title rejected",
+      "ok": true
+    },
+    {
+      "name": "empty source rejected",
+      "ok": true
+    },
+    {
+      "name": "long title rejected",
+      "ok": true
+    },
+    {
+      "name": "empty slides rejected",
+      "ok": true
+    },
+    {
+      "name": "too many slides rejected",
+      "ok": true
+    },
+    {
+      "name": "12 slides accepted",
+      "ok": true
+    },
+    {
+      "name": "unknown view rejected",
+      "ok": true
+    },
+    {
+      "name": "empty notes accepted",
+      "ok": true
+    },
+    {
+      "name": "empty caption rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid schema rejected",
+      "ok": true
+    },
+    {
+      "name": "HTML special chars escaped",
+      "ok": true
+    },
+    {
+      "name": "script injection escaped",
+      "ok": true
+    },
+    {
+      "name": "two standalone presets generated",
+      "ok": true
+    },
+    {
+      "name": "deterministic output",
+      "ok": true
+    },
+    {
+      "name": "no external URL",
+      "ok": true
+    },
+    {
+      "name": "explicit network block",
+      "ok": true
+    },
+    {
+      "name": "explicit fidelity label",
+      "ok": true
+    },
+    {
+      "name": "all pages embedded",
+      "ok": true
+    },
+    {
+      "name": "input unchanged",
+      "ok": true
+    },
+    {
+      "name": "complete output",
+      "ok": true
+    }
+  ],
+  "static": [
+    {
+      "name": "editor includes builder",
+      "ok": true
+    },
+    {
+      "name": "editor network disabled",
+      "ok": true
+    },
+    {
+      "name": "editor no file upload",
+      "ok": true
+    },
+    {
+      "name": "embedded script terminators protected",
+      "ok": true
+    },
+    {
+      "name": "both example outputs generated",
+      "ok": true
+    }
+  ],
+  "passed": 29,
+  "total": 29
+}
