@@ -112,5 +112,254 @@
     "verification",
     "reviewer",
     "version"
-  ]
+  ],
+  "referenceLibrary": {
+    "version": "1.0.0",
+    "checkedAt": "2026-12-13",
+    "scope": "Nguồn dùng chung của FENG SHUI AI. Phong thủy được trình bày như hệ thống quan niệm văn hóa, tách khỏi đo đạc kiến trúc.",
+    "licensePolicy": "Nhãn quyền theo từng bản scan, không suy rộng sang bản dịch, hiệu đính hoặc ấn bản khác. Trang ghi tải miễn phí chưa đủ để tái phân phối hay đưa toàn văn vào kho dùng chung.",
+    "sourceDiscovery": {
+      "archive": "https://www.dantocking.com/2023/10/",
+      "bibliographicCrossCheck": "https://www.emiclib.com/Item/ItemDetail/1323273"
+    },
+    "publicArchive": [
+      {
+        "id": "BT-CO-T7",
+        "title": "Bát Trạch Minh Kính, bản in cổ, tập 7",
+        "originalTitle": "八宅明鏡; 乾隆法竅 第7冊",
+        "workFamily": "BT-MINH-KINH",
+        "edition": "Bản khắc đời Thanh, bộ Càn Long Pháp Khiếu; Thư viện Thiên Tân / Thư viện Quốc gia Trung Quốc.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301012368-287543_乾隆法竅_三卷_第7冊.pdf",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301012368-287543_乾隆法竅_三卷_第7冊.pdf#Licensing",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/NLC892-GBZX0301012368-287543_%E4%B9%BE%E9%9A%86%E6%B3%95%E7%AB%85_%E4%B8%89%E5%8D%B7_%E7%AC%AC7%E5%86%8A.pdf",
+        "filename": "ban_scan/Bat_Trach_Minh_Kinh_Can_Long_Phap_Khieu_tap_7.pdf",
+        "pages": 58,
+        "bytes": 27056088,
+        "sha256": "347281dba5998391b59138cbf45224e0df30f41d9eda2767f9d54f5ccb3f8315",
+        "sha1": "e055cbe6e7dde4198f13e5154722c712fe41f43c",
+        "rightsStatus": "public-domain-labelled-scan",
+        "rightsLabel": "PD-scan; PD-old-100-expired; PDM 1.0",
+        "topics": [
+          "BT08",
+          "BT09",
+          "BT10",
+          "BT14"
+        ],
+        "verification": "file-and-metadata-not-rule-verified",
+        "retrieval": "source-review-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "BT-CO-T8",
+        "title": "Bát Trạch Minh Kính, bản in cổ, tập 8",
+        "originalTitle": "八宅明鏡; 乾隆法竅 第8冊",
+        "workFamily": "BT-MINH-KINH",
+        "edition": "Tập 8 cùng ấn bản với tập 7; Thư viện Thiên Tân / Thư viện Quốc gia Trung Quốc.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301012368-287544_乾隆法竅_三卷_第8冊.pdf",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301012368-287544_乾隆法竅_三卷_第8冊.pdf#Licensing",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/NLC892-GBZX0301012368-287544_%E4%B9%BE%E9%9A%86%E6%B3%95%E7%AB%85_%E4%B8%89%E5%8D%B7_%E7%AC%AC8%E5%86%8A.pdf",
+        "filename": "ban_scan/Bat_Trach_Minh_Kinh_Can_Long_Phap_Khieu_tap_8.pdf",
+        "pages": 61,
+        "bytes": 28785332,
+        "sha256": "f7e47808a12c29a2468f4adfdb86d4fe4a9be09bc4cce1592dd0c102b3228694",
+        "sha1": "a7785b2fa3cf05dbab0cb219c70e82bcad201a51",
+        "rightsStatus": "public-domain-labelled-scan",
+        "rightsLabel": "PD-scan; PD-old-100-expired; PDM 1.0",
+        "topics": [
+          "BT08",
+          "BT09",
+          "BT10",
+          "BT14"
+        ],
+        "verification": "file-and-metadata-not-rule-verified",
+        "retrieval": "source-review-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "BT-DOGIAI-1880",
+        "title": "Bát Trạch Minh Kính đồ giải",
+        "originalTitle": "八宅明鏡圖解 : 幷附",
+        "workFamily": "BT-MINH-KINH",
+        "edition": "Bản khắc gỗ Nhật 1880; Thư viện số Quốc gia Hàn Quốc, CNTS-00047695620. Không phải bản dịch Việt.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CNTS-00047695620_八宅明鏡圖解_-_幷附.pdf",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:CNTS-00047695620_八宅明鏡圖解_-_幷附.pdf#Licensing",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/CNTS-00047695620_%E5%85%AB%E5%AE%85%E6%98%8E%E9%8F%A1%E5%9C%96%E8%A7%A3_-_%E5%B9%B7%E9%99%84.pdf",
+        "filename": "ban_scan/Bat_Trach_Minh_Kinh_Do_Giai_1880_NDL_Korea.pdf",
+        "pages": 39,
+        "bytes": 1345394,
+        "sha256": "fcc6079f40428af753478fc66f03b820168452b3779bea25f8fe199b0d751128",
+        "sha1": "963d8e718c9b97c0c6c068813573054cdd2fe08d",
+        "rightsStatus": "public-domain-labelled-scan",
+        "rightsLabel": "PD-scan; PD-South Korea",
+        "topics": [
+          "BT10",
+          "BT14",
+          "BT15"
+        ],
+        "verification": "file-and-metadata-not-rule-verified",
+        "retrieval": "source-review-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "DT-HDTK-VANLICH",
+        "title": "Hoàng Đế trạch kinh",
+        "originalTitle": "黃帝宅經",
+        "workFamily": "DUONG-TRACH",
+        "edition": "Bản Vạn Lịch 1573–1620; Chu Lý Tĩnh hiệu chính; Thư viện Trung ương Đài Loan, NCL-15275-0051.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:NCL-15275-0051_黃帝宅經.pdf",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:NCL-15275-0051_黃帝宅經.pdf#Licensing",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/NCL-15275-0051_%E9%BB%83%E5%B8%9D%E5%AE%85%E7%B6%93.pdf",
+        "filename": "ban_scan/Hoang_De_Trach_Kinh_NCL_15275_0051.pdf",
+        "pages": 18,
+        "bytes": 4609363,
+        "sha256": "3e8d7196f9c9a8c5667e4160597c9ab07086c37d9ce32235af579384e08ed307",
+        "sha1": "180caa457d7c818a6dc9eebb96718c7d0e3f8775",
+        "rightsStatus": "public-domain-labelled-scan",
+        "rightsLabel": "PD-scan; PDM 1.0",
+        "topics": [
+          "BT01",
+          "BT14"
+        ],
+        "verification": "file-and-metadata-not-rule-verified",
+        "retrieval": "source-review-only",
+        "ruleUseAllowed": false
+      }
+    ],
+    "referenceOnly": [
+      {
+        "id": "REF-PT-TOANTHU",
+        "title": "Phong thủy toàn thư",
+        "asListed": "Đổng Dị Lâm",
+        "postedAt": "2023-10-19",
+        "sourceUrl": "https://www.dantocking.com/2023/10/pdf-phong-thuy-toan-thu-ong-di-lam-tai.html",
+        "note": "Tổng quan phong thủy nhà ở và nơi làm việc.",
+        "topics": [
+          "BT11",
+          "BT14"
+        ],
+        "workFamily": "general",
+        "rightsStatus": "reuse-unverified",
+        "contentMode": "metadata-and-link-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "REF-BTMK-DTK",
+        "title": "Bát Trạch Minh Kính",
+        "asListed": "Dương Quân Tùng (tên ghi ở bài giới thiệu)",
+        "postedAt": "2023-02-22",
+        "sourceUrl": "https://www.dantocking.com/2023/02/pdf-bat-trach-minh-kinh-duong-quan-tung.html",
+        "note": "Đối chiếu ấn bản, dịch giả và trang trước khi gán quy tắc.",
+        "topics": [
+          "BT06",
+          "BT08",
+          "BT09",
+          "BT14"
+        ],
+        "workFamily": "BT-MINH-KINH",
+        "rightsStatus": "reuse-unverified",
+        "contentMode": "metadata-and-link-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "REF-BTMC-DTK",
+        "title": "Bát Trạch Minh Cảnh",
+        "asListed": "Kim Oanh Ký (tên ghi ở bài giới thiệu)",
+        "postedAt": "2026-07-18",
+        "sourceUrl": "https://www.dantocking.com/2026/07/pdf-bat-trach-minh-kinh-kim-oanh-ky-tai.html",
+        "note": "Chưa xác nhận trùng bản Hồng Đức của dự án; không gộp ấn bản hoặc đếm như bằng chứng độc lập.",
+        "topics": [
+          "BT06",
+          "BT09",
+          "BT10",
+          "BT11",
+          "BT12",
+          "BT13"
+        ],
+        "workFamily": "BT-MINH-KINH",
+        "rightsStatus": "reuse-unverified",
+        "contentMode": "metadata-and-link-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "REF-BT-CHANHTONG",
+        "title": "Chữ Bát trong Kinh Dịch – Bát Trạch Chánh Tông",
+        "asListed": null,
+        "postedAt": null,
+        "sourceUrl": "https://www.dantocking.com/2012/11/pdf-chu-bat-trong-kinh-dich-bat-trach.html",
+        "note": "Bát Trạch, âm dương và ngũ hành; chưa xác nhận ấn bản.",
+        "topics": [
+          "BT01",
+          "BT02",
+          "BT08"
+        ],
+        "workFamily": "bat-trach",
+        "rightsStatus": "reuse-unverified",
+        "contentMode": "metadata-and-link-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "REF-HK-CUUTINH",
+        "title": "Lạc Thư Cửu Tinh Phong Thủy Nhà Ở",
+        "asListed": "Hồ Kinh Quốc",
+        "postedAt": null,
+        "sourceUrl": "https://www.dantocking.com/2024/02/lac-thu-cuu-tinh-phong-thuy-nha-o-pdf.html",
+        "note": "Huyền Không; tách khỏi phép đối chiếu Bát Trạch.",
+        "topics": [
+          "BT03",
+          "BT04",
+          "BT14"
+        ],
+        "workFamily": "huyen-khong",
+        "rightsStatus": "reuse-unverified",
+        "contentMode": "metadata-and-link-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "REF-CANCHI",
+        "title": "Can Chi thông luận",
+        "asListed": "Nguyễn Ngọc Hải",
+        "postedAt": null,
+        "sourceUrl": "https://www.dantocking.com/2023/02/pdf-can-chi-thong-luan-nguyen-ngoc-hai.html",
+        "note": "Tài liệu nền về can chi, âm dương và ngũ hành.",
+        "topics": [
+          "BT01",
+          "BT05"
+        ],
+        "workFamily": "can-chi",
+        "rightsStatus": "reuse-unverified",
+        "contentMode": "metadata-and-link-only",
+        "ruleUseAllowed": false
+      },
+      {
+        "id": "REF-BIAN",
+        "title": "Bí ẩn của Phong thủy",
+        "asListed": "Vương Ngọc Đức",
+        "postedAt": null,
+        "sourceUrl": "https://www.dantocking.com/2023/02/pdf-bi-cua-phong-thuy-vuong-ngoc-uc-tai.html",
+        "note": "Đọc đối chiếu góc nhìn; không dùng làm bảng cung–hướng.",
+        "topics": [
+          "BT14"
+        ],
+        "workFamily": "comparison",
+        "rightsStatus": "reuse-unverified",
+        "contentMode": "metadata-and-link-only",
+        "ruleUseAllowed": false
+      }
+    ],
+    "ruleAdmission": {
+      "required": [
+        "edition",
+        "sourceId",
+        "pageLocator",
+        "reviewer",
+        "verifiedAt",
+        "version"
+      ],
+      "sourceRule": "Giữ trang PDF riêng với số trang in; đối chiếu dị bản; quy tắc chưa duyệt không thay đổi rules.json.",
+      "notFor": [
+        "automatic-scoring",
+        "wholesale-ocr-or-rag-of-unverified-modern-editions"
+      ]
+    }
+  }
 }
