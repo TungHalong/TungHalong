@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob:; media-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>ARMY 3D STUDIO V0.6 | Xem tư liệu gốc</title>
+<style>
+:root{color-scheme:dark;--bg:#111821;--panel:#1b2632;--line:#374959;--muted:#acbdca;--accent:#a5d7cf}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#ecf1f5;font:15px/1.6 system-ui,sans-serif}header{padding:18px 24px;background:#19232e;border-bottom:1px solid var(--line)}h1{font-size:20px;letter-spacing:.04em}h1,h2,h3,p{margin:0 0 10px}h2{font-size:17px}small,.muted{color:var(--muted)}main{display:grid;grid-template-columns:310px minmax(0,1fr);min-height:78vh}aside,article{padding:22px}aside{border-right:1px solid var(--line);background:#151f29}section{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:16px;margin-bottom:14px}button,input{font:inherit;color:inherit}button{background:#283b49;border:1px solid #647b8b;border-radius:6px;padding:8px 12px;cursor:pointer}button:disabled{opacity:.45;cursor:default}input[type=file]{max-width:100%;margin:8px 0 12px}input[type=range]{flex:1;min-width:70px}.viewer{min-height:340px;display:flex;align-items:center;justify-content:center;background:#0c1219;border-radius:8px;padding:10px}.viewer img,.viewer video{max-width:100%;max-height:62vh;object-fit:contain}.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}.warn{color:#e9d0a0}footer{padding:12px 22px;border-top:1px solid var(--line)}[hidden]{display:none!important}#filename{overflow-wrap:anywhere}button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:760px){main{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line)}aside,article{padding:14px}.viewer{min-height:230px}}
+</style></head><body><header><h1>ARMY 3D STUDIO · V0.6</h1><small>TRÌNH XEM TƯ LIỆU GỐC / NGOẠI TUYẾN</small></header><main>
+<aside><section><h2>Chọn tư liệu cục bộ</h2><label for="files">Một bộ ảnh hoặc một video</label><input id="files" type="file" multiple accept="image/jpeg,image/png,image/webp,video/mp4,video/webm"><p class="muted">JPEG, PNG, WebP, MP4, WebM. Tối đa 100 ảnh, 20 MiB mỗi ảnh, tổng 250 MiB hoặc một video 250 MiB.</p><button id="clear" type="button">Bỏ lựa chọn</button></section><section><h2>Phân loại đầu ra</h2><p><strong>Ảnh/video 2D gốc</strong></p><p class="warn">Không tạo lưới 3D, không suy diễn phần khuất, không xác nhận góc quay hoặc kích thước.</p><p class="muted">Chỉ xem ảnh theo thứ tự có sẵn hoặc phát video gốc.</p></section></aside>
+<article><section><h2>Không gian quan sát</h2><div class="viewer"><p id="empty" class="muted">Chọn ảnh hoặc video từ thiết bị.</p><img id="photo" alt="Ảnh gốc được chọn" hidden><video id="video" controls playsinline preload="metadata" hidden></video></div><div class="controls"><button id="prev" type="button">Ảnh trước</button><input id="picker" type="range" min="0" max="0" value="0" step="1" aria-label="Chọn ảnh"><button id="next" type="button">Ảnh sau</button><span id="index"></span></div><p id="filename" class="muted"></p></section><section><h2>Thông tin phiên xem</h2><p id="details"></p><p id="notice" role="status"></p><p class="muted">Tệp không được tải lên máy chủ hoặc lưu vào bộ nhớ ứng dụng. Việc chọn tệp không xác nhận quyền sử dụng nội dung.</p></section></article>
+</main><footer class="muted">Bản thử hiển thị tư liệu 2D · Không tái tạo hình học hoặc mô phỏng vận hành · Không kết nối mạng</footer><script>"use strict";
+const createPreviewPolicy=function createPreviewPolicy(){
+ "use strict";
+ const images=Object.freeze({"image/jpeg":["jpg","jpeg"],"image/png":["png"],"image/webp":["webp"]});
+ const videos=Object.freeze({"video/mp4":["mp4"],"video/webm":["webm"]});
+ const limits=Object.freeze({imageCount:100,imageBytes:20*1024*1024,videoBytes:250*1024*1024,totalBytes:250*1024*1024});
+ function check(items){
+  if(!Array.isArray(items)||!items.length)throw Error("Chọn ít nhất một tệp.");
+  if(items.length>limits.imageCount)throw Error("Quá số lượng tệp cho bản thử.");
+  let total=0;const kinds=new Set();
+  for(const f of items){
+   if(!f||typeof f.name!=="string"||!f.name.trim()||f.name.length>300||typeof f.type!=="string"||!Number.isSafeInteger(f.size)||f.size<=0)throw Error("Thông tin tệp không hợp lệ.");
+   const ext=f.name.toLowerCase().split(".").pop();
+   const isImage=Object.prototype.hasOwnProperty.call(images,f.type)&&images[f.type].includes(ext);
+   const isVideo=Object.prototype.hasOwnProperty.call(videos,f.type)&&videos[f.type].includes(ext);
+   if(!isImage&&!isVideo)throw Error("Định dạng không được hỗ trợ.");
+   const kind=isImage?"images":"video";kinds.add(kind);
+   if(f.size>(isImage?limits.imageBytes:limits.videoBytes))throw Error("Tệp vượt giới hạn dung lượng.");
+   total+=f.size;if(total>limits.totalBytes)throw Error("Tổng dung lượng vượt giới hạn.");
+  }
+  if(kinds.size!==1||kinds.has("video")&&items.length!==1)throw Error("Chọn một bộ ảnh hoặc một video, không trộn lẫn.");
+  return {kind:kinds.has("images")?"images":"video",count:items.length,totalBytes:total,output:"2D_media_preview",geometryGenerated:false,verified360:false};
+ }
+ function move(index,delta,count){
+  if(![index,delta,count].every(Number.isSafeInteger)||count<1||count>limits.imageCount||index<0||index>=count||Math.abs(delta)>limits.imageCount)throw Error("Vị trí ảnh không hợp lệ.");
+  return (index+delta+count)%count<0?((index+delta)%count+count)%count:(index+delta+count)%count;
+ }
+ return {limits,check,move};
+};
+const PreviewPolicy=createPreviewPolicy();
+if(typeof module!=="undefined"&&module.exports)module.exports=PreviewPolicy;
+if(typeof globalThis!=="undefined")globalThis.PreviewPolicy=PreviewPolicy;
+</script><script>(function app(){
+ "use strict";
+ const P=globalThis.PreviewPolicy,$=id=>document.getElementById(id);
+ let selection=[],summary=null,index=0,url=null,mode="";
+ function revoke(){const im=$("photo"),v=$("video");im.removeAttribute("src");v.pause();v.removeAttribute("src");v.load();if(url){URL.revokeObjectURL(url);url=null;}}
+ function note(s){$("notice").textContent=s;}
+ function refresh(){
+  const image=mode==="images",video=mode==="video";
+  $("photo").hidden=!image;$("video").hidden=!video;$("empty").hidden=image||video;
+  $("prev").disabled=!image||selection.length<2;$("next").disabled=!image||selection.length<2;
+  $("picker").disabled=!image||selection.length<2;
+  $("index").textContent=image?`Ảnh ${index+1}/${selection.length}`:video?"Video gốc":"Chưa chọn tệp";
+  $("details").textContent=summary?`${summary.count} tệp · ${(summary.totalBytes/1048576).toFixed(2)} MiB · Đầu ra 2D · Chưa xác minh phạm vi 360°`:"Không có dữ liệu.";
+  $("filename").textContent=selection[index]?.name??"";
+  if(image){$("picker").max=String(selection.length-1);$("picker").value=String(index);}
+ }
+ function show(){
+  revoke();refresh();if(!selection[index])return;
+  try{
+   url=URL.createObjectURL(selection[index]);
+   if(mode==="images")$("photo").src=url;else if(mode==="video")$("video").src=url;
+  }catch(e){note("Không thể mở tệp cục bộ.");}
+ }
+ function clear(){revoke();selection=[];summary=null;index=0;mode="";$("files").value="";refresh();note("Đã bỏ lựa chọn. Không sửa hoặc xóa tệp gốc.");}
+ $("files").onchange=()=>{
+  const files=Array.from($("files").files||[]);
+  if(!files.length)return;
+  try{const next=P.check(files);revoke();selection=files;summary=next;mode=next.kind;index=0;note("Đã tiếp nhận lựa chọn. Ảnh hiển thị theo thứ tự tệp được trình duyệt cung cấp, không suy ra góc quay.");show();}
+  catch(e){note("Không tiếp nhận: "+e.message);$("files").value="";}
+ };
+ $("prev").onclick=()=>{if(mode==="images"){index=P.move(index,-1,selection.length);show();}};
+ $("next").onclick=()=>{if(mode==="images"){index=P.move(index,1,selection.length);show();}};
+ $("picker").oninput=()=>{if(mode==="images"){index=Number($("picker").value);show();}};
+ $("clear").onclick=clear;
+ $("photo").onerror=()=>{if(mode==="images"&&url)note("Không giải mã được ảnh đã chọn.");};
+ $("video").onerror=()=>{if(mode==="video"&&url)note("Trình duyệt không giải mã được video hoặc codec không được hỗ trợ.");};
+ window.addEventListener("pagehide",revoke);
+ refresh();
+})();</script></body></html>

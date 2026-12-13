@@ -1,0 +1,163 @@
+{
+  "version": "0.6",
+  "parent": "5cbadee42f5e6b6d1362a67764d02efbf2c8052f",
+  "scope": "JavaScript policy unit tests executed in isolate; HTML static checks; no browser or codec runtime tests. No 3D reconstruction.",
+  "logic": [
+    {
+      "name": "single JPEG accepted",
+      "ok": true
+    },
+    {
+      "name": "PNG and WebP accepted",
+      "ok": true
+    },
+    {
+      "name": "uppercase extension accepted",
+      "ok": true
+    },
+    {
+      "name": "MP4 accepted",
+      "ok": true
+    },
+    {
+      "name": "WebM accepted",
+      "ok": true
+    },
+    {
+      "name": "empty selection rejected",
+      "ok": true
+    },
+    {
+      "name": "invalid input rejected",
+      "ok": true
+    },
+    {
+      "name": "mixed image video rejected",
+      "ok": true
+    },
+    {
+      "name": "multiple videos rejected",
+      "ok": true
+    },
+    {
+      "name": "SVG rejected",
+      "ok": true
+    },
+    {
+      "name": "HTML rejected",
+      "ok": true
+    },
+    {
+      "name": "unknown MIME rejected",
+      "ok": true
+    },
+    {
+      "name": "extension MIME mismatch rejected",
+      "ok": true
+    },
+    {
+      "name": "zero byte rejected",
+      "ok": true
+    },
+    {
+      "name": "negative byte rejected",
+      "ok": true
+    },
+    {
+      "name": "fractional byte rejected",
+      "ok": true
+    },
+    {
+      "name": "image size limit exact",
+      "ok": true
+    },
+    {
+      "name": "oversized image rejected",
+      "ok": true
+    },
+    {
+      "name": "video size limit exact",
+      "ok": true
+    },
+    {
+      "name": "oversized video rejected",
+      "ok": true
+    },
+    {
+      "name": "aggregate size rejected",
+      "ok": true
+    },
+    {
+      "name": "100 image count accepted",
+      "ok": true
+    },
+    {
+      "name": "101 image count rejected",
+      "ok": true
+    },
+    {
+      "name": "next wraps",
+      "ok": true
+    },
+    {
+      "name": "previous wraps",
+      "ok": true
+    },
+    {
+      "name": "single remains stable",
+      "ok": true
+    },
+    {
+      "name": "bad index rejected",
+      "ok": true
+    },
+    {
+      "name": "large negative wraps",
+      "ok": true
+    },
+    {
+      "name": "output stays 2D",
+      "ok": true
+    },
+    {
+      "name": "no inferred angle coverage",
+      "ok": true
+    },
+    {
+      "name": "metadata only reports count and bytes",
+      "ok": true
+    }
+  ],
+  "static": [
+    {
+      "name": "single file contains exact policy",
+      "ok": true
+    },
+    {
+      "name": "network blocked by CSP",
+      "ok": true
+    },
+    {
+      "name": "only local blob media",
+      "ok": true
+    },
+    {
+      "name": "no remote src/href",
+      "ok": true
+    },
+    {
+      "name": "explicit non-3D output",
+      "ok": true
+    },
+    {
+      "name": "no persistence API in application",
+      "ok": true
+    },
+    {
+      "name": "HTML document complete",
+      "ok": true
+    }
+  ],
+  "passed": 38,
+  "total": 38
+}
