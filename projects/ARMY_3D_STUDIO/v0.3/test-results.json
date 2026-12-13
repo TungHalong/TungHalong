@@ -1,0 +1,207 @@
+{
+  "version": "0.3-research",
+  "scope": "Tests run directly against authored governance factory in JS isolate; HTML checks static; no browser or Node execution claimed.",
+  "parent": "6550cdc779aebd470c8844c637ad75be6bf51764",
+  "logic": [
+    {
+      "name": "six fixed demo records",
+      "ok": true
+    },
+    {
+      "name": "unique stable IDs",
+      "ok": true
+    },
+    {
+      "name": "initial empty audit",
+      "ok": true
+    },
+    {
+      "name": "initial drafts",
+      "ok": true
+    },
+    {
+      "name": "initial never official",
+      "ok": true
+    },
+    {
+      "name": "accent-free search",
+      "ok": true
+    },
+    {
+      "name": "category filter",
+      "ok": true
+    },
+    {
+      "name": "unknown query",
+      "ok": true
+    },
+    {
+      "name": "record isolated state",
+      "ok": true
+    },
+    {
+      "name": "check toggled",
+      "ok": true
+    },
+    {
+      "name": "check reset",
+      "ok": true
+    },
+    {
+      "name": "other records unaffected",
+      "ok": true
+    },
+    {
+      "name": "submit incomplete rejected",
+      "ok": true
+    },
+    {
+      "name": "submit three checks rejected",
+      "ok": true
+    },
+    {
+      "name": "complete checklist submits",
+      "ok": true
+    },
+    {
+      "name": "pending count",
+      "ok": true
+    },
+    {
+      "name": "pending checklist locked",
+      "ok": true
+    },
+    {
+      "name": "double submit rejected",
+      "ok": true
+    },
+    {
+      "name": "complete draft rejected",
+      "ok": true
+    },
+    {
+      "name": "complete simulation only",
+      "ok": true
+    },
+    {
+      "name": "completion never official",
+      "ok": true
+    },
+    {
+      "name": "no actual approval transition",
+      "ok": true
+    },
+    {
+      "name": "return resets checks",
+      "ok": true
+    },
+    {
+      "name": "reopen resets checks",
+      "ok": true
+    },
+    {
+      "name": "reopen pending rejected",
+      "ok": true
+    },
+    {
+      "name": "return draft rejected",
+      "ok": true
+    },
+    {
+      "name": "unknown lesson rejected",
+      "ok": true
+    },
+    {
+      "name": "bad check rejected",
+      "ok": true
+    },
+    {
+      "name": "bad check value rejected",
+      "ok": true
+    },
+    {
+      "name": "bad transition arguments rejected",
+      "ok": true
+    },
+    {
+      "name": "bad schema rejected",
+      "ok": true
+    },
+    {
+      "name": "official mode rejected",
+      "ok": true
+    },
+    {
+      "name": "extra fields rejected",
+      "ok": true
+    },
+    {
+      "name": "extra event fields rejected",
+      "ok": true
+    },
+    {
+      "name": "forged direct completion rejected",
+      "ok": true
+    },
+    {
+      "name": "malformed JSON rejected",
+      "ok": true
+    },
+    {
+      "name": "oversized JSON rejected",
+      "ok": true
+    },
+    {
+      "name": "event limit enforced",
+      "ok": true
+    },
+    {
+      "name": "valid round trip",
+      "ok": true
+    },
+    {
+      "name": "mock store round trip",
+      "ok": true
+    },
+    {
+      "name": "invalid stored data reported",
+      "ok": true
+    },
+    {
+      "name": "storage exception reported",
+      "ok": true
+    },
+    {
+      "name": "invalid state cannot save",
+      "ok": true
+    },
+    {
+      "name": "audit replay deterministic",
+      "ok": true
+    }
+  ],
+  "static": [
+    {
+      "name": "single-file embeds exact core",
+      "ok": true
+    },
+    {
+      "name": "network CSP disabled",
+      "ok": true
+    },
+    {
+      "name": "no remote src/href",
+      "ok": true
+    },
+    {
+      "name": "explicit simulation label",
+      "ok": true
+    },
+    {
+      "name": "complete HTML",
+      "ok": true
+    }
+  ],
+  "passed": 49,
+  "total": 49
+}

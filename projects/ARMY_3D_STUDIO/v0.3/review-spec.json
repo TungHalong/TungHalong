@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "mode": "simulation",
+  "catalog": [
+    {
+      "id": "orientation",
+      "title": "Quan sát mô hình 3D",
+      "category": "Đồ họa",
+      "version": "0.2",
+      "source": "Học liệu minh họa tự biên soạn V0.2",
+      "rights": "Chỉ dùng dữ liệu minh họa trong bản thử; chưa có hồ sơ cấp quyền chính thức.",
+      "classification": "demo"
+    },
+    {
+      "id": "provenance",
+      "title": "Xác minh nguồn học liệu",
+      "category": "Dữ liệu",
+      "version": "0.2",
+      "source": "Học liệu minh họa tự biên soạn V0.2",
+      "rights": "Chỉ dùng dữ liệu minh họa trong bản thử; chưa có hồ sơ cấp quyền chính thức.",
+      "classification": "demo"
+    },
+    {
+      "id": "copyright",
+      "title": "Quyền sử dụng hình ảnh",
+      "category": "Dữ liệu",
+      "version": "0.2",
+      "source": "Học liệu minh họa tự biên soạn V0.2",
+      "rights": "Chỉ dùng dữ liệu minh họa trong bản thử; chưa có hồ sơ cấp quyền chính thức.",
+      "classification": "demo"
+    },
+    {
+      "id": "electric",
+      "title": "An toàn thiết bị điện",
+      "category": "An toàn",
+      "version": "0.2",
+      "source": "Học liệu minh họa tự biên soạn V0.2",
+      "rights": "Chỉ dùng dữ liệu minh họa trong bản thử; chưa có hồ sơ cấp quyền chính thức.",
+      "classification": "demo"
+    },
+    {
+      "id": "evacuation",
+      "title": "Lối thoát hiểm và biển báo",
+      "category": "An toàn",
+      "version": "0.2",
+      "source": "Học liệu minh họa tự biên soạn V0.2",
+      "rights": "Chỉ dùng dữ liệu minh họa trong bản thử; chưa có hồ sơ cấp quyền chính thức.",
+      "classification": "demo"
+    },
+    {
+      "id": "backup",
+      "title": "Sao lưu dữ liệu học tập",
+      "category": "Dữ liệu",
+      "version": "0.2",
+      "source": "Học liệu minh họa tự biên soạn V0.2",
+      "rights": "Chỉ dùng dữ liệu minh họa trong bản thử; chưa có hồ sơ cấp quyền chính thức.",
+      "classification": "demo"
+    }
+  ],
+  "checklist": [
+    "source",
+    "rights",
+    "accuracy",
+    "safety"
+  ],
+  "stages": [
+    "draft",
+    "pending",
+    "simulated_complete"
+  ],
+  "transitions": [
+    {
+      "from": "draft",
+      "action": "submit",
+      "to": "pending",
+      "condition": "all four simulated checks true"
+    },
+    {
+      "from": "pending",
+      "action": "return",
+      "to": "draft",
+      "reset": true
+    },
+    {
+      "from": "pending",
+      "action": "complete",
+      "to": "simulated_complete"
+    },
+    {
+      "from": "simulated_complete",
+      "action": "reopen",
+      "to": "draft",
+      "reset": true
+    }
+  ],
+  "official_approval_supported": false,
+  "max_events": 1000
+}

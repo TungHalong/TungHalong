@@ -1,0 +1,71 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'"><title>ARMY 3D STUDIO V0.3 · Kiểm chứng học liệu</title><style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#101821;color:#e8f0f4;font:15px/1.6 system-ui,sans-serif}header{padding:22px;border-bottom:1px solid #344555;background:#182330}h1,h2,h3,p{margin:0 0 12px}h1{font-size:22px;letter-spacing:.04em}small,.muted{color:#acbecb}main{display:grid;grid-template-columns:280px 1fr;min-height:75vh}aside,article{padding:20px}aside{background:#15202b;border-right:1px solid #344555}section{background:#1c2835;border:1px solid #344555;border-radius:10px;padding:18px;margin-bottom:14px}button,input,select{font:inherit;color:inherit;background:#293c48;border:1px solid #546a78;border-radius:6px;padding:9px 12px}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #9bd1cc}#list button{display:block;width:100%;text-align:left;margin:7px 0}#list .selected{border-color:#a0d2ca;background:#254b4b}input[type=search],select{width:100%;margin:6px 0 12px}#checks label{display:block;padding:7px 0}#actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}#audit{max-height:240px;overflow:auto;padding-left:25px}footer{border-top:1px solid #344555;padding:14px 20px}.stage{color:#9ad2c9;font-weight:600}.notice{color:#f0d29c}@media(max-width:700px){main{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid #344555}}</style></head><body><header><h1>ARMY 3D STUDIO · V0.3</h1><small>KIỂM CHỨNG HỌC LIỆU / CHẾ ĐỘ GIẢ LẬP</small><p id="summary" role="status"></p></header><main><aside><label for="search">Tìm học liệu</label><input id="search" type="search"><label for="category">Chủ đề</label><select id="category"><option value="all">Tất cả</option><option>Đồ họa</option><option>Dữ liệu</option><option>An toàn</option></select><nav id="list" aria-label="Học liệu"></nav></aside><article><section><small>MINH HỌA — KHÔNG PHẢI PHÊ DUYỆT CHÍNH THỨC</small><h2 id="title"></h2><p id="stage" class="stage"></p><p>Nguồn: <span id="source"></span></p><p>Quyền sử dụng: <span id="rights"></span></p></section><section><h3>Phiếu kiểm tra giả lập</h3><p class="muted">Các ô chỉ ghi nhận thao tác thử, không xác nhận quyền sử dụng, tính chính xác hoặc thẩm quyền thực tế.</p><div id="checks"></div><div id="actions"></div></section><section><h3>Nhật ký thay đổi</h3><ol id="audit"></ol><button id="download">Tải nhật ký JSON</button><p id="notice" role="status" class="notice"></p></section></article></main><footer>Không kết nối mạng · Không lưu thông tin cá nhân · Không thay thế quy trình thẩm định của cơ quan có thẩm quyền</footer><script>"use strict";
+const createGovernance = function governance(){
+ "use strict";
+ const lessons=Object.freeze([
+ ["orientation","Quan sát mô hình 3D","Đồ họa"],["provenance","Xác minh nguồn học liệu","Dữ liệu"],["copyright","Quyền sử dụng hình ảnh","Dữ liệu"],["electric","An toàn thiết bị điện","An toàn"],["evacuation","Lối thoát hiểm và biển báo","An toàn"],["backup","Sao lưu dữ liệu học tập","Dữ liệu"]
+ ].map(([id,title,category])=>Object.freeze({id,title,category,version:"0.2",source:"Học liệu minh họa tự biên soạn V0.2",rights:"Chỉ dùng dữ liệu minh họa trong bản thử; chưa có hồ sơ cấp quyền chính thức.",classification:"demo"})));
+ const ids=new Set(lessons.map(x=>x.id)), checks=["source","rights","accuracy","safety"];
+ const maxEvents=1000;
+ const key="army3d-v03-review";
+ const plain=o=>o!==null&&typeof o==="object"&&!Array.isArray(o)&&(Object.getPrototypeOf(o)===Object.prototype||Object.getPrototypeOf(o)===null);
+ const exact=(o,ks)=>plain(o)&&Object.keys(o).length===ks.length&&ks.every(k=>Object.prototype.hasOwnProperty.call(o,k));
+ const blank=()=>({stage:"draft",checks:{source:false,rights:false,accuracy:false,safety:false},cycles:0});
+ const empty=()=>({schema:1,mode:"simulation",events:[]});
+ function validatedEvent(e){
+  if(!exact(e,["lesson","action","check","value"])||!ids.has(e.lesson))throw Error("Sự kiện hoặc mã học liệu không hợp lệ");
+  if(e.action==="check"){if(!checks.includes(e.check)||typeof e.value!=="boolean")throw Error("Mục kiểm tra không hợp lệ");}
+  else if(!["submit","return","complete","reopen"].includes(e.action)||e.check!==null||e.value!==null)throw Error("Thao tác không hợp lệ");
+  return {lesson:e.lesson,action:e.action,check:e.check,value:e.value};
+ }
+ function apply(r,e){
+  if(e.action==="check"){if(r.stage!=="draft")throw Error("Chỉ chỉnh phiếu ở trạng thái dự thảo");r.checks[e.check]=e.value;}
+  if(e.action==="submit"){if(r.stage!=="draft"||!checks.every(k=>r.checks[k]))throw Error("Cần hoàn tất 4 mục trước khi gửi");r.stage="pending";}
+  if(e.action==="return"){if(r.stage!=="pending")throw Error("Chỉ trả lại phiếu đang chờ");r.stage="draft";r.checks=blank().checks;r.cycles++;}
+  if(e.action==="complete"){if(r.stage!=="pending")throw Error("Phiếu chưa được gửi");r.stage="simulated_complete";}
+  if(e.action==="reopen"){if(r.stage!=="simulated_complete")throw Error("Chỉ mở lại phiếu đã hoàn thành thử");r.stage="draft";r.checks=blank().checks;r.cycles++;}
+ }
+ function replay(input){
+  if(!exact(input,["schema","mode","events"])||input.schema!==1||input.mode!=="simulation"||!Array.isArray(input.events)||input.events.length>maxEvents)throw Error("Cấu trúc nhật ký không hợp lệ");
+  const rows=Object.fromEntries(lessons.map(x=>[x.id,blank()])),events=[];
+  for(const event of input.events){const e=validatedEvent(event);apply(rows[e.lesson],e);events.push(e);}
+  return {document:{schema:1,mode:"simulation",events},rows};
+ }
+ function record(doc,lesson,action,check=null,value=null){const old=replay(doc).document;if(old.events.length===maxEvents)throw Error("Nhật ký đã đạt giới hạn");return replay({...old,events:[...old.events,{lesson,action,check,value}]}).document;}
+ function summary(doc){const rows=replay(doc).rows;const vals=Object.values(rows);return {total:vals.length,draft:vals.filter(r=>r.stage==="draft").length,pending:vals.filter(r=>r.stage==="pending").length,simulated:vals.filter(r=>r.stage==="simulated_complete").length,official:0,events:doc.events.length};}
+ function parse(raw){if(typeof raw!=="string"||raw.length>200000)throw Error("Tệp nhật ký vượt giới hạn");return replay(JSON.parse(raw)).document;}
+ function search(q="",category="all"){const fold=v=>String(v).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim();return lessons.filter(x=>(category==="all"||x.category===category)&&fold(x.title+" "+x.source).includes(fold(q)));}
+ function load(store){try{const raw=store.getItem(key);return {document:raw===null?empty():parse(raw),ok:true};}catch(e){return {document:empty(),ok:false};}}
+ function save(store,doc){try{store.setItem(key,JSON.stringify(replay(doc).document));return true;}catch(e){return false;}}
+ return {lessons,checks:Object.freeze(checks),empty,replay,record,summary,parse,search,load,save,maxEvents};
+};
+const ArmyReview=createGovernance();
+if(typeof module!=="undefined"&&module.exports)module.exports=ArmyReview;
+if(typeof globalThis!=="undefined")globalThis.ArmyReview=ArmyReview;
+</script><script>(function app(){
+ const G=globalThis.ArmyReview,$=id=>document.getElementById(id);
+ const initial=G.load({getItem:k=>localStorage.getItem(k)});let doc=initial.document,lesson=G.lessons[0];
+ const checkLabels={source:"Đã kiểm tra tên nguồn (giả lập)",rights:"Đã kiểm tra quyền sử dụng (giả lập)",accuracy:"Đã đối chiếu nội dung (giả lập)",safety:"Đã kiểm tra an toàn (giả lập)"};
+ const stageLabels={draft:"Dự thảo",pending:"Chờ kiểm tra thử",simulated_complete:"Hoàn thành kiểm tra thử"};
+ const actionLabels={submit:"Gửi kiểm tra thử",return:"Trả lại dự thảo",complete:"Hoàn thành kiểm tra thử",reopen:"Mở lại phiếu"};
+ function note(s){$("notice").textContent=s;}
+ function element(tag,t){const e=document.createElement(tag);e.textContent=t;return e;}
+ function commit(action,check=null,value=null){try{doc=G.record(doc,lesson.id,action,check,value);const ok=G.save({setItem:(k,v)=>localStorage.setItem(k,v)},doc);note(ok?"Đã ghi nhật ký giả lập.":"Chưa lưu được trên trình duyệt; tải nhật ký để bảo toàn.");render();}catch(e){note(e.message);}}
+ function render(){
+  const summary=G.summary(doc),r=G.replay(doc).rows[lesson.id];
+  $("summary").textContent=`${summary.total} học liệu · ${summary.draft} dự thảo · ${summary.pending} chờ · ${summary.simulated} hoàn thành thử · 0 phê duyệt thật`;
+  $("list").replaceChildren();
+  for(const item of G.search($("search").value,$("category").value)){const b=element("button",item.title);b.className=item.id===lesson.id?"selected":"";b.onclick=()=>{lesson=item;render();};$("list").append(b);}
+  $("title").textContent=lesson.title;$("stage").textContent=stageLabels[r.stage];$("source").textContent=lesson.source;$("rights").textContent=lesson.rights;
+  $("checks").replaceChildren();
+  for(const k of G.checks){const label=element("label","");const i=document.createElement("input");i.type="checkbox";i.checked=r.checks[k];i.disabled=r.stage!=="draft";i.onchange=()=>commit("check",k,i.checked);label.append(i,document.createTextNode(" "+checkLabels[k]));$("checks").append(label);}
+  $("actions").replaceChildren();
+  const actions=r.stage==="draft"?["submit"]:r.stage==="pending"?["return","complete"]:["reopen"];
+  for(const a of actions){const b=element("button",actionLabels[a]);b.disabled=a==="submit"&&!G.checks.every(k=>r.checks[k]);b.onclick=()=>commit(a);$("actions").append(b);}
+  $("audit").replaceChildren();for(let i=doc.events.length-1;i>=0;i--){const e=doc.events[i];if(e.lesson!==lesson.id)continue;const detail=e.action==="check"?checkLabels[e.check]+": "+(e.value?"Có":"Không"):actionLabels[e.action];$("audit").append(element("li",`#${i+1} · ${detail}`));}
+  if(!$("audit").children.length)$("audit").append(element("li","Chưa có sự kiện."));
+ }
+ $("search").oninput=render;$("category").onchange=render;
+ $("download").onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:"application/json"}));const a=document.createElement("a");a.href=url;a.download="army3d-v03-review-demo.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+ if(!initial.ok)note("Không đọc được nhật ký trình duyệt. Bắt đầu bằng phiên trống; chưa thay đổi dữ liệu cũ.");
+ render();
+})();</script></body></html>
