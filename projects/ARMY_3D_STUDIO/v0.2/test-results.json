@@ -1,0 +1,134 @@
+{
+  "version": "0.2",
+  "scope": "Direct JavaScript logic tests plus static build checks in Code Mode; no browser runtime or native installer test.",
+  "logic": [
+    {
+      "name": "catalog unique",
+      "ok": true
+    },
+    {
+      "name": "catalog explicit demo source",
+      "ok": true
+    },
+    {
+      "name": "accent-insensitive search",
+      "ok": true
+    },
+    {
+      "name": "Vietnamese d conversion",
+      "ok": true
+    },
+    {
+      "name": "category filter",
+      "ok": true
+    },
+    {
+      "name": "no results",
+      "ok": true
+    },
+    {
+      "name": "empty summary",
+      "ok": true
+    },
+    {
+      "name": "read is idempotent",
+      "ok": true
+    },
+    {
+      "name": "wrong answer",
+      "ok": true
+    },
+    {
+      "name": "correct answer",
+      "ok": true
+    },
+    {
+      "name": "best retained",
+      "ok": true
+    },
+    {
+      "name": "attempt count",
+      "ok": true
+    },
+    {
+      "name": "reject unknown id",
+      "ok": true
+    },
+    {
+      "name": "reject out of range",
+      "ok": true
+    },
+    {
+      "name": "reject schema",
+      "ok": true
+    },
+    {
+      "name": "reject unknown imported record",
+      "ok": true
+    },
+    {
+      "name": "reject invalid attempt",
+      "ok": true
+    },
+    {
+      "name": "reject impossible best",
+      "ok": true
+    },
+    {
+      "name": "reject malformed JSON",
+      "ok": true
+    },
+    {
+      "name": "reject oversized input",
+      "ok": true
+    },
+    {
+      "name": "round-trip",
+      "ok": true
+    },
+    {
+      "name": "mock storage read/write",
+      "ok": true
+    },
+    {
+      "name": "storage failure graceful",
+      "ok": true
+    },
+    {
+      "name": "projection center",
+      "ok": true
+    },
+    {
+      "name": "projection changes with rotation",
+      "ok": true
+    },
+    {
+      "name": "input immutable",
+      "ok": true
+    }
+  ],
+  "static_build": [
+    {
+      "name": "inline standalone core",
+      "ok": true
+    },
+    {
+      "name": "no remote asset references",
+      "ok": true
+    },
+    {
+      "name": "network policy disabled",
+      "ok": true
+    },
+    {
+      "name": "source labels present",
+      "ok": true
+    },
+    {
+      "name": "HTML document completed",
+      "ok": true
+    }
+  ],
+  "passed": 31,
+  "total": 31
+}

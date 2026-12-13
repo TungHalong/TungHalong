@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>ARMY 3D STUDIO — Học liệu V0.2</title>
+<style>
+:root{color-scheme:dark;--bg:#10161e;--panel:#1a232e;--line:#34434e;--text:#eef3f7;--muted:#adbdc9;--accent:#9ed2cd}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,sans-serif}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 24px;border-bottom:1px solid var(--line);flex-wrap:wrap;background:#151e28}h1{font-size:20px;margin:0;letter-spacing:.05em}small,.muted{color:var(--muted)}h2,h3,p{margin:0 0 12px}main{display:grid;grid-template-columns:290px minmax(0,1fr);min-height:75vh}aside,article{padding:24px}aside{border-right:1px solid var(--line);background:#151d27}section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;margin:0 0 16px}button,input,select{font:inherit;border:1px solid var(--line);border-radius:6px;background:#24313f;color:var(--text);padding:9px 12px}button{cursor:pointer}button:hover,button:focus-visible{border-color:var(--accent)}.item{width:100%;text-align:left;margin:5px 0}.selected{background:#234247;border-color:#75aaa9}input[type=search],select{width:100%;margin-bottom:10px}.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.controls label{display:inline-flex;align-items:center;gap:8px}canvas{width:100%;height:auto;display:block;touch-action:none;cursor:grab;border-radius:8px;max-height:430px}#answers{display:grid;gap:8px;margin-bottom:10px}#answers button{text-align:left}footer{padding:12px 24px;border-top:1px solid var(--line)}[hidden]{display:none!important}input[type=file]{max-width:100%}@media(max-width:760px){main{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line)}aside,article{padding:14px}}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style></head><body>
+<header><div><h1>ARMY 3D STUDIO</h1><small>HỌC LIỆU NGOẠI TUYẾN / V0.2</small></div><div id="stats" role="status"></div></header>
+<main><aside><h3>Thư viện học liệu</h3><label for="search">Tìm kiếm</label><input id="search" type="search" placeholder="Tìm theo tên, nội dung…"><label for="category">Chủ đề</label><select id="category"><option value="all">Tất cả</option><option>Đồ họa</option><option>Dữ liệu</option><option>An toàn</option></select><p class="muted" id="count"></p><nav id="items" aria-label="Danh mục học liệu"></nav></aside>
+<article><section><small>MINH HỌA — CHƯA THẨM ĐỊNH CHÍNH THỨC</small><h2 id="title"></h2><p id="body"></p><p class="muted">Nguồn: <span id="source"></span></p><button id="read" type="button">Đánh dấu đã đọc</button></section>
+<section id="viewer"><h3>Không gian 3D minh họa phi vũ khí</h3><canvas id="canvas" width="900" height="470" aria-label="Hình hộp minh họa">Trình duyệt không hỗ trợ Canvas.</canvas><div class="controls"><label>Xoay <input id="az" type="range" min="-3.14" max="3.14" step=".01" value=".65"></label><label>Nghiêng <input id="el" type="range" min="-1.3" max="1.3" step=".01" value=".35"></label><label>Thu phóng <input id="zoom" type="range" min=".5" max="1.8" step=".05" value="1"></label><button id="reset-view" type="button">Góc mặc định</button></div><small>Chỉ là hình học minh họa; không đại diện kích thước hoặc cấu tạo kỹ thuật.</small></section>
+<section><h3>Kiểm tra kiến thức</h3><p id="question"></p><div id="answers"></div><p id="feedback" role="status"></p></section>
+<section><h3>Quản lý tiến độ</h3><div class="controls"><button id="export" type="button">Tải bản sao lưu JSON</button><label>Phục hồi <input id="import" type="file" accept=".json,application/json"></label><button id="clear" type="button">Xóa tiến độ</button></div><p id="notice" role="status" class="muted"></p></section>
+</article></main><footer class="muted">Bản thử học liệu tự biên soạn · Không lưu thông tin cá nhân · Không kết nối mạng · Chưa nghiệm thu chính thức</footer>
+<script>"use strict";
+const createCore = function createCore(){
+  "use strict";
+  const catalog=[
+    {id:"orientation",title:"Quan sát mô hình 3D",category:"Đồ họa",body:"Mô hình hộp minh họa chỉ dùng để nhận biết góc nhìn, tỷ lệ hiển thị và hình dạng. Không dùng hình minh họa thay cho bản vẽ kỹ thuật.",source:"Học liệu minh họa tự biên soạn V0.2",status:"demo",model:"box",question:"Mô hình minh họa có thể thay thế bản vẽ kỹ thuật đã duyệt không?",choices:["Có","Không","Chỉ cần phóng to"],answer:1,explain:"Hình minh họa không xác lập thông số hoặc kích thước kỹ thuật."},
+    {id:"provenance",title:"Xác minh nguồn học liệu",category:"Dữ liệu",body:"Mỗi học liệu cần có tên nguồn, ngày phiên bản nếu biết, và trạng thái xác minh. Khi chưa đủ căn cứ, giữ nhãn minh họa hoặc chưa xác minh; không trình bày như tài liệu chính thức.",source:"Học liệu minh họa tự biên soạn V0.2",status:"demo",model:null,question:"Khi chưa có nguồn đáng tin cậy, cần làm gì?",choices:["Tự điền thông số","Gắn nhãn chưa xác minh","Đánh dấu đã duyệt"],answer:1,explain:"Phải phân biệt dữ liệu có căn cứ với dữ liệu chưa xác minh."},
+    {id:"copyright",title:"Quyền sử dụng hình ảnh",category:"Dữ liệu",body:"Trước khi công bố hình ảnh, video hoặc mô hình, kiểm tra quyền sử dụng và phạm vi cấp phép. Chỉ công bố tư liệu được phép; không tải dữ liệu nội bộ lên kho công khai.",source:"Học liệu minh họa tự biên soạn V0.2",status:"demo",model:null,question:"Có nên công bố ảnh chưa rõ quyền sử dụng không?",choices:["Có","Có nếu đổi tên","Không"],answer:2,explain:"Cần kiểm tra quyền sử dụng trước khi công bố."},
+    {id:"electric",title:"An toàn thiết bị điện",category:"An toàn",body:"Không sử dụng thiết bị điện có dấu hiệu hư hỏng. Không tự tháo hoặc sửa thiết bị khi chưa có chuyên môn và thẩm quyền. Báo người phụ trách khi phát hiện nguy cơ.",source:"Học liệu minh họa tự biên soạn V0.2",status:"demo",model:"case",question:"Khi dây điện có dấu hiệu hư hỏng, lựa chọn phù hợp là gì?",choices:["Tiếp tục sử dụng","Ngừng sử dụng và báo người phụ trách","Tự sửa khi đang có điện"],answer:1,explain:"Không tiếp tục sử dụng thiết bị có nguy cơ mất an toàn."},
+    {id:"evacuation",title:"Lối thoát hiểm và biển báo",category:"An toàn",body:"Giữ lối thoát hiểm thông thoáng. Khi có tình huống khẩn cấp, tuân theo hướng dẫn của người có trách nhiệm và sơ đồ thoát hiểm đã được phê duyệt tại cơ sở.",source:"Học liệu minh họa tự biên soạn V0.2",status:"demo",model:null,question:"Có được đặt đồ đạc che lối thoát hiểm không?",choices:["Không","Có nếu trong thời gian ngắn","Có nếu ít người"],answer:0,explain:"Lối thoát hiểm cần luôn thông thoáng."},
+    {id:"backup",title:"Sao lưu dữ liệu học tập",category:"Dữ liệu",body:"Sao lưu định kỳ dữ liệu tiến độ học tập. Bản sao lưu chỉ chứa mã bài và kết quả học tập, không chứa danh sách cá nhân hay tài liệu nội bộ. Kiểm tra tệp trước khi phục hồi.",source:"Học liệu minh họa tự biên soạn V0.2",status:"demo",model:null,question:"Tệp sao lưu của bản thử chứa gì?",choices:["Ảnh nội bộ","Mã bài và tiến độ","Mật khẩu"],answer:1,explain:"Dữ liệu sao lưu bản thử chỉ phục vụ tiến độ học tập."}
+  ];
+  const ids=new Set(catalog.map(x=>x.id));
+  function fold(v){return String(v).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").trim();}
+  function search(query="",category="all"){const q=fold(query);return catalog.filter(x=>(category==="all"||x.category===category)&&fold(x.title+" "+x.body+" "+x.category).includes(q));}
+  function empty(){return {schema:1,records:{}};}
+  function clean(input){
+    if(!input||input.schema!==1||!input.records||typeof input.records!=="object"||Array.isArray(input.records))throw new Error("Định dạng sao lưu không hợp lệ");
+    const out=empty();
+    for(const [id,v] of Object.entries(input.records)){
+      if(!ids.has(id)||!v||typeof v!=="object"||Array.isArray(v)||typeof v.read!=="boolean"||!Number.isSafeInteger(v.attempts)||v.attempts<0||v.attempts>100000||!Number.isSafeInteger(v.best)||v.best<0||v.best>1||(v.attempts===0&&v.best!==0))throw new Error("Dữ liệu tiến độ không hợp lệ");
+      out.records[id]={read:v.read,attempts:v.attempts,best:v.best};
+    }
+    return out;
+  }
+  function record(state,id,action,choice){
+    if(!ids.has(id))throw new Error("Mã bài không hợp lệ");
+    const s=clean(state),item=catalog.find(x=>x.id===id);
+    const r=s.records[id]||{read:false,attempts:0,best:0};
+    if(action==="read")r.read=true;
+    else if(action==="answer"){
+      if(!Number.isInteger(choice)||choice<0||choice>=item.choices.length)throw new Error("Câu trả lời không hợp lệ");
+      r.attempts=Math.min(100000,r.attempts+1);r.best=Math.max(r.best,Number(choice===item.answer));
+    }else throw new Error("Thao tác không hợp lệ");
+    s.records[id]=r;return s;
+  }
+  function stats(state){const rs=Object.values(clean(state).records);return {total:catalog.length,read:rs.filter(r=>r.read).length,passed:rs.filter(r=>r.best===1).length,attempts:rs.reduce((n,r)=>n+r.attempts,0)};}
+  function decode(raw){if(typeof raw!=="string"||raw.length>32768)throw new Error("Tệp sao lưu vượt giới hạn");return clean(JSON.parse(raw));}
+  function load(store){try{const raw=store.getItem("army3d-v02-progress");return {state:raw?decode(raw):empty(),ok:true};}catch(e){return {state:empty(),ok:false};}}
+  function save(store,state){try{store.setItem("army3d-v02-progress",JSON.stringify(clean(state)));return true;}catch(e){return false;}}
+  function project(p,az,el,zoom,w,h){
+    const x=p[0]*Math.cos(az)-p[2]*Math.sin(az), z=p[0]*Math.sin(az)+p[2]*Math.cos(az),y=p[1]*Math.cos(el)-z*Math.sin(el),d=p[1]*Math.sin(el)+z*Math.cos(el);
+    const scale=Math.min(w,h)*0.31*zoom/(1+d/6);
+    return {x:w/2+x*scale,y:h/2-y*scale,depth:d};
+  }
+  return {catalog,fold,search,empty,clean,record,stats,decode,load,save,project};
+};
+const ArmyStudy = createCore();
+if(typeof module!=="undefined"&&module.exports)module.exports=ArmyStudy;
+if(typeof globalThis!=="undefined")globalThis.ArmyStudy=ArmyStudy;
+</script><script>(function startApp(){
+  "use strict";
+  const C=globalThis.ArmyStudy;
+  const $=id=>document.getElementById(id);
+  const store={getItem:k=>localStorage.getItem(k),setItem:(k,v)=>localStorage.setItem(k,v)};
+  const initial=C.load(store);let state=initial.state,selected=C.catalog[0],az=.65,el=.35,zoom=1;
+  function notice(v){$("notice").textContent=v;}
+  if(!initial.ok)notice("Lưu trữ trình duyệt không khả dụng hoặc dữ liệu cũ không hợp lệ. Có thể dùng sao lưu JSON.");
+  function persist(){if(!C.save(store,state))notice("Chưa lưu được trên thiết bị. Hãy tải bản sao lưu JSON.");else notice("Đã lưu tiến độ trên trình duyệt.");}
+  function renderStats(){const s=C.stats(state);$("stats").textContent=`${s.read}/${s.total} đã đọc  ·  ${s.passed}/${s.total} trả lời đúng  ·  ${s.attempts} lượt trả lời`;}
+  function node(tag,t){const e=document.createElement(tag);e.textContent=t;return e;}
+  function renderList(){
+    $("items").replaceChildren();
+    const found=C.search($("search").value,$("category").value);
+    for(const item of found){const b=node("button",item.title+" · "+item.category);b.type="button";b.className=item.id===selected.id?"item selected":"item";b.setAttribute("aria-current",String(item.id===selected.id));b.addEventListener("click",()=>{selected=item;renderLesson();renderList();});$("items").append(b);}
+    if(!found.length)$("items").append(node("p","Không có học liệu phù hợp."));
+    $("count").textContent=`${found.length}/${C.catalog.length} học liệu`;
+  }
+  function renderLesson(){
+    $("title").textContent=selected.title;$("body").textContent=selected.body;$("source").textContent=selected.source;
+    $("read").textContent=state.records[selected.id]?.read?"Đã đánh dấu đọc":"Đánh dấu đã đọc";
+    $("question").textContent=selected.question;$("answers").replaceChildren();$("feedback").textContent="";
+    for(const [i,a] of selected.choices.entries()){const b=node("button",a);b.type="button";b.onclick=()=>{state=C.record(state,selected.id,"answer",i);$("feedback").textContent=(i===selected.answer?"Đúng. ":"Chưa đúng. ")+selected.explain;persist();renderStats();};$("answers").append(b);}
+    $("viewer").hidden=!selected.model;draw();
+  }
+  function draw(){
+    if(!selected.model)return;
+    const cv=$("canvas"),ctx=cv.getContext("2d");if(!ctx)return;
+    const w=cv.width,h=cv.height;ctx.clearRect(0,0,w,h);
+    const g=ctx.createRadialGradient(w/2,h/2,8,w/2,h/2,w*.55);g.addColorStop(0,"#263744");g.addColorStop(1,"#111820");ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+    const a=selected.model==="case"?1.05:1.2,b=selected.model==="case"?.42:.75,d=.7;
+    const vertices=[[-a,-b,-d],[a,-b,-d],[a,b,-d],[-a,b,-d],[-a,-b,d],[a,-b,d],[a,b,d],[-a,b,d]].map(p=>C.project(p,az,el,zoom,w,h));
+    const faces=[[[0,1,2,3],"#6b8582"],[[4,7,6,5],"#456160"],[[0,4,5,1],"#394d50"],[[3,2,6,7],"#b2c3bd"],[[0,3,7,4],"#55716e"],[[1,5,6,2],"#829991"]].map(([ix,color])=>({ix,color,depth:ix.reduce((s,i)=>s+vertices[i].depth,0)/4})).sort((a,b)=>b.depth-a.depth);
+    for(const face of faces){ctx.beginPath();face.ix.forEach((i,n)=>n?ctx.lineTo(vertices[i].x,vertices[i].y):ctx.moveTo(vertices[i].x,vertices[i].y));ctx.closePath();ctx.fillStyle=face.color;ctx.fill();ctx.strokeStyle="#c1d0c8";ctx.lineWidth=1.5;ctx.stroke();}
+  }
+  function sync(){az=+$("az").value;el=+$("el").value;zoom=+$("zoom").value;draw();}
+  for(const id of ["az","el","zoom"])$(id).addEventListener("input",sync);
+  $("reset-view").onclick=()=>{$("az").value=.65;$("el").value=.35;$("zoom").value=1;sync();};
+  let drag=null;const canvas=$("canvas");
+  canvas.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,az,el};canvas.setPointerCapture(e.pointerId);};
+  canvas.onpointermove=e=>{if(!drag)return;$("az").value=Math.max(-3.14,Math.min(3.14,drag.az+(e.clientX-drag.x)/100));$("el").value=Math.max(-1.3,Math.min(1.3,drag.el+(e.clientY-drag.y)/120));sync();};
+  canvas.onpointerup=canvas.onpointercancel=()=>{drag=null;};
+  $("search").oninput=renderList;$("category").onchange=renderList;
+  $("read").onclick=()=>{state=C.record(state,selected.id,"read");persist();renderLesson();renderStats();};
+  $("export").onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:"application/json"}));const a=document.createElement("a");a.href=u;a.download="army3d-progress-v02.json";a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};
+  $("import").onchange=async e=>{try{const file=e.target.files[0];if(!file)return;if(file.size>32768)throw Error("Tệp quá lớn");const next=C.decode(await file.text());if(!confirm("Thay thế toàn bộ tiến độ hiện tại bằng bản sao lưu?"))return;state=next;persist();renderStats();renderLesson();}catch(err){notice("Không thể phục hồi: "+err.message);}finally{e.target.value="";}};
+  $("clear").onclick=()=>{if(confirm("Xóa tiến độ học tập trên trình duyệt?")){state=C.empty();persist();renderStats();renderLesson();}};
+  renderStats();renderList();renderLesson();
+})();</script></body></html>

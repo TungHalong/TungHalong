@@ -1,0 +1,35 @@
+"use strict";
+const C=require("./core.js");
+const runTests=function runTests(c){
+ const cases=[];function test(name,fn){try{if(fn()!==true)throw Error("assertion failed");cases.push({name,ok:true});}catch(e){cases.push({name,ok:false,error:String(e)});}}function rejects(fn){try{fn();return false;}catch(e){return true;}}
+ test("catalog unique",()=>new Set(c.catalog.map(x=>x.id)).size===6);
+ test("catalog explicit demo source",()=>c.catalog.every(x=>x.status==="demo"&&!!x.source));
+ test("accent-insensitive search",()=>c.search("xac minh").some(x=>x.id==="provenance"));
+ test("Vietnamese d conversion",()=>c.fold("Điện") === "dien");
+ test("category filter",()=>c.search("","An toàn").length===2);
+ test("no results",()=>c.search("zzzz").length===0);
+ test("empty summary",()=>c.stats(c.empty()).read===0);
+ test("read is idempotent",()=>c.stats(c.record(c.record(c.empty(),"orientation","read"),"orientation","read")).read===1);
+ test("wrong answer",()=>c.stats(c.record(c.empty(),"orientation","answer",0)).passed===0);
+ test("correct answer",()=>c.stats(c.record(c.empty(),"orientation","answer",1)).passed===1);
+ test("best retained",()=>c.stats(c.record(c.record(c.empty(),"orientation","answer",1),"orientation","answer",0)).passed===1);
+ test("attempt count",()=>c.stats(c.record(c.record(c.empty(),"orientation","answer",1),"orientation","answer",0)).attempts===2);
+ test("reject unknown id",()=>rejects(()=>c.record(c.empty(),"bad","read")));
+ test("reject out of range",()=>rejects(()=>c.record(c.empty(),"orientation","answer",3)));
+ test("reject schema",()=>rejects(()=>c.decode('{"schema":2,"records":{}}')));
+ test("reject unknown imported record",()=>rejects(()=>c.clean({schema:1,records:{bad:{read:true,attempts:1,best:1}}})));
+ test("reject invalid attempt",()=>rejects(()=>c.clean({schema:1,records:{orientation:{read:true,attempts:-1,best:0}}})));
+ test("reject impossible best",()=>rejects(()=>c.clean({schema:1,records:{orientation:{read:true,attempts:0,best:1}}})));
+ test("reject malformed JSON",()=>rejects(()=>c.decode("{")));
+ test("reject oversized input",()=>rejects(()=>c.decode(" ".repeat(32769))));
+ test("round-trip",()=>c.stats(c.decode(JSON.stringify(c.record(c.empty(),"backup","read")))).read===1);
+ test("mock storage read/write",()=>{const m={};const s={getItem:k=>m[k]||null,setItem:(k,v)=>m[k]=v};return c.save(s,c.record(c.empty(),"orientation","answer",1))&&c.stats(c.load(s).state).passed===1;});
+ test("storage failure graceful",()=>!c.save({setItem(){throw Error("blocked");}},c.empty())&&!c.load({getItem(){throw Error("blocked");}}).ok);
+ test("projection center",()=>{const p=c.project([0,0,0],0,0,1,800,400);return p.x===400&&p.y===200;});
+ test("projection changes with rotation",()=>c.project([1,0,0],0,0,1,800,400).x!==c.project([1,0,0],1,0,1,800,400).x);
+ test("input immutable",()=>{const s=c.empty();c.record(s,"orientation","read");return Object.keys(s.records).length===0;});
+ return cases;
+};
+const results=runTests(C);
+for(const t of results)console.log((t.ok?"PASS":"FAIL")+" "+t.name+(t.error?" "+t.error:""));
+if(results.some(t=>!t.ok))process.exitCode=1;
