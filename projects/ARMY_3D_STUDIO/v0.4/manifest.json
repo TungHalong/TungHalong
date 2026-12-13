@@ -1,0 +1,57 @@
+{
+  "version": "0.4",
+  "assets": [
+    {
+      "id": "Box",
+      "bytes": 1664,
+      "sha": "95ec886b6b92b134291fd41d34ac9d5349306e0a",
+      "license": "CC-BY-4.0",
+      "credit": "© 2017 Cesium",
+      "path": "assets/Box.glb",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Box/glTF-Binary/Box.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Box/README.md",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": false,
+      "validation": "source size, GLB2 header prefix and destination blob SHA matched; not render tested"
+    },
+    {
+      "id": "BoxVertexColors",
+      "bytes": 1924,
+      "sha": "875d95a9a761af7a0aa28e98d96204e8c2c89143",
+      "license": "CC0-1.0",
+      "credit": "Marco Hutter (2023)",
+      "path": "assets/BoxVertexColors.glb",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxVertexColors/glTF-Binary/BoxVertexColors.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxVertexColors/README.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": false,
+      "validation": "source size, GLB2 header prefix and destination blob SHA matched; not render tested"
+    },
+    {
+      "id": "BoxInterleaved",
+      "bytes": 1632,
+      "sha": "25cb4046fc4d00d40738c9289f96516b40330220",
+      "license": "CC-BY-4.0",
+      "credit": "© 2017 Cesium",
+      "path": "assets/BoxInterleaved.glb",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxInterleaved/glTF-Binary/BoxInterleaved.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxInterleaved/README.md",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": false,
+      "validation": "source size, GLB2 header prefix and destination blob SHA matched; not render tested"
+    },
+    {
+      "id": "AnimatedMorphCube",
+      "bytes": 6752,
+      "sha": "219d2ac524060e34f13d1253729f563cf76aca97",
+      "license": "CC0-1.0",
+      "credit": "Microsoft (2017)",
+      "path": "assets/AnimatedMorphCube.glb",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnimatedMorphCube/glTF-Binary/AnimatedMorphCube.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnimatedMorphCube/README.md",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "modified": false,
+      "validation": "source size, GLB2 header prefix and destination blob SHA matched; not render tested"
+    }
+  ]
+}
