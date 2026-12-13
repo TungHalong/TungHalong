@@ -1,0 +1,119 @@
+{
+  "version": "0.5",
+  "parent": "117a01be231aa82b73c07ff7241ff8ce4208abe7",
+  "scope": "five fixed neutral graphics fixtures only; structural audit in JS isolate, no browser, no reconstruction and no official Khronos validation",
+  "assets": [
+    {
+      "id": "Box",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/Box.glb",
+      "sha": "95ec886b6b92b134291fd41d34ac9d5349306e0a",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Box/glTF-Binary/Box.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/Box/README.md",
+      "credit": "© 2017 Cesium",
+      "bytes": 1664,
+      "glb_version": 2,
+      "chunks": 2,
+      "meshes": 1,
+      "materials": 1,
+      "animations": 0,
+      "buffer_views": 2,
+      "uri_references": 0,
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "BoxVertexColors",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/BoxVertexColors.glb",
+      "sha": "875d95a9a761af7a0aa28e98d96204e8c2c89143",
+      "license": "CC0-1.0",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxVertexColors/glTF-Binary/BoxVertexColors.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxVertexColors/README.md",
+      "credit": "Marco Hutter (2023)",
+      "bytes": 1924,
+      "glb_version": 2,
+      "chunks": 2,
+      "meshes": 1,
+      "materials": 0,
+      "animations": 0,
+      "buffer_views": 2,
+      "uri_references": 0,
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "BoxInterleaved",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/BoxInterleaved.glb",
+      "sha": "25cb4046fc4d00d40738c9289f96516b40330220",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxInterleaved/glTF-Binary/BoxInterleaved.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/BoxInterleaved/README.md",
+      "credit": "© 2017 Cesium",
+      "bytes": 1632,
+      "glb_version": 2,
+      "chunks": 2,
+      "meshes": 1,
+      "materials": 1,
+      "animations": 0,
+      "buffer_views": 2,
+      "uri_references": 0,
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "AnimatedMorphCube",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.4/assets/AnimatedMorphCube.glb",
+      "sha": "219d2ac524060e34f13d1253729f563cf76aca97",
+      "license": "CC0-1.0",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnimatedMorphCube/glTF-Binary/AnimatedMorphCube.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/AnimatedMorphCube/README.md",
+      "credit": "Microsoft (2017)",
+      "bytes": 6752,
+      "glb_version": 2,
+      "chunks": 2,
+      "meshes": 1,
+      "materials": 1,
+      "animations": 1,
+      "buffer_views": 12,
+      "uri_references": 0,
+      "status": "structural_checks_passed_not_rendered"
+    },
+    {
+      "id": "OrientationTest",
+      "repository_path": "projects/ARMY_3D_STUDIO/v0.5/assets/OrientationTest.glb",
+      "sha": "f8a6b7e4fd3bd1a8596e80970c5a0d9edcefda20",
+      "license": "CC-BY-4.0",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/OrientationTest/glTF-Binary/OrientationTest.glb",
+      "rights": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/OrientationTest/README.md",
+      "credit": "© 2017, Unknown; Khronos for Everything",
+      "bytes": 38920,
+      "glb_version": 2,
+      "chunks": 2,
+      "meshes": 13,
+      "materials": 7,
+      "animations": 0,
+      "buffer_views": 39,
+      "uri_references": 0,
+      "status": "structural_checks_passed_not_rendered"
+    }
+  ],
+  "negative_tests": [
+    {
+      "name": "bad magic rejected",
+      "ok": true
+    },
+    {
+      "name": "truncation rejected",
+      "ok": true
+    },
+    {
+      "name": "wrong version rejected",
+      "ok": true
+    },
+    {
+      "name": "oversized chunk rejected",
+      "ok": true
+    }
+  ],
+  "asset_passed": 5,
+  "negative_passed": 4,
+  "total_bytes": 50892,
+  "new_asset_blob_verified_in_destination": true
+}
