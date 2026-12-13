@@ -1,0 +1,82 @@
+{
+  "version": "0.10",
+  "html_git_blob_sha": "a851c8b074665fb2b4c9a002b2b25eddf1604195",
+  "scope": "Actual local Chromium headless in offline context; Canvas fallback; not physical Windows/macOS",
+  "load_method": "inline HTML; file URL blocked by administrator",
+  "renderer": "Canvas fallback, per-triangle average color",
+  "initial_attempt": {
+    "passed": 7,
+    "total": 15,
+    "issue": "WebGL context unavailable"
+  },
+  "final_attempt": {
+    "passed": 14,
+    "total": 14,
+    "checks": [
+      {
+        "name": "initial render",
+        "ok": true
+      },
+      {
+        "name": "red source credit",
+        "ok": true
+      },
+      {
+        "name": "red mesh count",
+        "ok": true
+      },
+      {
+        "name": "front projection changes pixels",
+        "ok": true
+      },
+      {
+        "name": "colored mesh renders",
+        "ok": true
+      },
+      {
+        "name": "colored source attribution",
+        "ok": true
+      },
+      {
+        "name": "top projection changes pixels",
+        "ok": true
+      },
+      {
+        "name": "zoom changes pixels",
+        "ok": true
+      },
+      {
+        "name": "reset restores parameters",
+        "ok": true
+      },
+      {
+        "name": "notes hide",
+        "ok": true
+      },
+      {
+        "name": "notes show",
+        "ok": true
+      },
+      {
+        "name": "no uncaught JS errors",
+        "ok": true
+      },
+      {
+        "name": "no remote network requests",
+        "ok": true
+      },
+      {
+        "name": "narrow viewport no horizontal overflow",
+        "ok": true
+      }
+    ]
+  },
+  "not_verified": [
+    "WebGL renderer",
+    "file URL launch",
+    "fullscreen",
+    "physical Windows/macOS machines",
+    "all six GLB fixtures",
+    "photogrammetry or reconstruction"
+  ]
+}
