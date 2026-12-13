@@ -1,0 +1,58 @@
+{
+  "version": "0.11",
+  "scope": "Chromium headless, offline set_content, fixed educational illustration only; not photo-to-3D reconstruction; direct file launch not tested",
+  "html_sha256": "1dbca271336f9c4700f8004f79d48dc9dc927c00d78fed9f6fda19650cb4bace",
+  "git_blob_sha": "553da3ef1b42d912f096549ac659bd5880c0cb74",
+  "passed": 12,
+  "total": 12,
+  "tests": [
+    {
+      "name": "initial canvas drawn",
+      "ok": true
+    },
+    {
+      "name": "front changes rendering",
+      "ok": true
+    },
+    {
+      "name": "side changes rendering",
+      "ok": true
+    },
+    {
+      "name": "zoom changes rendering",
+      "ok": true
+    },
+    {
+      "name": "reset restores image",
+      "ok": true
+    },
+    {
+      "name": "notes hide",
+      "ok": true
+    },
+    {
+      "name": "notes show",
+      "ok": true
+    },
+    {
+      "name": "fixed source artwork",
+      "ok": true
+    },
+    {
+      "name": "no arbitrary input",
+      "ok": true
+    },
+    {
+      "name": "no remote requests",
+      "ok": true
+    },
+    {
+      "name": "no uncaught JS errors",
+      "ok": true
+    },
+    {
+      "name": "mobile width no overflow",
+      "ok": true
+    }
+  ]
+}
