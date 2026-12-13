@@ -1,0 +1,116 @@
+{
+  "primary": {
+    "title": "Bát Trạch Minh Cảnh",
+    "authors": [
+      "Cố Ngộ Tự",
+      "Quan Đạo Nhân"
+    ],
+    "publisher": "Hồng Đức",
+    "edition": null,
+    "status": "cover-only",
+    "pagesVerified": 0
+  },
+  "topics": [
+    {
+      "id": "BT01",
+      "title": "Âm dương Ngũ hành",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT02",
+      "title": "Tiên thiên Hậu thiên Bát quái",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT03",
+      "title": "Hà đồ Lạc thư",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT04",
+      "title": "Tam nguyên Cửu cung",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT05",
+      "title": "Lục thập Hoa giáp",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT06",
+      "title": "Cung phi",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT07",
+      "title": "Đông Tây tứ mệnh",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT08",
+      "title": "Đông Tây tứ trạch",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT09",
+      "title": "Đại du niên",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT10",
+      "title": "24 sơn hướng",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT11",
+      "title": "Cửa cổng",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT12",
+      "title": "Bếp",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT13",
+      "title": "Giường",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT14",
+      "title": "Dương trạch",
+      "page": null,
+      "status": "pending-source-verification"
+    },
+    {
+      "id": "BT15",
+      "title": "Đồ hình",
+      "page": null,
+      "status": "pending-source-verification"
+    }
+  ],
+  "ruleFields": [
+    "id",
+    "edition",
+    "page",
+    "condition",
+    "result",
+    "school",
+    "verification",
+    "reviewer",
+    "version"
+  ]
+}

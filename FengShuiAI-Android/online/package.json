@@ -1,0 +1,8 @@
+{
+  "name": "feng-shui-ai-online",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs"
+  }
+}

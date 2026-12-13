@@ -1,0 +1,91 @@
+{
+  "version": "0.2.0",
+  "status": "external-reference-not-book-verified",
+  "sources": [
+    "https://phongthuybaodia.com/phong-thuy-nha-o/huong-nha/",
+    "https://www.daokeyi.com/vi/xiang/fengshui/bat-trach/",
+    "https://amlichvn.net/xem-huong-nha/cung-gan/"
+  ],
+  "rows": {
+    "1": [
+      3,
+      6,
+      1,
+      0,
+      2,
+      7,
+      4,
+      5
+    ],
+    "2": [
+      7,
+      0,
+      4,
+      6,
+      5,
+      3,
+      1,
+      2
+    ],
+    "3": [
+      1,
+      5,
+      3,
+      2,
+      0,
+      4,
+      7,
+      6
+    ],
+    "4": [
+      0,
+      7,
+      2,
+      3,
+      1,
+      6,
+      5,
+      4
+    ],
+    "6": [
+      5,
+      1,
+      6,
+      4,
+      7,
+      2,
+      0,
+      3
+    ],
+    "7": [
+      4,
+      2,
+      7,
+      5,
+      6,
+      1,
+      3,
+      0
+    ],
+    "8": [
+      6,
+      3,
+      5,
+      7,
+      4,
+      0,
+      2,
+      1
+    ],
+    "9": [
+      2,
+      4,
+      0,
+      1,
+      3,
+      5,
+      6,
+      7
+    ]
+  }
+}
