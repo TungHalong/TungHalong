@@ -1,0 +1,10 @@
+.ledger7 .bar7{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 12px}
+.bar7 input,.bar7 select{border:1px solid #bbd3d8;border-radius:9px;padding:10px 12px;min-width:0;background:white;color:#17343d;font:inherit}
+.bar7 input{flex:1 1 215px}.bar7 select{flex:1 1 155px}
+.ledger7 .row7{display:grid;grid-template-columns:1.05fr 1.25fr 1.6fr;gap:25px;border-top:1px solid #c7dade;padding:20px 0;align-items:start;font-size:14px;overflow-wrap:anywhere}
+.ledger7 .row7 p{margin:.5em 0}.ledger7 .row7 small,.nums7 small{display:block;font-weight:500;color:#4c6872}
+.row7 .link6{display:block;text-align:left;font-size:16px;margin:4px 0 8px;white-space:normal}
+.nums7{margin:0 0 8px;padding:8px 12px;border-radius:6px;background:#eef6f5;color:#153f48;line-height:1.5}
+.nums7 b{font-variant-numeric:tabular-nums;display:block}
+.brief5 details summary{cursor:pointer;margin:8px 0;font-weight:650}
+@media(max-width:720px){.ledger7 .row7{grid-template-columns:1fr;gap:8px}.bar7 input,.bar7 select{width:100%}.ledger7 .row7 p{margin:.3em 0}}
