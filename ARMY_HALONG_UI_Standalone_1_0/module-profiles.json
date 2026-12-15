@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "profiles": [
+    {
+      "id": "nvqs",
+      "label": "Nghĩa vụ quân sự",
+      "pattern": "registry",
+      "workspaceLabel": "Danh sách – hồ sơ",
+      "designName": "Split Registry",
+      "defaultTheme": "titanium",
+      "sections": [
+        "Hồ sơ đăng ký",
+        "Rà soát thông tin",
+        "Biểu mẫu cá nhân",
+        "Báo cáo hồ sơ"
+      ],
+      "v13References": [
+        "split-registry",
+        "ribbon-registry",
+        "record-triage"
+      ]
+    },
+    {
+      "id": "dqtv",
+      "label": "Dân quân tự vệ",
+      "pattern": "registry",
+      "workspaceLabel": "Danh sách – chi tiết",
+      "designName": "Registry Workspace",
+      "defaultTheme": "armysteel",
+      "sections": [
+        "Hồ sơ đăng ký",
+        "Danh mục hồ sơ",
+        "Sổ sách",
+        "Biểu mẫu"
+      ],
+      "v13References": [
+        "split-registry",
+        "ribbon-registry",
+        "field-desk"
+      ]
+    },
+    {
+      "id": "dbdv",
+      "label": "Dự bị động viên",
+      "pattern": "ledger",
+      "workspaceLabel": "Sổ tổng hợp",
+      "designName": "Report Ledger",
+      "defaultTheme": "mist-steel",
+      "sections": [
+        "Danh mục hồ sơ",
+        "Rà soát trường dữ liệu",
+        "Tổng hợp biểu mẫu"
+      ],
+      "v13References": [
+        "ribbon-registry",
+        "record-compare",
+        "report-ledger"
+      ]
+    },
+    {
+      "id": "kpi",
+      "label": "TIẾN ĐỘ – KPI",
+      "pattern": "board",
+      "workspaceLabel": "Bảng tiến độ",
+      "designName": "Flow Board",
+      "defaultTheme": "forest-titanium",
+      "sections": [
+        "Nhiệm vụ tháng",
+        "Tiến độ xử lý",
+        "Kết quả công việc"
+      ],
+      "v13References": [
+        "flow-board",
+        "calendar-desk",
+        "scorecard"
+      ]
+    },
+    {
+      "id": "doc",
+      "label": "DOC CREATORS",
+      "pattern": "document",
+      "workspaceLabel": "Không gian soạn thảo",
+      "designName": "Document Desk",
+      "defaultTheme": "ivory-metal",
+      "sections": [
+        "Thư viện mẫu",
+        "Bản nháp văn bản",
+        "Kiểm tra trường dữ liệu"
+      ],
+      "v13References": [
+        "document-desk",
+        "ribbon-docs",
+        "template-matrix"
+      ]
+    },
+    {
+      "id": "ctct",
+      "label": "Công tác Đảng, CTCT",
+      "pattern": "editorial",
+      "workspaceLabel": "Bản tin công tác",
+      "designName": "Heritage Editorial",
+      "defaultTheme": "rosewood-steel",
+      "sections": [
+        "Lịch công tác",
+        "Tài liệu học tập",
+        "Báo cáo định kỳ"
+      ],
+      "v13References": [
+        "heritage-editorial",
+        "daily-brief",
+        "calendar-desk"
+      ]
+    },
+    {
+      "id": "medical",
+      "label": "Quân y",
+      "pattern": "registry",
+      "workspaceLabel": "Sổ hành chính – chi tiết",
+      "designName": "Registry Workspace",
+      "defaultTheme": "sage",
+      "sections": [
+        "Sổ hành chính",
+        "Danh mục biểu mẫu",
+        "Báo cáo tổng hợp"
+      ],
+      "v13References": [
+        "elegant-lilac-records",
+        "record-triage",
+        "ribbon-reports"
+      ]
+    },
+    {
+      "id": "policy",
+      "label": "Chính sách",
+      "pattern": "registry",
+      "workspaceLabel": "Tiếp nhận và xử lý",
+      "designName": "Split Registry",
+      "defaultTheme": "cappuccino-metal",
+      "sections": [
+        "Tiếp nhận hồ sơ",
+        "Bổ sung tài liệu",
+        "Trả kết quả"
+      ],
+      "v13References": [
+        "cappuccino-records",
+        "enterprise-queue",
+        "record-compare"
+      ]
+    },
+    {
+      "id": "civil",
+      "label": "Dân vận",
+      "pattern": "calendar",
+      "workspaceLabel": "Lịch công tác",
+      "designName": "Calendar Desk",
+      "defaultTheme": "elegant-mint",
+      "sections": [
+        "Lịch công tác",
+        "Ngày truyền thống",
+        "Tổng hợp hoạt động"
+      ],
+      "v13References": [
+        "calendar-desk",
+        "elegant-lavender-plan",
+        "heritage-editorial"
+      ]
+    },
+    {
+      "id": "office",
+      "label": "Văn thư",
+      "pattern": "document",
+      "workspaceLabel": "Không gian văn bản",
+      "designName": "Document Desk",
+      "defaultTheme": "latte-titanium",
+      "sections": [
+        "Văn bản đến",
+        "Văn bản đi",
+        "Lưu trữ tài liệu"
+      ],
+      "v13References": [
+        "ribbon-docs",
+        "steel-inbox",
+        "paper-focus"
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Giáo dục pháp luật",
+      "pattern": "portal",
+      "workspaceLabel": "Thư viện học tập",
+      "designName": "Fluent Mosaic",
+      "defaultTheme": "jade",
+      "sections": [
+        "Thư viện bài học",
+        "Câu hỏi ôn tập",
+        "Kết quả học tập"
+      ],
+      "v13References": [
+        "mosaic",
+        "heritage-gateway",
+        "elegant-lotus-portal"
+      ]
+    },
+    {
+      "id": "studio",
+      "label": "Studio truyền thông",
+      "pattern": "editorial",
+      "workspaceLabel": "Không gian biên tập",
+      "designName": "Heritage Editorial",
+      "defaultTheme": "tech-titanium",
+      "sections": [
+        "Thư viện nội dung",
+        "Lịch biên tập",
+        "Bản nháp chờ duyệt"
+      ],
+      "v13References": [
+        "heritage-canvas",
+        "daily-brief",
+        "ui-studio"
+      ]
+    },
+    {
+      "id": "starter",
+      "label": "PHẦN MỀM MỚI",
+      "pattern": "dashboard",
+      "workspaceLabel": "Không gian làm việc",
+      "designName": "Command Satin",
+      "defaultTheme": "armysteel",
+      "sections": [
+        "Danh mục A",
+        "Danh mục B",
+        "Danh mục C"
+      ],
+      "v13References": [
+        "command"
+      ]
+    }
+  ]
+}

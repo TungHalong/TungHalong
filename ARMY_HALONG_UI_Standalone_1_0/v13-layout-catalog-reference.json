@@ -1,0 +1,2768 @@
+[
+  {
+    "id": "command",
+    "name": "Command Satin",
+    "desc": "Điều hành tổng hợp",
+    "theme": "army",
+    "detail": "Bốn chỉ số lớn, xu hướng, cơ cấu và danh sách công việc.",
+    "number": 1,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "mosaic",
+    "name": "Fluent Mosaic",
+    "desc": "Trung tâm ứng dụng",
+    "theme": "militia",
+    "detail": "Khối chức năng lớn, truy cập nhanh từng phân hệ.",
+    "number": 2,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "focus",
+    "name": "Operations Focus",
+    "desc": "Điều hành công việc",
+    "theme": "olive",
+    "detail": "Danh sách ưu tiên, trạng thái và tiến độ nằm ở trung tâm.",
+    "number": 3,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "analytics",
+    "name": "Analytics Studio",
+    "desc": "Trung tâm phân tích",
+    "theme": "selfdefense",
+    "detail": "Ma trận biểu đồ, chỉ số so sánh và kết quả theo nhóm.",
+    "number": 4,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "registry",
+    "name": "Registry Workspace",
+    "desc": "Quản trị hồ sơ",
+    "theme": "titanium",
+    "detail": "Danh sách hồ sơ là trọng tâm, kèm lối tắt biểu mẫu.",
+    "number": 5,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "executive",
+    "name": "Executive Champagne",
+    "desc": "Giao diện lãnh đạo",
+    "theme": "champagne",
+    "detail": "Khoảng thở lớn, số liệu tổng hợp và báo cáo cô đọng.",
+    "number": 6,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "heritage-panorama",
+    "name": "Heritage Panorama",
+    "desc": "Toàn cảnh di sản",
+    "theme": "jade",
+    "detail": "Dải ảnh panorama, nền ảnh chìm, chỉ số lớn và biểu đồ tổng hợp.",
+    "number": 7,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "heritage-plaza",
+    "name": "Civic Plaza",
+    "desc": "Quảng trường · điều hành",
+    "theme": "pearl",
+    "detail": "Giao diện sáng lì, chia đôi ảnh quảng trường và kết quả thực hiện.",
+    "number": 8,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "heritage-gateway",
+    "name": "Bay Gateway",
+    "desc": "Cổng ứng dụng di sản",
+    "theme": "army",
+    "detail": "Toàn cảnh ven vịnh và các ô phân hệ lớn theo Fluent Design.",
+    "number": 9,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "heritage-harbor",
+    "name": "Harbor Slate",
+    "desc": "Điều hành · xanh thép biển",
+    "theme": "harbor",
+    "detail": "Ảnh vịnh chìm, chỉ số hoàn thành lớn, phân tích xu hướng và nhiệm vụ.",
+    "number": 10,
+    "sourceVersion": "7.1"
+  },
+  {
+    "id": "atlas-bento",
+    "name": "Atlas Bento",
+    "desc": "Dashboard khối bất đối xứng",
+    "theme": "armysteel",
+    "detail": "Một biểu đồ lớn, KPI theo cụm và tiến độ trong lưới mô-đun.",
+    "group": "Điều hành",
+    "number": 11,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "daily-brief",
+    "name": "Daily Brief",
+    "desc": "Bản tin điều hành ngắn",
+    "theme": "olivesteel",
+    "detail": "Tóm tắt trọng điểm, trạng thái và danh sách việc cần quan tâm.",
+    "group": "Điều hành",
+    "number": 12,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "flow-board",
+    "name": "Flow Board",
+    "desc": "Bảng công việc Kanban",
+    "theme": "jade",
+    "detail": "Phân nhóm nhiệm vụ theo trạng thái, thẻ có thể mở chi tiết.",
+    "group": "Tiến độ",
+    "number": 13,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "calendar-desk",
+    "name": "Calendar Desk",
+    "desc": "Lịch công tác theo tháng",
+    "theme": "selfdefense",
+    "detail": "Lịch hạn xử lý tháng 12/2026, kết hợp danh sách nhiệm vụ.",
+    "group": "Tiến độ",
+    "number": 14,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "split-registry",
+    "name": "Split Registry",
+    "desc": "Hồ sơ danh sách và chi tiết",
+    "theme": "pearl",
+    "detail": "Chọn hồ sơ và xem thông tin, biểu mẫu ở cột bên cạnh.",
+    "group": "Hồ sơ",
+    "number": 15,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "document-desk",
+    "name": "Document Desk",
+    "desc": "Không gian biểu mẫu",
+    "theme": "champagne",
+    "detail": "Thư viện mẫu, giấy xem trước và bảng trường dữ liệu.",
+    "group": "Hồ sơ",
+    "number": 16,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "quality-lab",
+    "name": "Quality Lab",
+    "desc": "Rà soát chất lượng hồ sơ",
+    "theme": "graphite",
+    "detail": "Kiểm tra trường dữ liệu, trạng thái và danh sách cần bổ sung.",
+    "group": "Hồ sơ",
+    "number": 17,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "report-ledger",
+    "name": "Report Ledger",
+    "desc": "Sổ tổng hợp kỳ báo cáo",
+    "theme": "titanium",
+    "detail": "Bảng số liệu lũy kế và chênh lệch kế hoạch, đi kèm xu hướng.",
+    "group": "Phân tích",
+    "number": 18,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "compare-studio",
+    "name": "Compare Studio",
+    "desc": "Đối chiếu kế hoạch – kết quả",
+    "theme": "bluesteel",
+    "detail": "Biểu đồ cột ghép và bảng so sánh đồng nhất theo kỳ.",
+    "group": "Phân tích",
+    "number": 19,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "scorecard",
+    "name": "Scorecard Grid",
+    "desc": "Bảng điểm chuyên ngành",
+    "theme": "militia",
+    "detail": "Thẻ chỉ tiêu, thanh tiến độ và tỷ lệ hoàn thành theo nhóm.",
+    "group": "Phân tích",
+    "number": 20,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "quiet-desk",
+    "name": "Quiet Desk",
+    "desc": "Không gian làm việc tối giản",
+    "theme": "sage",
+    "detail": "Hai vùng làm việc rõ ràng, ít biểu đồ, ưu tiên việc cần xử lý.",
+    "group": "Điều hành",
+    "number": 21,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "directory",
+    "name": "Unified Directory",
+    "desc": "Danh mục ứng dụng theo nhóm",
+    "theme": "bronze",
+    "detail": "Lối tắt nghiệp vụ phân nhóm, danh mục dạng hàng thay vì ô lớn.",
+    "group": "Cổng phân hệ",
+    "number": 22,
+    "sourceVersion": "8"
+  },
+  {
+    "id": "steel-command",
+    "name": "Steel Command",
+    "desc": "Điều hành thép satin",
+    "theme": "steel-pine",
+    "detail": "KPI dọc bên trái, xu hướng lớn, danh sách công việc ở cuối.",
+    "group": "Military Premium",
+    "number": 23,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "bronze-panel",
+    "name": "Bronze Panel",
+    "desc": "Bảng chỉ tiêu đồng cổ",
+    "theme": "brushed-bronze",
+    "detail": "Tổng quan thanh ngang, gauge lớn và bảng chỉ tiêu phân lớp.",
+    "group": "Military Premium",
+    "number": 24,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "tactical-grid",
+    "name": "Discipline Grid",
+    "desc": "Ma trận quản trị công việc",
+    "theme": "camo-ash",
+    "detail": "Ma trận nhóm nhiệm vụ, trạng thái và mức độ hoàn thành; không phải bản đồ tác chiến.",
+    "group": "Military Premium",
+    "number": 25,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "steel-inbox",
+    "name": "Steel Inbox",
+    "desc": "Trung tâm công việc ưu tiên",
+    "theme": "oxide-satin",
+    "detail": "Danh sách cần xử lý, bộ lọc trạng thái và chi tiết tại chỗ.",
+    "group": "Military Premium",
+    "number": 26,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "heritage-canvas",
+    "name": "Heritage Canvas",
+    "desc": "Di sản · giao diện toàn cảnh",
+    "theme": "bay-mist",
+    "detail": "Khối tổng hợp nằm trên nền vịnh chìm, cụm biểu đồ cân đối.",
+    "group": "Heritage Luxury",
+    "number": 27,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "heritage-pearl",
+    "name": "Pearl Gallery",
+    "desc": "Không gian di sản sáng",
+    "theme": "pearl-sand",
+    "detail": "Lưới thẻ ứng dụng và ba ảnh cảnh quan được chọn từ thư viện.",
+    "group": "Heritage Luxury",
+    "number": 28,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "heritage-arc",
+    "name": "Bay Arc",
+    "desc": "Điều hành ven vịnh",
+    "theme": "ocean-titanium",
+    "detail": "Cơ cấu nhiệm vụ đặt giữa, hai dải số liệu trái phải, ảnh nền nhẹ.",
+    "group": "Heritage Luxury",
+    "number": 29,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "heritage-plaza-desk",
+    "name": "Plaza Desk",
+    "desc": "Không gian quảng trường",
+    "theme": "ivory-metal",
+    "detail": "Ảnh quảng trường làm khung phụ, sổ công việc và lối tắt thao tác.",
+    "group": "Heritage Luxury",
+    "number": 30,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "enterprise-queue",
+    "name": "Enterprise Queue",
+    "desc": "Bảng xử lý hồ sơ",
+    "theme": "mist-steel",
+    "detail": "Lọc hồ sơ theo trạng thái, nhóm và từ khóa; đếm kết quả tức thì.",
+    "group": "Fluent Enterprise",
+    "number": 31,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "enterprise-audit",
+    "name": "Audit Console",
+    "desc": "Rà soát trường thông tin",
+    "theme": "graphite",
+    "detail": "Ma trận hiện diện dữ liệu và mở chi tiết từng hồ sơ.",
+    "group": "Fluent Enterprise",
+    "number": 32,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "enterprise-hub",
+    "name": "Service Hub",
+    "desc": "Trung tâm dịch vụ nghiệp vụ",
+    "theme": "steel-pine",
+    "detail": "Nhóm phân hệ, lối tắt, chỉ số phiên làm việc và việc cần xử lý.",
+    "group": "Fluent Enterprise",
+    "number": 33,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "ribbon-registry",
+    "name": "Registry Ribbon",
+    "desc": "Hồ sơ · thanh Ribbon",
+    "theme": "mist-steel",
+    "detail": "Ribbon theo nhóm tác vụ, danh sách và chi tiết hồ sơ đồng bộ.",
+    "group": "Ribbon Workspace",
+    "number": 34,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "ribbon-docs",
+    "name": "Document Ribbon",
+    "desc": "Văn bản · thanh Ribbon",
+    "theme": "ivory-metal",
+    "detail": "Ribbon chọn mẫu, xem trước và trường liên kết, giấy sạch.",
+    "group": "Ribbon Workspace",
+    "number": 35,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "ribbon-reports",
+    "name": "Report Ribbon",
+    "desc": "Báo cáo · thanh Ribbon",
+    "theme": "ocean-titanium",
+    "detail": "Thanh công cụ phân tích, chuyển biểu đồ/bảng số liệu và xuất CSV.",
+    "group": "Ribbon Workspace",
+    "number": 36,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "executive-one",
+    "name": "Executive One",
+    "desc": "Lãnh đạo · một màn hình",
+    "theme": "navy-ash",
+    "detail": "Một số chính, các chỉ số phụ và những nhiệm vụ cần chú ý.",
+    "group": "Executive Minimal",
+    "number": 37,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "executive-digest",
+    "name": "Executive Digest",
+    "desc": "Tóm tắt kỳ báo cáo",
+    "theme": "ivory-metal",
+    "detail": "Bố cục báo cáo dạng bản đọc, có tóm tắt số liệu và xu hướng.",
+    "group": "Executive Minimal",
+    "number": 38,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "touch-workspace",
+    "name": "Touch Workspace",
+    "desc": "Không gian cảm ứng",
+    "theme": "sage",
+    "detail": "Ô chức năng lớn, nút dễ chạm, có bộ lọc nhóm phân hệ.",
+    "group": "Adaptive Workspace",
+    "number": 39,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "tablet-split",
+    "name": "Tablet Split",
+    "desc": "Máy tính bảng · hai vùng",
+    "theme": "bay-mist",
+    "detail": "Chuyển giữa danh sách hồ sơ và nhiệm vụ, xem thông tin tại chỗ.",
+    "group": "Adaptive Workspace",
+    "number": 40,
+    "sourceVersion": "9"
+  },
+  {
+    "id": "matte-terrace",
+    "name": "Matte Terrace",
+    "desc": "Điều hành phân tầng",
+    "theme": "forest-titanium",
+    "detail": "KPI ngang; biểu đồ chủ đạo và cụm chỉ tiêu phụ.",
+    "group": "Military Atelier",
+    "number": 41,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "copper-timeline",
+    "name": "Copper Timeline",
+    "desc": "Sổ thời gian",
+    "theme": "copper-ash",
+    "detail": "Trình tự hạn xử lý theo ngày, kèm tổng hợp trạng thái.",
+    "group": "Military Atelier",
+    "number": 42,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "dispatch-board",
+    "name": "Dispatch Board",
+    "desc": "Bảng tiếp nhận công việc",
+    "theme": "red-iron",
+    "detail": "Bộ lọc theo nhóm, danh sách và tiến độ từng việc.",
+    "group": "Military Atelier",
+    "number": 43,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "radial-desk",
+    "name": "Radial Desk",
+    "desc": "Tổng quan đa vòng",
+    "theme": "olive-fog",
+    "detail": "Đồng hồ tiến độ, donut, luồng xử lý và chỉ số tổng hợp.",
+    "group": "Military Atelier",
+    "number": 44,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "heritage-editorial",
+    "name": "Heritage Editorial",
+    "desc": "Tạp chí điều hành di sản",
+    "theme": "jade-smoke",
+    "detail": "Ảnh Hạ Long chìm, bản đọc kết quả và diễn biến.",
+    "group": "Heritage Atelier",
+    "number": 45,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "island-portal",
+    "name": "Island Portal",
+    "desc": "Cổng đảo ngọc",
+    "theme": "jade-smoke",
+    "detail": "Cụm ứng dụng lớn theo nhóm, gắn ảnh cảnh quan nhẹ.",
+    "group": "Heritage Atelier",
+    "number": 46,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "civic-ledger",
+    "name": "Civic Ledger",
+    "desc": "Sổ tổng hợp quảng trường",
+    "theme": "sand-titanium",
+    "detail": "Sổ báo cáo và bảng tóm tắt trên nền ngọc trai.",
+    "group": "Heritage Atelier",
+    "number": 47,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "heritage-horizon",
+    "name": "Heritage Horizon",
+    "desc": "Đường chân trời di sản",
+    "theme": "harbor-night",
+    "detail": "Dải KPI, biểu đồ ngang và ảnh phong cảnh chìm.",
+    "group": "Heritage Atelier",
+    "number": 48,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "record-triage",
+    "name": "Record Triage",
+    "desc": "Phân luồng hồ sơ",
+    "theme": "fog-sage",
+    "detail": "Ba nhóm trạng thái hồ sơ, mở chi tiết từng mục.",
+    "group": "Data Workspace",
+    "number": 49,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "record-compare",
+    "name": "Record Compare",
+    "desc": "Đối chiếu hai hồ sơ",
+    "theme": "ice-titanium",
+    "detail": "Chọn hai hồ sơ mẫu và so sánh trường thông tin.",
+    "group": "Data Workspace",
+    "number": 50,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "field-desk",
+    "name": "Field Desk",
+    "desc": "Hồ sơ dạng thẻ",
+    "theme": "olive-fog",
+    "detail": "Thẻ hồ sơ có tìm kiếm và chọn nhóm; thao tác cảm ứng.",
+    "group": "Data Workspace",
+    "number": 51,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "template-matrix",
+    "name": "Template Matrix",
+    "desc": "Ma trận mẫu và trường dữ liệu",
+    "theme": "paper-bronze",
+    "detail": "Kiểm tra sự hiện diện của trường theo ba mẫu minh họa.",
+    "group": "Document Studio",
+    "number": 52,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "paper-focus",
+    "name": "Paper Focus",
+    "desc": "Không gian đọc văn bản",
+    "theme": "paper-bronze",
+    "detail": "Trang giấy sạch lớn, chọn hồ sơ và mẫu; không có họa tiết ký.",
+    "group": "Document Studio",
+    "number": 53,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "chart-inspector",
+    "name": "Chart Inspector",
+    "desc": "Trình khám phá biểu đồ",
+    "theme": "harbor-night",
+    "detail": "Chọn loại biểu đồ và kỳ, xem bảng số liệu liên quan.",
+    "group": "Analytics Atelier",
+    "number": 54,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "gap-waterfall",
+    "name": "Gap Waterfall",
+    "desc": "Phân tích chênh lệch",
+    "theme": "graphite",
+    "detail": "Thể hiện kế hoạch, kết quả và phần còn lại bằng waterfall.",
+    "group": "Analytics Atelier",
+    "number": 55,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "period-explorer",
+    "name": "Period Explorer",
+    "desc": "Khám phá các kỳ",
+    "theme": "ice-titanium",
+    "detail": "So sánh tháng, quý, năm bằng tỷ lệ và số tuyệt đối.",
+    "group": "Analytics Atelier",
+    "number": 56,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "director-brief",
+    "name": "Director Brief",
+    "desc": "Bản tin lãnh đạo",
+    "theme": "copper-ash",
+    "detail": "Một chỉ số lớn, hai cảnh báo mẫu và bản đọc ngắn.",
+    "group": "Executive Atelier",
+    "number": 57,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "reading-room",
+    "name": "Reading Room",
+    "desc": "Không gian đọc rõ",
+    "theme": "fog-sage",
+    "detail": "Chữ lớn, độ thoáng cao, giảm yếu tố trang trí.",
+    "group": "Executive Atelier",
+    "number": 58,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "ui-studio",
+    "name": "UI Studio",
+    "desc": "Tự thiết kế dashboard",
+    "theme": "forest-titanium",
+    "detail": "Kéo thả, di chuyển bằng nút, ẩn khối và xuất cấu hình.",
+    "group": "UI Studio",
+    "number": 59,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "adaptive-portal",
+    "name": "Adaptive Portal",
+    "desc": "Cổng thích ứng",
+    "theme": "navy-ash",
+    "detail": "Ô cảm ứng lớn và chuyển nhanh giữa công việc, hồ sơ, ứng dụng.",
+    "group": "Adaptive Workspace",
+    "number": 60,
+    "sourceVersion": "10"
+  },
+  {
+    "id": "walnut-command",
+    "name": "Walnut Command",
+    "desc": "Tổng quan điều hành óc chó",
+    "theme": "walnut-steel",
+    "detail": "Bốn chỉ số, xu hướng lớn, cơ cấu và danh sách đến hạn.",
+    "group": "Wood · Điều hành",
+    "sections": [
+      [
+        12,
+        "kpi"
+      ],
+      [
+        8,
+        "line"
+      ],
+      [
+        4,
+        "donut"
+      ],
+      [
+        7,
+        "tasks"
+      ],
+      [
+        5,
+        "progress"
+      ]
+    ],
+    "number": 61,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "lim-director",
+    "name": "Ironwood Director",
+    "desc": "Bàn điều hành gỗ lim",
+    "theme": "ironwood-steel",
+    "detail": "Một chỉ số trọng tâm, tóm tắt và sổ nhiệm vụ.",
+    "group": "Wood · Điều hành",
+    "sections": [
+      [
+        5,
+        "hero"
+      ],
+      [
+        7,
+        "brief"
+      ],
+      [
+        8,
+        "ledger"
+      ],
+      [
+        4,
+        "due"
+      ]
+    ],
+    "number": 62,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "ebony-console",
+    "name": "Ebony Console",
+    "desc": "Không gian điều hành gỗ mun",
+    "theme": "ebony-steel",
+    "detail": "Cột KPI dọc, điều phối công việc và tiến độ.",
+    "group": "Wood · Điều hành",
+    "sections": [
+      [
+        3,
+        "stack"
+      ],
+      [
+        9,
+        "tasks"
+      ],
+      [
+        6,
+        "line"
+      ],
+      [
+        6,
+        "matrix"
+      ]
+    ],
+    "number": 63,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "teak-cockpit",
+    "name": "Teak Cockpit",
+    "desc": "Tổng hợp trực quan teak",
+    "theme": "teak-bronze",
+    "detail": "So sánh nhiều kỳ, đồng hồ và cột theo nhóm.",
+    "group": "Wood · Điều hành",
+    "sections": [
+      [
+        12,
+        "periods"
+      ],
+      [
+        4,
+        "gauge"
+      ],
+      [
+        8,
+        "compare"
+      ],
+      [
+        5,
+        "stats"
+      ],
+      [
+        7,
+        "progress"
+      ]
+    ],
+    "number": 64,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "rosewood-brief",
+    "name": "Rosewood Brief",
+    "desc": "Bản tin điều hành gỗ hương",
+    "theme": "rosewood-steel",
+    "detail": "Bản tin kết quả, thời hạn và xu hướng.",
+    "group": "Wood · Điều hành",
+    "sections": [
+      [
+        7,
+        "brief"
+      ],
+      [
+        5,
+        "hero"
+      ],
+      [
+        5,
+        "due"
+      ],
+      [
+        7,
+        "line"
+      ]
+    ],
+    "number": 65,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "mahogany-score",
+    "name": "Mahogany Scorecard",
+    "desc": "Bảng chỉ tiêu gỗ gụ",
+    "theme": "mahogany-steel",
+    "detail": "Chỉ tiêu theo mặt công tác và độ lệch kế hoạch.",
+    "group": "Wood · Điều hành",
+    "sections": [
+      [
+        12,
+        "kpi"
+      ],
+      [
+        5,
+        "gap"
+      ],
+      [
+        7,
+        "progress"
+      ],
+      [
+        12,
+        "matrix"
+      ]
+    ],
+    "number": 66,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "oak-horizon",
+    "name": "Smoked Oak Horizon",
+    "desc": "Đường chân trời sồi khói",
+    "theme": "smoked-oak",
+    "detail": "Ảnh di sản nhỏ, chỉ số, biểu đồ và nhật ký.",
+    "group": "Wood · Di sản",
+    "sections": [
+      [
+        8,
+        "heritage"
+      ],
+      [
+        4,
+        "hero"
+      ],
+      [
+        8,
+        "line"
+      ],
+      [
+        4,
+        "timeline"
+      ]
+    ],
+    "number": 67,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cedar-gateway",
+    "name": "Cedar Gateway",
+    "desc": "Cổng nghiệp vụ tuyết tùng",
+    "theme": "cedar-steel",
+    "detail": "Cổng chức năng lớn, truy cập nhanh và thông báo mẫu.",
+    "group": "Wood · Di sản",
+    "sections": [
+      [
+        12,
+        "modules"
+      ],
+      [
+        8,
+        "quick"
+      ],
+      [
+        4,
+        "due"
+      ]
+    ],
+    "number": 68,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "acacia-registry",
+    "name": "Acacia Registry",
+    "desc": "Sổ hồ sơ màu gỗ keo",
+    "theme": "acacia-titanium",
+    "detail": "Thẻ hồ sơ, bảng kiểm và thông tin mẫu.",
+    "group": "Wood · Hồ sơ",
+    "sections": [
+      [
+        8,
+        "records"
+      ],
+      [
+        4,
+        "recordStats"
+      ],
+      [
+        12,
+        "audit"
+      ]
+    ],
+    "number": 69,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "oak-archive",
+    "name": "Oak Archive",
+    "desc": "Kho hồ sơ sồi sáng",
+    "theme": "natural-oak",
+    "detail": "Bảng hồ sơ, phân loại và nhật ký mẫu.",
+    "group": "Wood · Hồ sơ",
+    "sections": [
+      [
+        4,
+        "recordStats"
+      ],
+      [
+        8,
+        "people"
+      ],
+      [
+        7,
+        "timeline"
+      ],
+      [
+        5,
+        "quick"
+      ]
+    ],
+    "number": 70,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "ash-reconcile",
+    "name": "Ash Reconcile",
+    "desc": "Đối chiếu hồ sơ tần bì",
+    "theme": "ash-steel",
+    "detail": "So sánh trường dữ liệu, kiểm tra tính đầy đủ.",
+    "group": "Wood · Hồ sơ",
+    "sections": [
+      [
+        12,
+        "recordCompare"
+      ],
+      [
+        8,
+        "audit"
+      ],
+      [
+        4,
+        "recordStats"
+      ]
+    ],
+    "number": 71,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "birch-document",
+    "name": "Birch Document",
+    "desc": "Bàn biểu mẫu bạch dương",
+    "theme": "birch-titanium",
+    "detail": "Danh mục, nội dung giấy trắng và trường dữ liệu.",
+    "group": "Wood · Văn bản",
+    "sections": [
+      [
+        4,
+        "templates"
+      ],
+      [
+        8,
+        "paper"
+      ],
+      [
+        12,
+        "templateMatrix"
+      ]
+    ],
+    "number": 72,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "walnut-library",
+    "name": "Walnut Library",
+    "desc": "Thư viện biểu mẫu óc chó",
+    "theme": "walnut-steel",
+    "detail": "Ribbon văn bản và danh mục trường.",
+    "group": "Wood · Văn bản",
+    "sections": [
+      [
+        12,
+        "ribbonDocs"
+      ],
+      [
+        5,
+        "templates"
+      ],
+      [
+        7,
+        "templateMatrix"
+      ],
+      [
+        12,
+        "paper"
+      ]
+    ],
+    "number": 73,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "lim-calendar",
+    "name": "Ironwood Calendar",
+    "desc": "Lịch công tác gỗ lim",
+    "theme": "ironwood-steel",
+    "detail": "Lịch tháng, nhiệm vụ ngày chọn và lịch hạn.",
+    "group": "Wood · Công việc",
+    "sections": [
+      [
+        8,
+        "calendar"
+      ],
+      [
+        4,
+        "day"
+      ],
+      [
+        12,
+        "timeline"
+      ]
+    ],
+    "number": 74,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "ebony-flow",
+    "name": "Ebony Flow",
+    "desc": "Luồng xử lý gỗ mun",
+    "theme": "ebony-steel",
+    "detail": "Nhóm nhiệm vụ, cơ cấu và ma trận trạng thái.",
+    "group": "Wood · Công việc",
+    "sections": [
+      [
+        12,
+        "taskCards"
+      ],
+      [
+        5,
+        "donut"
+      ],
+      [
+        7,
+        "matrix"
+      ]
+    ],
+    "number": 75,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "teak-comparison",
+    "name": "Teak Comparison",
+    "desc": "So sánh kết quả teak",
+    "theme": "teak-bronze",
+    "detail": "Biểu đồ so sánh, chênh lệch và số liệu đối chiếu.",
+    "group": "Wood · Phân tích",
+    "sections": [
+      [
+        12,
+        "compare"
+      ],
+      [
+        5,
+        "gap"
+      ],
+      [
+        7,
+        "ledger"
+      ]
+    ],
+    "number": 76,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "rosewood-audit",
+    "name": "Rosewood Audit",
+    "desc": "Rà soát dữ liệu gỗ hương",
+    "theme": "rosewood-steel",
+    "detail": "Bảng kiểm hồ sơ và ma trận mẫu nguồn.",
+    "group": "Wood · Hồ sơ",
+    "sections": [
+      [
+        7,
+        "audit"
+      ],
+      [
+        5,
+        "recordStats"
+      ],
+      [
+        12,
+        "templateMatrix"
+      ]
+    ],
+    "number": 77,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "mahogany-portal",
+    "name": "Mahogany Portal",
+    "desc": "Cổng phân hệ gỗ gụ",
+    "theme": "mahogany-steel",
+    "detail": "Truy cập nghiệp vụ theo nhóm, nhiệm vụ gần hạn.",
+    "group": "Wood · Di sản",
+    "sections": [
+      [
+        4,
+        "quick"
+      ],
+      [
+        8,
+        "modules"
+      ],
+      [
+        12,
+        "due"
+      ]
+    ],
+    "number": 78,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "oak-quiet",
+    "name": "Oak Quiet",
+    "desc": "Không gian tập trung sồi sáng",
+    "theme": "natural-oak",
+    "detail": "Bản đọc ngắn, tiến độ và các việc cần xử lý.",
+    "group": "Wood · Lãnh đạo",
+    "sections": [
+      [
+        8,
+        "brief"
+      ],
+      [
+        4,
+        "due"
+      ],
+      [
+        12,
+        "progress"
+      ]
+    ],
+    "number": 79,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "birch-studio",
+    "name": "Birch Studio",
+    "desc": "Thiết kế giao diện bạch dương",
+    "theme": "birch-titanium",
+    "detail": "Cấu hình khối và mật độ hiển thị trên chủ đề sáng.",
+    "group": "Wood · Tùy biến",
+    "sections": [
+      [
+        12,
+        "studio"
+      ]
+    ],
+    "number": 80,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "espresso-command",
+    "name": "Espresso Command",
+    "desc": "Trung tâm điều hành espresso",
+    "theme": "espresso-steel",
+    "detail": "KPI, đường lũy kế, chỉ số theo nhóm và ma trận.",
+    "group": "Coffee · Điều hành",
+    "sections": [
+      [
+        12,
+        "kpi"
+      ],
+      [
+        7,
+        "line"
+      ],
+      [
+        5,
+        "bars"
+      ],
+      [
+        12,
+        "matrix"
+      ]
+    ],
+    "number": 81,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "roast-executive",
+    "name": "Dark Roast Executive",
+    "desc": "Tổng hợp lãnh đạo rang đậm",
+    "theme": "dark-roast",
+    "detail": "Chỉ số lớn, tình trạng và tóm tắt kết quả.",
+    "group": "Coffee · Lãnh đạo",
+    "sections": [
+      [
+        7,
+        "hero"
+      ],
+      [
+        5,
+        "stats"
+      ],
+      [
+        12,
+        "brief"
+      ],
+      [
+        12,
+        "due"
+      ]
+    ],
+    "number": 82,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "americano-queue",
+    "name": "Americano Queue",
+    "desc": "Hàng đợi Americano",
+    "theme": "americano-steel",
+    "detail": "Hàng đợi có lọc, tiến độ và lịch hạn xử lý.",
+    "group": "Coffee · Công việc",
+    "sections": [
+      [
+        12,
+        "queue"
+      ],
+      [
+        7,
+        "timeline"
+      ],
+      [
+        5,
+        "progress"
+      ]
+    ],
+    "number": 83,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "mocha-bento",
+    "name": "Mocha Bento",
+    "desc": "Dashboard Mocha phân ô",
+    "theme": "mocha-steel",
+    "detail": "KPI, cơ cấu, nhóm và nhiệm vụ trong lưới bất đối xứng.",
+    "group": "Coffee · Điều hành",
+    "sections": [
+      [
+        8,
+        "kpi"
+      ],
+      [
+        4,
+        "gauge"
+      ],
+      [
+        7,
+        "bars"
+      ],
+      [
+        5,
+        "donut"
+      ],
+      [
+        12,
+        "tasks"
+      ]
+    ],
+    "number": 84,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cocoa-ledger",
+    "name": "Cocoa Ledger",
+    "desc": "Sổ báo cáo cacao",
+    "theme": "cocoa-bronze",
+    "detail": "Sổ lũy kế lớn và tổng hợp theo kỳ.",
+    "group": "Coffee · Phân tích",
+    "sections": [
+      [
+        12,
+        "periods"
+      ],
+      [
+        12,
+        "ledger"
+      ],
+      [
+        6,
+        "gap"
+      ],
+      [
+        6,
+        "stats"
+      ]
+    ],
+    "number": 85,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "macchiato-workbench",
+    "name": "Macchiato Workbench",
+    "desc": "Bàn làm việc macchiato",
+    "theme": "macchiato-steel",
+    "detail": "Tác vụ nhanh, việc đến hạn và hồ sơ.",
+    "group": "Coffee · Công việc",
+    "sections": [
+      [
+        4,
+        "quick"
+      ],
+      [
+        8,
+        "due"
+      ],
+      [
+        12,
+        "people"
+      ]
+    ],
+    "number": 86,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "coffee-ash-analytics",
+    "name": "Coffee Ash Analytics",
+    "desc": "Phân tích cà phê tro",
+    "theme": "coffee-ash",
+    "detail": "Biểu đồ chọn loại, so sánh kỳ và bảng lũy kế.",
+    "group": "Coffee · Phân tích",
+    "sections": [
+      [
+        12,
+        "chart"
+      ],
+      [
+        12,
+        "periods"
+      ],
+      [
+        12,
+        "ledger"
+      ]
+    ],
+    "number": 87,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cold-brew-heritage",
+    "name": "Cold Brew Heritage",
+    "desc": "Di sản Cold Brew",
+    "theme": "cold-brew",
+    "detail": "Cảnh quan chìm, tổng hợp và cổng nghiệp vụ.",
+    "group": "Coffee · Di sản",
+    "sections": [
+      [
+        12,
+        "heritage"
+      ],
+      [
+        5,
+        "hero"
+      ],
+      [
+        7,
+        "quick"
+      ],
+      [
+        12,
+        "modules"
+      ]
+    ],
+    "number": 88,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cappuccino-records",
+    "name": "Cappuccino Records",
+    "desc": "Hồ sơ cappuccino",
+    "theme": "cappuccino-metal",
+    "detail": "Danh sách hồ sơ và khối chi tiết cùng màn hình.",
+    "group": "Coffee · Hồ sơ",
+    "sections": [
+      [
+        12,
+        "splitRecords"
+      ],
+      [
+        12,
+        "recordStats"
+      ]
+    ],
+    "number": 89,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "latte-office",
+    "name": "Latte Office",
+    "desc": "Văn phòng latte",
+    "theme": "latte-titanium",
+    "detail": "Ribbon hồ sơ, bảng dữ liệu và bảng kiểm.",
+    "group": "Coffee · Hồ sơ",
+    "sections": [
+      [
+        12,
+        "ribbonRegistry"
+      ],
+      [
+        12,
+        "people"
+      ],
+      [
+        12,
+        "audit"
+      ]
+    ],
+    "number": 90,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "flatwhite-paper",
+    "name": "Flat White Paper",
+    "desc": "Bàn đọc Flat White",
+    "theme": "flat-white",
+    "detail": "Bản giấy sạch, danh sách mẫu và nguồn liên kết.",
+    "group": "Coffee · Văn bản",
+    "sections": [
+      [
+        8,
+        "paper"
+      ],
+      [
+        4,
+        "templates"
+      ],
+      [
+        12,
+        "audit"
+      ]
+    ],
+    "number": 91,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cream-service",
+    "name": "Coffee Cream Service",
+    "desc": "Cổng dịch vụ cà phê kem",
+    "theme": "coffee-cream",
+    "detail": "Thư viện nghiệp vụ và truy cập nhanh.",
+    "group": "Coffee · Di sản",
+    "sections": [
+      [
+        12,
+        "modules"
+      ],
+      [
+        6,
+        "quick"
+      ],
+      [
+        6,
+        "recordStats"
+      ]
+    ],
+    "number": 92,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "espresso-deadlines",
+    "name": "Espresso Deadlines",
+    "desc": "Theo dõi hạn espresso",
+    "theme": "espresso-steel",
+    "detail": "Việc cần theo dõi, lịch ngày và báo cáo trạng thái.",
+    "group": "Coffee · Công việc",
+    "sections": [
+      [
+        12,
+        "due"
+      ],
+      [
+        7,
+        "calendar"
+      ],
+      [
+        5,
+        "day"
+      ],
+      [
+        12,
+        "stats"
+      ]
+    ],
+    "number": 93,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "mocha-matrix",
+    "name": "Mocha Matrix",
+    "desc": "Ma trận công việc mocha",
+    "theme": "mocha-steel",
+    "detail": "Ma trận theo nhóm, danh sách và tỷ lệ.",
+    "group": "Coffee · Công việc",
+    "sections": [
+      [
+        8,
+        "matrix"
+      ],
+      [
+        4,
+        "hero"
+      ],
+      [
+        12,
+        "taskCards"
+      ]
+    ],
+    "number": 94,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "americano-trends",
+    "name": "Americano Trends",
+    "desc": "Xu hướng Americano",
+    "theme": "americano-steel",
+    "detail": "Hai biểu đồ đối chiếu và tỷ lệ theo nhóm.",
+    "group": "Coffee · Phân tích",
+    "sections": [
+      [
+        12,
+        "line"
+      ],
+      [
+        7,
+        "compare"
+      ],
+      [
+        5,
+        "progress"
+      ]
+    ],
+    "number": 95,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cocoa-review",
+    "name": "Cocoa Review",
+    "desc": "Bàn đối chiếu cacao",
+    "theme": "cocoa-bronze",
+    "detail": "Hai hồ sơ đối chiếu, nguồn và mẫu liên kết.",
+    "group": "Coffee · Hồ sơ",
+    "sections": [
+      [
+        12,
+        "recordCompare"
+      ],
+      [
+        5,
+        "templates"
+      ],
+      [
+        7,
+        "templateMatrix"
+      ]
+    ],
+    "number": 96,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cappuccino-calendar",
+    "name": "Cappuccino Calendar",
+    "desc": "Lịch công tác cappuccino",
+    "theme": "cappuccino-metal",
+    "detail": "Lịch và nhóm việc theo hạn, điều hành sáng.",
+    "group": "Coffee · Công việc",
+    "sections": [
+      [
+        7,
+        "calendar"
+      ],
+      [
+        5,
+        "due"
+      ],
+      [
+        12,
+        "taskCards"
+      ]
+    ],
+    "number": 97,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "latte-director",
+    "name": "Latte Director",
+    "desc": "Bản đọc lãnh đạo latte",
+    "theme": "latte-titanium",
+    "detail": "Chỉ tiêu lớn, bản đọc, số liệu và việc gần hạn.",
+    "group": "Coffee · Lãnh đạo",
+    "sections": [
+      [
+        4,
+        "hero"
+      ],
+      [
+        8,
+        "brief"
+      ],
+      [
+        8,
+        "ledger"
+      ],
+      [
+        4,
+        "due"
+      ]
+    ],
+    "number": 98,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "flatwhite-report",
+    "name": "Flat White Report",
+    "desc": "Báo cáo Flat White",
+    "theme": "flat-white",
+    "detail": "Ribbon báo cáo, biểu đồ và sổ tổng hợp.",
+    "group": "Coffee · Phân tích",
+    "sections": [
+      [
+        12,
+        "ribbonReport"
+      ],
+      [
+        7,
+        "compare"
+      ],
+      [
+        5,
+        "donut"
+      ],
+      [
+        12,
+        "ledger"
+      ]
+    ],
+    "number": 99,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "cream-studio",
+    "name": "Coffee Cream Studio",
+    "desc": "Không gian thiết kế cà phê kem",
+    "theme": "coffee-cream",
+    "detail": "Tùy chỉnh UI Studio và so sánh bảng màu trên nền sáng.",
+    "group": "Coffee · Tùy biến",
+    "sections": [
+      [
+        12,
+        "studio"
+      ],
+      [
+        12,
+        "themeQuick"
+      ]
+    ],
+    "number": 100,
+    "sourceVersion": "11"
+  },
+  {
+    "id": "tech-vector",
+    "name": "Vector Command",
+    "desc": "Điều hành công nghệ",
+    "theme": "tech-titanium",
+    "detail": "Chỉ số có đường xu hướng, thanh đo kết quả và biểu đồ trọng tâm.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "pulse"
+      ],
+      [
+        8,
+        "line"
+      ],
+      [
+        4,
+        "segments"
+      ],
+      [
+        7,
+        "tasks"
+      ],
+      [
+        5,
+        "progress"
+      ]
+    ],
+    "number": 101,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-nexus",
+    "name": "Nexus Portal",
+    "desc": "Cổng chức năng kết nối",
+    "theme": "tech-graphene",
+    "detail": "Luồng hồ sơ minh họa, danh mục phân hệ và lối tắt.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "pipeline"
+      ],
+      [
+        9,
+        "modules"
+      ],
+      [
+        3,
+        "quick"
+      ],
+      [
+        12,
+        "due"
+      ]
+    ],
+    "number": 102,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-orbit",
+    "name": "Orbit Analytics",
+    "desc": "Phân tích quỹ đạo dữ liệu",
+    "theme": "tech-cobalt",
+    "detail": "Chỉ số vòng, tỷ lệ từng giai đoạn và biểu đồ so sánh.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        4,
+        "gauge"
+      ],
+      [
+        8,
+        "delta"
+      ],
+      [
+        7,
+        "compare"
+      ],
+      [
+        5,
+        "donut"
+      ],
+      [
+        12,
+        "periods"
+      ]
+    ],
+    "number": 103,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-frost",
+    "name": "Frost Registry",
+    "desc": "Quản trị hồ sơ sáng",
+    "theme": "tech-arctic",
+    "detail": "Danh sách chi tiết hai vùng và ma trận kiểm tra.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "ribbonRegistry"
+      ],
+      [
+        8,
+        "splitRecords"
+      ],
+      [
+        4,
+        "recordStats"
+      ],
+      [
+        12,
+        "audit"
+      ]
+    ],
+    "number": 104,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-platinum-desk",
+    "name": "Platinum Document",
+    "desc": "Không gian văn bản công nghệ",
+    "theme": "tech-platinum",
+    "detail": "Dòng liên thông, danh mục và giấy xem trước sạch.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "pipeline"
+      ],
+      [
+        4,
+        "templates"
+      ],
+      [
+        8,
+        "paper"
+      ],
+      [
+        12,
+        "templateMatrix"
+      ]
+    ],
+    "number": 105,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-signal",
+    "name": "Signal Board",
+    "desc": "Theo dõi tiến độ",
+    "theme": "tech-teal",
+    "detail": "Đồ thị sai lệch theo kỳ và hàng đợi công việc mẫu.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "pulse"
+      ],
+      [
+        7,
+        "delta"
+      ],
+      [
+        5,
+        "stats"
+      ],
+      [
+        12,
+        "queue"
+      ]
+    ],
+    "number": 106,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-prism",
+    "name": "Prism Studio",
+    "desc": "Khám phá biểu đồ hiện đại",
+    "theme": "tech-indigo",
+    "detail": "Biểu đồ tương tác, chỉ số dạng dải và chênh lệch.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "chart"
+      ],
+      [
+        5,
+        "segments"
+      ],
+      [
+        7,
+        "gap"
+      ],
+      [
+        12,
+        "ledger"
+      ]
+    ],
+    "number": 107,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-grid",
+    "name": "Silicon Grid",
+    "desc": "Ma trận dữ liệu",
+    "theme": "tech-silicon",
+    "detail": "Ma trận công việc, kiểm tra trường và tổng hợp số.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "matrix"
+      ],
+      [
+        6,
+        "audit"
+      ],
+      [
+        6,
+        "recordStats"
+      ],
+      [
+        12,
+        "people"
+      ]
+    ],
+    "number": 108,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-lunar-desk",
+    "name": "Lunar Planner",
+    "desc": "Lịch công tác titanium",
+    "theme": "tech-lunar",
+    "detail": "Lịch tháng, nhiệm vụ theo ngày và xu hướng hoàn thành.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        8,
+        "calendar"
+      ],
+      [
+        4,
+        "day"
+      ],
+      [
+        7,
+        "timeline"
+      ],
+      [
+        5,
+        "segments"
+      ]
+    ],
+    "number": 109,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-alloy-compare",
+    "name": "Alloy Compare",
+    "desc": "Đối chiếu dữ liệu sáng",
+    "theme": "tech-alloy",
+    "detail": "So sánh hồ sơ, bảng kiểm và nguồn biểu mẫu.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "recordCompare"
+      ],
+      [
+        6,
+        "templateMatrix"
+      ],
+      [
+        6,
+        "audit"
+      ],
+      [
+        12,
+        "people"
+      ]
+    ],
+    "number": 110,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-obsidian-studio",
+    "name": "Obsidian Studio",
+    "desc": "Không gian tùy biến công nghệ",
+    "theme": "tech-obsidian",
+    "detail": "UI Studio, thư viện 24 màu mới và mức hiệu ứng.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "studio"
+      ],
+      [
+        12,
+        "effects"
+      ],
+      [
+        12,
+        "newThemes"
+      ]
+    ],
+    "number": 111,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "tech-jade-flow",
+    "name": "Jade Workflow",
+    "desc": "Luồng xử lý hồ sơ",
+    "theme": "tech-jade",
+    "detail": "Minh họa luồng dữ liệu, nhiệm vụ theo thẻ và mốc xử lý.",
+    "group": "Technology Metal",
+    "sections": [
+      [
+        12,
+        "pipeline"
+      ],
+      [
+        12,
+        "taskCards"
+      ],
+      [
+        7,
+        "timeline"
+      ],
+      [
+        5,
+        "stats"
+      ]
+    ],
+    "number": 112,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-versailles",
+    "name": "Versailles Executive",
+    "desc": "Điều hành champagne",
+    "theme": "royal-champagne",
+    "detail": "Chỉ số huy chương, bản tin lãnh đạo và sổ kết quả.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        4,
+        "medallion"
+      ],
+      [
+        8,
+        "brief"
+      ],
+      [
+        8,
+        "ledger"
+      ],
+      [
+        4,
+        "due"
+      ]
+    ],
+    "number": 113,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-navy-command",
+    "name": "Regency Command",
+    "desc": "Điều hành xanh hoàng gia",
+    "theme": "royal-navy",
+    "detail": "Chỉ số dạng băng, biểu đồ trung tâm và tiến độ.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        12,
+        "ribbonSummary"
+      ],
+      [
+        7,
+        "line"
+      ],
+      [
+        5,
+        "medallion"
+      ],
+      [
+        8,
+        "tasks"
+      ],
+      [
+        4,
+        "stats"
+      ]
+    ],
+    "number": 114,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-ivory-archive",
+    "name": "Ivory Archive",
+    "desc": "Kho hồ sơ tân cổ điển",
+    "theme": "royal-ivory",
+    "detail": "Khung đọc hồ sơ, thông tin và danh mục tài liệu.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        7,
+        "splitRecords"
+      ],
+      [
+        5,
+        "recordStats"
+      ],
+      [
+        4,
+        "templates"
+      ],
+      [
+        8,
+        "paper"
+      ]
+    ],
+    "number": 115,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-burgundy-brief",
+    "name": "Burgundy Editorial",
+    "desc": "Bản đọc kết quả",
+    "theme": "royal-burgundy",
+    "detail": "Tổng hợp dạng biên tập, bảng mục tiêu và việc gần hạn.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        8,
+        "brief"
+      ],
+      [
+        4,
+        "medallion"
+      ],
+      [
+        12,
+        "progress"
+      ],
+      [
+        12,
+        "due"
+      ]
+    ],
+    "number": 116,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-emerald-gallery",
+    "name": "Emerald Heritage",
+    "desc": "Di sản lục bảo",
+    "theme": "royal-emerald",
+    "detail": "Cảnh quan, chỉ số lớn và truy cập nghiệp vụ.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        8,
+        "heritage"
+      ],
+      [
+        4,
+        "medallion"
+      ],
+      [
+        12,
+        "modules"
+      ],
+      [
+        12,
+        "ribbonSummary"
+      ]
+    ],
+    "number": 117,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-bronze-ledger",
+    "name": "Palace Ledger",
+    "desc": "Sổ báo cáo đồng cổ",
+    "theme": "royal-bronze",
+    "detail": "Sổ tổng hợp, so sánh và mức độ hoàn thành.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        12,
+        "ledger"
+      ],
+      [
+        8,
+        "compare"
+      ],
+      [
+        4,
+        "medallion"
+      ],
+      [
+        12,
+        "periods"
+      ]
+    ],
+    "number": 118,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-silver-forms",
+    "name": "Silver Scriptorium",
+    "desc": "Thư phòng bạc",
+    "theme": "royal-silver",
+    "detail": "Ribbon tài liệu, danh mục và xem trước.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        12,
+        "ribbonDocs"
+      ],
+      [
+        3,
+        "templates"
+      ],
+      [
+        9,
+        "paper"
+      ],
+      [
+        12,
+        "templateMatrix"
+      ]
+    ],
+    "number": 119,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-pearl-gallery",
+    "name": "Pearl Salon",
+    "desc": "Cổng phân hệ ngọc trai",
+    "theme": "royal-pearl",
+    "detail": "Băng chỉ số mảnh, khối phân hệ và truy cập nhanh.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        12,
+        "ribbonSummary"
+      ],
+      [
+        8,
+        "modules"
+      ],
+      [
+        4,
+        "quick"
+      ],
+      [
+        12,
+        "timeline"
+      ]
+    ],
+    "number": 120,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-rose-plan",
+    "name": "Rose Gold Agenda",
+    "desc": "Lịch công tác rose gold",
+    "theme": "royal-rose",
+    "detail": "Lịch, danh sách ngày chọn, tiến độ và mốc thời gian.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        7,
+        "calendar"
+      ],
+      [
+        5,
+        "day"
+      ],
+      [
+        5,
+        "progress"
+      ],
+      [
+        7,
+        "timeline"
+      ]
+    ],
+    "number": 121,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-sapphire-analysis",
+    "name": "Sapphire Observatory",
+    "desc": "Phân tích sapphire",
+    "theme": "royal-sapphire",
+    "detail": "Huy chương tỷ lệ, biểu đồ xu hướng và sai lệch.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        4,
+        "medallion"
+      ],
+      [
+        8,
+        "line"
+      ],
+      [
+        6,
+        "delta"
+      ],
+      [
+        6,
+        "compare"
+      ],
+      [
+        12,
+        "matrix"
+      ]
+    ],
+    "number": 122,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-olive-desk",
+    "name": "Manor Workspace",
+    "desc": "Không gian ô liu quý tộc",
+    "theme": "royal-olive",
+    "detail": "Chỉ tiêu, phân nhóm nhiệm vụ và kế hoạch công việc.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        12,
+        "ribbonSummary"
+      ],
+      [
+        12,
+        "taskCards"
+      ],
+      [
+        6,
+        "progress"
+      ],
+      [
+        6,
+        "due"
+      ]
+    ],
+    "number": 123,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "royal-porcelain-studio",
+    "name": "Porcelain Atelier",
+    "desc": "Xưởng thiết kế tân cổ điển",
+    "theme": "royal-porcelain",
+    "detail": "Không gian tùy chỉnh màu, mức trang trí và khối dữ liệu.",
+    "group": "Royal Neo-Classical",
+    "sections": [
+      [
+        12,
+        "effects"
+      ],
+      [
+        12,
+        "newThemes"
+      ],
+      [
+        12,
+        "studio"
+      ]
+    ],
+    "number": 124,
+    "sourceVersion": "12"
+  },
+  {
+    "id": "elegant-rose-command",
+    "name": "Rose Quartz Command",
+    "desc": "Tổng quan thạch anh hồng",
+    "theme": "elegant-rose-quartz",
+    "detail": "Chỉ số tổng hợp, xu hướng, việc ưu tiên và cơ cấu nhiệm vụ.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "pulse"
+      ],
+      [
+        8,
+        "line"
+      ],
+      [
+        4,
+        "segments"
+      ],
+      [
+        7,
+        "priority"
+      ],
+      [
+        5,
+        "donut"
+      ]
+    ],
+    "number": 125,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-rose-daily",
+    "name": "Dusty Rose Daily",
+    "desc": "Bàn làm việc hồng tro",
+    "theme": "elegant-dusty-rose",
+    "detail": "Tóm tắt kết quả và lọc danh sách công việc ngay tại trang.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        8,
+        "brief"
+      ],
+      [
+        4,
+        "medallion"
+      ],
+      [
+        8,
+        "priority"
+      ],
+      [
+        4,
+        "quick"
+      ],
+      [
+        12,
+        "timeline"
+      ]
+    ],
+    "number": 126,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-rose-ribbon",
+    "name": "Rose Gold Ribbon",
+    "desc": "Hồ sơ và văn bản vàng hồng",
+    "theme": "elegant-rose-gold",
+    "detail": "Thanh công cụ, thư viện mẫu và bản xem trước.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "ribbonDocs"
+      ],
+      [
+        4,
+        "templates"
+      ],
+      [
+        8,
+        "paper"
+      ],
+      [
+        12,
+        "templateMatrix"
+      ]
+    ],
+    "number": 127,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-lotus-portal",
+    "name": "Lotus Satin Portal",
+    "desc": "Cổng phân hệ hồng sen",
+    "theme": "elegant-lotus",
+    "detail": "Cổng phân hệ phẳng, tổng hợp kỳ báo cáo và danh sách ưu tiên.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "ribbonSummary"
+      ],
+      [
+        9,
+        "modules"
+      ],
+      [
+        3,
+        "quick"
+      ],
+      [
+        12,
+        "priority"
+      ]
+    ],
+    "number": 128,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-lavender-plan",
+    "name": "Lavender Planner",
+    "desc": "Lịch công tác lavender",
+    "theme": "elegant-lavender",
+    "detail": "Lịch tháng và nhiệm vụ theo ngày, tiến độ theo kỳ.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        8,
+        "calendar"
+      ],
+      [
+        4,
+        "day"
+      ],
+      [
+        7,
+        "priority"
+      ],
+      [
+        5,
+        "progress"
+      ]
+    ],
+    "number": 129,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-lilac-records",
+    "name": "Lilac Registry",
+    "desc": "Hồ sơ tím tử đinh hương",
+    "theme": "elegant-lilac",
+    "detail": "Hồ sơ hai vùng, công cụ rà soát và thống kê.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "ribbonRegistry"
+      ],
+      [
+        9,
+        "splitRecords"
+      ],
+      [
+        3,
+        "recordStats"
+      ],
+      [
+        12,
+        "audit"
+      ]
+    ],
+    "number": 130,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-mauve-analytics",
+    "name": "Mauve Analytics",
+    "desc": "Phân tích tím khói",
+    "theme": "elegant-mauve",
+    "detail": "So sánh từng giai đoạn, biểu đồ chênh lệch và tỷ lệ hoàn thành.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "ribbonSummary"
+      ],
+      [
+        8,
+        "periodBars"
+      ],
+      [
+        4,
+        "medallion"
+      ],
+      [
+        7,
+        "compare"
+      ],
+      [
+        5,
+        "delta"
+      ]
+    ],
+    "number": 131,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-orchid-studio",
+    "name": "Orchid Studio",
+    "desc": "Xưởng thiết kế tím phong lan",
+    "theme": "elegant-orchid",
+    "detail": "Thử 16 sắc mới, điều chỉnh mức hiệu ứng và cấu hình bố cục.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "palette"
+      ],
+      [
+        12,
+        "effects"
+      ],
+      [
+        12,
+        "studio"
+      ]
+    ],
+    "number": 132,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-mint-workspace",
+    "name": "Mint Workspace",
+    "desc": "Không gian làm việc bạc hà",
+    "theme": "elegant-mint",
+    "detail": "Theo dõi việc ưu tiên và kết quả theo lĩnh vực.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "pulse"
+      ],
+      [
+        7,
+        "priority"
+      ],
+      [
+        5,
+        "progress"
+      ],
+      [
+        8,
+        "periodBars"
+      ],
+      [
+        4,
+        "gauge"
+      ]
+    ],
+    "number": 133,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-jade-heritage",
+    "name": "Jade Heritage",
+    "desc": "Di sản ngọc bích sương",
+    "theme": "elegant-jade",
+    "detail": "Cảnh quan Hạ Long, tổng hợp và truy cập nhanh.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        8,
+        "heritage"
+      ],
+      [
+        4,
+        "brief"
+      ],
+      [
+        12,
+        "ribbonSummary"
+      ],
+      [
+        9,
+        "modules"
+      ],
+      [
+        3,
+        "quick"
+      ]
+    ],
+    "number": 134,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-sky-analysis",
+    "name": "Sky Alloy Analysis",
+    "desc": "Phân tích xanh trời",
+    "theme": "elegant-sky",
+    "detail": "Biểu đồ trực quan theo kỳ, so sánh kế hoạch và thực hiện.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        8,
+        "periodBars"
+      ],
+      [
+        4,
+        "segments"
+      ],
+      [
+        7,
+        "line"
+      ],
+      [
+        5,
+        "delta"
+      ],
+      [
+        12,
+        "ledger"
+      ]
+    ],
+    "number": 135,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-aqua-queue",
+    "name": "Aqua Office Queue",
+    "desc": "Hàng đợi công việc xanh ngọc lam",
+    "theme": "elegant-aqua",
+    "detail": "Danh sách nhiệm vụ, chi tiết liên thông và mốc thời gian.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "pipeline"
+      ],
+      [
+        12,
+        "queue"
+      ],
+      [
+        8,
+        "timeline"
+      ],
+      [
+        4,
+        "stats"
+      ]
+    ],
+    "number": 136,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-pearl-reading",
+    "name": "Pearl Reading Room",
+    "desc": "Phòng đọc ngọc trai",
+    "theme": "elegant-pearl",
+    "detail": "Thư viện mẫu, trang văn bản và công cụ liên kết dữ liệu.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        3,
+        "templates"
+      ],
+      [
+        9,
+        "paper"
+      ],
+      [
+        12,
+        "pipeline"
+      ],
+      [
+        12,
+        "templateMatrix"
+      ]
+    ],
+    "number": 137,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-apricot-compare",
+    "name": "Apricot Compare",
+    "desc": "Đối chiếu hồ sơ đào kem",
+    "theme": "elegant-apricot",
+    "detail": "Đối chiếu hai hồ sơ và ma trận trường dữ liệu.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "recordCompare"
+      ],
+      [
+        7,
+        "audit"
+      ],
+      [
+        5,
+        "recordStats"
+      ],
+      [
+        12,
+        "people"
+      ]
+    ],
+    "number": 138,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-vanilla-executive",
+    "name": "Vanilla Executive",
+    "desc": "Điều hành champagne vani",
+    "theme": "elegant-vanilla",
+    "detail": "Tổng hợp kỳ báo cáo, chỉ tiêu vòng, tiến độ và việc ưu tiên.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "ribbonSummary"
+      ],
+      [
+        8,
+        "brief"
+      ],
+      [
+        4,
+        "medallion"
+      ],
+      [
+        7,
+        "periodBars"
+      ],
+      [
+        5,
+        "priority"
+      ]
+    ],
+    "number": 139,
+    "sourceVersion": "13"
+  },
+  {
+    "id": "elegant-moon-portal",
+    "name": "Moon Pearl Workspace",
+    "desc": "Cổng ứng dụng bạc ánh ngọc",
+    "theme": "elegant-moon",
+    "detail": "Cổng cảm ứng, tóm tắt hồ sơ và công cụ tùy chỉnh màu.",
+    "group": "Elegant Satin",
+    "sections": [
+      [
+        12,
+        "pipeline"
+      ],
+      [
+        8,
+        "modules"
+      ],
+      [
+        4,
+        "recordStats"
+      ],
+      [
+        12,
+        "palette"
+      ]
+    ],
+    "number": 140,
+    "sourceVersion": "13"
+  }
+]
