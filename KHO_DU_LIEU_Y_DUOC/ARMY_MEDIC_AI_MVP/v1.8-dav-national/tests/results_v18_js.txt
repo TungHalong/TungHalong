@@ -1,0 +1,5 @@
+PASS module registration
+PASS warning, alias trace, ID text and escaped data
+PASS search controls and gap disclosure
+PASS safe source links
+PASS request wiring and pagination race guard (static)

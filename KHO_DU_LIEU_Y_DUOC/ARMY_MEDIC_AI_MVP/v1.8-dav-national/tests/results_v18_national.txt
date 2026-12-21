@@ -1,0 +1,25 @@
+test_app_isolation (__main__.NationalData.test_app_isolation) ... ok
+test_collision_trace (__main__.NationalData.test_collision_trace) ... ok
+test_counts (__main__.NationalData.test_counts) ... ok
+test_coverage (__main__.NationalData.test_coverage) ... ok
+test_csv_sqlite (__main__.NationalData.test_csv_sqlite) ... ok
+test_errors (__main__.NationalData.test_errors) ... ok
+test_exact_old_reg (__main__.NationalData.test_exact_old_reg) ... ok
+test_idempotence (__main__.NationalData.test_idempotence) ... ok
+test_injection (__main__.NationalData.test_injection) ... ok
+test_military_filter (__main__.NationalData.test_military_filter) ... ok
+test_no_previous_inferred (__main__.NationalData.test_no_previous_inferred) ... ok
+test_paging (__main__.NationalData.test_paging) ... ok
+test_paracetamol (__main__.NationalData.test_paracetamol) ... ok
+test_reject_bad_source (__main__.NationalData.test_reject_bad_source) ... ok
+test_reject_bad_stt (__main__.NationalData.test_reject_bad_stt) ... ok
+test_reject_changed_record (__main__.NationalData.test_reject_changed_record) ... ok
+test_roles (__main__.NationalData.test_roles) ... ok
+test_scope (__main__.NationalData.test_scope) ... ok
+test_vietnamese_fold (__main__.NationalData.test_vietnamese_fold) ... ok
+test_withdrawal (__main__.NationalData.test_withdrawal) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 3.611s
+
+OK
