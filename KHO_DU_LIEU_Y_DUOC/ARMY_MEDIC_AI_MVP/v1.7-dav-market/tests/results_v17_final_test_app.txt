@@ -1,0 +1,34 @@
+test_adjust (__main__.Tests.test_adjust) ... ok
+test_all_modules (__main__.Tests.test_all_modules) ... ok
+test_backup (__main__.Tests.test_backup) ... ok
+test_bad_flags (__main__.Tests.test_bad_flags) ... ok
+test_compare_exact (__main__.Tests.test_compare_exact) ... ok
+test_compare_unknown (__main__.Tests.test_compare_unknown) ... ok
+test_csv_import (__main__.Tests.test_csv_import) ... ok
+test_csv_missing_columns (__main__.Tests.test_csv_missing_columns) ... ok
+test_duplicate (__main__.Tests.test_duplicate) ... ok
+test_duplicate_reg (__main__.Tests.test_duplicate_reg) ... ok
+test_http (__main__.Tests.test_http) ... ok
+test_import_atomic (__main__.Tests.test_import_atomic) ... ok
+test_import_pending (__main__.Tests.test_import_pending) ... ok
+test_lot (__main__.Tests.test_lot) ... ok
+test_negative_stock (__main__.Tests.test_negative_stock) ... ok
+test_no_real_code (__main__.Tests.test_no_real_code) ... ok
+test_no_safe_result (__main__.Tests.test_no_safe_result) ... ok
+test_patient (__main__.Tests.test_patient) ... ok
+test_referral (__main__.Tests.test_referral) ... ok
+test_request (__main__.Tests.test_request) ... ok
+test_retrieve (__main__.Tests.test_retrieve) ... ok
+test_seed (__main__.Tests.test_seed) ... ok
+test_source_observed (__main__.Tests.test_source_observed) ... ok
+test_statistics (__main__.Tests.test_statistics) ... ok
+test_unaccented (__main__.Tests.test_unaccented) ... ok
+test_unknown (__main__.Tests.test_unknown) ... ok
+test_urgent (__main__.Tests.test_urgent) ... ok
+test_vision_closed (__main__.Tests.test_vision_closed) ... ok
+test_visit (__main__.Tests.test_visit) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 7.110s
+
+OK

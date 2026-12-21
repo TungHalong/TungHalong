@@ -1,0 +1,84 @@
+{
+  "observed_on": "2026-12-21",
+  "documents": [
+    {
+      "document": "124/QĐ-QLD (2025)",
+      "source_url": "https://dav.gov.vn/upload_images/files/124_QD_QLD%202025_signed.pdf",
+      "expected": {
+        "I": 696,
+        "II": 3
+      },
+      "extracted": 680,
+      "market": 669,
+      "military_related": 11,
+      "missing": {
+        "I": [
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126
+        ],
+        "II": []
+      }
+    },
+    {
+      "document": "285/QĐ-QLD (2025)",
+      "source_url": "https://dav.gov.vn/upload_images/files/285_QD_QLD%202025_signed.pdf",
+      "expected": {
+        "I": 683,
+        "II": 9
+      },
+      "extracted": 682,
+      "market": 672,
+      "military_related": 10,
+      "missing": {
+        "I": [
+          60,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280,
+          281,
+          282
+        ],
+        "II": []
+      }
+    },
+    {
+      "document": "163/QĐ-QLD (2025)",
+      "source_url": "https://dav.gov.vn/upload_images/files/163_QD_QLD%202025_signed.pdf",
+      "expected": {
+        "I": 395,
+        "II": 175,
+        "III": 33
+      },
+      "extracted": 603,
+      "market": 589,
+      "military_related": 14,
+      "missing": {
+        "I": [],
+        "II": [],
+        "III": []
+      }
+    }
+  ],
+  "notice": "Trích trường công khai từ văn bản DAV. Các STT thiếu không nhập; 35 bản ghi liên quan Armephaco tách riêng, chưa gộp PH21. Không chứng minh hiện hành."
+}
