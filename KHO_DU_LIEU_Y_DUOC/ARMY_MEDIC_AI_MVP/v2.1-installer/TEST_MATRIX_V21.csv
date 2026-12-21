@@ -1,0 +1,16 @@
+scope,result,count,log
+Regression A,PASS,71,tests/results_v21_regression_A.txt
+Regression B,PASS,138,tests/results_v21_regression_B.txt
+Regression C,PASS,46,tests/results_v21_regression_C.txt
+Regression D incl V2.0,PASS,56,tests/results_v21_regression_D.txt
+HTTP V2.0,PASS,3,tests/results_v21_http_v20.txt
+HTTP V1.9,PASS,2,tests/results_v21_http_v19.txt
+Installer tests final,PASS,15,tests/results_v21_installer_final.txt
+JavaScript VM checks,PASS,18,tests/results_v21_js.txt
+Payload source smoke Linux,PASS,,tests/results_v21_payload_smoke.txt
+HFSX fsck and file bytes,PASS,,tests/results_v21_dmg.txt
+Raw symlink and UDIF follow-up,PASS,,tests/results_v21_dmg_raw_followup.txt
+Browser end-to-end,BLOCKED,,tests/results_v21_browser_install.txt
+Native Mac mount and runtime,NOT_RUN,,mac/verify_native_v21.sh
+Developer ID and notarization,NOT_RUN,,BUILD_EVIDENCE_V21.md
+Clinical acceptance,NOT_RUN,,BUILD_EVIDENCE_V21.md

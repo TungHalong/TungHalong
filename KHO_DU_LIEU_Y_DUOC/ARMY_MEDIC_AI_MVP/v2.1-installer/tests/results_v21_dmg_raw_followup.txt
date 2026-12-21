@@ -1,0 +1,5 @@
+Original delivery verification: unpack delivered DMG partition 2 using libdmg.
+fsck.hfsplus -fn: The volume ARMY MEDIC V2.1 appears to be OK.
+Raw catalog no-follow verifier (same pinned libdmg source with extract lookup changed to getRecordFromPath3(argv[1], volume, NULL, NULL, TRUE, FALSE, kHFSRootFolderID)): PASS /Applications -> /Applications.
+PASS UDIF trailer 'koly', plist XML block map (5).
+Original verifier crash was confined to following absolute Applications shortcut in image using libdmg; no Mac mount or runtime claim. All five regular packaged files had byte-for-byte roundtrip comparisons.

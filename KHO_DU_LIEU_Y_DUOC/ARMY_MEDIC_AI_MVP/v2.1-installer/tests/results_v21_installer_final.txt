@@ -1,0 +1,20 @@
+test_backup_restore_separate (test_installer_v21.Package.test_backup_restore_separate) ... ok
+test_first_launch_and_no_overwrite (test_installer_v21.Package.test_first_launch_and_no_overwrite) ... ok
+test_launcher_mode (test_installer_v21.Package.test_launcher_mode) ... ok
+test_lease (test_installer_v21.Package.test_lease) ... ok
+test_live_setup_roles_dynamic_port_backup_stop (test_installer_v21.Package.test_live_setup_roles_dynamic_port_backup_stop) ... ok
+test_local_url (test_installer_v21.Package.test_local_url) ... ok
+test_no_runtime_network (test_installer_v21.Package.test_no_runtime_network) ... ok
+test_payload_catalog_and_license (test_installer_v21.Package.test_payload_catalog_and_license) ... ok
+test_payload_sha (test_installer_v21.Package.test_payload_sha) ... ok
+test_plist (test_installer_v21.Package.test_plist) ... ok
+test_real_mach_o (test_installer_v21.Package.test_real_mach_o) ... ok
+test_release_sha (test_installer_v21.Package.test_release_sha) ... ok
+test_seed_clean (test_installer_v21.Package.test_seed_clean) ... ok
+test_seed_tamper (test_installer_v21.Package.test_seed_tamper) ... ok
+test_symlink_rejected (test_installer_v21.Package.test_symlink_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 16.280s
+
+OK
