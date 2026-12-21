@@ -1,0 +1,15 @@
+# Hồ sơ nghiên cứu V1.4 (21/12/2026)
+## DAV
+- Quốc gia https://dichvucong.dav.gov.vn/congbothuoc/index/ (55.158 quan sát V1.3). OTC https://dichvucong.dav.gov.vn/congbothuockhongkedon/index (5.248 kết quả quan sát từ tìm kiếm công khai V1.4). Cơ sở công bố gốc không gồm toàn bộ thay đổi/thu hồi. Kết quả tìm kiếm chỉ hiển thị trang; nút Excel không cung cấp được bản tải đầy đủ trong phiên này; không dùng website test làm nguồn thay thế. Cần file gốc chính thức do người dùng hoặc cơ quan cấp.
+- Mẫu OTC 10 dòng gồm Qrifum, Bromhexin Helcor, Paxirasol, Nafacolex, Mucera, Ozia Canazol, Ulcerlmin, Cetirizine Tablets BP, Rexom Bromhexine Elixir và Mili Suspension. 4 GPLH mới so V1.3; chỉ ghi nhận dữ kiện công bố, không khuyến cáo thuốc.
+- Phạm vi, phiên bản và tệp gốc là điều kiện đối chiếu. Mọi yêu cầu nhập thực phải qua quy trình phê duyệt chuyên môn và kiểm soát dữ liệu riêng.
+## Bệnh học
+Nguồn bổ sung:
+- Bộ Y tế/Cục Quản lý Khám chữa bệnh: https://kcb.vn/phac-do/huong-dan-chan-doan-va-dieu-tri-cac-benh-da-lieu.html ; QĐ 75/QĐ-BYT ngày 13/1/2015. Chỉ ghi danh tài liệu, không giả định hiệu lực hoặc phác đồ cụ thể.
+- WHO: https://www.who.int/news-room/fact-sheets/detail/cholera ; https://www.who.int/news-room/fact-sheets/detail/asthma ; https://www.who.int/news-room/fact-sheets/detail/hypertension ; https://www.who.int/news-room/fact-sheets/detail/rabies ; https://www.who.int/en/news-room/fact-sheets/detail/tuberculosis
+- CDC: https://www.cdc.gov/leptospirosis/about/index.html ; https://www.cdc.gov/tetanus/about/ ; https://www.cdc.gov/hand-foot-mouth/signs-symptoms/ ; https://www.cdc.gov/conjunctivitis/signs-symptoms/
+- Ưu tiên nghiên cứu theo bối cảnh tập thể, tiếp xúc, huấn luyện và môi trường, không xếp thứ tự tỷ lệ mắc khi không có dữ liệu. Không sao chép phác đồ điều trị.
+## AI ngoại tuyến (mục tiêu lâm sàng chưa đạt)
+DDI-Code https://github.com/DDI-Dataset/DDI-Code/blob/main/README.md có mô hình HAM10000/DeepDerm/GroupDRO/CORAL/CDANN, dữ liệu nhãn lành-ác tính; không đồng nhất với nhóm bệnh da thường gặp. Nguồn trọng số liên kết Google Drive, chưa tải binary/chưa xác minh quyền, không phân phối. Nghiên cứu gốc https://pubmed.ncbi.nlm.nih.gov/35960806/ (thiên lệch màu da và bệnh hiếm). WHO https://www.who.int/publications/i/item/9789240078871 về các cân nhắc quản lý AI y tế.
+Mốc yêu cầu trước khi tích hợp mô hình chẩn đoán: xác minh license/dataset/weight hash, phạm vi lớp bệnh, không nhận ngoài phạm vi, thiết kế chuẩn tham chiếu chuyên gia, chia dữ liệu theo bệnh nhân, ca kiểm định ngoài độc lập tại Việt Nam, phân tích độ nhạy/đặc hiệu/từ chối theo lớp và nhóm, quản lý sai âm bệnh nguy hiểm, thẩm định và giám sát. Không dùng nghiên cứu chất lượng kỹ thuật như bằng chứng chẩn đoán.
+Mô hình kỹ thuật V1.4 là nearest-centroid 4 lớp tổng hợp, feature và centroid minh bạch, JS không gửi pixel. 400 test có phân bố sinh giống tập huấn luyện nhưng seed tách riêng; không có tập ảnh thực, không chứng minh khái quát. Kiểm định mô hình bệnh trên ảnh da thật chưa thực hiện. Không ghi kết quả kỹ thuật như chẩn đoán.

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "REF-TINEA",
+    "title": "Nấm da thân",
+    "source": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Nhiễm nấm da; hình dạng thay đổi theo vùng và màu da.",
+    "observations": "Mảng ngứa hình vòng, có thể bong vảy; màu không nhất thiết đỏ.",
+    "review": "Cần khám/xét nghiệm khi không điển hình; ảnh không phân biệt chắc chắn với viêm da."
+  },
+  {
+    "id": "REF-PEDIS",
+    "title": "Nấm kẽ chân",
+    "source": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Nấm ở bàn chân, liên quan vùng ẩm và tiếp xúc chung.",
+    "observations": "Ngứa, da bong ở kẽ ngón; có thể ở lòng bàn chân.",
+    "review": "Kiểm tra tổn thương lan, đau và toàn trạng; không định danh bằng màu."
+  },
+  {
+    "id": "REF-CRURIS",
+    "title": "Nấm bẹn",
+    "source": "https://www.cdc.gov/ringworm/signs-symptoms/index.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Nấm tổn thương vùng nếp gấp đùi.",
+    "observations": "Vùng ngứa có vảy ở mặt trong đùi.",
+    "review": "Cần phân biệt viêm da và nguyên nhân khác; không chụp vùng riêng tư trong bản DEMO."
+  },
+  {
+    "id": "REF-IMPETIGO",
+    "title": "Chốc",
+    "source": "https://www.cdc.gov/group-a-strep/about/impetigo.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Nhiễm khuẩn da nông có thể do liên cầu hoặc tụ cầu.",
+    "observations": "Vết trợt ngứa, dịch hoặc mủ, sau đó đóng vảy vàng.",
+    "review": "Nhân viên y tế xác nhận căn nguyên; không tự chọn kháng sinh."
+  },
+  {
+    "id": "REF-CELLULITIS",
+    "title": "Viêm mô tế bào",
+    "source": "https://www.cdc.gov/group-a-strep/about/cellulitis.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Nhiễm khuẩn da sâu có thể tiến triển.",
+    "observations": "Ghi nhận vùng sưng, đau, nóng và lan rộng.",
+    "review": "Tiến triển nhanh hoặc toàn trạng xấu cần đánh giá khẩn."
+  },
+  {
+    "id": "REF-ZOSTER",
+    "title": "Zona",
+    "source": "https://www.cdc.gov/shingles/signs-symptoms/",
+    "version": "accessed 2026-12-21",
+    "overview": "Tái hoạt virus varicella-zoster.",
+    "observations": "Đau và phát ban thường một bên; có thể ngứa, nổi mụn nước.",
+    "review": "Tổn thương gần mắt hoặc toàn trạng xấu cần đánh giá sớm."
+  },
+  {
+    "id": "REF-CONTACT",
+    "title": "Viêm da tiếp xúc",
+    "source": "https://www.nhs.uk/conditions/contact-dermatitis/",
+    "version": "accessed 2026-12-21",
+    "overview": "Phản ứng viêm sau tiếp xúc chất gây kích ứng hoặc dị ứng.",
+    "observations": "Ngứa, khô, nứt hoặc mụn nước; hỏi tiếp xúc mới.",
+    "review": "Nếu đau tăng, tiết dịch hoặc xấu nhanh cần khám kịp thời."
+  },
+  {
+    "id": "REF-ECZEMA",
+    "title": "Viêm da cơ địa",
+    "source": "https://www.nhs.uk/conditions/atopic-eczema/",
+    "version": "accessed 2026-12-21",
+    "overview": "Tình trạng viêm da tái diễn, có thể bị kích thích bởi nhiều tác nhân.",
+    "observations": "Khô, ngứa và ghi nhận vị trí, thời gian tái phát.",
+    "review": "Tổn thương nghi bội nhiễm hoặc diễn biến bất thường cần khám."
+  },
+  {
+    "id": "REF-PSORIASIS",
+    "title": "Vảy nến",
+    "source": "https://www.nhs.uk/conditions/psoriasis/",
+    "version": "accessed 2026-12-21",
+    "overview": "Bệnh viêm da không lây; biểu hiện có thể khác nhau.",
+    "observations": "Mảng da khô, vảy, ngứa hoặc đau.",
+    "review": "Không xác nhận bằng ảnh; cần phân biệt các bệnh da có vảy."
+  },
+  {
+    "id": "REF-VARICELLA",
+    "title": "Thủy đậu",
+    "source": "https://www.cdc.gov/chickenpox/signs-symptoms/index.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Bệnh do virus có thể nghiêm trọng ở người trưởng thành.",
+    "observations": "Sốt, mệt; ban ngứa chuyển sang mụn nước rồi đóng vảy.",
+    "review": "Đánh giá nguy cơ lây và biến chứng; không chờ ảnh khi tình trạng xấu."
+  },
+  {
+    "id": "REF-MEASLES",
+    "title": "Sởi",
+    "source": "https://www.cdc.gov/measles/signs-symptoms/",
+    "version": "accessed 2026-12-21",
+    "overview": "Bệnh virus lây mạnh; có thể gây biến chứng.",
+    "observations": "Sốt, ho, chảy mũi, mắt đỏ và phát ban.",
+    "review": "Cần báo nghi ngờ theo quy trình kiểm soát lây nhiễm; xét nghiệm theo chỉ định."
+  },
+  {
+    "id": "REF-MALARIA",
+    "title": "Sốt rét",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/malaria",
+    "version": "accessed 2026-12-21",
+    "overview": "Bệnh ký sinh trùng truyền qua muỗi; có thể đe dọa tính mạng.",
+    "observations": "Ghi nhận sốt, rét run, đau đầu và lịch sử phơi nhiễm.",
+    "review": "Cần đánh giá và xét nghiệm kịp thời khi nghi ngờ; không suy luận từ ảnh."
+  }
+]
