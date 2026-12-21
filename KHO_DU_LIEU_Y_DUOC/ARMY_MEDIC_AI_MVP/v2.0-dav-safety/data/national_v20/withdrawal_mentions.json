@@ -1,0 +1,971 @@
+{
+  "documents": [
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "appendix_declared_products": 54,
+      "number_mentions_distinct": 68,
+      "start_line": 83,
+      "end_line": 402,
+      "source_shape": "LINEAR_OR_MERGED",
+      "reason": "VOLUNTARY_WITHDRAWAL_REQUEST",
+      "product_rows_verified": 0
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "appendix_declared_products": 24,
+      "number_mentions_distinct": 26,
+      "start_line": 57,
+      "end_line": 243,
+      "source_shape": "LINEAR_OR_MERGED",
+      "reason": "VOLUNTARY_WITHDRAWAL_REQUEST",
+      "product_rows_verified": 0
+    }
+  ],
+  "rows": [
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "300100067723",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        127
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "300110173000",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        155
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "300110197200",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        289
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "300110347325",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        289
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "300110434325",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        310
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "300110981424",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        289
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "300110981524",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        289
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "380110959524",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        140
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "383110528224",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        243
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "383110528324",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        243
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "531100002825",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        184
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "531100769324",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        190
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "539110014023",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        299
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "540111409023",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        207,
+        210
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "590100529424",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        352
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "590110084723",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        359
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "800110067623",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        100
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "880110009925",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        113
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "888110790724",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        208
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890110003400",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        394
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890110008300",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        375
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890110034323",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890110034523",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890110142723",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890110416723",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890110779524",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        387
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "890114182025",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        323
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "896110006800",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        285
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "896114006700",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        285
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "900110443523",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        334
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-11870-11",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        275
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-11879-11",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        285
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-13408-11",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-14312-11",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        359
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-14381-11",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-15055-12",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        285
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-16909-13",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        369
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-17171-13",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-17614-13",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-17720-14",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        247
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-17795-14",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-18114-14",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-18475-14",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-18594-15",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        243
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-18595-15",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        243
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-18799-15",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        101
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-19305-15",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        359
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-19366-15",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        397
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-19467-15",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        259
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-19539-15",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        395
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-19680-16",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        207
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-19681-16",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        207,
+        211
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-19931-16",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        114
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-20070-16",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        229
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-20624-17",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        335
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-20850-17",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        353
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-22491-20",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        117
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-22919-21",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        299
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-22920-21",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        299
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-23004-22",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        167
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-23005-22",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        167
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-23125-22",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        261
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-23144-22",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        148
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN-23212-22",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        259
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN3-144-19",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        173
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN3-160-19",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        289
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN3-163-19",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        289
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "192/QĐ-QLD (2026)",
+      "registration_number": "VN3-318-21",
+      "source_url": "https://dav.gov.vn/upload_images/files/192_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        209
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110017926",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        220
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110058125",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        148
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110058325",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        133
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110086125",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        205
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110105000",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        176
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110149300",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        185
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110284324",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        200
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110285724",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        171
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110331200",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        214
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110337700",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        195
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110370225",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        137
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110450623",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        130
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110459025",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        162
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110485825",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        227
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110503924",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        71
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110686724",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        91
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110807424",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        79
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893110821824",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        100
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "893114149200",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        179
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "VD-12890-10",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        243
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "VD-17996-12",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        92
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "VD-18515-13",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        83
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "VD-21066-14",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        80
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "VD-21107-14",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        72
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "VD-32907-19",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        101
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    },
+    {
+      "document": "287/QĐ-QLD (2026)",
+      "registration_number": "VD-35804-22",
+      "source_url": "https://dav.gov.vn/upload_images/files/287_QD_QLD%202026_signed.pdf",
+      "source_lines": [
+        118
+      ],
+      "evidence_type": "WITHDRAWAL_APPENDIX_NUMBER_MENTION",
+      "observed_on": "2026-12-21"
+    }
+  ],
+  "notice": "Chỉ token số đăng ký xuất hiện trong phụ lục thu hồi; chưa xác nhận quan hệ thuốc, ngày hiệu lực, trạng thái lưu hành hoặc lô. Đọc quyết định gốc và Điều 2; việc thu hồi giấy đăng ký không đồng nghĩa thu hồi mọi lô."
+}

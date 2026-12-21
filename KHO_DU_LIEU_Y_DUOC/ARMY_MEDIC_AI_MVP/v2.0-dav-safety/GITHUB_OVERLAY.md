@@ -1,0 +1,2 @@
+# GitHub V2.0 — delta trên nhánh tính năng riêng
+Tích hợp trên bản V1.9 engineering nguyên vẹn (SHA-256 f94f510a11e503f2e11db87125c26c63f6f2fdfc001f0040960a7d3bd66126e0). Tạo thư mục mới, áp dụng các tệp tương ứng trong v2.0-dav-safety; giữ nguyên tệp kế thừa. Dùng gói Engineering V2.0 hoàn chỉnh nếu thiếu phụ thuộc. Không sửa main hay thư mục phiên bản cũ. Chỉ mã, dữ liệu công khai, tài liệu và phép thử với dữ liệu giả lập. Không có SQLite ứng dụng, tài khoản vận hành, hồ sơ/ảnh bệnh nhân hoặc ZIP. Không khai thác dữ liệu quân y nội bộ.

@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const source=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');
+const ctx=vm.createContext({URL});
+vm.runInContext(source.slice(0,source.indexOf("async function render(id,q=''){")),ctx);
+ctx.j={notice:'<script>x</script>',total:1,rows:[{registration_number:'000123456789',document:'<img src=x>',source_lines:[1,2],row_sha256:'<b>bad</b>',source_url:'javascript:alert(1)'}]};
+let h=vm.runInContext('withdrawalRows(j)',ctx);
+assert.match(h,/000123456789/);assert.match(h,/Không thấy kết quả không phải bằng chứng an toàn/);assert.match(h,/&lt;img/);assert.ok(!h.includes('<script>'));assert.ok(!h.includes('javascript:'));assert.ok(!h.includes('<b>bad</b>'));
+ctx.s={notice:'<script>bad</script>',options:{appearance:['unknown','vesicles'],image_state:['unknown','synthetic_preview']}};
+h=vm.runInContext('skinControls(s)',ctx);assert.match(h,/skin-appearance/);assert.match(h,/skin-image_state/);assert.match(h,/skinReview/);assert.match(h,/Chưa rõ/);assert.ok(!h.includes('<script>'));
+for(const route of ['withdrawal_page_v20','skin_review_v20',"render('PH26')"])assert.ok(source.includes(route));console.log('PASS exact number, warning, XSS escaping, blocked URL, skin form, route wiring (VM only)');

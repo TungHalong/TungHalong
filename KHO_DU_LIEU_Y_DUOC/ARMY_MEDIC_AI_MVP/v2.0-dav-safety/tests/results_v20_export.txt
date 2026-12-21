@@ -1,0 +1,26 @@
+{
+  "documentary_observations": 9168,
+  "grants": 4188,
+  "renewals": 4972,
+  "withdrawals": 8,
+  "distinct_registration_ids": 9164,
+  "previous_registration_ids": 4967,
+  "documents": 38,
+  "manufacturer_name_strings": 978,
+  "military_name_matches": 99,
+  "domestic": 6942,
+  "foreign": 2218,
+  "unspecified": 8,
+  "duplicated_registration_ids": 4,
+  "renewals_without_explicit_previous": 7,
+  "withdrawal_number_mentions": 94,
+  "current_verified": 0,
+  "supply_verified": 0,
+  "evidence_index": {
+    "rows": 9168,
+    "distinct_composition_strings": 5945,
+    "repeated_composition_strings": 1114,
+    "clinical_equivalence_verified": 0
+  },
+  "company_observations": 30
+}
