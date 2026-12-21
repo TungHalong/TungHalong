@@ -1,0 +1,14 @@
+{
+  "source_observations": 43,
+  "observed_registration_ids": 43,
+  "explicit_registration_aliases": 24,
+  "linked_groups": 40,
+  "source_documents": 14,
+  "per_manufacturer": {
+    "APHARMA120": 26,
+    "COPHAVINA150": 17
+  },
+  "both_registrant_manufacturer": 27,
+  "current_verified": 0,
+  "military_supply_verified": 0
+}

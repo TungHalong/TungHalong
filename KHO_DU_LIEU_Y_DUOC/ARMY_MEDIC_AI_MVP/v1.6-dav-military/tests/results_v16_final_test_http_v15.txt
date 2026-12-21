@@ -1,0 +1,26 @@
+test_actor_ignores_client (test_http_v15.SecureHTTP.test_actor_ignores_client) ... ok
+test_admin_metadata_not_secrets (test_http_v15.SecureHTTP.test_admin_metadata_not_secrets) ... ok
+test_audit_records_denied (test_http_v15.SecureHTTP.test_audit_records_denied) ... ok
+test_cross_origin (test_http_v15.SecureHTTP.test_cross_origin) ... ok
+test_local_assets (test_http_v15.SecureHTTP.test_local_assets) ... ok
+test_logout (test_http_v15.SecureHTTP.test_logout) ... ok
+test_medic_admin_denied (test_http_v15.SecureHTTP.test_medic_admin_denied) ... ok
+test_medic_write_drug_denied (test_http_v15.SecureHTTP.test_medic_write_drug_denied) ... ok
+test_military_all_roles (test_http_v15.SecureHTTP.test_military_all_roles) ... ok
+test_military_invalid_input (test_http_v15.SecureHTTP.test_military_invalid_input) ... ok
+test_military_no_auth (test_http_v15.SecureHTTP.test_military_no_auth) ... ok
+test_military_read_filter (test_http_v15.SecureHTTP.test_military_read_filter) ... ok
+test_military_write_denied (test_http_v15.SecureHTTP.test_military_write_denied) ... ok
+test_no_auth (test_http_v15.SecureHTTP.test_no_auth) ... ok
+test_no_free_token (test_http_v15.SecureHTTP.test_no_free_token) ... ok
+test_pharmacy_clinical_denied (test_http_v15.SecureHTTP.test_pharmacy_clinical_denied) ... ok
+test_pharmacy_read_clinical_denied (test_http_v15.SecureHTTP.test_pharmacy_read_clinical_denied) ... ok
+test_review_read_allowed (test_http_v15.SecureHTTP.test_review_read_allowed) ... ok
+test_reviewer_cannot_create_user (test_http_v15.SecureHTTP.test_reviewer_cannot_create_user) ... ok
+test_second_setup_denied (test_http_v15.SecureHTTP.test_second_setup_denied) ... ok
+test_wrong_token (test_http_v15.SecureHTTP.test_wrong_token) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.894s
+
+OK

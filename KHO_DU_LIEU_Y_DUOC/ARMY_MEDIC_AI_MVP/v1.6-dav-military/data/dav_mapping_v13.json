@@ -1,0 +1,13 @@
+{
+  "reg": "SỐ GPLH",
+  "name": "TÊN THUỐC",
+  "ingredient": "HOẠT CHẤT",
+  "strength": "HÀM LƯỢNG",
+  "form": "DẠNG BÀO CHẾ",
+  "decision": "SỐ QUYẾT ĐỊNH",
+  "expiry": "NGÀY HẾT HẠN SĐK",
+  "pack": "QUY CÁCH ĐÓNG GÓI",
+  "manufacturer": "NHÀ SẢN XUẤT",
+  "country": "NƯỚC",
+  "display_status": "TRẠNG THÁI"
+}

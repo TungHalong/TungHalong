@@ -1,0 +1,7 @@
+test_linux_rejection (test_mac_packaging.MacPackaging.test_linux_rejection) ... ok
+test_structure (test_mac_packaging.MacPackaging.test_structure) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.029s
+
+OK

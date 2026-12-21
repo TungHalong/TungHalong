@@ -1,0 +1,35 @@
+test_absolute_expiry (test_v15.V15.test_absolute_expiry) ... ok
+test_all_modules (test_v15.V15.test_all_modules) ... ok
+test_allergy_medication_distinct (test_v15.V15.test_allergy_medication_distinct) ... ok
+test_bootstrap (test_v15.V15.test_bootstrap) ... ok
+test_cards (test_v15.V15.test_cards) ... ok
+test_combination_order (test_v15.V15.test_combination_order) ... ok
+test_exact_data_match (test_v15.V15.test_exact_data_match) ... ok
+test_handover_workflow (test_v15.V15.test_handover_workflow) ... ok
+test_immutable_version (test_v15.V15.test_immutable_version) ... ok
+test_independent_drug_review (test_v15.V15.test_independent_drug_review) ... ok
+test_input_unit_unknown (test_v15.V15.test_input_unit_unknown) ... ok
+test_insufficient_chemical (test_v15.V15.test_insufficient_chemical) ... ok
+test_last_admin (test_v15.V15.test_last_admin) ... ok
+test_lifecycle_hold (test_v15.V15.test_lifecycle_hold) ... ok
+test_login_failure_and_log (test_v15.V15.test_login_failure_and_log) ... ok
+test_measurement_invalid (test_v15.V15.test_measurement_invalid) ... ok
+test_measurement_wrong_unit (test_v15.V15.test_measurement_wrong_unit) ... ok
+test_no_same_reg_match (test_v15.V15.test_no_same_reg_match) ... ok
+test_observation_missing_and_tz (test_v15.V15.test_observation_missing_and_tz) ... ok
+test_password_length (test_v15.V15.test_password_length) ... ok
+test_profile_idempotent (test_v15.V15.test_profile_idempotent) ... ok
+test_roles (test_v15.V15.test_roles) ... ok
+test_salt_form_release_not_match (test_v15.V15.test_salt_form_release_not_match) ... ok
+test_sessions (test_v15.V15.test_sessions) ... ok
+test_setup_wrong (test_v15.V15.test_setup_wrong) ... ok
+test_snapshot_does_not_change (test_v15.V15.test_snapshot_does_not_change) ... ok
+test_user_disable_session (test_v15.V15.test_user_disable_session) ... ok
+test_vault_refuse_overwrite (test_v15.V15.test_vault_refuse_overwrite) ... ok
+test_vault_roundtrip (test_v15.V15.test_vault_roundtrip) ... ok
+test_vault_wrong_pw_and_tamper (test_v15.V15.test_vault_wrong_pw_and_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 1.768s
+
+OK

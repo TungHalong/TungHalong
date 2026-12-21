@@ -1,0 +1,28 @@
+test_bad_pixels (test_v13.V13.test_bad_pixels) ... ok
+test_bad_source (test_v13.V13.test_bad_source) ... ok
+test_bright (test_v13.V13.test_bright) ... ok
+test_cards (test_v13.V13.test_cards) ... ok
+test_csv (test_v13.V13.test_csv) ... ok
+test_csv_bad_header (test_v13.V13.test_csv_bad_header) ... ok
+test_dark (test_v13.V13.test_dark) ... ok
+test_dav_search (test_v13.V13.test_dav_search) ... ok
+test_detail (test_v13.V13.test_detail) ... ok
+test_event (test_v13.V13.test_event) ... ok
+test_idempotent (test_v13.V13.test_idempotent) ... ok
+test_invalid_event (test_v13.V13.test_invalid_event) ... ok
+test_lock (test_v13.V13.test_lock) ... ok
+test_manifest (test_v13.V13.test_manifest) ... ok
+test_missing_reg_held (test_v13.V13.test_missing_reg_held) ... ok
+test_no_synthetic_in_search (test_v13.V13.test_no_synthetic_in_search) ... ok
+test_reconciliation (test_v13.V13.test_reconciliation) ... ok
+test_rollback (test_v13.V13.test_rollback) ... ok
+test_scale_55158 (test_v13.V13.test_scale_55158) ... ok
+test_seed (test_v13.V13.test_seed) ... ok
+test_synthetic_tensor (test_v13.V13.test_synthetic_tensor) ... ok
+test_wrong_offset (test_v13.V13.test_wrong_offset) ... ok
+test_xlsx (test_v13.V13.test_xlsx) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.657s
+
+OK
