@@ -1,0 +1,28 @@
+test_01_roles (test_v23.V23.test_01_roles) ... ok
+test_02_template_hash (test_v23.V23.test_02_template_hash) ... ok
+test_03_period_boundary (test_v23.V23.test_03_period_boundary) ... ok
+test_04_historical_balance (test_v23.V23.test_04_historical_balance) ... ok
+test_05_zero_empty (test_v23.V23.test_05_zero_empty) ... ok
+test_06_replay (test_v23.V23.test_06_replay) ... ok
+test_07_revision (test_v23.V23.test_07_revision) ... ok
+test_08_invalid_scope (test_v23.V23.test_08_invalid_scope) ... ok
+test_09_official_meta_block (test_v23.V23.test_09_official_meta_block) ... ok
+test_10_domain (test_v23.V23.test_10_domain) ... ok
+test_11_review (test_v23.V23.test_11_review) ... ok
+test_12_immutable (test_v23.V23.test_12_immutable) ... ok
+test_13_drift (test_v23.V23.test_13_drift) ... ok
+test_14_large_paging (test_v23.V23.test_14_large_paging) ... ok
+test_15_limit (test_v23.V23.test_15_limit) ... ok
+test_16_flags (test_v23.V23.test_16_flags) ... ok
+test_17_close_missing (test_v23.V23.test_17_close_missing) ... ok
+test_18_complete_close_exports_and_drift (test_v23.V23.test_18_complete_close_exports_and_drift) ... ok
+test_19_backup (test_v23.V23.test_19_backup) ... ok
+test_20_backup_corruption (test_v23.V23.test_20_backup_corruption) ... ok
+test_21_path_traversal (test_v23.V23.test_21_path_traversal) ... ok
+test_22_backup_roles (test_v23.V23.test_22_backup_roles) ... ok
+test_23_backup_symlink (test_v23.V23.test_23_backup_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 6.327s
+
+OK

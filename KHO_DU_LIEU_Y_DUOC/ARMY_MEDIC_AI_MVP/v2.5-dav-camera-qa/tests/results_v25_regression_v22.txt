@@ -1,0 +1,31 @@
+test_01_modules (test_v22.V22.test_01_modules) ... ok
+test_02_dossier (test_v22.V22.test_02_dossier) ... ok
+test_03_idempotent (test_v22.V22.test_03_idempotent) ... ok
+test_04_key_conflict (test_v22.V22.test_04_key_conflict) ... ok
+test_05_forged_visit (test_v22.V22.test_05_forged_visit) ... ok
+test_06_non_demoreason (test_v22.V22.test_06_non_demoreason) ... ok
+test_07_role (test_v22.V22.test_07_role) ... ok
+test_08_independent (test_v22.V22.test_08_independent) ... ok
+test_09_issue_before_review (test_v22.V22.test_09_issue_before_review) ... ok
+test_10_success_replay (test_v22.V22.test_10_success_replay) ... ok
+test_11_hold_after_review (test_v22.V22.test_11_hold_after_review) ... ok
+test_12_expired (test_v22.V22.test_12_expired) ... ok
+test_13_insufficient (test_v22.V22.test_13_insufficient) ... ok
+test_14_cancel (test_v22.V22.test_14_cancel) ... ok
+test_15_reject (test_v22.V22.test_15_reject) ... ok
+test_16_append_only (test_v22.V22.test_16_append_only) ... ok
+test_17_concurrent_issue (test_v22.V22.test_17_concurrent_issue) ... ok
+test_18_report_permissions (test_v22.V22.test_18_report_permissions) ... ok
+test_19_snapshot_frozen (test_v22.V22.test_19_snapshot_frozen) ... ok
+test_20_review_independent (test_v22.V22.test_20_review_independent) ... ok
+test_21_meta_strict (test_v22.V22.test_21_meta_strict) ... ok
+test_22_period (test_v22.V22.test_22_period) ... ok
+test_23_reports_8x3 (test_v22.V22.test_23_reports_8x3) ... ok
+test_24_injection (test_v22.V22.test_24_injection) ... ok
+test_25_report_append_only (test_v22.V22.test_25_report_append_only) ... ok
+test_26_no_issued_report_on_draft (test_v22.V22.test_26_no_issued_report_on_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 5.403s
+
+OK

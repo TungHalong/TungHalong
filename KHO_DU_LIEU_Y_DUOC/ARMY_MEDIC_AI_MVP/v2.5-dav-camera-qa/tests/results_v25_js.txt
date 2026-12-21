@@ -1,0 +1,31 @@
+===tests/books_js_v23.cjs
+PASS 36 modules, PH30-32 controls, HTML escaping, backup desktop gating and replay key (VM/static; not physical browser)
+===tests/camera_js_v25.cjs
+PASS 3 feature sizes, invalid model and dimensions, multiple defect abstention, consent, late camera grant, hide tab, no network/storage API (mock only)
+===tests/care_warehouse_js_v24.cjs
+PASS 36 modules, input validation, escaped UI, guarded referral transition, linkage reports and route bindings (VM/static)
+===tests/evidence_js_v19.cjs
+PASS field filters, comparison selection, escaping and registration text
+PASS compare warnings, safe links, race guard and API wiring
+===tests/linkage_reports_js_v22.cjs
+PASS 36 modules; new UI escaped, role action gates, all report download bindings (VM/static, not native browser)
+===tests/market_js_v17.cjs
+36 modules, PH22 registered PASS
+Source links reject unsafe destinations PASS
+Source link text escaped PASS
+DAV render warnings, ID as text, HTML escaping PASS
+Company observations separate, mismatch warning and HTML escaping PASS
+Pagination race gate and PH05 wiring present (static) PASS
+===tests/national_js_v18.cjs
+PASS module registration
+PASS warning, alias trace, ID text and escaped data
+PASS search controls and gap disclosure
+PASS safe source links
+PASS request wiring and pagination race guard (static)
+===tests/quality_js_v14.cjs
+too_dark PASS
+too_bright PASS
+low_detail PASS
+invalid pixel and disease label guards PASS
+===tests/withdrawal_skin_js_v20.cjs
+PASS exact number, warning, XSS escaping, blocked URL, skin form, route wiring (VM only)

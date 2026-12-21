@@ -1,0 +1,87 @@
+{
+  "version": "25.1",
+  "scope": "synthetic technical quality only",
+  "features": [
+    "mean",
+    "sd",
+    "dark",
+    "bright",
+    "dx",
+    "dy",
+    "tile_clip",
+    "lap"
+  ],
+  "labels": [
+    "dark",
+    "bright",
+    "blurred",
+    "local_clipping",
+    "texture_sample"
+  ],
+  "min": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "max": [
+    260.5029913133549,
+    87.63725119543655,
+    1.03,
+    1.03,
+    24.651160825475895,
+    26.339385361087324,
+    1.03,
+    48.13595629146782
+  ],
+  "nodes": [
+    {
+      "feature": 4,
+      "threshold": 4.256208300590515,
+      "left": 1,
+      "right": 6
+    },
+    {
+      "feature": 0,
+      "threshold": 44.74873065948486,
+      "left": 2,
+      "right": 3
+    },
+    {
+      "label": "dark",
+      "purity": 1.0
+    },
+    {
+      "feature": 0,
+      "threshold": 210.63898468017578,
+      "left": 4,
+      "right": 5
+    },
+    {
+      "label": "blurred",
+      "purity": 1.0
+    },
+    {
+      "label": "bright",
+      "purity": 1.0
+    },
+    {
+      "feature": 1,
+      "threshold": 30.610486030578613,
+      "left": 7,
+      "right": 8
+    },
+    {
+      "label": "texture_sample",
+      "purity": 1.0
+    },
+    {
+      "label": "local_clipping",
+      "purity": 1.0
+    }
+  ]
+}

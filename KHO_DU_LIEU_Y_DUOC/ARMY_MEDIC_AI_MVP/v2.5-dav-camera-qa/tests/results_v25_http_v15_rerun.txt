@@ -1,0 +1,37 @@
+test_actor_ignores_client (__main__.SecureHTTP.test_actor_ignores_client) ... ok
+test_admin_metadata_not_secrets (__main__.SecureHTTP.test_admin_metadata_not_secrets) ... ok
+test_audit_records_denied (__main__.SecureHTTP.test_audit_records_denied) ... ok
+test_cross_origin (__main__.SecureHTTP.test_cross_origin) ... ok
+test_local_assets (__main__.SecureHTTP.test_local_assets) ... ok
+test_logout (__main__.SecureHTTP.test_logout) ... ok
+test_market_all_roles (__main__.SecureHTTP.test_market_all_roles) ... ok
+test_market_invalid (__main__.SecureHTTP.test_market_invalid) ... ok
+test_market_no_auth (__main__.SecureHTTP.test_market_no_auth) ... ok
+test_market_reg_filter (__main__.SecureHTTP.test_market_reg_filter) ... ok
+test_market_source_not_static (__main__.SecureHTTP.test_market_source_not_static) ... ok
+test_market_write_denied (__main__.SecureHTTP.test_market_write_denied) ... ok
+test_medic_admin_denied (__main__.SecureHTTP.test_medic_admin_denied) ... ok
+test_medic_write_drug_denied (__main__.SecureHTTP.test_medic_write_drug_denied) ... ok
+test_military_all_roles (__main__.SecureHTTP.test_military_all_roles) ... ok
+test_military_invalid_input (__main__.SecureHTTP.test_military_invalid_input) ... ok
+test_military_no_auth (__main__.SecureHTTP.test_military_no_auth) ... ok
+test_military_read_filter (__main__.SecureHTTP.test_military_read_filter) ... ok
+test_military_write_denied (__main__.SecureHTTP.test_military_write_denied) ... ok
+test_national_denials (__main__.SecureHTTP.test_national_denials) ... ok
+test_national_no_auth (__main__.SecureHTTP.test_national_no_auth) ... ok
+test_national_no_static (__main__.SecureHTTP.test_national_no_static) ... ok
+test_national_page (__main__.SecureHTTP.test_national_page) ... ok
+test_national_roles (__main__.SecureHTTP.test_national_roles) ... ok
+test_no_auth (__main__.SecureHTTP.test_no_auth) ... ok
+test_no_free_token (__main__.SecureHTTP.test_no_free_token) ... ok
+test_pharmacy_clinical_denied (__main__.SecureHTTP.test_pharmacy_clinical_denied) ... ok
+test_pharmacy_read_clinical_denied (__main__.SecureHTTP.test_pharmacy_read_clinical_denied) ... ok
+test_review_read_allowed (__main__.SecureHTTP.test_review_read_allowed) ... ok
+test_reviewer_cannot_create_user (__main__.SecureHTTP.test_reviewer_cannot_create_user) ... ok
+test_second_setup_denied (__main__.SecureHTTP.test_second_setup_denied) ... ok
+test_wrong_token (__main__.SecureHTTP.test_wrong_token) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 5.750s
+
+OK

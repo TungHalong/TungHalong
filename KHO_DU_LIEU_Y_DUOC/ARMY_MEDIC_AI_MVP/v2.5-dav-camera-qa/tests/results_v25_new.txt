@@ -1,0 +1,19 @@
+test_backup_table (__main__.V25.test_backup_table) ... ok
+test_bad_queries (__main__.V25.test_bad_queries) ... ok
+test_camera_lock (__main__.V25.test_camera_lock) ... ok
+test_cards (__main__.V25.test_cards) ... ok
+test_counts (__main__.V25.test_counts) ... ok
+test_coverage (__main__.V25.test_coverage) ... ok
+test_every_new_record (__main__.V25.test_every_new_record) ... ok
+test_pagination (__main__.V25.test_pagination) ... ok
+test_quality (__main__.V25.test_quality) ... ok
+test_red_flags (__main__.V25.test_red_flags) ... ok
+test_roles (__main__.V25.test_roles) ... ok
+test_search (__main__.V25.test_search) ... ok
+test_synthetic_evaluation (__main__.V25.test_synthetic_evaluation) ... ok
+test_unknown (__main__.V25.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 5.056s
+
+OK

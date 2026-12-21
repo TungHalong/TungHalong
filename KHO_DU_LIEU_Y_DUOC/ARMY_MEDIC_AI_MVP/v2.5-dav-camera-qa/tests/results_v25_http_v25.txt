@@ -1,0 +1,8 @@
+test_new_data (__main__.V25HTTP.test_new_data) ... ok
+test_camera_no_upload (__main__.V25HTTP.test_camera_no_upload) ... ok
+test_red_flag (__main__.V25HTTP.test_red_flag) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.774s
+
+OK
