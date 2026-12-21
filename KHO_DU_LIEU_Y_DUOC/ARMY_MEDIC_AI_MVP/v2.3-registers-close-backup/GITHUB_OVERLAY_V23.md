@@ -1,0 +1,2 @@
+# Overlay V2.3
+Branch feature/army-medic-halong-clinical-catalog-20261221; thư mục độc lập v2.3-registers-close-backup. Parent V2.2 b71af074229dfa1ded089bf821d5a4f71d110ea9. Áp dụng overlay vào source V2.2; bản ZIP Engineering có đầy đủ mã nguồn và dữ liệu công khai kế thừa. Không ghi đè phiên bản cũ. Không commit SQLite làm việc, backup, ảnh bệnh nhân, credentials hay mẫu dữ liệu bệnh nhân. Không dùng trên dữ liệu thật; không có nghiệm thu lâm sàng.

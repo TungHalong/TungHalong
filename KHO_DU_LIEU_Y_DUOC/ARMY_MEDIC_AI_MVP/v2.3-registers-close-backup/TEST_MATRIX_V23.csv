@@ -1,0 +1,14 @@
+suite,scope,count,result,evidence
+test_v23,Sổ và kết xuất; phiên bản; đối soát; sao lưu,23,PASS,tests/results_v23.txt
+http_v23,API thật và quyền; desktop backup,2,PASS,tests/results_v23_http.txt
+test_v22,Hồi quy liên thông V2.2,26,PASS,tests/results_v23_regression_v22.txt
+http_v22,Hồi quy API liên thông,1,PASS,tests/results_v23_http_v22.txt
+test_v20,Hồi quy thuốc và an toàn mô phỏng,24,PASS,tests/results_v23_regression_v20.txt
+regression_http,Hồi quy HTTP,32,PASS,tests/results_v23_regression_http.txt
+test_app,Hồi quy core app,29,PASS,tests/results_v23_regression_app.txt
+node_vm,7 bộ JS và kiểm tra tĩnh,7,PASS,tests/results_v23_js.txt
+render,8 DOCX render PDF,8,PASS,tests/results_v23_render.txt
+payload,Smoke Linux và dữ liệu seed,1,PASS,tests/results_v23_payload.txt
+pack,Hash runtime và CRC ZIP,1,PASS,tests/results_v23_pack.txt
+native_mac,Chạy vật lý trên Mac M1,0,NOT_RUN,BUILD_EVIDENCE_V23.md
+clinical,Kiểm định lâm sàng/biểu mẫu chuyên ngành,0,NOT_RUN,BUILD_EVIDENCE_V23.md
