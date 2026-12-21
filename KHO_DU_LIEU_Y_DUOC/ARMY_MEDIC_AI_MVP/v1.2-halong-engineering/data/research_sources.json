@@ -1,0 +1,51 @@
+[
+  {
+    "id": "DAV-REG",
+    "title": "Cục Quản lý Dược – công bố giấy đăng ký gốc",
+    "url": "https://06dichvucong.dav.gov.vn/congbothuoc/index",
+    "version": "2026-12-21",
+    "status": "page_checked"
+  },
+  {
+    "id": "DAV-OTC",
+    "title": "Cục Quản lý Dược – danh mục thuốc không kê đơn",
+    "url": "https://dichvucong.dav.gov.vn/congbothuockhongkedon/index",
+    "version": "2026-12-21",
+    "status": "page_checked"
+  },
+  {
+    "id": "WHO-BEC",
+    "title": "WHO-ICRC Basic Emergency Care",
+    "url": "https://www.who.int/publications/i/item/9789241513081",
+    "version": "2018; slides 2025",
+    "status": "page_checked"
+  },
+  {
+    "id": "WHO-AI",
+    "title": "WHO Regulatory considerations on AI for health",
+    "url": "https://iris.who.int/bitstream/handle/10665/373421/9789240078871-eng.pdf",
+    "version": "2023",
+    "status": "page_checked"
+  },
+  {
+    "id": "WHO-VN-FLU",
+    "title": "WHO Viet Nam – Cúm mùa",
+    "url": "https://www.who.int/vietnam/health-topics/influenza-seasonal",
+    "version": "truy cập 2026-12-21",
+    "status": "page_checked"
+  },
+  {
+    "id": "WHO-VN-DENGUE",
+    "title": "WHO Viet Nam – Dengue",
+    "url": "https://www.who.int/vietnam/health-topics/dengue",
+    "version": "truy cập 2026-12-21",
+    "status": "page_checked"
+  },
+  {
+    "id": "WHO-WPRO-DENGUE",
+    "title": "WHO WPRO – Dengue Situation Update 757",
+    "url": "https://cdn.who.int/media/docs/default-source/wpro---documents/emergency/surveillance/dengue/dengue_20261029.pdf?download=true",
+    "version": "2026-10-29",
+    "status": "page_checked"
+  }
+]
