@@ -1,0 +1,18 @@
+suite,count,result,evidence
+test_v24,29,PASS,tests/results_v24.txt
+http_v24,3,PASS,tests/results_v24_http.txt
+migration_v24,1,PASS,tests/results_v24_migration.txt
+test_v23,23,PASS,tests/results_v24_regression_v23.txt
+http_v23,2,PASS,tests/results_v24_http_v23.txt
+test_v22,26,PASS,tests/results_v24_regression_v22.txt
+test_v20,24,PASS,tests/results_v24_regression_v20.txt
+test_app,29,PASS,tests/results_v24_regression_app.txt
+test_advanced,32,PASS,tests/results_v24_regression_advanced.txt
+test_http_v15,32,PASS,tests/results_v24_regression_http.txt
+JS VM/static,8,PASS,tests/results_v24_js.txt
+sample PDFs,3,PASS,tests/results_v24_render.txt
+payload Linux smoke,1,PASS,tests/results_v24_payload.txt
+zip verification,1,PASS,tests/results_v24_pack.txt
+Chromium end-to-end,0,BLOCKED_MISSING_BINARY,tests/results_v24_browser.txt
+Mac M1 physical,0,NOT_RUN,BUILD_EVIDENCE_V24.md
+clinical,0,NOT_RUN,BUILD_EVIDENCE_V24.md

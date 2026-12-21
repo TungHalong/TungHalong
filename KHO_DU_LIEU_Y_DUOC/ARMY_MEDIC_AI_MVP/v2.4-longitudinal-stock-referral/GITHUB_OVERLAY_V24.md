@@ -1,0 +1,2 @@
+# V2.4 overlay – care, batch-watch, count and referral history
+Branch feature/army-medic-halong-clinical-catalog-20261221, new directory v2.4-longitudinal-stock-referral. Parent 1c0b421978a6affad5c32a0f5aab0505dbab5f44. Overlay atop V2.3 Engineering source; full ZIP has all inherited code and public data, including source provenance. No working SQLite, user credentials, backups, patient images or real patient data committed. Tests use DEMO fixtures only. V2.4 separate profile and optional non-destructive CLI migration. No claim clinical acceptance.

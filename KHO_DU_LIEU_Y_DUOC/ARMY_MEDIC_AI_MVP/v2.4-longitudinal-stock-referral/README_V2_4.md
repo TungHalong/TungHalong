@@ -1,0 +1,18 @@
+# ARMY MEDIC AI – HẠ LONG V2.4 (DEMO, 21/12/2026)
+## Cài đặt Mac M1
+Giải nén ZIP trên Mac, chuyển `ARMY MEDIC AI V2.4 DEMO.app` vào Applications, mở ứng dụng. macOS 12+ Apple Silicon; runtime Python arm64 và dữ liệu SQLite gốc đi kèm, không cần cài Python/Office hoặc mạng để vận hành DEMO. Chưa ký/notarize, chưa chạy trên Mac vật lý. Nếu Gatekeeper chặn, kiểm SHA-256 và sử dụng Open Anyway khi chính sách quản trị cho phép, không tắt Gatekeeper toàn hệ thống. V2.4 lưu riêng trong ~/Library/Application Support/ARMY MEDIC AI/V2.4; không ghi đè V2.3. Khởi tạo mã tài khoản DEMO và mật khẩu từ 12 ký tự.
+## PH33 – Đợt theo dõi sức khỏe
+Mở đợt từ một lượt đã ghi, gắn thêm lượt đúng mã, mỗi lượt chỉ thuộc một đợt. Xem các lượt, sự kiện, ghi chú, bản bàn giao, chuyển tuyến và yêu cầu kho. Lập lịch trong 366 ngày tới; chỉ ghi hoàn thành bằng lượt cùng đợt tạo sau mốc lập lịch, không dùng một lượt cho nhiều lịch. Hủy lịch có lý do. Chốt hành chính chỉ khi các lịch đã xử lý. Đợt đã chốt không thay đổi liên kết; các dữ liệu nguồn cũ vẫn có thể phát sinh sự kiện theo phân hệ khác. Không suy diễn khỏi bệnh, không kê đơn.
+## PH34 – Hạn dùng, nguồn lô và kiểm đếm
+Lọc chính xác số đăng ký/mã lô, phân trang 100 dòng, ngưỡng gần hạn 1–365 ngày Việt Nam. Hiển thị cách ly, cảnh báo số ĐK từ kho V2.0, hai quyết định theo lô mới. So khớp đúng số ĐK và đúng số lô (chỉ mã DEMO, bỏ đúng tiền tố DEMO-, giữ số 0 đầu). Khớp nguồn lô chặn thử xuất kho từ đường cấp phát V2.2, điều chỉnh âm và FEFO. Không tìm thấy nguồn **không** chứng minh an toàn. Không thay thế thuốc.
+Kiểm đếm tối đa 200 lô/lần, số nguyên không âm theo ĐVT gốc; lưu snapshot tồn và số biến động, lệch đếm, lệch sổ. Rà soát độc lập khác người lập, từ chối bản nguồn đã đổi, kể cả tồn quay về số cũ nhưng có biến động mới. Không tự sửa tồn. Chỉ bằng chứng mô phỏng. Không sử dụng kết quả để nghiệm thu kho thật.
+## PH35 – Lịch sử chuyển tuyến
+Tạo từ PH12; mở PH35 để đọc các mốc, chuyển trạng thái với trạng thái nguồn dự kiến và khóa chống replay. Với V2.3 đã có phiếu, migration ghi mốc baseline tại thời điểm nâng cấp, không bịa thời gian gửi/nhận cũ. API cũ referral_state vẫn giữ tương thích, UI mới chỉ chuyển qua PH35. Sổ V2.3 không thay đổi định nghĩa: báo trạng thái tại thời điểm lập, không phải lịch sử cuối kỳ. PH28 có 3 bản dự thảo mới (đợt theo dõi, kiểm đếm, lịch sử chuyển tuyến) DOCX/XLSX/HTML có thể in PDF; không phải mẫu chuyên ngành đã duyệt.
+## Nâng cấp dữ liệu DEMO cũ
+Mã nguồn có migrate_v24.py, chạy trên Python 3.12 với hai ứng dụng đã dừng và thư mục V2.4 chưa có demo.sqlite. Công cụ tạo bản SQLite mới, đối chiếu digest các bảng nghiệp vụ cũ, bảo toàn V2.3. Không chuyển từ dữ liệu thật, không ghi đè đích. Xem hướng dẫn MIGRATION_V24.md. Sao lưu vẫn không mã hóa; SHA kiểm hỏng không xác thực kẻ có quyền OS. Một người cần dùng tài khoản khác để rà soát độc lập; không bỏ kiểm soát này.
+## Nguồn và giới hạn
+- Điều 1, Quyết định 696/QĐ-QLD (2025): https://dav.gov.vn/upload_images/files/696_QD_QLD%202025_signed.pdf
+- Điều 1, Quyết định 46/QĐ-QLD (2026): https://dav.gov.vn/upload_images/files/46_QD_QLD%202026_signed.pdf
+- VBHN 12/VBHN-BYT ngày 28/07/2025: https://vanban.chinhphu.vn/?classid=0&docid=214746&pageid=27160 (tham chiếu bảo quản, không tuyên bố tuân thủ).
+- NĐ 30/2020/NĐ-CP; Luật 91/2025/QH15. Không đưa hồ sơ thật, ảnh thật, backup, tài khoản lên GitHub.
+- 9.168 dòng chứng cứ DAV, 94 quan sát số ĐK thu hồi, 30 chứng cứ hãng, 37 thẻ bệnh học kế thừa. Bổ sung 2 quyết định thu hồi theo lô; khác phạm vi kho 55.158 dòng. Không có mô hình AI da liễu kiểm định, vẫn khóa phân loại. Chưa có DMG V2.4 native, có script tạo DMG trên Mac.
