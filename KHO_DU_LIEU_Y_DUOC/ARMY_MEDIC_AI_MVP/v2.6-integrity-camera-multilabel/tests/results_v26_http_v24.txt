@@ -1,0 +1,8 @@
+test_domains (__main__.V24HTTP.test_domains) ... ok
+test_episode_referral (__main__.V24HTTP.test_episode_referral) ... ok
+test_stock_count (__main__.V24HTTP.test_stock_count) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 13.960s
+
+OK

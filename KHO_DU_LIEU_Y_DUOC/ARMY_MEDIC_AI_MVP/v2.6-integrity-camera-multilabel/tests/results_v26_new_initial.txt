@@ -1,0 +1,39 @@
+test_alias (__main__.V26.test_alias) ... ERROR
+test_all_source_hashes (__main__.V26.test_all_source_hashes) ... ok
+test_backup (__main__.V26.test_backup) ... ok
+test_bad_params (__main__.V26.test_bad_params) ... ok
+test_camera (__main__.V26.test_camera) ... ok
+test_cards (__main__.V26.test_cards) ... ok
+test_counts (__main__.V26.test_counts) ... ok
+test_coverage_exact (__main__.V26.test_coverage_exact) ... ok
+test_evidence (__main__.V26.test_evidence) ... ok
+test_flags (__main__.V26.test_flags) ... ok
+test_ing_counts (__main__.V26.test_ing_counts) ... ok
+test_ing_hash (__main__.V26.test_ing_hash) ... ok
+test_ing_pagination (__main__.V26.test_ing_pagination) ... ok
+test_ing_simple (__main__.V26.test_ing_simple) ... ok
+test_invalid_model (__main__.V26.test_invalid_model) ... ok
+test_pagination (__main__.V26.test_pagination) ... ok
+test_pixels (__main__.V26.test_pixels) ... ok
+test_quarantine (__main__.V26.test_quarantine) ... ok
+test_research (__main__.V26.test_research) ... ok
+test_research_leakage (__main__.V26.test_research_leakage) ... ok
+test_roles (__main__.V26.test_roles) ... ok
+test_unknown (__main__.V26.test_unknown) ... ok
+
+======================================================================
+ERROR: test_alias (__main__.V26.test_alias)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/fd8f59e5c0a8/V2_6/tests/test_v26.py", line 35, in test_alias
+    r=n.additions()[0];p=self.db.post('national_page_v26',{'query':r['previous_registration_id']});self.assertTrue(any(x['registration_id']==r['registration_id'] for x in p['rows']))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/fd8f59e5c0a8/V2_6/app.py", line 143, in post
+    return national_drugs_v26.overview(c,**d)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: overview() got an unexpected keyword argument 'query'
+
+----------------------------------------------------------------------
+Ran 22 tests in 14.985s
+
+FAILED (errors=1)

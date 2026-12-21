@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const src=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');
+const ctx=vm.createContext({URL,crypto:require('node:crypto').webcrypto});vm.runInContext(src.slice(0,src.indexOf("async function render(id,q=''){")),ctx);
+const run=s=>vm.runInContext(s,ctx);
+assert.equal(run('modules.length'),37);
+assert.equal(run("modules.slice(32,35).map(x=>x[0]).join(',')"),'PH33,PH34,PH35');
+assert.equal(JSON.stringify(run("countItems24('1,0\\n2,8')")),JSON.stringify([{id:1,counted:0},{id:2,counted:8}]));
+assert.throws(()=>run("countItems24('1,-2')"));assert.throws(()=>run("countItems24('1,NaN')"));
+const h=run("episode24({notice:'<script>',query:'DEMO-Z',episodes:[],unassigned_visits:[],today:'2026-12-21'})");
+assert.ok(h.includes('&lt;script&gt;')&&!h.includes('<script>'));assert.ok(h.includes('ecreate')&&h.includes('ereport'));
+const w=run("warehouse24({notice:'<img>',query:'',near:90,total:0,offset:0,lots:[],sources:[],counts:[]})");assert.ok(w.includes('&lt;img&gt;')&&w.includes('wcreate'));assert.ok(!w.includes('<img>'));
+assert.ok(src.includes("expected:j.referrals.find"));assert.ok(src.includes("selectedReport24={kind,id}"));assert.ok(src.includes("bind24(id,j)"));assert.ok(src.includes("sourceLink(x.source_url"));
+console.log('PASS 37 modules, input validation, escaped UI, guarded referral transition, linkage reports and route bindings (VM/static)');

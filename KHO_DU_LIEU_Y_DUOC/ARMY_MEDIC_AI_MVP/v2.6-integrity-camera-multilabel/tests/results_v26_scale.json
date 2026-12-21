@@ -1,0 +1,9 @@
+{
+  "synthetic_rows": 55158,
+  "batches": 111,
+  "source_observed_rows": 13,
+  "ingest_seconds": 3.286,
+  "search_seconds": 0.544,
+  "sqlite_bytes": 98615296,
+  "integrity": "ok"
+}

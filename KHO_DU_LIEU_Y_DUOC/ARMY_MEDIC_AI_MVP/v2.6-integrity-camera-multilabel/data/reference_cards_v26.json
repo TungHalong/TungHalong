@@ -1,0 +1,65 @@
+[
+  {
+    "id": "REF-ACNE",
+    "title": "Trứng cá",
+    "source": "https://www.nhs.uk/conditions/acne/",
+    "version": "accessed 2026-12-22",
+    "overview": "Tình trạng ảnh hưởng nang lông, tuyến bã.",
+    "observations": "Quan sát nốt đầu đen/trắng, sẩn, mụn mủ hoặc nốt sâu; vùng mặt, lưng, ngực.",
+    "review": "Nốt đau sâu, nguy cơ sẹo hoặc kéo dài cần khám; không chẩn đoán từ ảnh."
+  },
+  {
+    "id": "REF-WARTS",
+    "title": "Mụn cóc",
+    "source": "https://www.nhs.uk/conditions/warts-and-verrucas/",
+    "version": "accessed 2026-12-22",
+    "overview": "Tổn thương nổi gồ ở da với nhiều dạng.",
+    "observations": "Quan sát bề mặt ráp, nốt ở tay hoặc lòng bàn chân, có thể đau khi tì.",
+    "review": "Tổn thương thay đổi, chảy máu hoặc không điển hình cần đánh giá trực tiếp."
+  },
+  {
+    "id": "REF-ONYCHOMYCOSIS",
+    "title": "Nấm móng",
+    "source": "https://www.nhs.uk/conditions/fungal-nail-infection/",
+    "version": "accessed 2026-12-22",
+    "overview": "Nhiễm nấm ở móng tay hoặc chân.",
+    "observations": "Móng đổi màu, dày, giòn hoặc dễ vụn; đôi khi đau da xung quanh.",
+    "review": "Nhiều bệnh móng có biểu hiện giống nhau; cần khám và xét nghiệm theo chỉ định."
+  },
+  {
+    "id": "REF-TINEA-CAPITIS",
+    "title": "Nấm da đầu",
+    "source": "https://www.cdc.gov/ringworm/signs-symptoms/",
+    "version": "accessed 2026-12-22",
+    "overview": "Nhiễm nấm có thể liên quan da đầu và tóc.",
+    "observations": "Ghi nhận vảy, ngứa, vùng tóc thưa hoặc rụng tóc.",
+    "review": "Đánh giá trực tiếp để phân biệt nguyên nhân rụng tóc và tổn thương da đầu."
+  },
+  {
+    "id": "REF-MOLLUSCUM",
+    "title": "U mềm lây",
+    "source": "https://www.cdc.gov/molluscum-contagiosum/about/index.html",
+    "version": "accessed 2026-12-22",
+    "overview": "Nhiễm virus da có thể tạo các nốt nhỏ thành cụm.",
+    "observations": "Ghi nhận sẩn tròn, màu da hoặc hồng, đôi khi lõm giữa.",
+    "review": "Nốt bất thường, viêm hoặc người suy giảm miễn dịch cần đánh giá; không kết luận từ ảnh."
+  },
+  {
+    "id": "REF-PRESSURE",
+    "title": "Tổn thương do tì đè",
+    "source": "https://www.nhs.uk/conditions/pressure-sores/",
+    "version": "accessed 2026-12-22",
+    "overview": "Tổn thương da và mô dưới da do áp lực kéo dài.",
+    "observations": "Vùng tì có thể đổi màu, đau, thay đổi cảm giác khi sờ, sau đó phỏng hoặc loét.",
+    "review": "Cần đánh giá trực tiếp khi nghi ngờ; sốt, lan nhanh hoặc toàn trạng xấu cần xử trí khẩn theo quy trình."
+  },
+  {
+    "id": "REF-ACTINIC",
+    "title": "Dày sừng ánh sáng",
+    "source": "https://www.nhs.uk/conditions/actinic-keratoses/",
+    "version": "accessed 2026-12-22",
+    "overview": "Vùng da thô, bong vảy liên quan phơi nắng tích lũy.",
+    "observations": "Mảng ráp ở vùng phơi nắng, thay đổi màu hoặc kích thước.",
+    "review": "Mảng mới, chảy máu, lớn lên hoặc đau cần khám; không loại trừ ung thư từ ảnh."
+  }
+]

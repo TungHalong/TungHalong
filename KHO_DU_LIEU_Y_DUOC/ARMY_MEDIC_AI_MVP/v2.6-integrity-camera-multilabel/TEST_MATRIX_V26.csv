@@ -1,0 +1,24 @@
+﻿group,count,status,evidence,scope
+new,22,PASS,tests/results_v26_new.txt,Linux Python
+regression_v25,14,PASS,tests/results_v26_regression_v25.txt,Linux Python
+regression_v24,29,PASS,tests/results_v26_regression_v24.txt,Linux Python
+regression_v23,23,PASS,tests/results_v26_regression_v23.txt,Linux Python
+regression_v22,26,PASS,tests/results_v26_regression_v22.txt,Linux Python
+regression_v20,24,PASS,tests/results_v26_regression_v20.txt,Linux Python
+regression_app,29,PASS full retry,tests/results_v26_regression_app_retry.txt + tests/results_v26_legacy_http_retry.txt,Linux Python
+regression_advanced,32,PASS,tests/results_v26_regression_advanced.txt,Linux Python
+http_v15,32,PASS,tests/results_v26_http_v15.txt,Linux Python
+http_v20,3,PASS,tests/results_v26_http_v20.txt,Linux Python
+http_v24,3,PASS,tests/results_v26_http_v24.txt,Linux Python
+http_v25,3,PASS,tests/results_v26_http_v25.txt,Linux Python
+http,3,PASS,tests/results_v26_http.txt,Linux Python
+migration,1,PASS,tests/results_v26_migration.txt,Linux Python
+JS VM/mock/static,11,PASS,results_v26_js.txt + results_v26_ingredient_js.txt,technical only
+data reproduce,1,PASS,results_v26_repro.txt,technical only
+load synthetic 55158,1,PASS,results_v26_scale.json,technical only
+pack verification,1,PASS,results_v26_pack.txt,technical only
+payload Linux,1,PASS,results_v26_payload.txt,technical only
+camera quality synthetic,1200,MEASURED: 4 stress misses,quality_results_v26.json,technical only
+disease model own clinical validation,0,BLOCKED,No approved data/weights,technical only
+Mac physical / phone,0,NOT RUN,No device,technical only
+DMG notarized,0,NOT RUN,Mac native unavailable,technical only
