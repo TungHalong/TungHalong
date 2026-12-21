@@ -1,0 +1,21 @@
+test_app_isolation (test_evidence_v19.Evidence.test_app_isolation) ... ok
+test_blank_and_pagination (test_evidence_v19.Evidence.test_blank_and_pagination) ... ok
+test_compare (test_evidence_v19.Evidence.test_compare) ... ok
+test_compare_ids (test_evidence_v19.Evidence.test_compare_ids) ... ok
+test_exact_total (test_evidence_v19.Evidence.test_exact_total) ... ok
+test_field (test_evidence_v19.Evidence.test_field) ... ok
+test_increase (test_evidence_v19.Evidence.test_increase) ... ok
+test_input_validation (test_evidence_v19.Evidence.test_input_validation) ... ok
+test_integrity (test_evidence_v19.Evidence.test_integrity) ... ok
+test_literal (test_evidence_v19.Evidence.test_literal) ... ok
+test_literal_units_and_salts (test_evidence_v19.Evidence.test_literal_units_and_salts) ... ok
+test_military (test_evidence_v19.Evidence.test_military) ... ok
+test_permissions (test_evidence_v19.Evidence.test_permissions) ... ok
+test_reg_and_scope (test_evidence_v19.Evidence.test_reg_and_scope) ... ok
+test_sql_injection (test_evidence_v19.Evidence.test_sql_injection) ... ok
+test_trace (test_evidence_v19.Evidence.test_trace) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.949s
+
+OK

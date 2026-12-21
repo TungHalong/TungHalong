@@ -1,0 +1,350 @@
+test_atomic_failure (test_advanced.Advanced.test_atomic_failure) ... ok
+test_backup_restore (test_advanced.Advanced.test_backup_restore) ... ok
+test_cards (test_advanced.Advanced.test_cards) ... ok
+test_catalog_limit (test_advanced.Advanced.test_catalog_limit) ... ok
+test_catalog_page (test_advanced.Advanced.test_catalog_page) ... ok
+test_concurrent_same_key (test_advanced.Advanced.test_concurrent_same_key) ... ok
+test_conflict (test_advanced.Advanced.test_conflict) ... ok
+test_count_mismatch (test_advanced.Advanced.test_count_mismatch) ... ok
+test_cross_batch_duplicate (test_advanced.Advanced.test_cross_batch_duplicate) ... ok
+test_duplicate_same_batch (test_advanced.Advanced.test_duplicate_same_batch) ... ok
+test_expiry_exclusion (test_advanced.Advanced.test_expiry_exclusion) ... ok
+test_fefo_order (test_advanced.Advanced.test_fefo_order) ... ok
+test_fefo_partial (test_advanced.Advanced.test_fefo_partial) ... ok
+test_hold_new_adjust (test_advanced.Advanced.test_hold_new_adjust) ... ok
+test_hold_old_adjust (test_advanced.Advanced.test_hold_old_adjust) ... ok
+test_idempotent_adjust (test_advanced.Advanced.test_idempotent_adjust) ... ok
+test_key_conflict (test_advanced.Advanced.test_key_conflict) ... ok
+test_lot_hold (test_advanced.Advanced.test_lot_hold) ... ok
+test_no_approval (test_advanced.Advanced.test_no_approval) ... ok
+test_note_invalid_visit (test_advanced.Advanced.test_note_invalid_visit) ... ok
+test_observed (test_advanced.Advanced.test_observed) ... ok
+test_product_hold (test_advanced.Advanced.test_product_hold) ... ok
+test_reconcile (test_advanced.Advanced.test_reconcile) ... ok
+test_reconcile_corruption (test_advanced.Advanced.test_reconcile_corruption) ... ok
+test_replay (test_advanced.Advanced.test_replay) ... ok
+test_restart (test_advanced.Advanced.test_restart) ... ok
+test_review (test_advanced.Advanced.test_review) ... ok
+test_review_no_real_actor (test_advanced.Advanced.test_review_no_real_actor) ... ok
+test_stage (test_advanced.Advanced.test_stage) ... ok
+test_stock_underflow (test_advanced.Advanced.test_stock_underflow) ... ok
+test_unit_exclusion (test_advanced.Advanced.test_unit_exclusion) ... ok
+test_visit_notes (test_advanced.Advanced.test_visit_notes) ... ok
+test_adjust (test_app.Tests.test_adjust) ... ok
+test_all_modules (test_app.Tests.test_all_modules) ... ok
+test_backup (test_app.Tests.test_backup) ... ok
+test_bad_flags (test_app.Tests.test_bad_flags) ... ok
+test_compare_exact (test_app.Tests.test_compare_exact) ... ok
+test_compare_unknown (test_app.Tests.test_compare_unknown) ... ok
+test_csv_import (test_app.Tests.test_csv_import) ... ok
+test_csv_missing_columns (test_app.Tests.test_csv_missing_columns) ... ok
+test_duplicate (test_app.Tests.test_duplicate) ... ok
+test_duplicate_reg (test_app.Tests.test_duplicate_reg) ... ok
+test_http (test_app.Tests.test_http) ... ok
+test_import_atomic (test_app.Tests.test_import_atomic) ... ok
+test_import_pending (test_app.Tests.test_import_pending) ... ok
+test_lot (test_app.Tests.test_lot) ... ok
+test_negative_stock (test_app.Tests.test_negative_stock) ... ok
+test_no_real_code (test_app.Tests.test_no_real_code) ... ok
+test_no_safe_result (test_app.Tests.test_no_safe_result) ... ok
+test_patient (test_app.Tests.test_patient) ... ok
+test_referral (test_app.Tests.test_referral) ... ok
+test_request (test_app.Tests.test_request) ... ok
+test_retrieve (test_app.Tests.test_retrieve) ... ok
+test_seed (test_app.Tests.test_seed) ... ok
+test_source_observed (test_app.Tests.test_source_observed) ... ok
+test_statistics (test_app.Tests.test_statistics) ... ok
+test_unaccented (test_app.Tests.test_unaccented) ... ok
+test_unknown (test_app.Tests.test_unknown) ... ok
+test_urgent (test_app.Tests.test_urgent) ... ok
+test_vision_closed (test_app.Tests.test_vision_closed) ... ok
+test_visit (test_app.Tests.test_visit) ... ok
+test_browser (unittest.loader._FailedTest.test_browser) ... ERROR
+test_app_isolation (test_evidence_v19.Evidence.test_app_isolation) ... ok
+test_blank_and_pagination (test_evidence_v19.Evidence.test_blank_and_pagination) ... ok
+test_compare (test_evidence_v19.Evidence.test_compare) ... ok
+test_compare_ids (test_evidence_v19.Evidence.test_compare_ids) ... ok
+test_exact_total (test_evidence_v19.Evidence.test_exact_total) ... ok
+test_field (test_evidence_v19.Evidence.test_field) ... ok
+test_increase (test_evidence_v19.Evidence.test_increase) ... ok
+test_input_validation (test_evidence_v19.Evidence.test_input_validation) ... ok
+test_integrity (test_evidence_v19.Evidence.test_integrity) ... ok
+test_literal (test_evidence_v19.Evidence.test_literal) ... ok
+test_literal_units_and_salts (test_evidence_v19.Evidence.test_literal_units_and_salts) ... ok
+test_military (test_evidence_v19.Evidence.test_military) ... ok
+test_permissions (test_evidence_v19.Evidence.test_permissions) ... ok
+test_reg_and_scope (test_evidence_v19.Evidence.test_reg_and_scope) ... ok
+test_sql_injection (test_evidence_v19.Evidence.test_sql_injection) ... ok
+test_trace (test_evidence_v19.Evidence.test_trace) ... ok
+test_api_reconcile (test_http_v12.HTTP.test_api_reconcile) ... ok
+test_camera_disabled (test_http_v12.HTTP.test_camera_disabled) ... ok
+test_get_overview (test_http_v12.HTTP.test_get_overview) ... ok
+test_get_without_token (test_http_v12.HTTP.test_get_without_token) ... ok
+test_invalid_action (test_http_v12.HTTP.test_invalid_action) ... ok
+test_origin_reject (test_http_v12.HTTP.test_origin_reject) ... ok
+test_stage_bad_count (test_http_v12.HTTP.test_stage_bad_count) ... ok
+test_static_boundary (test_http_v12.HTTP.test_static_boundary) ... ok
+test_ui_assets (test_http_v12.HTTP.test_ui_assets) ... ok
+test_wrong_token (test_http_v12.HTTP.test_wrong_token) ... ok
+test_actor_ignores_client (test_http_v15.SecureHTTP.test_actor_ignores_client) ... ok
+test_admin_metadata_not_secrets (test_http_v15.SecureHTTP.test_admin_metadata_not_secrets) ... ok
+test_audit_records_denied (test_http_v15.SecureHTTP.test_audit_records_denied) ... ok
+test_cross_origin (test_http_v15.SecureHTTP.test_cross_origin) ... ok
+test_local_assets (test_http_v15.SecureHTTP.test_local_assets) ... ok
+test_logout (test_http_v15.SecureHTTP.test_logout) ... ok
+test_market_all_roles (test_http_v15.SecureHTTP.test_market_all_roles) ... ok
+test_market_invalid (test_http_v15.SecureHTTP.test_market_invalid) ... ok
+test_market_no_auth (test_http_v15.SecureHTTP.test_market_no_auth) ... ok
+test_market_reg_filter (test_http_v15.SecureHTTP.test_market_reg_filter) ... ok
+test_market_source_not_static (test_http_v15.SecureHTTP.test_market_source_not_static) ... ok
+test_market_write_denied (test_http_v15.SecureHTTP.test_market_write_denied) ... ok
+test_medic_admin_denied (test_http_v15.SecureHTTP.test_medic_admin_denied) ... ok
+test_medic_write_drug_denied (test_http_v15.SecureHTTP.test_medic_write_drug_denied) ... ok
+test_military_all_roles (test_http_v15.SecureHTTP.test_military_all_roles) ... ok
+test_military_invalid_input (test_http_v15.SecureHTTP.test_military_invalid_input) ... ok
+test_military_no_auth (test_http_v15.SecureHTTP.test_military_no_auth) ... ok
+test_military_read_filter (test_http_v15.SecureHTTP.test_military_read_filter) ... ok
+test_military_write_denied (test_http_v15.SecureHTTP.test_military_write_denied) ... ok
+test_national_denials (test_http_v15.SecureHTTP.test_national_denials) ... ok
+test_national_no_auth (test_http_v15.SecureHTTP.test_national_no_auth) ... ok
+test_national_no_static (test_http_v15.SecureHTTP.test_national_no_static) ... ok
+test_national_page (test_http_v15.SecureHTTP.test_national_page) ... ok
+test_national_roles (test_http_v15.SecureHTTP.test_national_roles) ... ok
+test_no_auth (test_http_v15.SecureHTTP.test_no_auth) ... ok
+test_no_free_token (test_http_v15.SecureHTTP.test_no_free_token) ... ok
+test_pharmacy_clinical_denied (test_http_v15.SecureHTTP.test_pharmacy_clinical_denied) ... ok
+test_pharmacy_read_clinical_denied (test_http_v15.SecureHTTP.test_pharmacy_read_clinical_denied) ... ok
+test_review_read_allowed (test_http_v15.SecureHTTP.test_review_read_allowed) ... ok
+test_reviewer_cannot_create_user (test_http_v15.SecureHTTP.test_reviewer_cannot_create_user) ... ok
+test_second_setup_denied (test_http_v15.SecureHTTP.test_second_setup_denied) ... ok
+test_wrong_token (test_http_v15.SecureHTTP.test_wrong_token) ... ok
+test_linux_rejection (test_mac_packaging.MacPackaging.test_linux_rejection) ... ok
+test_structure (test_mac_packaging.MacPackaging.test_structure) ... ok
+test_2025_deadline_historical (test_market_v17.MarketTests.test_2025_deadline_historical) ... ok
+test_accent_insensitive (test_market_v17.MarketTests.test_accent_insensitive) ... ok
+test_all_individual_rows (test_market_v17.MarketTests.test_all_individual_rows) ... ok
+test_all_roles_read_only (test_market_v17.MarketTests.test_all_roles_read_only) ... ok
+test_appendices (test_market_v17.MarketTests.test_appendices) ... ok
+test_company_observations (test_market_v17.MarketTests.test_company_observations) ... ok
+test_coverage (test_market_v17.MarketTests.test_coverage) ... ok
+test_end_page (test_market_v17.MarketTests.test_end_page) ... ok
+test_exact_registration (test_market_v17.MarketTests.test_exact_registration) ... ok
+test_export (test_market_v17.MarketTests.test_export) ... ok
+test_hapacol_mismatch (test_market_v17.MarketTests.test_hapacol_mismatch) ... ok
+test_idempotent_seed (test_market_v17.MarketTests.test_idempotent_seed) ... ok
+test_manufacturer_not_registrant (test_market_v17.MarketTests.test_manufacturer_not_registrant) ... ok
+test_no_auto_company_insert (test_market_v17.MarketTests.test_no_auto_company_insert) ... ok
+test_no_current_or_supply (test_market_v17.MarketTests.test_no_current_or_supply) ... ok
+test_no_inventory_change (test_market_v17.MarketTests.test_no_inventory_change) ... ok
+test_no_overwrite (test_market_v17.MarketTests.test_no_overwrite) ... ok
+test_not_infer_by_name (test_market_v17.MarketTests.test_not_infer_by_name) ... ok
+test_old_registration (test_market_v17.MarketTests.test_old_registration) ... ok
+test_page_disjoint (test_market_v17.MarketTests.test_page_disjoint) ... ok
+test_ph05_integration (test_market_v17.MarketTests.test_ph05_integration) ... ok
+test_ph21_unchanged (test_market_v17.MarketTests.test_ph21_unchanged) ... ok
+test_reject_bad_source (test_market_v17.MarketTests.test_reject_bad_source) ... ok
+test_reject_company_host (test_market_v17.MarketTests.test_reject_company_host) ... ok
+test_reject_duplicate_batch (test_market_v17.MarketTests.test_reject_duplicate_batch) ... ok
+test_reject_fake_validity (test_market_v17.MarketTests.test_reject_fake_validity) ... ok
+test_reject_inputs (test_market_v17.MarketTests.test_reject_inputs) ... ok
+test_same_brand_different_form (test_market_v17.MarketTests.test_same_brand_different_form) ... ok
+test_source_keys_unique (test_market_v17.MarketTests.test_source_keys_unique) ... ok
+test_sql_injection_literal (test_market_v17.MarketTests.test_sql_injection_literal) ... ok
+test_tamper_detected (test_market_v17.MarketTests.test_tamper_detected) ... ok
+test_unknown_post_field (test_market_v17.MarketTests.test_unknown_post_field) ... ok
+test_withdrawal (test_market_v17.MarketTests.test_withdrawal) ... ok
+test_withdrawal_alias (test_market_v17.MarketTests.test_withdrawal_alias) ... ok
+test_accent_insensitive (test_military_v16.MilitaryTests.test_accent_insensitive) ... ok
+test_collision_flag (test_military_v16.MilitaryTests.test_collision_flag) ... ok
+test_counts (test_military_v16.MilitaryTests.test_counts) ... ok
+test_csv_matches_json (test_military_v16.MilitaryTests.test_csv_matches_json) ... ok
+test_db_tamper_detection (test_military_v16.MilitaryTests.test_db_tamper_detection) ... ok
+test_distinct_registrant (test_military_v16.MilitaryTests.test_distinct_registrant) ... ok
+test_duplicate_evidence_id (test_military_v16.MilitaryTests.test_duplicate_evidence_id) ... ok
+test_filter_bad_input (test_military_v16.MilitaryTests.test_filter_bad_input) ... ok
+test_invalid_registration (test_military_v16.MilitaryTests.test_invalid_registration) ... ok
+test_invalid_renewal (test_military_v16.MilitaryTests.test_invalid_renewal) ... ok
+test_manufacturer_counts (test_military_v16.MilitaryTests.test_manufacturer_counts) ... ok
+test_modified_evidence_not_overwritten (test_military_v16.MilitaryTests.test_modified_evidence_not_overwritten) ... ok
+test_multi_active_search (test_military_v16.MilitaryTests.test_multi_active_search) ... ok
+test_new_to_old_search (test_military_v16.MilitaryTests.test_new_to_old_search) ... ok
+test_no_inventory_change (test_military_v16.MilitaryTests.test_no_inventory_change) ... ok
+test_no_unknown_substitution (test_military_v16.MilitaryTests.test_no_unknown_substitution) ... ok
+test_old_new_registration (test_military_v16.MilitaryTests.test_old_new_registration) ... ok
+test_org_filter (test_military_v16.MilitaryTests.test_org_filter) ... ok
+test_paging (test_military_v16.MilitaryTests.test_paging) ... ok
+test_ph05_integrated (test_military_v16.MilitaryTests.test_ph05_integrated) ... ok
+test_reject_claim (test_military_v16.MilitaryTests.test_reject_claim) ... ok
+test_roles_read_only (test_military_v16.MilitaryTests.test_roles_read_only) ... ok
+test_seed_idempotent (test_military_v16.MilitaryTests.test_seed_idempotent) ... ok
+test_source_required_and_safe (test_military_v16.MilitaryTests.test_source_required_and_safe) ... ok
+test_standalone_sqlite (test_military_v16.MilitaryTests.test_standalone_sqlite) ... ok
+test_supply_never_inferred (test_military_v16.MilitaryTests.test_supply_never_inferred) ... ok
+test_unknown_manufacturer_denied (test_military_v16.MilitaryTests.test_unknown_manufacturer_denied) ... ok
+test_clean (test_model_gate_v15.GateTests.test_clean) ... ok
+test_empty (test_model_gate_v15.GateTests.test_empty) ... ok
+test_extra_field (test_model_gate_v15.GateTests.test_extra_field) ... ok
+test_gate_never_enabled (test_model_gate_v15.GateTests.test_gate_never_enabled) ... ok
+test_image_leak (test_model_gate_v15.GateTests.test_image_leak) ... ok
+test_invalid_hash (test_model_gate_v15.GateTests.test_invalid_hash) ... ok
+test_label_conflict (test_model_gate_v15.GateTests.test_label_conflict) ... ok
+test_missing_class (test_model_gate_v15.GateTests.test_missing_class) ... ok
+test_subject_leak (test_model_gate_v15.GateTests.test_subject_leak) ... ok
+test_app_isolation (test_national_v18.NationalData.test_app_isolation) ... ok
+test_collision_trace (test_national_v18.NationalData.test_collision_trace) ... ok
+test_counts (test_national_v18.NationalData.test_counts) ... ok
+test_coverage (test_national_v18.NationalData.test_coverage) ... ok
+test_csv_sqlite (test_national_v18.NationalData.test_csv_sqlite) ... ok
+test_errors (test_national_v18.NationalData.test_errors) ... ok
+test_exact_old_reg (test_national_v18.NationalData.test_exact_old_reg) ... ok
+test_idempotence (test_national_v18.NationalData.test_idempotence) ... ok
+test_injection (test_national_v18.NationalData.test_injection) ... ok
+test_military_filter (test_national_v18.NationalData.test_military_filter) ... ok
+test_no_previous_inferred (test_national_v18.NationalData.test_no_previous_inferred) ... ok
+test_paging (test_national_v18.NationalData.test_paging) ... ok
+test_paracetamol (test_national_v18.NationalData.test_paracetamol) ... ok
+test_reject_bad_source (test_national_v18.NationalData.test_reject_bad_source) ... ok
+test_reject_bad_stt (test_national_v18.NationalData.test_reject_bad_stt) ... ok
+test_reject_changed_record (test_national_v18.NationalData.test_reject_changed_record) ... ok
+test_roles (test_national_v18.NationalData.test_roles) ... ok
+test_scope (test_national_v18.NationalData.test_scope) ... ok
+test_vietnamese_fold (test_national_v18.NationalData.test_vietnamese_fold) ... ok
+test_withdrawal (test_national_v18.NationalData.test_withdrawal) ... ok
+test_bad_pixels (test_v13.V13.test_bad_pixels) ... ok
+test_bad_source (test_v13.V13.test_bad_source) ... ok
+test_bright (test_v13.V13.test_bright) ... ok
+test_cards (test_v13.V13.test_cards) ... ok
+test_csv (test_v13.V13.test_csv) ... ok
+test_csv_bad_header (test_v13.V13.test_csv_bad_header) ... ok
+test_dark (test_v13.V13.test_dark) ... ok
+test_dav_search (test_v13.V13.test_dav_search) ... ok
+test_detail (test_v13.V13.test_detail) ... ok
+test_event (test_v13.V13.test_event) ... ok
+test_idempotent (test_v13.V13.test_idempotent) ... ok
+test_invalid_event (test_v13.V13.test_invalid_event) ... ok
+test_lock (test_v13.V13.test_lock) ... ok
+test_manifest (test_v13.V13.test_manifest) ... ok
+test_missing_reg_held (test_v13.V13.test_missing_reg_held) ... ok
+test_no_synthetic_in_search (test_v13.V13.test_no_synthetic_in_search) ... ok
+test_reconciliation (test_v13.V13.test_reconciliation) ... ok
+test_rollback (test_v13.V13.test_rollback) ... ok
+test_scale_55158 (test_v13.V13.test_scale_55158) ... ok
+test_seed (test_v13.V13.test_seed) ... ok
+test_synthetic_tensor (test_v13.V13.test_synthetic_tensor) ... ok
+test_wrong_offset (test_v13.V13.test_wrong_offset) ... ok
+test_xlsx (test_v13.V13.test_xlsx) ... ok
+test_biology_cards (test_v14.V14.test_biology_cards) ... ok
+test_clinical_lock (test_v14.V14.test_clinical_lock) ... ok
+test_compare_scope_guard (test_v14.V14.test_compare_scope_guard) ... ok
+test_compare_synthetic_guard (test_v14.V14.test_compare_synthetic_guard) ... ok
+test_comparison (test_v14.V14.test_comparison) ... ok
+test_empty_rows (test_v14.V14.test_empty_rows) ... ok
+test_formula_csv (test_v14.V14.test_formula_csv) ... ok
+test_full_csv_scale (test_v14.V14.test_full_csv_scale) ... ok
+test_idempotence (test_v14.V14.test_idempotence) ... ok
+test_manifest_hash (test_v14.V14.test_manifest_hash) ... ok
+test_mapping_hash (test_v14.V14.test_mapping_hash) ... ok
+test_model_invalid (test_v14.V14.test_model_invalid) ... ok
+test_model_no_disease (test_v14.V14.test_model_no_disease) ... ok
+test_model_ood (test_v14.V14.test_model_ood) ... ok
+test_model_perf (test_v14.V14.test_model_perf) ... ok
+test_observed_new (test_v14.V14.test_observed_new) ... ok
+test_rollback (test_v14.V14.test_rollback) ... ok
+test_scope_hash (test_v14.V14.test_scope_hash) ... ok
+test_source_scope (test_v14.V14.test_source_scope) ... ok
+test_wrong_header (test_v14.V14.test_wrong_header) ... ok
+test_xlsx_formula (test_v14.V14.test_xlsx_formula) ... ok
+test_xlsx_numeric_reg (test_v14.V14.test_xlsx_numeric_reg) ... ok
+test_xlsx_text_reg (test_v14.V14.test_xlsx_text_reg) ... ok
+test_absolute_expiry (test_v15.V15.test_absolute_expiry) ... ok
+test_all_modules (test_v15.V15.test_all_modules) ... ok
+test_allergy_medication_distinct (test_v15.V15.test_allergy_medication_distinct) ... ok
+test_bootstrap (test_v15.V15.test_bootstrap) ... ok
+test_cards (test_v15.V15.test_cards) ... ok
+test_combination_order (test_v15.V15.test_combination_order) ... ok
+test_exact_data_match (test_v15.V15.test_exact_data_match) ... ok
+test_handover_workflow (test_v15.V15.test_handover_workflow) ... ok
+test_immutable_version (test_v15.V15.test_immutable_version) ... ok
+test_independent_drug_review (test_v15.V15.test_independent_drug_review) ... ok
+test_input_unit_unknown (test_v15.V15.test_input_unit_unknown) ... ok
+test_insufficient_chemical (test_v15.V15.test_insufficient_chemical) ... ok
+test_last_admin (test_v15.V15.test_last_admin) ... ok
+test_lifecycle_hold (test_v15.V15.test_lifecycle_hold) ... ok
+test_login_failure_and_log (test_v15.V15.test_login_failure_and_log) ... ok
+test_measurement_invalid (test_v15.V15.test_measurement_invalid) ... ok
+test_measurement_wrong_unit (test_v15.V15.test_measurement_wrong_unit) ... ok
+test_no_same_reg_match (test_v15.V15.test_no_same_reg_match) ... ok
+test_observation_missing_and_tz (test_v15.V15.test_observation_missing_and_tz) ... ok
+test_password_length (test_v15.V15.test_password_length) ... ok
+test_profile_idempotent (test_v15.V15.test_profile_idempotent) ... ok
+test_roles (test_v15.V15.test_roles) ... ok
+test_salt_form_release_not_match (test_v15.V15.test_salt_form_release_not_match) ... ok
+test_sessions (test_v15.V15.test_sessions) ... ok
+test_setup_wrong (test_v15.V15.test_setup_wrong) ... ok
+test_snapshot_does_not_change (test_v15.V15.test_snapshot_does_not_change) ... ok
+test_user_disable_session (test_v15.V15.test_user_disable_session) ... ok
+test_vault_refuse_overwrite (test_v15.V15.test_vault_refuse_overwrite) ... ok
+test_vault_roundtrip (test_v15.V15.test_vault_roundtrip) ... ok
+test_vault_wrong_pw_and_tamper (test_v15.V15.test_vault_wrong_pw_and_tamper) ... ok
+
+======================================================================
+ERROR: test_browser (unittest.loader._FailedTest.test_browser)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_browser
+Traceback (most recent call last):
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/workspace/scratch/fd8f59e5c0a8/V1_9/tests/test_browser.py", line 13, in <module>
+    browser=p.chromium.launch(headless=True,executable_path='/usr/bin/chromium',args=['--no-sandbox'])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/sync_api/_generated.py", line 16702, in launch
+    self._sync(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_browser_type.py", line 97, in launch
+    await self._channel.send(
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 76, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/playwright/_impl/_connection.py", line 632, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TargetClosedError: BrowserType.launch: Target page, context or browser has been closed
+Browser logs:
+
+<launching> /usr/bin/chromium --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-MkAD0a --remote-debugging-pipe --no-startup-window
+<launched> pid=20
+[pid=20][err] /usr/bin/chromium: 9: [: 5225701376: unexpected operator
+[pid=20][err] /usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found
+Call log:
+  - <launching> /usr/bin/chromium --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,BlockOriginHeaderModificationOnRedirect,Translate,AutoDeElevate,OptimizationHints,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-MkAD0a --remote-debugging-pipe --no-startup-window
+  - <launched> pid=20
+  - [pid=20][err] /usr/bin/chromium: 9: [: 5225701376: unexpected operator
+  - [pid=20][err] /usr/bin/chromium: 153: exec: /usr/lib/chromium/chromium: not found
+  - [pid=20] <gracefully close start>
+  - [pid=20] <kill>
+  - [pid=20] <will force kill>
+  - [pid=20] exception while trying to kill process: Error: kill ESRCH
+  - [pid=20] <process did exit: exitCode=127, signal=null>
+  - [pid=20] starting temporary directories cleanup
+  - [pid=20] finished temporary directories cleanup
+  - [pid=20] <gracefully close end>
+
+
+
+----------------------------------------------------------------------
+Ran 288 tests in 396.815s
+
+FAILED (errors=1)
+{
+  "synthetic_rows": 55000,
+  "batches": 110,
+  "source_observed_rows": 13,
+  "ingest_seconds": 2.375,
+  "search_seconds": 0.478,
+  "sqlite_bytes": 75145216,
+  "integrity": "ok"
+}

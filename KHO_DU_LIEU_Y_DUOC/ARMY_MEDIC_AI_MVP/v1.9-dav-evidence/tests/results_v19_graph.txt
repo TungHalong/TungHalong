@@ -1,0 +1,8 @@
+test_branch (__main__.Trace.test_branch) ... ok
+test_collision_and_tamper (__main__.Trace.test_collision_and_tamper) ... ok
+test_cycle (__main__.Trace.test_cycle) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.174s
+
+OK
