@@ -1,0 +1,1 @@
+V1.5 engineering source/research subset. No patient data, runtime DB, third-party SDK, licensed/uncertain catalog seed or raw DAV records uploaded. The Library ZIP contains the privately inherited runtime assets; GitHub alone is not a standalone distribution. Tests executed on full local synthetic demo, not on GitHub. No clinical deployment.

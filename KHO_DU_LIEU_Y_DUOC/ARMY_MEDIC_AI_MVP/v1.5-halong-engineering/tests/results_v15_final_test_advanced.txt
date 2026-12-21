@@ -1,0 +1,37 @@
+test_atomic_failure (test_advanced.Advanced.test_atomic_failure) ... ok
+test_backup_restore (test_advanced.Advanced.test_backup_restore) ... ok
+test_cards (test_advanced.Advanced.test_cards) ... ok
+test_catalog_limit (test_advanced.Advanced.test_catalog_limit) ... ok
+test_catalog_page (test_advanced.Advanced.test_catalog_page) ... ok
+test_concurrent_same_key (test_advanced.Advanced.test_concurrent_same_key) ... ok
+test_conflict (test_advanced.Advanced.test_conflict) ... ok
+test_count_mismatch (test_advanced.Advanced.test_count_mismatch) ... ok
+test_cross_batch_duplicate (test_advanced.Advanced.test_cross_batch_duplicate) ... ok
+test_duplicate_same_batch (test_advanced.Advanced.test_duplicate_same_batch) ... ok
+test_expiry_exclusion (test_advanced.Advanced.test_expiry_exclusion) ... ok
+test_fefo_order (test_advanced.Advanced.test_fefo_order) ... ok
+test_fefo_partial (test_advanced.Advanced.test_fefo_partial) ... ok
+test_hold_new_adjust (test_advanced.Advanced.test_hold_new_adjust) ... ok
+test_hold_old_adjust (test_advanced.Advanced.test_hold_old_adjust) ... ok
+test_idempotent_adjust (test_advanced.Advanced.test_idempotent_adjust) ... ok
+test_key_conflict (test_advanced.Advanced.test_key_conflict) ... ok
+test_lot_hold (test_advanced.Advanced.test_lot_hold) ... ok
+test_no_approval (test_advanced.Advanced.test_no_approval) ... ok
+test_note_invalid_visit (test_advanced.Advanced.test_note_invalid_visit) ... ok
+test_observed (test_advanced.Advanced.test_observed) ... ok
+test_product_hold (test_advanced.Advanced.test_product_hold) ... ok
+test_reconcile (test_advanced.Advanced.test_reconcile) ... ok
+test_reconcile_corruption (test_advanced.Advanced.test_reconcile_corruption) ... ok
+test_replay (test_advanced.Advanced.test_replay) ... ok
+test_restart (test_advanced.Advanced.test_restart) ... ok
+test_review (test_advanced.Advanced.test_review) ... ok
+test_review_no_real_actor (test_advanced.Advanced.test_review_no_real_actor) ... ok
+test_stage (test_advanced.Advanced.test_stage) ... ok
+test_stock_underflow (test_advanced.Advanced.test_stock_underflow) ... ok
+test_unit_exclusion (test_advanced.Advanced.test_unit_exclusion) ... ok
+test_visit_notes (test_advanced.Advanced.test_visit_notes) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.321s
+
+OK
