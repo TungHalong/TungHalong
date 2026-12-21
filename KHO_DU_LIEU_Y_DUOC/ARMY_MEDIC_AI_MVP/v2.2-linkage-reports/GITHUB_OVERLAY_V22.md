@@ -1,0 +1,2 @@
+# Overlay V2.2
+Branch feature/army-medic-halong-clinical-catalog-20261221; independent directory v2.2-linkage-reports. Changes apply to V2.1 source; the complete Engineering ZIP contains inherited source, data and tests. Do not apply to old installations in place. No SQLite working data, real patients, credentials, runtime binaries or patient images committed. Samples are synthetic only; not committed. 
