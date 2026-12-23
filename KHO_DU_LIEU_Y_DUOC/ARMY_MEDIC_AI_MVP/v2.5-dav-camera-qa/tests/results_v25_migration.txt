@@ -1,0 +1,6 @@
+test_legacy_copy (__main__.Migration.test_legacy_copy) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 14.281s
+
+OK

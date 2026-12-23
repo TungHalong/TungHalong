@@ -1,0 +1,4 @@
+too_dark PASS
+too_bright PASS
+low_detail PASS
+invalid pixel and disease label guards PASS

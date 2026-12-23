@@ -1,0 +1,2 @@
+# GitHub V2.6 overlay
+Thư mục này là overlay của V2.5, không phải toàn bộ mã nguồn độc lập. Kế thừa bản gốc V2.5 trên nhánh riêng, áp dụng các file trong overlay theo đúng đường dẫn tương đối. Bản phát hành mã nguồn ZIP độc lập gồm các file kế thừa lẫn mới. Không đưa DB hồ sơ, backup, ảnh, khóa, mật khẩu hay trọng số lâm sàng lên GitHub. Dữ liệu JSON chỉ chứng cứ thuốc công khai và thẻ tham khảo/camera synthetic. 

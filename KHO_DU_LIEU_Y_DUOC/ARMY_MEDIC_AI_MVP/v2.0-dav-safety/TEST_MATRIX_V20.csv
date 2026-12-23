@@ -1,0 +1,16 @@
+id,scope,result,count,evidence
+01,regression A,PASS,71,tests/results_v20_regression_A.txt
+02,regression B,PASS,138,tests/results_v20_regression_B.txt
+03,regression C,PASS,46,tests/results_v20_regression_C.txt
+04,regression D,PASS,32,tests/results_v20_regression_D.txt
+05,new unit and structured flags,PASS,24,tests/results_v20_new.txt
+06,new HTTP role and read-only,PASS,3,tests/results_v20_http.txt
+07,legacy HTTP,V2.0_PASS,2,tests/results_v20_http_legacy.txt
+08,JavaScript VM checks,PASS,17,tests/results_v20_js.txt
+09,extraction repeat byte comparison,PASS,,tests/results_v20_repro.txt
+10,SQLite public data export,PASS,,tests/results_v20_export.txt
+11,synth load 55000 rows,PASS,,tests/results_v20_regression_C.txt
+12,Mac bundle structure Linux runtime,PASS,,tests/results_v20_bundle.txt
+13,Chromium render and interaction,BLOCKED,,tests/results_v20_browser.txt
+14,physical Mac M1,NOT_RUN,,BUILD_EVIDENCE_V20.md
+15,clinical review and AI model validation,NOT_RUN,,BUILD_EVIDENCE_V20.md

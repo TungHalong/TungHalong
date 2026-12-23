@@ -1,0 +1,104 @@
+{
+  "training": 900,
+  "test": {
+    "n": 450,
+    "matrix": {
+      "dark": {
+        "dark": 90,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 0,
+        "texture_sample": 0,
+        "abstain": 0
+      },
+      "bright": {
+        "dark": 0,
+        "bright": 90,
+        "blurred": 0,
+        "local_clipping": 0,
+        "texture_sample": 0,
+        "abstain": 0
+      },
+      "blurred": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 90,
+        "local_clipping": 0,
+        "texture_sample": 0,
+        "abstain": 0
+      },
+      "local_clipping": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 90,
+        "texture_sample": 0,
+        "abstain": 0
+      },
+      "texture_sample": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 0,
+        "texture_sample": 90,
+        "abstain": 0
+      }
+    },
+    "correct": 450,
+    "abstain": 0
+  },
+  "mixed_defects_stress": {
+    "n": 150,
+    "matrix": {
+      "dark": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 0,
+        "texture_sample": 15,
+        "abstain": 15
+      },
+      "bright": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 0,
+        "texture_sample": 16,
+        "abstain": 14
+      },
+      "blurred": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 30,
+        "texture_sample": 0,
+        "abstain": 0
+      },
+      "local_clipping": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 23,
+        "texture_sample": 0,
+        "abstain": 7
+      },
+      "texture_sample": {
+        "dark": 0,
+        "bright": 0,
+        "blurred": 0,
+        "local_clipping": 26,
+        "texture_sample": 0,
+        "abstain": 4
+      }
+    },
+    "correct": 23,
+    "abstain": 40
+  },
+  "seeds": [
+    25001,
+    25002,
+    25003
+  ],
+  "clinical_validation": false,
+  "warning": "Synthetic categories; not representative of skin, cameras or patients. Mixed stress labels describe primary synthetic transformation only."
+}

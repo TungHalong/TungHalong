@@ -1,0 +1,39 @@
+test_2025_deadline_historical (__main__.MarketTests.test_2025_deadline_historical) ... ok
+test_accent_insensitive (__main__.MarketTests.test_accent_insensitive) ... ok
+test_all_individual_rows (__main__.MarketTests.test_all_individual_rows) ... ok
+test_all_roles_read_only (__main__.MarketTests.test_all_roles_read_only) ... ok
+test_appendices (__main__.MarketTests.test_appendices) ... ok
+test_company_observations (__main__.MarketTests.test_company_observations) ... ok
+test_coverage (__main__.MarketTests.test_coverage) ... ok
+test_end_page (__main__.MarketTests.test_end_page) ... ok
+test_exact_registration (__main__.MarketTests.test_exact_registration) ... ok
+test_export (__main__.MarketTests.test_export) ... ok
+test_hapacol_mismatch (__main__.MarketTests.test_hapacol_mismatch) ... ok
+test_idempotent_seed (__main__.MarketTests.test_idempotent_seed) ... ok
+test_manufacturer_not_registrant (__main__.MarketTests.test_manufacturer_not_registrant) ... ok
+test_no_auto_company_insert (__main__.MarketTests.test_no_auto_company_insert) ... ok
+test_no_current_or_supply (__main__.MarketTests.test_no_current_or_supply) ... ok
+test_no_inventory_change (__main__.MarketTests.test_no_inventory_change) ... ok
+test_no_overwrite (__main__.MarketTests.test_no_overwrite) ... ok
+test_not_infer_by_name (__main__.MarketTests.test_not_infer_by_name) ... ok
+test_old_registration (__main__.MarketTests.test_old_registration) ... ok
+test_page_disjoint (__main__.MarketTests.test_page_disjoint) ... ok
+test_ph05_integration (__main__.MarketTests.test_ph05_integration) ... ok
+test_ph21_unchanged (__main__.MarketTests.test_ph21_unchanged) ... ok
+test_reject_bad_source (__main__.MarketTests.test_reject_bad_source) ... ok
+test_reject_company_host (__main__.MarketTests.test_reject_company_host) ... ok
+test_reject_duplicate_batch (__main__.MarketTests.test_reject_duplicate_batch) ... ok
+test_reject_fake_validity (__main__.MarketTests.test_reject_fake_validity) ... ok
+test_reject_inputs (__main__.MarketTests.test_reject_inputs) ... ok
+test_same_brand_different_form (__main__.MarketTests.test_same_brand_different_form) ... ok
+test_source_keys_unique (__main__.MarketTests.test_source_keys_unique) ... ok
+test_sql_injection_literal (__main__.MarketTests.test_sql_injection_literal) ... ok
+test_tamper_detected (__main__.MarketTests.test_tamper_detected) ... ok
+test_unknown_post_field (__main__.MarketTests.test_unknown_post_field) ... ok
+test_withdrawal (__main__.MarketTests.test_withdrawal) ... ok
+test_withdrawal_alias (__main__.MarketTests.test_withdrawal_alias) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 1.142s
+
+OK

@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const source=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');const ctx=vm.createContext({URL,crypto:require('node:crypto').webcrypto});
+vm.runInContext(source.slice(0,source.indexOf("async function render(id,q=''){")),ctx);
+const run=s=>vm.runInContext(s,ctx);
+assert.equal(run('modules.length'),39);assert.equal(run("modules.slice(29,32).map(x=>x[0]).join(',')"),'PH30,PH31,PH32');
+ctx.j={types:[{kind:'VISITS',title:'<img onerror=x>'}],books:[],notice:'<script>'};let h=run('books23(j)');assert.ok(h.includes('&lt;script&gt;')&&!h.includes('<script>'));assert.ok(h.includes('bcreate')&&h.includes('bdocx'));
+ctx.j={closes:[],notice:'DEMO'};assert.ok(run('period23(j)').includes('pclose'));
+ctx.j={desktop_controls:false,backups:[],notice:'DEMO'};assert.ok(!run('backup23(j)').includes('barestore'));
+ctx.j.desktop_controls=true;assert.ok(run('backup23(j)').includes('barestore'));
+assert.equal(run("(()=>{let f=stable23();return f({a:1}).op_key===f({a:1}).op_key})()"),true);
+assert.ok(source.includes("book_export_v23")&&source.includes("period_close_v23")&&source.includes("backup_restore_copy_v23"));
+console.log('PASS 39 modules, PH30-32 controls, HTML escaping, backup desktop gating and replay key (VM/static; not physical browser)');

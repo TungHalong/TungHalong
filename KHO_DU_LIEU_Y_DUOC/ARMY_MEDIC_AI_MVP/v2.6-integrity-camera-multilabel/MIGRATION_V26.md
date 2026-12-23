@@ -1,0 +1,2 @@
+# Nâng cấp V2.5 -> V2.6
+Bản cũ còn nguyên. Chỉ DEMO: đóng cả ứng dụng, sao lưu riêng database cũ, dùng migrate_v26.py theo --help với nguồn/đích khác nhau; không ghi đè hoặc sửa nguồn. Dùng mới mặc định profile V2.6. Không copy dữ liệu thật, không gửi bản backup lên GitHub. Nếu lỗi, giữ nguồn và xóa/chuyển bản đích thất bại theo hướng dẫn quản trị. Kiểm counts, integrity_check, foreign_key_check, băm nguồn trước/sau và mở bản mới. Xem tests/migration_v26.py và results_v26_migration.txt. Không tự migrate hệ thống đang hoạt động hay đích đã tồn tại.

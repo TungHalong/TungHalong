@@ -1,0 +1,34 @@
+test_01_roles (test_v24.V24.test_01_roles) ... ok
+test_02_create_idempotency (test_v24.V24.test_02_create_idempotency) ... ok
+test_03_single_assignment (test_v24.V24.test_03_single_assignment) ... ok
+test_04_wrong_patient (test_v24.V24.test_04_wrong_patient) ... ok
+test_05_attach_timeline (test_v24.V24.test_05_attach_timeline) ... ok
+test_06_followup_past (test_v24.V24.test_06_followup_past) ... ok
+test_07_followup_same_day (test_v24.V24.test_07_followup_same_day) ... ok
+test_08_followup_old_visit (test_v24.V24.test_08_followup_old_visit) ... ok
+test_09_followup_cross_episode (test_v24.V24.test_09_followup_cross_episode) ... ok
+test_10_close_pending (test_v24.V24.test_10_close_pending) ... ok
+test_11_reuse_followup_visit (test_v24.V24.test_11_reuse_followup_visit) ... ok
+test_12_append_only (test_v24.V24.test_12_append_only) ... ok
+test_13_no_review_write (test_v24.V24.test_13_no_review_write) ... ok
+test_14_referral_history (test_v24.V24.test_14_referral_history) ... ok
+test_15_migration_baseline (test_v24.V24.test_15_migration_baseline) ... ok
+test_16_detect_ref_drift (test_v24.V24.test_16_detect_ref_drift) ... ok
+test_17_source_exact (test_v24.V24.test_17_source_exact) ... ok
+test_18_expiry (test_v24.V24.test_18_expiry) ... ok
+test_19_guard_legacy (test_v24.V24.test_19_guard_legacy) ... ok
+test_20_linked_guard (test_v24.V24.test_20_linked_guard) ... ok
+test_21_counts_no_adjust (test_v24.V24.test_21_counts_no_adjust) ... ok
+test_22_count_same_actor (test_v24.V24.test_22_count_same_actor) ... ok
+test_23_count_drift_even_same_qty (test_v24.V24.test_23_count_drift_even_same_qty) ... ok
+test_24_count_invalid_duplicate (test_v24.V24.test_24_count_invalid_duplicate) ... ok
+test_25_count_replay (test_v24.V24.test_25_count_replay) ... ok
+test_26_page_bounds (test_v24.V24.test_26_page_bounds) ... ok
+test_27_reports (test_v24.V24.test_27_reports) ... ok
+test_28_backup (test_v24.V24.test_28_backup) ... ok
+test_29_race (test_v24.V24.test_29_race) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 5.772s
+
+OK

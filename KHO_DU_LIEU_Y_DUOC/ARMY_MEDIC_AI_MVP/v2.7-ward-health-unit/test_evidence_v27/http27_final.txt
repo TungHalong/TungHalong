@@ -1,0 +1,9 @@
+test_ward_auth (__main__.HTTP27.test_ward_auth) ... ok
+test_brand_update (__main__.HTTP27.test_brand_update) ... ok
+test_role_task (__main__.HTTP27.test_role_task) ... ok
+test_session_version (__main__.HTTP27.test_session_version) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 8.997s
+
+OK

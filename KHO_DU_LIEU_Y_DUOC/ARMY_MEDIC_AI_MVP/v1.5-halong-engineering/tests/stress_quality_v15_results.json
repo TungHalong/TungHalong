@@ -1,0 +1,55 @@
+{
+  "purpose": "synthetic technical stress only; no disease labels or clinical evidence",
+  "results": {
+    "flat_mid": {
+      "label": "low_detail",
+      "distance": 0.07019,
+      "margin": 7.217247,
+      "clinical": false
+    },
+    "dark": {
+      "label": "too_dark",
+      "distance": 0.148395,
+      "margin": 8.305361,
+      "clinical": false
+    },
+    "white": {
+      "label": "too_bright",
+      "distance": 0.125793,
+      "margin": 8.246563,
+      "clinical": false
+    },
+    "vertical_stripes": {
+      "label": "textured",
+      "distance": 4.295743,
+      "margin": 20.333779,
+      "clinical": false
+    },
+    "horizontal_stripes": {
+      "label": "abstain",
+      "distance": 5.73832,
+      "margin": 0.37852,
+      "clinical": false
+    },
+    "checkerboard": {
+      "label": "textured",
+      "distance": 4.295743,
+      "margin": 20.333779,
+      "clinical": false
+    },
+    "gradient": {
+      "label": "abstain",
+      "distance": 7.468426,
+      "margin": 6.877043,
+      "clinical": false
+    },
+    "half_dark_half_bright": {
+      "label": "abstain",
+      "distance": 27.064027,
+      "margin": 20.287461,
+      "clinical": false
+    }
+  },
+  "orientation_consistency": false,
+  "clinical_enabled": false
+}

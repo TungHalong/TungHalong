@@ -1,0 +1,38 @@
+{
+  "test_seed": 14002,
+  "synthetic_test_rows": 400,
+  "correct": 400,
+  "abstain": 0,
+  "incorrect": 0,
+  "clinical": false,
+  "matrix": {
+    "too_dark": {
+      "too_dark": 100,
+      "too_bright": 0,
+      "low_detail": 0,
+      "textured": 0,
+      "abstain": 0
+    },
+    "too_bright": {
+      "too_dark": 0,
+      "too_bright": 100,
+      "low_detail": 0,
+      "textured": 0,
+      "abstain": 0
+    },
+    "low_detail": {
+      "too_dark": 0,
+      "too_bright": 0,
+      "low_detail": 100,
+      "textured": 0,
+      "abstain": 0
+    },
+    "textured": {
+      "too_dark": 0,
+      "too_bright": 0,
+      "low_detail": 0,
+      "textured": 100,
+      "abstain": 0
+    }
+  }
+}

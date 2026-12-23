@@ -1,0 +1,2 @@
+# Bản lưu GitHub V1.8
+Thư mục này là delta V1.8 (nguồn công khai và mã nâng cấp); không thay đổi thư mục V1.7. Để dựng từ Git, dùng bản ZIP V1.7 engineering đã lưu hoặc mã V1.7 tại thư mục v1.7-dav-market cùng các phụ thuộc V1.0–1.6 và UI SDK được cấp trong ZIP gốc. Copy các tệp V1.8 vào bản sao mới; giữ nguyên data/market_v17, data/military_dav_v16.json và runtime khác. Dùng gói ZIP V1.8 hoàn chỉnh để tránh thiếu phụ thuộc. Không đẩy cơ sở dữ liệu vận hành, dữ liệu bệnh nhân, tài khoản, khóa hoặc các gói ZIP gốc lên GitHub.

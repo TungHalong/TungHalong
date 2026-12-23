@@ -1,0 +1,102 @@
+{
+  "training": 1500,
+  "threshold_validation": 400,
+  "test": {
+    "n": 600,
+    "exact": 449,
+    "mixed": 201,
+    "mixed_exact": 169,
+    "model_abstain": 0,
+    "defective_samples": 476,
+    "defective_with_no_flag_or_abstain": 0,
+    "clean": 124,
+    "clean_flagged_or_abstain": 1,
+    "by_label": {
+      "dark_clipping": {
+        "tp": 151,
+        "fp": 3,
+        "fn": 0,
+        "tn": 446,
+        "recall": 1.0,
+        "precision": 0.9805194805194806
+      },
+      "bright_clipping": {
+        "tp": 138,
+        "fp": 2,
+        "fn": 0,
+        "tn": 460,
+        "recall": 1.0,
+        "precision": 0.9857142857142858
+      },
+      "low_detail": {
+        "tp": 204,
+        "fp": 135,
+        "fn": 5,
+        "tn": 256,
+        "recall": 0.9760765550239234,
+        "precision": 0.6017699115044248
+      },
+      "local_clipping": {
+        "tp": 208,
+        "fp": 7,
+        "fn": 0,
+        "tn": 385,
+        "recall": 1.0,
+        "precision": 0.9674418604651163
+      }
+    }
+  },
+  "shifted_stress": {
+    "n": 600,
+    "exact": 383,
+    "mixed": 196,
+    "mixed_exact": 74,
+    "model_abstain": 0,
+    "defective_samples": 478,
+    "defective_with_no_flag_or_abstain": 92,
+    "clean": 122,
+    "clean_flagged_or_abstain": 5,
+    "by_label": {
+      "dark_clipping": {
+        "tp": 127,
+        "fp": 4,
+        "fn": 13,
+        "tn": 456,
+        "recall": 0.9071428571428571,
+        "precision": 0.9694656488549618
+      },
+      "bright_clipping": {
+        "tp": 116,
+        "fp": 1,
+        "fn": 28,
+        "tn": 455,
+        "recall": 0.8055555555555556,
+        "precision": 0.9914529914529915
+      },
+      "low_detail": {
+        "tp": 19,
+        "fp": 3,
+        "fn": 177,
+        "tn": 401,
+        "recall": 0.09693877551020408,
+        "precision": 0.8636363636363636
+      },
+      "local_clipping": {
+        "tp": 222,
+        "fp": 19,
+        "fn": 0,
+        "tn": 359,
+        "recall": 1.0,
+        "precision": 0.921161825726141
+      }
+    }
+  },
+  "seeds": [
+    26001,
+    26002,
+    26003,
+    26004
+  ],
+  "clinical_validation": false,
+  "scope": "synthetic quality faults only; mixed exact compares all artificial transformations; not diagnosis"
+}

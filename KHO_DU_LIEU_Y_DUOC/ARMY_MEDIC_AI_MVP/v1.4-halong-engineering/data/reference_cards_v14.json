@@ -1,0 +1,92 @@
+[
+  {
+    "id": "REF-CHOLERA",
+    "title": "Tả",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/cholera",
+    "version": "accessed 2026-12-21",
+    "overview": "Nhiễm khuẩn đường ruột qua nước hoặc thực phẩm ô nhiễm.",
+    "observations": "Đi ngoài phân nước cấp, nguy cơ mất nước nhanh.",
+    "review": "Nghi mất nước nghiêm trọng cần đánh giá khẩn, báo dịch theo quy trình."
+  },
+  {
+    "id": "REF-LEPTOSPIROSIS",
+    "title": "Leptospirosis",
+    "source": "https://www.cdc.gov/leptospirosis/about/index.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Bệnh do vi khuẩn, liên quan nước/đất nhiễm chất thải động vật.",
+    "observations": "Ghi nhận sốt, đau đầu, đau cơ và tiếp xúc nước lũ/động vật.",
+    "review": "Khó thở, vàng da, suy toàn trạng cần đánh giá khẩn; xét nghiệm xác nhận."
+  },
+  {
+    "id": "REF-RABIES",
+    "title": "Phơi nhiễm dại",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/rabies",
+    "version": "accessed 2026-12-21",
+    "overview": "Virus lây qua phơi nhiễm nước bọt động vật nhiễm.",
+    "observations": "Ghi nhận loại phơi nhiễm, vị trí, thời điểm, tình trạng động vật.",
+    "review": "Đánh giá dự phòng sau phơi nhiễm ngay, không chờ xuất hiện triệu chứng."
+  },
+  {
+    "id": "REF-TETANUS",
+    "title": "Uốn ván",
+    "source": "https://www.cdc.gov/tetanus/about/",
+    "version": "accessed 2026-12-21",
+    "overview": "Nhiễm vi khuẩn sinh độc tố; vết thương là nguy cơ phơi nhiễm.",
+    "observations": "Khít hàm, co cứng, co thắt cơ; hỏi lịch tiêm chủng.",
+    "review": "Nghi uốn ván cần đánh giá cấp cứu."
+  },
+  {
+    "id": "REF-HFMD",
+    "title": "Tay chân miệng",
+    "source": "https://www.cdc.gov/hand-foot-mouth/signs-symptoms/",
+    "version": "accessed 2026-12-21",
+    "overview": "Nhiễm virus thường gặp ở trẻ, người lớn cũng có thể mắc.",
+    "observations": "Sốt, tổn thương miệng, ban ở bàn tay/bàn chân.",
+    "review": "Cần đánh giá chuyên môn nếu diễn biến nặng, không tự chẩn đoán qua ảnh."
+  },
+  {
+    "id": "REF-ASTHMA",
+    "title": "Hen phế quản",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/asthma",
+    "version": "accessed 2026-12-21",
+    "overview": "Bệnh đường thở mạn tính với triệu chứng biến thiên.",
+    "observations": "Ho, khò khè, khó thở, nặng ngực; hỏi tác nhân và tiền sử.",
+    "review": "Khó thở nghiêm trọng cần xử trí cấp cứu theo quy trình."
+  },
+  {
+    "id": "REF-HYPERTENSION",
+    "title": "Tăng huyết áp",
+    "source": "https://www.who.int/news-room/fact-sheets/detail/hypertension",
+    "version": "accessed 2026-12-21",
+    "overview": "Tăng huyết áp có thể không có triệu chứng.",
+    "observations": "Đo huyết áp đúng kỹ thuật, ghi nhận tiền sử và dấu hiệu toàn trạng.",
+    "review": "Không xác định bệnh từ một lần đo hay ảnh; đánh giá đau ngực, khó thở hoặc dấu thần kinh khẩn."
+  },
+  {
+    "id": "REF-CONJUNCTIVITIS",
+    "title": "Viêm kết mạc",
+    "source": "https://www.cdc.gov/conjunctivitis/signs-symptoms/",
+    "version": "accessed 2026-12-21",
+    "overview": "Viêm kết mạc có nhiều căn nguyên.",
+    "observations": "Đỏ mắt, chảy nước mắt hoặc tiết dịch, ghi nhận đau và thị lực.",
+    "review": "Đau mắt nhiều, giảm thị lực hoặc diễn biến nặng cần đánh giá chuyên khoa."
+  },
+  {
+    "id": "REF-TB",
+    "title": "Lao",
+    "source": "https://www.who.int/en/news-room/fact-sheets/detail/tuberculosis",
+    "version": "accessed 2026-12-21",
+    "overview": "Bệnh nhiễm khuẩn, thường tổn thương phổi.",
+    "observations": "Ho kéo dài, sốt, sụt cân, vã mồ hôi đêm; hỏi yếu tố tiếp xúc.",
+    "review": "Cần khám và xét nghiệm, áp dụng kiểm soát lây truyền phù hợp."
+  },
+  {
+    "id": "REF-DERM-BYT",
+    "title": "Hướng dẫn da liễu Bộ Y tế",
+    "source": "https://kcb.vn/phac-do/huong-dan-chan-doan-va-dieu-tri-cac-benh-da-lieu.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Tài liệu ban hành kèm Quyết định 75/QĐ-BYT ngày 13/01/2015.",
+    "observations": "Nguồn đối chiếu cho hội đồng chuyên môn; cần kiểm tra phiên bản cập nhật.",
+    "review": "Không chuyển tài liệu thành phác đồ tự động hoặc kết luận từ ảnh."
+  }
+]

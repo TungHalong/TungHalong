@@ -1,0 +1,3 @@
+Bundle plist, source completeness, no bundled private DB PASS
+Bundle runtime SQLite PH23/24 PASS
+Tested source runtime from assembled .app Resources under Linux x86_64; not MacOS actual launch, signing or clinical verification.

@@ -1,0 +1,13 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS sources(id TEXT PRIMARY KEY, title TEXT, url TEXT, version TEXT, status TEXT);
+CREATE TABLE IF NOT EXISTS knowledge(id TEXT PRIMARY KEY,kind TEXT,title TEXT,category TEXT,aliases TEXT,summary TEXT,source_id TEXT REFERENCES sources(id),status TEXT,details TEXT);
+CREATE TABLE IF NOT EXISTS links(disease_id TEXT REFERENCES knowledge(id),symptom_id TEXT REFERENCES knowledge(id),source_id TEXT REFERENCES sources(id),relation TEXT,status TEXT,PRIMARY KEY(disease_id,symptom_id,source_id));
+CREATE TABLE IF NOT EXISTS products(reg TEXT PRIMARY KEY,name TEXT NOT NULL,ingredients TEXT NOT NULL,form TEXT NOT NULL,route TEXT NOT NULL,release TEXT NOT NULL,source_url TEXT NOT NULL,decision TEXT,expiry TEXT,source_status TEXT NOT NULL CHECK(source_status IN ('source_observed','pending')),review_status TEXT NOT NULL DEFAULT 'pending' CHECK(review_status='pending'));
+CREATE TABLE IF NOT EXISTS lots(id INTEGER PRIMARY KEY,reg TEXT NOT NULL REFERENCES products(reg),lot TEXT NOT NULL,expiry TEXT NOT NULL,qty INTEGER NOT NULL CHECK(qty>=0),unit TEXT NOT NULL,UNIQUE(reg,lot));
+CREATE TABLE IF NOT EXISTS movements(id INTEGER PRIMARY KEY,lot_id INTEGER REFERENCES lots(id),delta INTEGER NOT NULL,reason TEXT NOT NULL,at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS patients(code TEXT PRIMARY KEY CHECK(code LIKE 'DEMO-%'),group_code TEXT NOT NULL,allergies TEXT NOT NULL,history TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS visits(id INTEGER PRIMARY KEY,patient TEXT REFERENCES patients(code),symptoms TEXT,observations TEXT,flags TEXT,created TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS referrals(id INTEGER PRIMARY KEY,visit INTEGER REFERENCES visits(id),destination TEXT,reason TEXT,state TEXT DEFAULT 'draft' CHECK(state IN ('draft','simulated_sent','simulated_received')),created TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS supply_requests(id INTEGER PRIMARY KEY,reg TEXT REFERENCES products(reg),qty INTEGER CHECK(qty>0),reason TEXT,state TEXT DEFAULT 'draft');
+CREATE TABLE IF NOT EXISTS audit(id INTEGER PRIMARY KEY,action TEXT NOT NULL,entity TEXT NOT NULL,at TEXT DEFAULT CURRENT_TIMESTAMP);
+INSERT OR IGNORE INTO patients VALUES('DEMO-001','DEMO-A','Chưa xác định','Hồ sơ mô phỏng');

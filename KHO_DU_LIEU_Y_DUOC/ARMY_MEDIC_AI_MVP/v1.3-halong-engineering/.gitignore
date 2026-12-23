@@ -1,0 +1,9 @@
+*.sqlite
+*.sqlite-*
+*.db
+*.onnx
+__pycache__/
+*.pyc
+patient*
+patient_*/
+uploads/

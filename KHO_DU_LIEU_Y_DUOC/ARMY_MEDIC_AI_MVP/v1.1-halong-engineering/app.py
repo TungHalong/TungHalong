@@ -1,0 +1,146 @@
+"""ARMY MEDIC V1.1 engineering DEMO. No clinical recommendations, no real patients."""
+import argparse,csv,io,json,os,re,secrets,sqlite3,threading,unicodedata,webbrowser
+from datetime import date
+from pathlib import Path
+from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
+from urllib.parse import urlsplit,parse_qs
+ROOT=Path(__file__).resolve().parent
+FLAGS=['breathing','consciousness','shock','major_bleeding','rapid_deterioration']
+def fold(x):
+ return ''.join(c for c in unicodedata.normalize('NFD',str(x).lower().replace('đ','d')) if unicodedata.category(c)!='Mn').strip()
+def require(ok,msg):
+ if not ok: raise ValueError(msg)
+def string(d,k,limit=500):
+ v=d.get(k);require(isinstance(v,str) and 0<len(v.strip())<=limit,'Thiếu hoặc không hợp lệ: '+k);return v.strip()
+def positive(d,k):
+ v=d.get(k);require(type(v)==int and 0<v<=1000000,'Số lượng không hợp lệ');return v
+def iso(s):
+ require(isinstance(s,str),'Ngày không hợp lệ'); return date.fromisoformat(s).isoformat()
+def demo(s):
+ require(isinstance(s,str) and re.fullmatch(r'DEMO-[A-Z0-9-]{1,30}',s),'Chỉ mã DEMO, không nhập dữ liệu thật');return s
+def signature(p):
+ a=p['ingredients']; a=json.loads(a) if isinstance(a,str) else a
+ if not a or any(not x.get('name') or not x.get('strength') for x in a):return None
+ vals=[p[k] for k in ('form','route','release')]
+ if any(not x or 'chua xac minh' in fold(x) for x in vals):return None
+ return (tuple(sorted((fold(x['name']),fold(x['strength'])) for x in a)),*map(fold,vals))
+def triage(flags):
+ require(isinstance(flags,dict) and set(flags)==set(FLAGS) and all(x in ('yes','no','unknown') for x in flags.values()),'Cần chọn đủ có/không/chưa rõ')
+ return 'urgent_review' if 'yes' in flags.values() else 'incomplete' if 'unknown' in flags.values() else 'clinical_review'
+class DB:
+ def __init__(self,path):
+  self.path=path
+  with self.connect() as c:
+   c.executescript((ROOT/'schema.sql').read_text())
+   j=json.loads((ROOT/'data/catalog_seed.json').read_text())
+   for s in j['sources']+json.loads((ROOT/'data/research_sources.json').read_text()):
+    c.execute('INSERT OR IGNORE INTO sources VALUES(?,?,?,?,?)',tuple(s.get(k,'') for k in ('id','title','url','version','status')))
+   for r in j['items']:
+    c.execute('INSERT OR IGNORE INTO knowledge VALUES(?,?,?,?,?,?,?,?,?)',tuple(r.get(k,'') for k in ('id','kind','title','category','aliases','summary','source_id','status'))+(json.dumps(r.get('details',{}),ensure_ascii=False),))
+   for r in j['links']:
+    c.execute('INSERT OR IGNORE INTO links VALUES(?,?,?,?,?)',tuple(r[k] for k in ('disease_id','symptom_id','source_id','relation','status')))
+   for p in json.loads((ROOT/'data/products_observed.json').read_text()): self.product(c,p,seed=True)
+ def connect(self):
+  c=sqlite3.connect(self.path,timeout=10);c.row_factory=sqlite3.Row;c.execute('PRAGMA foreign_keys=ON');return c
+ def rows(self,c,sql,args=()):return [dict(x) for x in c.execute(sql,args)]
+ def audit(self,c,a,e):c.execute('INSERT INTO audit(action,entity) VALUES(?,?)',(a,str(e)))
+ def product(self,c,d,seed=False):
+  reg=string(d,'reg',80); name=string(d,'name'); a=d.get('ingredients')
+  require(isinstance(a,list) and 0<len(a)<=30,'Thành phần không hợp lệ')
+  clean=[{'name':string(x,'name'), 'strength':string(x,'strength')} for x in a if isinstance(x,dict)]
+  require(len(clean)==len(a) and len({fold(x['name']) for x in clean})==len(a),'Thành phần trùng/thiếu')
+  url=string(d,'source_url',2000); u=urlsplit(url);require(u.scheme=='https' and u.hostname and (u.hostname=='dav.gov.vn' or u.hostname.endswith('.dav.gov.vn')),'Nguồn phải là DAV HTTPS')
+  fields=[string(d,k) for k in ('form','route','release')]
+  row=(reg,name,json.dumps(clean,ensure_ascii=False),*fields,url,str(d.get('decision',''))[:500],iso(d['expiry']) if d.get('expiry') else '', 'source_observed' if seed else 'pending')
+  c.execute(('INSERT OR IGNORE' if seed else 'INSERT')+' INTO products(reg,name,ingredients,form,route,release,source_url,decision,expiry,source_status) VALUES(?,?,?,?,?,?,?,?,?,?)',row)
+  if not seed:self.audit(c,'import_pending',reg)
+ def search(self,c,q,kind='all'):
+  rs=self.rows(c,'SELECT * FROM knowledge ORDER BY kind,title')
+  query=fold(q);return [r for r in rs if (kind=='all' or r['kind']==kind) and query in fold(' '.join(str(r[k] or '') for k in ('title','aliases','category','summary')))][:200]
+ def get(self,module,q=''):
+  with self.connect() as c:
+   if module=='PH01':return {'counts':{t:c.execute('SELECT count(*) FROM '+t).fetchone()[0] for t in ('knowledge','products','lots','patients','visits','referrals','supply_requests')},'recent':self.rows(c,'SELECT * FROM audit ORDER BY id DESC LIMIT 10')}
+   if module in ('PH02','PH03','PH06','PH12','PH15'):
+    t={'PH02':'patients','PH03':'visits','PH06':'lots','PH12':'referrals','PH15':'audit'}[module];return self.rows(c,'SELECT * FROM '+t+' ORDER BY rowid DESC LIMIT 500')
+   if module=='PH05':
+    return {'products':[r for r in self.rows(c,'SELECT * FROM products ORDER BY name') if fold(q) in fold(str(r))][:500],'ingredients':self.search(c,q,'drug')}
+   if module in ('PH04','PH10','PH11'):return {'items':self.search(c,q,'all' if module=='PH04' else 'disease' if module=='PH10' else 'warning'),'sources':self.rows(c,'SELECT * FROM sources') if module!='PH04' else []}
+   if module=='PH13':return self.rows(c,'SELECT substr(created,1,10) AS day,count(*) AS visits FROM visits GROUP BY day ORDER BY day DESC')
+   if module=='PH14':return {'visits':self.rows(c,'SELECT id,patient,created FROM visits'),'referrals':self.rows(c,'SELECT id,visit,state,created FROM referrals'),'requests':self.rows(c,'SELECT * FROM supply_requests')}
+   if module=='PH09':return {'model':'disabled','reason':'Không có mô hình được kiểm định; không phân loại ảnh.'}
+   if module in ('PH07','PH08'):return self.rows(c,'SELECT reg,name,ingredients,form,route,release,review_status FROM products')
+   raise ValueError('Phân hệ không hợp lệ')
+ def post(self,action,d):
+  with self.connect() as c:
+   c.execute('BEGIN IMMEDIATE')
+   if action=='patient':
+    code=demo(string(d,'code'));group=demo(string(d,'group_code'));c.execute('INSERT INTO patients VALUES(?,?,?,?)',(code,group,string(d,'allergies'),string(d,'history')));self.audit(c,action,code)
+   elif action=='visit':
+    code=demo(string(d,'patient')); f=d.get('flags');level=triage(f); v=c.execute('INSERT INTO visits(patient,symptoms,observations,flags) VALUES(?,?,?,?)',(code,string(d,'symptoms',2000),string(d,'observations',2000),json.dumps(f))).lastrowid;self.audit(c,action,v);return {'id':v,'level':level,'notice':'Không kết luận an toàn; cần nhân viên y tế đánh giá.'}
+   elif action=='triage': return {'level':triage(d.get('flags')),'notice':'Không tự chẩn đoán. Có dấu hiệu nguy hiểm: báo ngay theo quy trình; không chờ AI.'}
+   elif action=='retrieve':
+    ids=d.get('symptom_ids',[]);require(isinstance(ids,list) and len(ids)<=60 and all(isinstance(i,str) for i in ids),'IDs không hợp lệ')
+    if not ids:return {'items':[],'notice':'Chưa có dữ liệu'}
+    return {'items':self.rows(c,'SELECT DISTINCT k.id,k.title,k.summary,l.source_id,l.status FROM links l JOIN knowledge k ON k.id=l.disease_id WHERE l.symptom_id IN ('+','.join('?'*len(ids))+')',ids),'notice':'Chỉ truy xuất tài liệu liên quan; không xếp xác suất hoặc chẩn đoán.'}
+   elif action=='import_products':
+    a=d.get('rows');require(isinstance(a,list) and 0<len(a)<=500,'Lô nhập 1–500 bản ghi');[self.product(c,x) for x in a];return {'imported':len(a),'status':'pending'}
+   elif action=='lot':
+    qty=positive(d,'qty');reg=string(d,'reg');v=c.execute('INSERT INTO lots(reg,lot,expiry,qty,unit) VALUES(?,?,?,?,?)',(reg,demo(string(d,'lot')),iso(d['expiry']),qty,string(d,'unit'))).lastrowid;c.execute('INSERT INTO movements(lot_id,delta,reason) VALUES(?,?,?)',(v,qty,'DEMO receipt'));self.audit(c,action,v)
+   elif action=='adjust':
+    v=positive(d,'id');delta=d.get('delta');require(type(delta)==int and 0<abs(delta)<=1000000,'Delta sai');r=c.execute('SELECT qty FROM lots WHERE id=?',(v,)).fetchone();require(r and r[0]+delta>=0,'Không đủ tồn mô phỏng');c.execute('UPDATE lots SET qty=qty+? WHERE id=?',(delta,v));c.execute('INSERT INTO movements(lot_id,delta,reason) VALUES(?,?,?)',(v,delta,string(d,'reason')));self.audit(c,action,v)
+   elif action=='compare':
+    p=c.execute('SELECT * FROM products WHERE reg=?',(string(d,'reg'),)).fetchone();require(p,'Không có sản phẩm'); sig=signature(dict(p));rs=[r for r in self.rows(c,'SELECT * FROM products') if sig and signature(r)==sig];return {'candidates':rs,'notice':'Chỉ trùng trường dữ liệu; không xác nhận tương đương điều trị, không tự thay thế. Tất cả chờ duyệt.'}
+   elif action=='duplicate':
+    regs=d.get('regs');require(isinstance(regs,list) and 1<=len(regs)<=30 and all(isinstance(x,str) for x in regs),'Chọn sản phẩm');names={}
+    for reg in regs:
+     p=c.execute('SELECT ingredients FROM products WHERE reg=?',(reg,)).fetchone();require(p,'Không có sản phẩm')
+     for a in json.loads(p[0]):names[fold(a['name'])]=names.get(fold(a['name']),0)+1
+    return {'duplicate_ingredients':[k for k,v in names.items() if v>1],'interaction_status':'unknown','notice':'Không phát hiện trùng không đồng nghĩa an toàn; tương tác, dị ứng và liều chưa được kiểm chứng.'}
+   elif action=='request':
+    v=c.execute('INSERT INTO supply_requests(reg,qty,reason) VALUES(?,?,?)',(string(d,'reg'),positive(d,'qty'),string(d,'reason'))).lastrowid;self.audit(c,action,v)
+   elif action=='referral':
+    v=c.execute('INSERT INTO referrals(visit,destination,reason) VALUES(?,?,?)',(positive(d,'visit'),demo(string(d,'destination')),string(d,'reason'))).lastrowid;self.audit(c,action,v)
+   elif action=='referral_state':
+    v=positive(d,'id');r=c.execute('SELECT state FROM referrals WHERE id=?',(v,)).fetchone();require(r and r[0] in ('draft','simulated_sent'),'Không thể chuyển trạng thái');c.execute('UPDATE referrals SET state=? WHERE id=?',('simulated_sent' if r[0]=='draft' else 'simulated_received',v));self.audit(c,action,v)
+   else:raise ValueError('Hành động không hỗ trợ')
+   return {'ok':True}
+ def backup(self,path):
+  require(not Path(path).exists(),'Không ghi đè backup');dst=sqlite3.connect(path)
+  try:
+   with self.connect() as src:src.backup(dst)
+   require(dst.execute('PRAGMA integrity_check').fetchone()[0]=='ok','Backup lỗi')
+  finally:dst.close()
+def serve(db,port,open_browser):
+ token=secrets.token_urlsafe(32);host=f'127.0.0.1:{port}'
+ class Handler(BaseHTTPRequestHandler):
+  def log_message(self,*args):pass
+  def send(self,code,data,kind='application/json; charset=utf-8'):
+   b=data if isinstance(data,bytes) else json.dumps(data,ensure_ascii=False).encode();self.send_response(code);self.send_header('Content-Type',kind);self.send_header('Content-Length',str(len(b)));self.send_header('Cache-Control','no-store');self.send_header('X-Content-Type-Options','nosniff');self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'self'; frame-ancestors 'none'; object-src 'none'");self.end_headers();self.wfile.write(b)
+  def safe(self):return self.headers.get('Host')==host
+  def do_GET(self):
+   if not self.safe():return self.send(403,{'error':'Host không hợp lệ'})
+   u=urlsplit(self.path)
+   try:
+    if u.path=='/api/session':return self.send(200,{'token':token,'demo':True})
+    if u.path.startswith('/api/'):
+     require(self.headers.get('X-Token')==token,'Token không hợp lệ');return self.send(200,db.get(u.path[5:],parse_qs(u.query).get('q',[''])[0]))
+    p=u.path.lstrip('/') or 'index.html';allowed=p in ('index.html','app.js','style.css') or p.startswith('ui/')
+    f=(ROOT/p).resolve();require(allowed and f.is_relative_to(ROOT) and f.is_file(),'Không tìm thấy')
+    mime={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.json':'application/json'}.get(f.suffix,'application/octet-stream')
+    return self.send(200,f.read_bytes(),mime)
+   except ValueError as e:return self.send(400,{'error':str(e)})
+  def do_POST(self):
+   if not self.safe() or self.headers.get('Origin')!='http://'+host or self.headers.get('X-Token')!=token:return self.send(403,{'error':'Từ chối'})
+   try:
+    n=int(self.headers.get('Content-Length','0'));require(0<n<=2_000_000,'Giới hạn dữ liệu');d=json.loads(self.rfile.read(n));require(isinstance(d,dict),'Cần JSON object');return self.send(200,db.post(self.path.removeprefix('/api/'),d))
+   except (ValueError,KeyError,TypeError,sqlite3.IntegrityError) as e:return self.send(400,{'error':str(e)})
+   except Exception:return self.send(500,{'error':'Lỗi nội bộ'})
+ server=ThreadingHTTPServer(('127.0.0.1',port),Handler)
+ print('DEMO ONLY http://'+host,flush=True)
+ if open_browser:threading.Timer(.5,lambda:webbrowser.open('http://'+host)).start()
+ try:server.serve_forever()
+ finally:server.server_close()
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--db',default=str(Path.home()/'.army-medic-v11-demo'/'demo.sqlite'));p.add_argument('--port',type=int,default=8899);p.add_argument('--no-browser',action='store_true');p.add_argument('--backup');a=p.parse_args();path=Path(a.db).expanduser();path.parent.mkdir(parents=True,exist_ok=True,mode=0o700);os.umask(0o077);db=DB(str(path))
+ if a.backup:db.backup(a.backup)
+ else:serve(db,a.port,not a.no_browser)

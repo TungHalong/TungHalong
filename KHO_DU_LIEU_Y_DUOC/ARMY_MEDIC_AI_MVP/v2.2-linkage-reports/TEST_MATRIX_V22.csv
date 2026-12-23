@@ -1,0 +1,13 @@
+group,total,status,evidence
+V22 new unit integration,26,PASS,results_v22.txt
+Legacy app,29,PASS,results_v22_regression_app.txt
+Legacy secure HTTP,32,PASS,results_v22_regression_http.txt
+V20 data regression,24,PASS,results_v22_regression_v20.txt
+V22 live HTTP,1,PASS,results_v22_http.txt
+JavaScript VM and static,6 scripts,PASS,results_v22_js.txt
+DOCX render,8,PASS,results_v22_render.txt
+Mac payload exact file and zip check,1,PASS,results_v22_pack.txt
+Mac payload smoke via Linux Python,1,PASS,results_v22_payload.txt
+Browser direct,1,BLOCKED,results_v22_browser.txt
+Physical Mac M1 run,0,NOT RUN,BUILD_EVIDENCE_V22.md
+Clinical acceptance,0,NOT RUN,BUILD_EVIDENCE_V22.md

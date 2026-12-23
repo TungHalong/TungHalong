@@ -1,0 +1,1 @@
+BLOCKED: Chromium binary unavailable; no UI/device test.

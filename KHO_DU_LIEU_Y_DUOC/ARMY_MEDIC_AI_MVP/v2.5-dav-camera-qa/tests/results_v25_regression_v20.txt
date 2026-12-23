@@ -1,0 +1,29 @@
+test_action_isolation (test_v20.V20.test_action_isolation) ... ok
+test_all_mentions (test_v20.V20.test_all_mentions) ... ok
+test_clinical_cards (test_v20.V20.test_clinical_cards) ... ok
+test_company_counts (test_v20.V20.test_company_counts) ... ok
+test_company_extended_release_distinction (test_v20.V20.test_company_extended_release_distinction) ... ok
+test_company_tamper (test_v20.V20.test_company_tamper) ... ok
+test_counts (test_v20.V20.test_counts) ... ok
+test_db_integrity (test_v20.V20.test_db_integrity) ... ok
+test_end_page (test_v20.V20.test_end_page) ... ok
+test_exact_number_mention (test_v20.V20.test_exact_number_mention) ... ok
+test_inexact_query_reject (test_v20.V20.test_inexact_query_reject) ... ok
+test_literal_search_no_auto_equiv (test_v20.V20.test_literal_search_no_auto_equiv) ... ok
+test_no_auto_links (test_v20.V20.test_no_auto_links) ... ok
+test_no_supply_clearance (test_v20.V20.test_no_supply_clearance) ... ok
+test_projection (test_v20.V20.test_projection) ... ok
+test_query_without_history (test_v20.V20.test_query_without_history) ... ok
+test_reconstruct_coverage (test_v20.V20.test_reconstruct_coverage) ... ok
+test_roles (test_v20.V20.test_roles) ... ok
+test_skin_all_flag_combinations (test_v20.V20.test_skin_all_flag_combinations) ... ok
+test_skin_missing_observation (test_v20.V20.test_skin_missing_observation) ... ok
+test_skin_reject_identifiers (test_v20.V20.test_skin_reject_identifiers) ... ok
+test_tamper_withdrawal (test_v20.V20.test_tamper_withdrawal) ... ok
+test_update_boundary (test_v20.V20.test_update_boundary) ... ok
+test_zero_does_not_clear (test_v20.V20.test_zero_does_not_clear) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 5.479s
+
+OK

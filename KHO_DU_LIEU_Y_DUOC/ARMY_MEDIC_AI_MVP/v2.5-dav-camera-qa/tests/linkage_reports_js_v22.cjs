@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
+const source=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');const ctx=vm.createContext({URL});
+vm.runInContext(source.slice(0,source.indexOf("async function render(id,q=''){")),ctx);
+const run=s=>vm.runInContext(s,ctx);
+assert.equal(run('modules.length'),36);assert.equal(run("modules.slice(26,29).map(x=>x[0]).join(',')"),'PH27,PH28,PH29');
+ctx.input={visits:[{id:1,patient:'<script>',created:'DEMO'}],notice:'<script>'};let h=run('case22(input)');assert.ok(h.includes('&lt;script&gt;'));assert.ok(!h.includes('<script>'));
+ctx.input={requests:[],lots:[],notice:'DEMO'};run("identity={actions:[],modules:['PH29']}");assert.ok(!run('supply22(input)').includes('screate'));
+run("identity=null");ctx.input={types:[{kind:'CASE',title:'<x>',mode:'visit'}],reports:[],notice:'DEMO'};h=run('reports22(input)');assert.ok(h.includes('&lt;x&gt;'));for(const key of ['rdocx','rxlsx','rhtml','rreview','rcreate'])assert.ok(h.includes(key));
+for(const a of ['case_read_v22','case_supply_create_v22','report_create_v22','report_export_v22'])assert.ok(source.includes(a));
+assert.ok(source.includes('crypto.randomUUID()'));assert.ok(source.includes('Uint8Array.from(atob(r.base64)'));console.log('PASS 36 modules; new UI escaped, role action gates, all report download bindings (VM/static, not native browser)');

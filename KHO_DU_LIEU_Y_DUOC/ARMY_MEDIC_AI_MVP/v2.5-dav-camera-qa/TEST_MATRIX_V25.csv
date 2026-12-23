@@ -1,0 +1,21 @@
+﻿id,scope,count,result,evidence
+PY25,V2.5 new,14,PASS,tests/results_v25_new.txt
+PY24,V2.4 regression,29,PASS,tests/results_v25_regression_v24.txt
+PY23,V2.3 regression,23,PASS,tests/results_v25_regression_v23.txt
+PY22,V2.2 regression,26,PASS,tests/results_v25_regression_v22.txt
+PY20,V2.0 regression,24,PASS,tests/results_v25_regression_v20.txt
+APP,Base app,29,PASS,tests/results_v25_regression_app.txt
+ADV,Advanced,32,PASS,tests/results_v25_advanced.txt
+HTTP15,Auth HTTP,32,PASS,tests/results_v25_http_v15_rerun.txt
+HTTP20,V2.0 HTTP,3,PASS,tests/results_v25_http_v20.txt
+HTTP24,V2.4 HTTP,3,PASS,tests/results_v25_http_v24.txt
+HTTP25,V2.5 HTTP,3,PASS,tests/results_v25_http_v25.txt
+MIG25,Copy migration,1,PASS,tests/results_v25_migration.txt
+JS,9 scripts VM/mock/static,9,PASS,tests/results_v25_js.txt
+QA-PARITY,Python/JS fixtures,9,PASS,tests/results_v25_parity.txt
+REPRO,Source extraction repeat,1,PASS,tests/results_v25_repro.txt
+SCALE,Synthetic 55158 rows,1,PASS,tests/results_v25_scale.json
+PACK,CRC bytes runtime seed,1,PASS,tests/results_v25_pack.txt
+PAYLOAD,Linux exact payload,1,PASS,tests/results_v25_payload.txt
+MAC,Native Mac execution,0,NOT_RUN,requires Apple Silicon
+CLINICAL,Dermatology diagnosis,0,BLOCKED,no clinical model/dataset validation

@@ -1,0 +1,37 @@
+test_atomic_failure (__main__.Advanced.test_atomic_failure) ... ok
+test_backup_restore (__main__.Advanced.test_backup_restore) ... ok
+test_cards (__main__.Advanced.test_cards) ... ok
+test_catalog_limit (__main__.Advanced.test_catalog_limit) ... ok
+test_catalog_page (__main__.Advanced.test_catalog_page) ... ok
+test_concurrent_same_key (__main__.Advanced.test_concurrent_same_key) ... ok
+test_conflict (__main__.Advanced.test_conflict) ... ok
+test_count_mismatch (__main__.Advanced.test_count_mismatch) ... ok
+test_cross_batch_duplicate (__main__.Advanced.test_cross_batch_duplicate) ... ok
+test_duplicate_same_batch (__main__.Advanced.test_duplicate_same_batch) ... ok
+test_expiry_exclusion (__main__.Advanced.test_expiry_exclusion) ... ok
+test_fefo_order (__main__.Advanced.test_fefo_order) ... ok
+test_fefo_partial (__main__.Advanced.test_fefo_partial) ... ok
+test_hold_new_adjust (__main__.Advanced.test_hold_new_adjust) ... ok
+test_hold_old_adjust (__main__.Advanced.test_hold_old_adjust) ... ok
+test_idempotent_adjust (__main__.Advanced.test_idempotent_adjust) ... ok
+test_key_conflict (__main__.Advanced.test_key_conflict) ... ok
+test_lot_hold (__main__.Advanced.test_lot_hold) ... ok
+test_no_approval (__main__.Advanced.test_no_approval) ... ok
+test_note_invalid_visit (__main__.Advanced.test_note_invalid_visit) ... ok
+test_observed (__main__.Advanced.test_observed) ... ok
+test_product_hold (__main__.Advanced.test_product_hold) ... ok
+test_reconcile (__main__.Advanced.test_reconcile) ... ok
+test_reconcile_corruption (__main__.Advanced.test_reconcile_corruption) ... ok
+test_replay (__main__.Advanced.test_replay) ... ok
+test_restart (__main__.Advanced.test_restart) ... ok
+test_review (__main__.Advanced.test_review) ... ok
+test_review_no_real_actor (__main__.Advanced.test_review_no_real_actor) ... ok
+test_stage (__main__.Advanced.test_stage) ... ok
+test_stock_underflow (__main__.Advanced.test_stock_underflow) ... ok
+test_unit_exclusion (__main__.Advanced.test_unit_exclusion) ... ok
+test_visit_notes (__main__.Advanced.test_visit_notes) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 7.509s
+
+OK

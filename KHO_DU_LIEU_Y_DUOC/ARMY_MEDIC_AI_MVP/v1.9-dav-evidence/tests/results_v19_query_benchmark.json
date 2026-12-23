@@ -1,0 +1,15 @@
+{
+  "stats": {
+    "rows": 8217,
+    "distinct_composition_strings": 5398,
+    "repeated_composition_strings": 1000,
+    "clinical_equivalence_verified": 0
+  },
+  "queries": 80,
+  "setup_seconds": 1.375,
+  "median_ms": 5.35,
+  "p95_ms": 7.08,
+  "max_ms": 8.42,
+  "integrity": "ok",
+  "environment": "Linux; not Mac benchmark"
+}

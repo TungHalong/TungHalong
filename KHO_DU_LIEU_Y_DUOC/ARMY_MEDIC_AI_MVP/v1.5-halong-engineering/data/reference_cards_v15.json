@@ -1,0 +1,47 @@
+[
+  {
+    "id": "REF-MRSA",
+    "title": "Nhiễm da do tụ cầu kháng methicillin (MRSA)",
+    "source": "https://www.cdc.gov/mrsa/about/",
+    "version": "accessed 2026-12-21",
+    "overview": "Tụ cầu kháng methicillin có thể gây nhiễm trùng da.",
+    "observations": "Vùng sưng, đau, nóng, dịch mủ, có thể sốt; hỏi tiếp xúc và diễn biến.",
+    "review": "Không xác định MRSA qua ảnh; đánh giá chuyên môn, xét nghiệm khi phù hợp."
+  },
+  {
+    "id": "REF-HEATRASH",
+    "title": "Rôm sảy / kích ứng da do nhiệt",
+    "source": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Liên quan mồ hôi và môi trường nóng ẩm.",
+    "observations": "Các cụm sẩn nhỏ hoặc mụn nước; ghi vị trí, phơi nhiễm nhiệt.",
+    "review": "Nếu kèm toàn trạng xấu cần đánh giá mức độ bệnh do nhiệt; không suy diễn từ ảnh."
+  },
+  {
+    "id": "REF-STREP",
+    "title": "Viêm họng do liên cầu nhóm A",
+    "source": "https://www.cdc.gov/group-a-strep/about/strep-throat.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Nguyên nhân vi khuẩn của một phần các ca đau họng.",
+    "observations": "Sốt, đau khi nuốt, họng viêm, ghi nhận tiếp xúc tập thể.",
+    "review": "Phân biệt nguyên nhân virus bằng đánh giá và xét nghiệm khi chỉ định; không tự dùng kháng sinh."
+  },
+  {
+    "id": "REF-NOROVIRUS",
+    "title": "Viêm dạ dày ruột do norovirus",
+    "source": "https://www.cdc.gov/norovirus/about/",
+    "version": "accessed 2026-12-21",
+    "overview": "Virus có thể lây qua thực phẩm, tiếp xúc và bề mặt.",
+    "observations": "Buồn nôn, nôn, tiêu chảy, đau bụng; ghi nhận ca liên quan và nguy cơ mất nước.",
+    "review": "Cần đánh giá mất nước, kiểm soát lây nhiễm; không tự xác định tác nhân."
+  },
+  {
+    "id": "REF-CONCUSSION",
+    "title": "Chấn động não / chấn thương sọ não nhẹ",
+    "source": "https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html",
+    "version": "accessed 2026-12-21",
+    "overview": "Biểu hiện có thể xuất hiện sau lực tác động vùng đầu.",
+    "observations": "Ghi nhận đau đầu, chóng mặt, thay đổi nhận thức, diễn biến sau chấn thương.",
+    "review": "Dấu hiệu nguy hiểm thần kinh hoặc diễn biến xấu cần đánh giá cấp cứu; không dựa app để loại trừ bệnh nặng."
+  }
+]

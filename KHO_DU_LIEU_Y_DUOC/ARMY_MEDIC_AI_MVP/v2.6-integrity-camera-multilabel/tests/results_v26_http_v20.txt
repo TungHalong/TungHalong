@@ -1,0 +1,8 @@
+test_new_routes (__main__.V20HTTP.test_new_routes) ... ok
+test_exact (__main__.V20HTTP.test_exact) ... ok
+test_skin_gate (__main__.V20HTTP.test_skin_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 18.745s
+
+OK

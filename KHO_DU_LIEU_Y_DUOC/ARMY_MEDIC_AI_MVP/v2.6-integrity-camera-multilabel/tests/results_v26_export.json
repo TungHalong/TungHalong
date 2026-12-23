@@ -1,0 +1,19 @@
+{
+  "documentary_observations": 13337,
+  "grants": 4188,
+  "renewals": 9141,
+  "withdrawals": 8,
+  "distinct_registration_ids": 13331,
+  "previous_registration_ids": 9136,
+  "documents": 46,
+  "manufacturer_name_strings": 994,
+  "military_name_matches": 174,
+  "domestic": 11111,
+  "foreign": 2218,
+  "unspecified": 8,
+  "duplicated_registration_ids": 6,
+  "renewals_without_explicit_previous": 7,
+  "withdrawal_number_mentions": 94,
+  "current_verified": 0,
+  "supply_verified": 0
+}

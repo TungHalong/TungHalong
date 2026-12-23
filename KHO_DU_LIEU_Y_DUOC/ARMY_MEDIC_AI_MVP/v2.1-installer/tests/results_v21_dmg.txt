@@ -1,0 +1,887 @@
+Initialized /tmp/tmp.7hbFyrMTKV/image.hfs as a 100 MB HFS Plus volume
+** /tmp/tmp.7hbFyrMTKV/image.hfs
+   Executing fsck_hfs (version 540.1-Linux).
+** Checking non-journaled HFS Plus Volume.
+** Detected a case-sensitive volume.
+   The volume name is ARMY MEDIC V2.1
+** Checking extents overflow file.
+** Checking catalog file.
+** Checking multi-linked files.
+** Checking catalog hierarchy.
+   HasFolderCount flag needs to be set (id = 2)
+   (It should be 0x10 instead of 0)
+** Checking extended attributes file.
+** Checking volume bitmap.
+** Checking volume information.
+** Repairing volume.
+** Rechecking volume.
+** Checking non-journaled HFS Plus Volume.
+** Detected a case-sensitive volume.
+   The volume name is ARMY MEDIC V2.1
+** Checking extents overflow file.
+** Checking catalog file.
+** Checking multi-linked files.
+** Checking catalog hierarchy.
+** Checking extended attributes file.
+** Checking volume bitmap.
+** Checking volume information.
+** The volume ARMY MEDIC V2.1 was repaired successfully.
+** /tmp/tmp.7hbFyrMTKV/image.hfs (NO WRITE)
+   Executing fsck_hfs (version 540.1-Linux).
+** Checking non-journaled HFS Plus Volume.
+** Detected a case-sensitive volume.
+   The volume name is ARMY MEDIC V2.1
+** Checking extents overflow file.
+** Checking catalog file.
+** Checking multi-linked files.
+** Checking catalog hierarchy.
+** Checking extended attributes file.
+** Checking volume bitmap.
+** Checking volume information.
+** The volume ARMY MEDIC V2.1 appears to be OK.
+Creating and writing DDM and partition map...
+run 0: sectors=1, left=1
+run 0: sectors=63, left=63
+malloc: 0x556efb3cb010 4096
+run 0: sectors=8, left=8
+Writing main data blkx...
+run 0: sectors=512, left=204800
+run 1: sectors=512, left=204288
+run 2: sectors=512, left=203776
+run 3: sectors=512, left=203264
+run 4: sectors=512, left=202752
+run 5: sectors=512, left=202240
+run 6: sectors=512, left=201728
+run 7: sectors=512, left=201216
+run 8: sectors=512, left=200704
+run 9: sectors=512, left=200192
+run 10: sectors=512, left=199680
+run 11: sectors=512, left=199168
+run 12: sectors=512, left=198656
+run 13: sectors=512, left=198144
+run 14: sectors=512, left=197632
+run 15: sectors=512, left=197120
+run 16: sectors=512, left=196608
+run 17: sectors=512, left=196096
+run 18: sectors=512, left=195584
+run 19: sectors=512, left=195072
+run 20: sectors=512, left=194560
+run 21: sectors=512, left=194048
+run 22: sectors=512, left=193536
+run 23: sectors=512, left=193024
+run 24: sectors=512, left=192512
+run 25: sectors=512, left=192000
+run 26: sectors=512, left=191488
+run 27: sectors=512, left=190976
+run 28: sectors=512, left=190464
+run 29: sectors=512, left=189952
+run 30: sectors=512, left=189440
+run 31: sectors=512, left=188928
+run 32: sectors=512, left=188416
+run 33: sectors=512, left=187904
+run 34: sectors=512, left=187392
+run 35: sectors=512, left=186880
+run 36: sectors=512, left=186368
+run 37: sectors=512, left=185856
+run 38: sectors=512, left=185344
+run 39: sectors=512, left=184832
+run 40: sectors=512, left=184320
+run 41: sectors=512, left=183808
+run 42: sectors=512, left=183296
+run 43: sectors=512, left=182784
+run 44: sectors=512, left=182272
+run 45: sectors=512, left=181760
+run 46: sectors=512, left=181248
+run 47: sectors=512, left=180736
+run 48: sectors=512, left=180224
+run 49: sectors=512, left=179712
+run 50: sectors=512, left=179200
+run 51: sectors=512, left=178688
+run 52: sectors=512, left=178176
+run 53: sectors=512, left=177664
+run 54: sectors=512, left=177152
+run 55: sectors=512, left=176640
+run 56: sectors=512, left=176128
+run 57: sectors=512, left=175616
+run 58: sectors=512, left=175104
+run 59: sectors=512, left=174592
+run 60: sectors=512, left=174080
+run 61: sectors=512, left=173568
+run 62: sectors=512, left=173056
+run 63: sectors=512, left=172544
+run 64: sectors=512, left=172032
+run 65: sectors=512, left=171520
+run 66: sectors=512, left=171008
+run 67: sectors=512, left=170496
+run 68: sectors=512, left=169984
+run 69: sectors=512, left=169472
+run 70: sectors=512, left=168960
+run 71: sectors=512, left=168448
+run 72: sectors=512, left=167936
+run 73: sectors=512, left=167424
+run 74: sectors=512, left=166912
+run 75: sectors=512, left=166400
+run 76: sectors=512, left=165888
+run 77: sectors=512, left=165376
+run 78: sectors=512, left=164864
+run 79: sectors=512, left=164352
+run 80: sectors=512, left=163840
+run 81: sectors=512, left=163328
+run 82: sectors=512, left=162816
+run 83: sectors=512, left=162304
+run 84: sectors=512, left=161792
+run 85: sectors=512, left=161280
+run 86: sectors=512, left=160768
+run 87: sectors=512, left=160256
+run 88: sectors=512, left=159744
+run 89: sectors=512, left=159232
+run 90: sectors=512, left=158720
+run 91: sectors=512, left=158208
+run 92: sectors=512, left=157696
+run 93: sectors=512, left=157184
+run 94: sectors=512, left=156672
+run 95: sectors=512, left=156160
+run 96: sectors=512, left=155648
+run 97: sectors=512, left=155136
+run 98: sectors=512, left=154624
+run 99: sectors=512, left=154112
+run 100: sectors=512, left=153600
+run 101: sectors=512, left=153088
+run 102: sectors=512, left=152576
+run 103: sectors=512, left=152064
+run 104: sectors=512, left=151552
+run 105: sectors=512, left=151040
+run 106: sectors=512, left=150528
+run 107: sectors=512, left=150016
+run 108: sectors=512, left=149504
+run 109: sectors=512, left=148992
+run 110: sectors=512, left=148480
+run 111: sectors=512, left=147968
+run 112: sectors=512, left=147456
+run 113: sectors=512, left=146944
+run 114: sectors=512, left=146432
+run 115: sectors=512, left=145920
+run 116: sectors=512, left=145408
+run 117: sectors=512, left=144896
+run 118: sectors=512, left=144384
+run 119: sectors=512, left=143872
+run 120: sectors=512, left=143360
+run 121: sectors=512, left=142848
+run 122: sectors=512, left=142336
+run 123: sectors=512, left=141824
+run 124: sectors=512, left=141312
+run 125: sectors=512, left=140800
+run 126: sectors=512, left=140288
+run 127: sectors=512, left=139776
+run 128: sectors=512, left=139264
+run 129: sectors=512, left=138752
+run 130: sectors=512, left=138240
+run 131: sectors=512, left=137728
+run 132: sectors=512, left=137216
+run 133: sectors=512, left=136704
+run 134: sectors=512, left=136192
+run 135: sectors=512, left=135680
+run 136: sectors=512, left=135168
+run 137: sectors=512, left=134656
+run 138: sectors=512, left=134144
+run 139: sectors=512, left=133632
+run 140: sectors=512, left=133120
+run 141: sectors=512, left=132608
+run 142: sectors=512, left=132096
+run 143: sectors=512, left=131584
+run 144: sectors=512, left=131072
+run 145: sectors=512, left=130560
+run 146: sectors=512, left=130048
+run 147: sectors=512, left=129536
+run 148: sectors=512, left=129024
+run 149: sectors=512, left=128512
+run 150: sectors=512, left=128000
+run 151: sectors=512, left=127488
+run 152: sectors=512, left=126976
+run 153: sectors=512, left=126464
+run 154: sectors=512, left=125952
+run 155: sectors=512, left=125440
+run 156: sectors=512, left=124928
+run 157: sectors=512, left=124416
+run 158: sectors=512, left=123904
+run 159: sectors=512, left=123392
+run 160: sectors=512, left=122880
+run 161: sectors=512, left=122368
+run 162: sectors=512, left=121856
+run 163: sectors=512, left=121344
+run 164: sectors=512, left=120832
+run 165: sectors=512, left=120320
+run 166: sectors=512, left=119808
+run 167: sectors=512, left=119296
+run 168: sectors=512, left=118784
+run 169: sectors=512, left=118272
+run 170: sectors=512, left=117760
+run 171: sectors=512, left=117248
+run 172: sectors=512, left=116736
+run 173: sectors=512, left=116224
+run 174: sectors=512, left=115712
+run 175: sectors=512, left=115200
+run 176: sectors=512, left=114688
+run 177: sectors=512, left=114176
+run 178: sectors=512, left=113664
+run 179: sectors=512, left=113152
+run 180: sectors=512, left=112640
+run 181: sectors=512, left=112128
+run 182: sectors=512, left=111616
+run 183: sectors=512, left=111104
+run 184: sectors=512, left=110592
+run 185: sectors=512, left=110080
+run 186: sectors=512, left=109568
+run 187: sectors=512, left=109056
+run 188: sectors=512, left=108544
+run 189: sectors=512, left=108032
+run 190: sectors=512, left=107520
+run 191: sectors=512, left=107008
+run 192: sectors=512, left=106496
+run 193: sectors=512, left=105984
+run 194: sectors=512, left=105472
+run 195: sectors=512, left=104960
+run 196: sectors=512, left=104448
+run 197: sectors=512, left=103936
+run 198: sectors=512, left=103424
+run 199: sectors=512, left=102912
+run 200: sectors=512, left=102400
+run 201: sectors=512, left=101888
+run 202: sectors=512, left=101376
+run 203: sectors=512, left=100864
+run 204: sectors=512, left=100352
+run 205: sectors=512, left=99840
+run 206: sectors=512, left=99328
+run 207: sectors=512, left=98816
+run 208: sectors=512, left=98304
+run 209: sectors=512, left=97792
+run 210: sectors=512, left=97280
+run 211: sectors=512, left=96768
+run 212: sectors=512, left=96256
+run 213: sectors=512, left=95744
+run 214: sectors=512, left=95232
+run 215: sectors=512, left=94720
+run 216: sectors=512, left=94208
+run 217: sectors=512, left=93696
+run 218: sectors=512, left=93184
+run 219: sectors=512, left=92672
+run 220: sectors=512, left=92160
+run 221: sectors=512, left=91648
+run 222: sectors=512, left=91136
+run 223: sectors=512, left=90624
+run 224: sectors=512, left=90112
+run 225: sectors=512, left=89600
+run 226: sectors=512, left=89088
+run 227: sectors=512, left=88576
+run 228: sectors=512, left=88064
+run 229: sectors=512, left=87552
+run 230: sectors=512, left=87040
+run 231: sectors=512, left=86528
+run 232: sectors=512, left=86016
+run 233: sectors=512, left=85504
+run 234: sectors=512, left=84992
+run 235: sectors=512, left=84480
+run 236: sectors=512, left=83968
+run 237: sectors=512, left=83456
+run 238: sectors=512, left=82944
+run 239: sectors=512, left=82432
+run 240: sectors=512, left=81920
+run 241: sectors=512, left=81408
+run 242: sectors=512, left=80896
+run 243: sectors=512, left=80384
+run 244: sectors=512, left=79872
+run 245: sectors=512, left=79360
+run 246: sectors=512, left=78848
+run 247: sectors=512, left=78336
+run 248: sectors=512, left=77824
+run 249: sectors=512, left=77312
+run 250: sectors=512, left=76800
+run 251: sectors=512, left=76288
+run 252: sectors=512, left=75776
+run 253: sectors=512, left=75264
+run 254: sectors=512, left=74752
+run 255: sectors=512, left=74240
+run 256: sectors=512, left=73728
+run 257: sectors=512, left=73216
+run 258: sectors=512, left=72704
+run 259: sectors=512, left=72192
+run 260: sectors=512, left=71680
+run 261: sectors=512, left=71168
+run 262: sectors=512, left=70656
+run 263: sectors=512, left=70144
+run 264: sectors=512, left=69632
+run 265: sectors=512, left=69120
+run 266: sectors=512, left=68608
+run 267: sectors=512, left=68096
+run 268: sectors=512, left=67584
+run 269: sectors=512, left=67072
+run 270: sectors=512, left=66560
+run 271: sectors=512, left=66048
+run 272: sectors=512, left=65536
+run 273: sectors=512, left=65024
+run 274: sectors=512, left=64512
+run 275: sectors=512, left=64000
+run 276: sectors=512, left=63488
+run 277: sectors=512, left=62976
+run 278: sectors=512, left=62464
+run 279: sectors=512, left=61952
+run 280: sectors=512, left=61440
+run 281: sectors=512, left=60928
+run 282: sectors=512, left=60416
+run 283: sectors=512, left=59904
+run 284: sectors=512, left=59392
+run 285: sectors=512, left=58880
+run 286: sectors=512, left=58368
+run 287: sectors=512, left=57856
+run 288: sectors=512, left=57344
+run 289: sectors=512, left=56832
+run 290: sectors=512, left=56320
+run 291: sectors=512, left=55808
+run 292: sectors=512, left=55296
+run 293: sectors=512, left=54784
+run 294: sectors=512, left=54272
+run 295: sectors=512, left=53760
+run 296: sectors=512, left=53248
+run 297: sectors=512, left=52736
+run 298: sectors=512, left=52224
+run 299: sectors=512, left=51712
+run 300: sectors=512, left=51200
+run 301: sectors=512, left=50688
+run 302: sectors=512, left=50176
+run 303: sectors=512, left=49664
+run 304: sectors=512, left=49152
+run 305: sectors=512, left=48640
+run 306: sectors=512, left=48128
+run 307: sectors=512, left=47616
+run 308: sectors=512, left=47104
+run 309: sectors=512, left=46592
+run 310: sectors=512, left=46080
+run 311: sectors=512, left=45568
+run 312: sectors=512, left=45056
+run 313: sectors=512, left=44544
+run 314: sectors=512, left=44032
+run 315: sectors=512, left=43520
+run 316: sectors=512, left=43008
+run 317: sectors=512, left=42496
+run 318: sectors=512, left=41984
+run 319: sectors=512, left=41472
+run 320: sectors=512, left=40960
+run 321: sectors=512, left=40448
+run 322: sectors=512, left=39936
+run 323: sectors=512, left=39424
+run 324: sectors=512, left=38912
+run 325: sectors=512, left=38400
+run 326: sectors=512, left=37888
+run 327: sectors=512, left=37376
+run 328: sectors=512, left=36864
+run 329: sectors=512, left=36352
+run 330: sectors=512, left=35840
+run 331: sectors=512, left=35328
+run 332: sectors=512, left=34816
+run 333: sectors=512, left=34304
+run 334: sectors=512, left=33792
+run 335: sectors=512, left=33280
+run 336: sectors=512, left=32768
+run 337: sectors=512, left=32256
+run 338: sectors=512, left=31744
+run 339: sectors=512, left=31232
+run 340: sectors=512, left=30720
+run 341: sectors=512, left=30208
+run 342: sectors=512, left=29696
+run 343: sectors=512, left=29184
+run 344: sectors=512, left=28672
+run 345: sectors=512, left=28160
+run 346: sectors=512, left=27648
+run 347: sectors=512, left=27136
+run 348: sectors=512, left=26624
+run 349: sectors=512, left=26112
+run 350: sectors=512, left=25600
+run 351: sectors=512, left=25088
+run 352: sectors=512, left=24576
+run 353: sectors=512, left=24064
+run 354: sectors=512, left=23552
+run 355: sectors=512, left=23040
+run 356: sectors=512, left=22528
+run 357: sectors=512, left=22016
+run 358: sectors=512, left=21504
+run 359: sectors=512, left=20992
+run 360: sectors=512, left=20480
+run 361: sectors=512, left=19968
+run 362: sectors=512, left=19456
+run 363: sectors=512, left=18944
+run 364: sectors=512, left=18432
+run 365: sectors=512, left=17920
+run 366: sectors=512, left=17408
+run 367: sectors=512, left=16896
+run 368: sectors=512, left=16384
+run 369: sectors=512, left=15872
+run 370: sectors=512, left=15360
+run 371: sectors=512, left=14848
+run 372: sectors=512, left=14336
+run 373: sectors=512, left=13824
+run 374: sectors=512, left=13312
+run 375: sectors=512, left=12800
+run 376: sectors=512, left=12288
+run 377: sectors=512, left=11776
+run 378: sectors=512, left=11264
+run 379: sectors=512, left=10752
+run 380: sectors=512, left=10240
+run 381: sectors=512, left=9728
+run 382: sectors=512, left=9216
+run 383: sectors=512, left=8704
+run 384: sectors=512, left=8192
+run 385: sectors=512, left=7680
+run 386: sectors=512, left=7168
+run 387: sectors=512, left=6656
+run 388: sectors=512, left=6144
+run 389: sectors=512, left=5632
+run 390: sectors=512, left=5120
+run 391: sectors=512, left=4608
+run 392: sectors=512, left=4096
+run 393: sectors=512, left=3584
+run 394: sectors=512, left=3072
+run 395: sectors=512, left=2560
+run 396: sectors=512, left=2048
+run 397: sectors=512, left=1536
+run 398: sectors=512, left=1024
+run 399: sectors=512, left=512
+Inserting main blkx...
+Inserting cSum data...
+Inserting nsiz data
+Writing free partition...
+Writing XML data...
+making size data
+we know to flip this size resource
+Generating UDIF metadata...
+Master checksum: cbb68753
+Writing out UDIF resource file...
+Cleaning up...
+Done.
+Writing out data..
+run 0: start=0 sectors=512, length=469, fileOffset=0x11e
+run 1: start=262144 sectors=512, length=277, fileOffset=0x2f3
+run 2: start=524288 sectors=512, length=277, fileOffset=0x408
+run 3: start=786432 sectors=512, length=327, fileOffset=0x51d
+run 4: start=1048576 sectors=512, length=277, fileOffset=0x664
+run 5: start=1310720 sectors=512, length=277, fileOffset=0x779
+run 6: start=1572864 sectors=512, length=277, fileOffset=0x88e
+run 7: start=1835008 sectors=512, length=277, fileOffset=0x9a3
+run 8: start=2097152 sectors=512, length=277, fileOffset=0xab8
+run 9: start=2359296 sectors=512, length=277, fileOffset=0xbcd
+run 10: start=2621440 sectors=512, length=277, fileOffset=0xce2
+run 11: start=2883584 sectors=512, length=277, fileOffset=0xdf7
+run 12: start=3145728 sectors=512, length=277, fileOffset=0xf0c
+run 13: start=3407872 sectors=512, length=277, fileOffset=0x1021
+run 14: start=3670016 sectors=512, length=277, fileOffset=0x1136
+run 15: start=3932160 sectors=512, length=277, fileOffset=0x124b
+run 16: start=4194304 sectors=512, length=277, fileOffset=0x1360
+run 17: start=4456448 sectors=512, length=277, fileOffset=0x1475
+run 18: start=4718592 sectors=512, length=277, fileOffset=0x158a
+run 19: start=4980736 sectors=512, length=277, fileOffset=0x169f
+run 20: start=5242880 sectors=512, length=277, fileOffset=0x17b4
+run 21: start=5505024 sectors=512, length=277, fileOffset=0x18c9
+run 22: start=5767168 sectors=512, length=277, fileOffset=0x19de
+run 23: start=6029312 sectors=512, length=277, fileOffset=0x1af3
+run 24: start=6291456 sectors=512, length=277, fileOffset=0x1c08
+run 25: start=6553600 sectors=512, length=277, fileOffset=0x1d1d
+run 26: start=6815744 sectors=512, length=277, fileOffset=0x1e32
+run 27: start=7077888 sectors=512, length=277, fileOffset=0x1f47
+run 28: start=7340032 sectors=512, length=277, fileOffset=0x205c
+run 29: start=7602176 sectors=512, length=277, fileOffset=0x2171
+run 30: start=7864320 sectors=512, length=277, fileOffset=0x2286
+run 31: start=8126464 sectors=512, length=277, fileOffset=0x239b
+run 32: start=8388608 sectors=512, length=277, fileOffset=0x24b0
+run 33: start=8650752 sectors=512, length=277, fileOffset=0x25c5
+run 34: start=8912896 sectors=512, length=277, fileOffset=0x26da
+run 35: start=9175040 sectors=512, length=277, fileOffset=0x27ef
+run 36: start=9437184 sectors=512, length=277, fileOffset=0x2904
+run 37: start=9699328 sectors=512, length=956, fileOffset=0x2a19
+run 38: start=9961472 sectors=512, length=277, fileOffset=0x2dd5
+run 39: start=10223616 sectors=512, length=277, fileOffset=0x2eea
+run 40: start=10485760 sectors=512, length=277, fileOffset=0x2fff
+run 41: start=10747904 sectors=512, length=277, fileOffset=0x3114
+run 42: start=11010048 sectors=512, length=277, fileOffset=0x3229
+run 43: start=11272192 sectors=512, length=277, fileOffset=0x333e
+run 44: start=11534336 sectors=512, length=277, fileOffset=0x3453
+run 45: start=11796480 sectors=512, length=277, fileOffset=0x3568
+run 46: start=12058624 sectors=512, length=277, fileOffset=0x367d
+run 47: start=12320768 sectors=512, length=277, fileOffset=0x3792
+run 48: start=12582912 sectors=512, length=277, fileOffset=0x38a7
+run 49: start=12845056 sectors=512, length=277, fileOffset=0x39bc
+run 50: start=13107200 sectors=512, length=277, fileOffset=0x3ad1
+run 51: start=13369344 sectors=512, length=277, fileOffset=0x3be6
+run 52: start=13631488 sectors=512, length=277, fileOffset=0x3cfb
+run 53: start=13893632 sectors=512, length=277, fileOffset=0x3e10
+run 54: start=14155776 sectors=512, length=277, fileOffset=0x3f25
+run 55: start=14417920 sectors=512, length=277, fileOffset=0x403a
+run 56: start=14680064 sectors=512, length=277, fileOffset=0x414f
+run 57: start=14942208 sectors=512, length=277, fileOffset=0x4264
+run 58: start=15204352 sectors=512, length=277, fileOffset=0x4379
+run 59: start=15466496 sectors=512, length=277, fileOffset=0x448e
+run 60: start=15728640 sectors=512, length=277, fileOffset=0x45a3
+run 61: start=15990784 sectors=512, length=277, fileOffset=0x46b8
+run 62: start=16252928 sectors=512, length=277, fileOffset=0x47cd
+run 63: start=16515072 sectors=512, length=277, fileOffset=0x48e2
+run 64: start=16777216 sectors=512, length=277, fileOffset=0x49f7
+run 65: start=17039360 sectors=512, length=277, fileOffset=0x4b0c
+run 66: start=17301504 sectors=512, length=277, fileOffset=0x4c21
+run 67: start=17563648 sectors=512, length=277, fileOffset=0x4d36
+run 68: start=17825792 sectors=512, length=277, fileOffset=0x4e4b
+run 69: start=18087936 sectors=512, length=277, fileOffset=0x4f60
+run 70: start=18350080 sectors=512, length=277, fileOffset=0x5075
+run 71: start=18612224 sectors=512, length=19517, fileOffset=0x518a
+run 72: start=18874368 sectors=512, length=262186, fileOffset=0x9dc7
+run 73: start=19136512 sectors=512, length=262176, fileOffset=0x49df1
+run 74: start=19398656 sectors=512, length=262204, fileOffset=0x89e11
+run 75: start=19660800 sectors=512, length=262230, fileOffset=0xc9e4d
+run 76: start=19922944 sectors=512, length=262230, fileOffset=0x109ea3
+run 77: start=20185088 sectors=512, length=262222, fileOffset=0x149ef9
+run 78: start=20447232 sectors=512, length=262230, fileOffset=0x189f47
+run 79: start=20709376 sectors=512, length=262230, fileOffset=0x1c9f9d
+run 80: start=20971520 sectors=512, length=262230, fileOffset=0x209ff3
+run 81: start=21233664 sectors=512, length=262230, fileOffset=0x24a049
+run 82: start=21495808 sectors=512, length=262230, fileOffset=0x28a09f
+run 83: start=21757952 sectors=512, length=262230, fileOffset=0x2ca0f5
+run 84: start=22020096 sectors=512, length=262230, fileOffset=0x30a14b
+run 85: start=22282240 sectors=512, length=262117, fileOffset=0x34a1a1
+run 86: start=22544384 sectors=512, length=262209, fileOffset=0x38a186
+run 87: start=22806528 sectors=512, length=261461, fileOffset=0x3ca1c7
+run 88: start=23068672 sectors=512, length=259265, fileOffset=0x409f1c
+run 89: start=23330816 sectors=512, length=262230, fileOffset=0x4493dd
+run 90: start=23592960 sectors=512, length=262045, fileOffset=0x489433
+run 91: start=23855104 sectors=512, length=261780, fileOffset=0x4c93d0
+run 92: start=24117248 sectors=512, length=261909, fileOffset=0x509264
+run 93: start=24379392 sectors=512, length=262227, fileOffset=0x549179
+run 94: start=24641536 sectors=512, length=262028, fileOffset=0x5891cc
+run 95: start=24903680 sectors=512, length=262134, fileOffset=0x5c9158
+run 96: start=25165824 sectors=512, length=262230, fileOffset=0x60914e
+run 97: start=25427968 sectors=512, length=261862, fileOffset=0x6491a4
+run 98: start=25690112 sectors=512, length=261960, fileOffset=0x68908a
+run 99: start=25952256 sectors=512, length=257291, fileOffset=0x6c8fd2
+run 100: start=26214400 sectors=512, length=260104, fileOffset=0x707cdd
+run 101: start=26476544 sectors=512, length=259707, fileOffset=0x7474e5
+run 102: start=26738688 sectors=512, length=262224, fileOffset=0x786b60
+run 103: start=27000832 sectors=512, length=259803, fileOffset=0x7c6bb0
+run 104: start=27262976 sectors=512, length=262076, fileOffset=0x80628b
+run 105: start=27525120 sectors=512, length=262121, fileOffset=0x846247
+run 106: start=27787264 sectors=512, length=262226, fileOffset=0x886230
+run 107: start=28049408 sectors=512, length=261937, fileOffset=0x8c6282
+run 108: start=28311552 sectors=512, length=258808, fileOffset=0x9061b3
+run 109: start=28573696 sectors=512, length=262212, fileOffset=0x9454ab
+run 110: start=28835840 sectors=512, length=262227, fileOffset=0x9854ef
+run 111: start=29097984 sectors=512, length=262106, fileOffset=0x9c5542
+run 112: start=29360128 sectors=512, length=261846, fileOffset=0xa0551c
+run 113: start=29622272 sectors=512, length=261965, fileOffset=0xa453f2
+run 114: start=29884416 sectors=512, length=262230, fileOffset=0xa8533f
+run 115: start=30146560 sectors=512, length=261866, fileOffset=0xac5395
+run 116: start=30408704 sectors=512, length=262230, fileOffset=0xb0527f
+run 117: start=30670848 sectors=512, length=262230, fileOffset=0xb452d5
+run 118: start=30932992 sectors=512, length=261380, fileOffset=0xb8532b
+run 119: start=31195136 sectors=512, length=260800, fileOffset=0xbc502f
+run 120: start=31457280 sectors=512, length=258413, fileOffset=0xc04aef
+run 121: start=31719424 sectors=512, length=258375, fileOffset=0xc43c5c
+run 122: start=31981568 sectors=512, length=261721, fileOffset=0xc82da3
+run 123: start=32243712 sectors=512, length=261923, fileOffset=0xcc2bfc
+run 124: start=32505856 sectors=512, length=262214, fileOffset=0xd02b1f
+run 125: start=32768000 sectors=512, length=261858, fileOffset=0xd42b65
+run 126: start=33030144 sectors=512, length=261559, fileOffset=0xd82a47
+run 127: start=33292288 sectors=512, length=262225, fileOffset=0xdc27fe
+run 128: start=33554432 sectors=512, length=260831, fileOffset=0xe0284f
+run 129: start=33816576 sectors=512, length=261572, fileOffset=0xe4232e
+run 130: start=34078720 sectors=512, length=262223, fileOffset=0xe820f2
+run 131: start=34340864 sectors=512, length=262184, fileOffset=0xec2141
+run 132: start=34603008 sectors=512, length=254044, fileOffset=0xf02169
+run 133: start=34865152 sectors=512, length=262230, fileOffset=0xf401c5
+run 134: start=35127296 sectors=512, length=262230, fileOffset=0xf8021b
+run 135: start=35389440 sectors=512, length=262230, fileOffset=0xfc0271
+run 136: start=35651584 sectors=512, length=262230, fileOffset=0x10002c7
+run 137: start=35913728 sectors=512, length=262225, fileOffset=0x104031d
+run 138: start=36175872 sectors=512, length=262230, fileOffset=0x108036e
+run 139: start=36438016 sectors=512, length=262230, fileOffset=0x10c03c4
+run 140: start=36700160 sectors=512, length=262230, fileOffset=0x110041a
+run 141: start=36962304 sectors=512, length=262214, fileOffset=0x1140470
+run 142: start=37224448 sectors=512, length=261659, fileOffset=0x11804b6
+run 143: start=37486592 sectors=512, length=261110, fileOffset=0x11c02d1
+run 144: start=37748736 sectors=512, length=260204, fileOffset=0x11ffec7
+run 145: start=38010880 sectors=512, length=260865, fileOffset=0x123f733
+run 146: start=38273024 sectors=512, length=258907, fileOffset=0x127f234
+run 147: start=38535168 sectors=512, length=262207, fileOffset=0x12be58f
+run 148: start=38797312 sectors=512, length=262213, fileOffset=0x12fe5ce
+run 149: start=39059456 sectors=512, length=262204, fileOffset=0x133e613
+run 150: start=39321600 sectors=512, length=260295, fileOffset=0x137e64f
+run 151: start=39583744 sectors=512, length=259044, fileOffset=0x13bdf16
+run 152: start=39845888 sectors=512, length=236512, fileOffset=0x13fd2fa
+run 153: start=40108032 sectors=512, length=261682, fileOffset=0x1436eda
+run 154: start=40370176 sectors=512, length=262230, fileOffset=0x1476d0c
+run 155: start=40632320 sectors=512, length=262230, fileOffset=0x14b6d62
+run 156: start=40894464 sectors=512, length=262230, fileOffset=0x14f6db8
+run 157: start=41156608 sectors=512, length=262230, fileOffset=0x1536e0e
+run 158: start=41418752 sectors=512, length=262183, fileOffset=0x1576e64
+run 159: start=41680896 sectors=512, length=251847, fileOffset=0x15b6e8b
+run 160: start=41943040 sectors=512, length=261715, fileOffset=0x15f4652
+run 161: start=42205184 sectors=512, length=261502, fileOffset=0x16344a5
+run 162: start=42467328 sectors=512, length=262141, fileOffset=0x1674223
+run 163: start=42729472 sectors=512, length=260836, fileOffset=0x16b4220
+run 164: start=42991616 sectors=512, length=262230, fileOffset=0x16f3d04
+run 165: start=43253760 sectors=512, length=262230, fileOffset=0x1733d5a
+run 166: start=43515904 sectors=512, length=258831, fileOffset=0x1773db0
+run 167: start=43778048 sectors=512, length=257630, fileOffset=0x17b30bf
+run 168: start=44040192 sectors=512, length=261758, fileOffset=0x17f1f1d
+run 169: start=44302336 sectors=512, length=258127, fileOffset=0x1831d9b
+run 170: start=44564480 sectors=512, length=260525, fileOffset=0x1870dea
+run 171: start=44826624 sectors=512, length=255680, fileOffset=0x18b0797
+run 172: start=45088768 sectors=512, length=257477, fileOffset=0x18eee57
+run 173: start=45350912 sectors=512, length=260432, fileOffset=0x192dc1c
+run 174: start=45613056 sectors=512, length=260043, fileOffset=0x196d56c
+run 175: start=45875200 sectors=512, length=260206, fileOffset=0x19acd37
+run 176: start=46137344 sectors=512, length=255276, fileOffset=0x19ec5a5
+run 177: start=46399488 sectors=512, length=257675, fileOffset=0x1a2aad1
+run 178: start=46661632 sectors=512, length=259225, fileOffset=0x1a6995c
+run 179: start=46923776 sectors=512, length=259955, fileOffset=0x1aa8df5
+run 180: start=47185920 sectors=512, length=259982, fileOffset=0x1ae8568
+run 181: start=47448064 sectors=512, length=260405, fileOffset=0x1b27cf6
+run 182: start=47710208 sectors=512, length=259666, fileOffset=0x1b6762b
+run 183: start=47972352 sectors=512, length=261477, fileOffset=0x1ba6c7d
+run 184: start=48234496 sectors=512, length=262066, fileOffset=0x1be69e2
+run 185: start=48496640 sectors=512, length=262083, fileOffset=0x1c26994
+run 186: start=48758784 sectors=512, length=259792, fileOffset=0x1c66957
+run 187: start=49020928 sectors=512, length=262033, fileOffset=0x1ca6027
+run 188: start=49283072 sectors=512, length=262045, fileOffset=0x1ce5fb8
+run 189: start=49545216 sectors=512, length=262115, fileOffset=0x1d25f55
+run 190: start=49807360 sectors=512, length=93348, fileOffset=0x1d65f38
+run 191: start=50069504 sectors=512, length=277, fileOffset=0x1d7cbdc
+run 192: start=50331648 sectors=512, length=277, fileOffset=0x1d7ccf1
+run 193: start=50593792 sectors=512, length=277, fileOffset=0x1d7ce06
+run 194: start=50855936 sectors=512, length=277, fileOffset=0x1d7cf1b
+run 195: start=51118080 sectors=512, length=277, fileOffset=0x1d7d030
+run 196: start=51380224 sectors=512, length=277, fileOffset=0x1d7d145
+run 197: start=51642368 sectors=512, length=277, fileOffset=0x1d7d25a
+run 198: start=51904512 sectors=512, length=277, fileOffset=0x1d7d36f
+run 199: start=52166656 sectors=512, length=277, fileOffset=0x1d7d484
+run 200: start=52428800 sectors=512, length=277, fileOffset=0x1d7d599
+run 201: start=52690944 sectors=512, length=277, fileOffset=0x1d7d6ae
+run 202: start=52953088 sectors=512, length=277, fileOffset=0x1d7d7c3
+run 203: start=53215232 sectors=512, length=277, fileOffset=0x1d7d8d8
+run 204: start=53477376 sectors=512, length=277, fileOffset=0x1d7d9ed
+run 205: start=53739520 sectors=512, length=277, fileOffset=0x1d7db02
+run 206: start=54001664 sectors=512, length=277, fileOffset=0x1d7dc17
+run 207: start=54263808 sectors=512, length=277, fileOffset=0x1d7dd2c
+run 208: start=54525952 sectors=512, length=277, fileOffset=0x1d7de41
+run 209: start=54788096 sectors=512, length=277, fileOffset=0x1d7df56
+run 210: start=55050240 sectors=512, length=277, fileOffset=0x1d7e06b
+run 211: start=55312384 sectors=512, length=277, fileOffset=0x1d7e180
+run 212: start=55574528 sectors=512, length=277, fileOffset=0x1d7e295
+run 213: start=55836672 sectors=512, length=277, fileOffset=0x1d7e3aa
+run 214: start=56098816 sectors=512, length=277, fileOffset=0x1d7e4bf
+run 215: start=56360960 sectors=512, length=277, fileOffset=0x1d7e5d4
+run 216: start=56623104 sectors=512, length=277, fileOffset=0x1d7e6e9
+run 217: start=56885248 sectors=512, length=277, fileOffset=0x1d7e7fe
+run 218: start=57147392 sectors=512, length=277, fileOffset=0x1d7e913
+run 219: start=57409536 sectors=512, length=277, fileOffset=0x1d7ea28
+run 220: start=57671680 sectors=512, length=277, fileOffset=0x1d7eb3d
+run 221: start=57933824 sectors=512, length=277, fileOffset=0x1d7ec52
+run 222: start=58195968 sectors=512, length=277, fileOffset=0x1d7ed67
+run 223: start=58458112 sectors=512, length=277, fileOffset=0x1d7ee7c
+run 224: start=58720256 sectors=512, length=277, fileOffset=0x1d7ef91
+run 225: start=58982400 sectors=512, length=277, fileOffset=0x1d7f0a6
+run 226: start=59244544 sectors=512, length=277, fileOffset=0x1d7f1bb
+run 227: start=59506688 sectors=512, length=277, fileOffset=0x1d7f2d0
+run 228: start=59768832 sectors=512, length=277, fileOffset=0x1d7f3e5
+run 229: start=60030976 sectors=512, length=277, fileOffset=0x1d7f4fa
+run 230: start=60293120 sectors=512, length=277, fileOffset=0x1d7f60f
+run 231: start=60555264 sectors=512, length=277, fileOffset=0x1d7f724
+run 232: start=60817408 sectors=512, length=277, fileOffset=0x1d7f839
+run 233: start=61079552 sectors=512, length=277, fileOffset=0x1d7f94e
+run 234: start=61341696 sectors=512, length=277, fileOffset=0x1d7fa63
+run 235: start=61603840 sectors=512, length=277, fileOffset=0x1d7fb78
+run 236: start=61865984 sectors=512, length=277, fileOffset=0x1d7fc8d
+run 237: start=62128128 sectors=512, length=277, fileOffset=0x1d7fda2
+run 238: start=62390272 sectors=512, length=277, fileOffset=0x1d7feb7
+run 239: start=62652416 sectors=512, length=277, fileOffset=0x1d7ffcc
+run 240: start=62914560 sectors=512, length=277, fileOffset=0x1d800e1
+run 241: start=63176704 sectors=512, length=277, fileOffset=0x1d801f6
+run 242: start=63438848 sectors=512, length=277, fileOffset=0x1d8030b
+run 243: start=63700992 sectors=512, length=277, fileOffset=0x1d80420
+run 244: start=63963136 sectors=512, length=277, fileOffset=0x1d80535
+run 245: start=64225280 sectors=512, length=277, fileOffset=0x1d8064a
+run 246: start=64487424 sectors=512, length=277, fileOffset=0x1d8075f
+run 247: start=64749568 sectors=512, length=277, fileOffset=0x1d80874
+run 248: start=65011712 sectors=512, length=277, fileOffset=0x1d80989
+run 249: start=65273856 sectors=512, length=277, fileOffset=0x1d80a9e
+run 250: start=65536000 sectors=512, length=277, fileOffset=0x1d80bb3
+run 251: start=65798144 sectors=512, length=277, fileOffset=0x1d80cc8
+run 252: start=66060288 sectors=512, length=277, fileOffset=0x1d80ddd
+run 253: start=66322432 sectors=512, length=277, fileOffset=0x1d80ef2
+run 254: start=66584576 sectors=512, length=277, fileOffset=0x1d81007
+run 255: start=66846720 sectors=512, length=277, fileOffset=0x1d8111c
+run 256: start=67108864 sectors=512, length=277, fileOffset=0x1d81231
+run 257: start=67371008 sectors=512, length=277, fileOffset=0x1d81346
+run 258: start=67633152 sectors=512, length=277, fileOffset=0x1d8145b
+run 259: start=67895296 sectors=512, length=277, fileOffset=0x1d81570
+run 260: start=68157440 sectors=512, length=277, fileOffset=0x1d81685
+run 261: start=68419584 sectors=512, length=277, fileOffset=0x1d8179a
+run 262: start=68681728 sectors=512, length=277, fileOffset=0x1d818af
+run 263: start=68943872 sectors=512, length=277, fileOffset=0x1d819c4
+run 264: start=69206016 sectors=512, length=277, fileOffset=0x1d81ad9
+run 265: start=69468160 sectors=512, length=277, fileOffset=0x1d81bee
+run 266: start=69730304 sectors=512, length=277, fileOffset=0x1d81d03
+run 267: start=69992448 sectors=512, length=277, fileOffset=0x1d81e18
+run 268: start=70254592 sectors=512, length=277, fileOffset=0x1d81f2d
+run 269: start=70516736 sectors=512, length=277, fileOffset=0x1d82042
+run 270: start=70778880 sectors=512, length=277, fileOffset=0x1d82157
+run 271: start=71041024 sectors=512, length=277, fileOffset=0x1d8226c
+run 272: start=71303168 sectors=512, length=277, fileOffset=0x1d82381
+run 273: start=71565312 sectors=512, length=277, fileOffset=0x1d82496
+run 274: start=71827456 sectors=512, length=277, fileOffset=0x1d825ab
+run 275: start=72089600 sectors=512, length=277, fileOffset=0x1d826c0
+run 276: start=72351744 sectors=512, length=277, fileOffset=0x1d827d5
+run 277: start=72613888 sectors=512, length=277, fileOffset=0x1d828ea
+run 278: start=72876032 sectors=512, length=277, fileOffset=0x1d829ff
+run 279: start=73138176 sectors=512, length=277, fileOffset=0x1d82b14
+run 280: start=73400320 sectors=512, length=277, fileOffset=0x1d82c29
+run 281: start=73662464 sectors=512, length=277, fileOffset=0x1d82d3e
+run 282: start=73924608 sectors=512, length=277, fileOffset=0x1d82e53
+run 283: start=74186752 sectors=512, length=277, fileOffset=0x1d82f68
+run 284: start=74448896 sectors=512, length=277, fileOffset=0x1d8307d
+run 285: start=74711040 sectors=512, length=277, fileOffset=0x1d83192
+run 286: start=74973184 sectors=512, length=277, fileOffset=0x1d832a7
+run 287: start=75235328 sectors=512, length=277, fileOffset=0x1d833bc
+run 288: start=75497472 sectors=512, length=277, fileOffset=0x1d834d1
+run 289: start=75759616 sectors=512, length=277, fileOffset=0x1d835e6
+run 290: start=76021760 sectors=512, length=277, fileOffset=0x1d836fb
+run 291: start=76283904 sectors=512, length=277, fileOffset=0x1d83810
+run 292: start=76546048 sectors=512, length=277, fileOffset=0x1d83925
+run 293: start=76808192 sectors=512, length=277, fileOffset=0x1d83a3a
+run 294: start=77070336 sectors=512, length=277, fileOffset=0x1d83b4f
+run 295: start=77332480 sectors=512, length=277, fileOffset=0x1d83c64
+run 296: start=77594624 sectors=512, length=277, fileOffset=0x1d83d79
+run 297: start=77856768 sectors=512, length=277, fileOffset=0x1d83e8e
+run 298: start=78118912 sectors=512, length=277, fileOffset=0x1d83fa3
+run 299: start=78381056 sectors=512, length=277, fileOffset=0x1d840b8
+run 300: start=78643200 sectors=512, length=277, fileOffset=0x1d841cd
+run 301: start=78905344 sectors=512, length=277, fileOffset=0x1d842e2
+run 302: start=79167488 sectors=512, length=277, fileOffset=0x1d843f7
+run 303: start=79429632 sectors=512, length=277, fileOffset=0x1d8450c
+run 304: start=79691776 sectors=512, length=277, fileOffset=0x1d84621
+run 305: start=79953920 sectors=512, length=277, fileOffset=0x1d84736
+run 306: start=80216064 sectors=512, length=277, fileOffset=0x1d8484b
+run 307: start=80478208 sectors=512, length=277, fileOffset=0x1d84960
+run 308: start=80740352 sectors=512, length=277, fileOffset=0x1d84a75
+run 309: start=81002496 sectors=512, length=277, fileOffset=0x1d84b8a
+run 310: start=81264640 sectors=512, length=277, fileOffset=0x1d84c9f
+run 311: start=81526784 sectors=512, length=277, fileOffset=0x1d84db4
+run 312: start=81788928 sectors=512, length=277, fileOffset=0x1d84ec9
+run 313: start=82051072 sectors=512, length=277, fileOffset=0x1d84fde
+run 314: start=82313216 sectors=512, length=277, fileOffset=0x1d850f3
+run 315: start=82575360 sectors=512, length=277, fileOffset=0x1d85208
+run 316: start=82837504 sectors=512, length=277, fileOffset=0x1d8531d
+run 317: start=83099648 sectors=512, length=277, fileOffset=0x1d85432
+run 318: start=83361792 sectors=512, length=277, fileOffset=0x1d85547
+run 319: start=83623936 sectors=512, length=277, fileOffset=0x1d8565c
+run 320: start=83886080 sectors=512, length=277, fileOffset=0x1d85771
+run 321: start=84148224 sectors=512, length=277, fileOffset=0x1d85886
+run 322: start=84410368 sectors=512, length=277, fileOffset=0x1d8599b
+run 323: start=84672512 sectors=512, length=277, fileOffset=0x1d85ab0
+run 324: start=84934656 sectors=512, length=277, fileOffset=0x1d85bc5
+run 325: start=85196800 sectors=512, length=277, fileOffset=0x1d85cda
+run 326: start=85458944 sectors=512, length=277, fileOffset=0x1d85def
+run 327: start=85721088 sectors=512, length=277, fileOffset=0x1d85f04
+run 328: start=85983232 sectors=512, length=277, fileOffset=0x1d86019
+run 329: start=86245376 sectors=512, length=277, fileOffset=0x1d8612e
+run 330: start=86507520 sectors=512, length=277, fileOffset=0x1d86243
+run 331: start=86769664 sectors=512, length=277, fileOffset=0x1d86358
+run 332: start=87031808 sectors=512, length=277, fileOffset=0x1d8646d
+run 333: start=87293952 sectors=512, length=277, fileOffset=0x1d86582
+run 334: start=87556096 sectors=512, length=277, fileOffset=0x1d86697
+run 335: start=87818240 sectors=512, length=277, fileOffset=0x1d867ac
+run 336: start=88080384 sectors=512, length=277, fileOffset=0x1d868c1
+run 337: start=88342528 sectors=512, length=277, fileOffset=0x1d869d6
+run 338: start=88604672 sectors=512, length=277, fileOffset=0x1d86aeb
+run 339: start=88866816 sectors=512, length=277, fileOffset=0x1d86c00
+run 340: start=89128960 sectors=512, length=277, fileOffset=0x1d86d15
+run 341: start=89391104 sectors=512, length=277, fileOffset=0x1d86e2a
+run 342: start=89653248 sectors=512, length=277, fileOffset=0x1d86f3f
+run 343: start=89915392 sectors=512, length=277, fileOffset=0x1d87054
+run 344: start=90177536 sectors=512, length=277, fileOffset=0x1d87169
+run 345: start=90439680 sectors=512, length=277, fileOffset=0x1d8727e
+run 346: start=90701824 sectors=512, length=277, fileOffset=0x1d87393
+run 347: start=90963968 sectors=512, length=277, fileOffset=0x1d874a8
+run 348: start=91226112 sectors=512, length=277, fileOffset=0x1d875bd
+run 349: start=91488256 sectors=512, length=277, fileOffset=0x1d876d2
+run 350: start=91750400 sectors=512, length=277, fileOffset=0x1d877e7
+run 351: start=92012544 sectors=512, length=277, fileOffset=0x1d878fc
+run 352: start=92274688 sectors=512, length=277, fileOffset=0x1d87a11
+run 353: start=92536832 sectors=512, length=277, fileOffset=0x1d87b26
+run 354: start=92798976 sectors=512, length=277, fileOffset=0x1d87c3b
+run 355: start=93061120 sectors=512, length=277, fileOffset=0x1d87d50
+run 356: start=93323264 sectors=512, length=277, fileOffset=0x1d87e65
+run 357: start=93585408 sectors=512, length=277, fileOffset=0x1d87f7a
+run 358: start=93847552 sectors=512, length=277, fileOffset=0x1d8808f
+run 359: start=94109696 sectors=512, length=277, fileOffset=0x1d881a4
+run 360: start=94371840 sectors=512, length=277, fileOffset=0x1d882b9
+run 361: start=94633984 sectors=512, length=277, fileOffset=0x1d883ce
+run 362: start=94896128 sectors=512, length=277, fileOffset=0x1d884e3
+run 363: start=95158272 sectors=512, length=277, fileOffset=0x1d885f8
+run 364: start=95420416 sectors=512, length=277, fileOffset=0x1d8870d
+run 365: start=95682560 sectors=512, length=277, fileOffset=0x1d88822
+run 366: start=95944704 sectors=512, length=277, fileOffset=0x1d88937
+run 367: start=96206848 sectors=512, length=277, fileOffset=0x1d88a4c
+run 368: start=96468992 sectors=512, length=277, fileOffset=0x1d88b61
+run 369: start=96731136 sectors=512, length=277, fileOffset=0x1d88c76
+run 370: start=96993280 sectors=512, length=277, fileOffset=0x1d88d8b
+run 371: start=97255424 sectors=512, length=277, fileOffset=0x1d88ea0
+run 372: start=97517568 sectors=512, length=277, fileOffset=0x1d88fb5
+run 373: start=97779712 sectors=512, length=277, fileOffset=0x1d890ca
+run 374: start=98041856 sectors=512, length=277, fileOffset=0x1d891df
+run 375: start=98304000 sectors=512, length=277, fileOffset=0x1d892f4
+run 376: start=98566144 sectors=512, length=277, fileOffset=0x1d89409
+run 377: start=98828288 sectors=512, length=277, fileOffset=0x1d8951e
+run 378: start=99090432 sectors=512, length=277, fileOffset=0x1d89633
+run 379: start=99352576 sectors=512, length=277, fileOffset=0x1d89748
+run 380: start=99614720 sectors=512, length=277, fileOffset=0x1d8985d
+run 381: start=99876864 sectors=512, length=277, fileOffset=0x1d89972
+run 382: start=100139008 sectors=512, length=277, fileOffset=0x1d89a87
+run 383: start=100401152 sectors=512, length=277, fileOffset=0x1d89b9c
+run 384: start=100663296 sectors=512, length=277, fileOffset=0x1d89cb1
+run 385: start=100925440 sectors=512, length=277, fileOffset=0x1d89dc6
+run 386: start=101187584 sectors=512, length=277, fileOffset=0x1d89edb
+run 387: start=101449728 sectors=512, length=277, fileOffset=0x1d89ff0
+run 388: start=101711872 sectors=512, length=277, fileOffset=0x1d8a105
+run 389: start=101974016 sectors=512, length=277, fileOffset=0x1d8a21a
+run 390: start=102236160 sectors=512, length=277, fileOffset=0x1d8a32f
+run 391: start=102498304 sectors=512, length=277, fileOffset=0x1d8a444
+run 392: start=102760448 sectors=512, length=277, fileOffset=0x1d8a559
+run 393: start=103022592 sectors=512, length=277, fileOffset=0x1d8a66e
+run 394: start=103284736 sectors=512, length=277, fileOffset=0x1d8a783
+run 395: start=103546880 sectors=512, length=277, fileOffset=0x1d8a898
+run 396: start=103809024 sectors=512, length=277, fileOffset=0x1d8a9ad
+run 397: start=104071168 sectors=512, length=277, fileOffset=0x1d8aac2
+run 398: start=104333312 sectors=512, length=277, fileOffset=0x1d8abd7
+run 399: start=104595456 sectors=512, length=393, fileOffset=0x1d8acec
+** /tmp/tmp.7hbFyrMTKV/check.hfs (NO WRITE)
+   Executing fsck_hfs (version 540.1-Linux).
+** Checking non-journaled HFS Plus Volume.
+** Detected a case-sensitive volume.
+   The volume name is ARMY MEDIC V2.1
+** Checking extents overflow file.
+** Checking catalog file.
+** Checking multi-linked files.
+** Checking catalog hierarchy.
+** Checking extended attributes file.
+** Checking volume bitmap.
+** Checking volume information.
+** The volume ARMY MEDIC V2.1 appears to be OK.
+PASS roundtrip ARMY MEDIC AI V2.1 DEMO.app/Contents/Info.plist
+PASS roundtrip ARMY MEDIC AI V2.1 DEMO.app/Contents/MacOS/ArmyMedic
+PASS roundtrip ARMY MEDIC AI V2.1 DEMO.app/Contents/Resources/payload.tar.gz
+PASS roundtrip ARMY MEDIC AI V2.1 DEMO.app/Contents/Resources/payload.sha256
+PASS roundtrip HUONG_DAN_CAI_DAT.md
+/: 
+040755   0   0            1 11/21/2026 11:31 ARMY MEDIC AI V2.1 DEMO.app
+120644   0   0           13 11/21/2026 11:31 Applications
+100644   0   0         2879 11/21/2026 11:31 HUONG_DAN_CAI_DAT.md
+Total filesystem size: 33533952, free: 71323648
+MacOS: 
+100755   0   0         2986 11/21/2026 11:31 ArmyMedic
+Total filesystem size: 33533952, free: 71323648
+mac/create_dmg_cross_v21.sh: line 29:    47 Segmentation fault      "$H" "$CHECK" extract /Applications "$T/link.txt"

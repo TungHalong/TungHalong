@@ -1,0 +1,14 @@
+test_clean (test_model_gate_v15.GateTests.test_clean) ... ok
+test_empty (test_model_gate_v15.GateTests.test_empty) ... ok
+test_extra_field (test_model_gate_v15.GateTests.test_extra_field) ... ok
+test_gate_never_enabled (test_model_gate_v15.GateTests.test_gate_never_enabled) ... ok
+test_image_leak (test_model_gate_v15.GateTests.test_image_leak) ... ok
+test_invalid_hash (test_model_gate_v15.GateTests.test_invalid_hash) ... ok
+test_label_conflict (test_model_gate_v15.GateTests.test_label_conflict) ... ok
+test_missing_class (test_model_gate_v15.GateTests.test_missing_class) ... ok
+test_subject_leak (test_model_gate_v15.GateTests.test_subject_leak) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.000s
+
+OK

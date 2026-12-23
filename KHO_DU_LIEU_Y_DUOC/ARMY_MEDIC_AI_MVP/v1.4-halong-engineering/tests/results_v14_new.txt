@@ -1,0 +1,28 @@
+test_biology_cards (test_v14.V14.test_biology_cards) ... ok
+test_clinical_lock (test_v14.V14.test_clinical_lock) ... ok
+test_compare_scope_guard (test_v14.V14.test_compare_scope_guard) ... ok
+test_compare_synthetic_guard (test_v14.V14.test_compare_synthetic_guard) ... ok
+test_comparison (test_v14.V14.test_comparison) ... ok
+test_empty_rows (test_v14.V14.test_empty_rows) ... ok
+test_formula_csv (test_v14.V14.test_formula_csv) ... ok
+test_full_csv_scale (test_v14.V14.test_full_csv_scale) ... ok
+test_idempotence (test_v14.V14.test_idempotence) ... ok
+test_manifest_hash (test_v14.V14.test_manifest_hash) ... ok
+test_mapping_hash (test_v14.V14.test_mapping_hash) ... ok
+test_model_invalid (test_v14.V14.test_model_invalid) ... ok
+test_model_no_disease (test_v14.V14.test_model_no_disease) ... ok
+test_model_ood (test_v14.V14.test_model_ood) ... ok
+test_model_perf (test_v14.V14.test_model_perf) ... ok
+test_observed_new (test_v14.V14.test_observed_new) ... ok
+test_rollback (test_v14.V14.test_rollback) ... ok
+test_scope_hash (test_v14.V14.test_scope_hash) ... ok
+test_source_scope (test_v14.V14.test_source_scope) ... ok
+test_wrong_header (test_v14.V14.test_wrong_header) ... ok
+test_xlsx_formula (test_v14.V14.test_xlsx_formula) ... ok
+test_xlsx_numeric_reg (test_v14.V14.test_xlsx_numeric_reg) ... ok
+test_xlsx_text_reg (test_v14.V14.test_xlsx_text_reg) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 4.740s
+
+OK

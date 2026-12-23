@@ -1,0 +1,15 @@
+test_api_reconcile (test_http_v12.HTTP.test_api_reconcile) ... ok
+test_camera_disabled (test_http_v12.HTTP.test_camera_disabled) ... ok
+test_get_overview (test_http_v12.HTTP.test_get_overview) ... ok
+test_get_without_token (test_http_v12.HTTP.test_get_without_token) ... ok
+test_invalid_action (test_http_v12.HTTP.test_invalid_action) ... ok
+test_origin_reject (test_http_v12.HTTP.test_origin_reject) ... ok
+test_stage_bad_count (test_http_v12.HTTP.test_stage_bad_count) ... ok
+test_static_boundary (test_http_v12.HTTP.test_static_boundary) ... ok
+test_ui_assets (test_http_v12.HTTP.test_ui_assets) ... ok
+test_wrong_token (test_http_v12.HTTP.test_wrong_token) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.124s
+
+OK
