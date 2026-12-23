@@ -1,0 +1,25 @@
+test_default (__main__.Brand.test_default) ... ok
+test_immutable (__main__.Brand.test_immutable) ... ok
+test_invalid (__main__.Brand.test_invalid) ... ok
+test_metadata_removed (__main__.Brand.test_metadata_removed) ... ok
+test_persist (__main__.Brand.test_persist) ... ok
+test_png_reject (__main__.Brand.test_png_reject) ... ok
+test_readonly (__main__.Brand.test_readonly) ... ok
+test_stale (__main__.Brand.test_stale) ... ok
+test_actual_counts (__main__.Ward.test_actual_counts) ... ok
+test_backup_new_tables (__main__.Ward.test_backup_new_tables) ... ok
+test_bad_task (__main__.Ward.test_bad_task) ... ok
+test_catalog_preserved (__main__.Ward.test_catalog_preserved) ... ok
+test_concurrency (__main__.Ward.test_concurrency) ... ok
+test_dashboard_role_scope (__main__.Ward.test_dashboard_role_scope) ... ok
+test_domains (__main__.Ward.test_domains) ... ok
+test_integrity (__main__.Ward.test_integrity) ... ok
+test_invalid_day (__main__.Ward.test_invalid_day) ... ok
+test_role_action (__main__.Ward.test_role_action) ... ok
+test_task_denied (__main__.Ward.test_task_denied) ... ok
+test_task_state_history (__main__.Ward.test_task_state_history) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 8.116s
+
+OK

@@ -1,0 +1,23 @@
+﻿Nhóm,Số ca hoặc script,Kết quả,Bằng chứng
+PH38/39 và PH01,20,PASS,ward_final.txt
+HTTP V2.7,4,PASS,http27_final.txt
+Kho hoạt chất/camera V2.6,22,PASS,v26_final.txt
+V2.0 chứng cứ/thu hồi,24,PASS,test_v20_final.txt
+V2.2 liên thông,26,PASS,test_v22.txt
+V2.3 sổ và sao lưu,23,PASS,test_v23.txt
+V2.4 nghiệp vụ khám/kho,29,PASS,test_v24.txt
+V2.5 DAV/camera,14,PASS,test_v25.txt
+HTTP phân quyền V1.5,32,PASS,test_http_v15.txt
+HTTP V2.6,3,PASS,http_v26.txt
+Di trú V2.6→V2.7,1,PASS,migration.txt
+Nghiệp vụ nâng cao,32,PASS,test_advanced.txt
+JavaScript VM/static,12,PASS,js_final.txt
+Gói Mac (cấu trúc + SHA-256 + seed),1,PASS,pack_final.txt
+Smoke test payload với Python Linux,1,PASS,payload_final.txt
+Kịch bản DEMO video trên SQLite,1,PASS,tutorial_trace.txt
+"Video 15 cảnh, decode và kiểm tra hình",1,PASS,video.txt
+Tạo gói .app,1,PASS,build_final.txt
+Test app cơ sở cũ,29,CHƯA CHỐT: đang chạy khi đóng gói,test_app.py
+Trình duyệt thật/camera điện thoại,,CHƯA THỬ: môi trường thiếu browser engine/camera,
+"Mac M1 vật lý, chữ ký/notarization, DMG",,CHƯA THỬ,
+Kiểm định lâm sàng/hiệu lực thuốc/thể thức,,CHƯA NGHIỆM THU,

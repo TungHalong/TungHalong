@@ -1,0 +1,2 @@
+# Video hướng dẫn V2.7
+15 cảnh, 203 giây, 1600×900, H.264/24 fps; chú thích tiếng Việt, không có lời đọc. Video minh họa dựng lại giao diện từ mã và dữ liệu DEMO, không phải quay màn hình trình duyệt. Mọi kết quả nghiệp vụ minh họa do tools/tutorial_demo_v27.py thực hiện trên SQLite tạm; không có bệnh nhân thật. storyboard.png là 15 cảnh rút từ tệp MP4 thực tế. SRT đi kèm để chỉnh sửa và dựng lời đọc sau.

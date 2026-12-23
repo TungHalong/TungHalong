@@ -1,0 +1,8 @@
+test_new_data (__main__.V26HTTP.test_new_data) ... ok
+test_camera_no_upload (__main__.V26HTTP.test_camera_no_upload) ... ok
+test_red_flag (__main__.V26HTTP.test_red_flag) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 12.897s
+
+OK

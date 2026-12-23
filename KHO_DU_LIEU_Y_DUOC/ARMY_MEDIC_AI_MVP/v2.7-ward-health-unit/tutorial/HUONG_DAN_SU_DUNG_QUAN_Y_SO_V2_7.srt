@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:10,000
+39 phân hệ · SQLite ngoại tuyến · Kế thừa dữ liệu V2.6. Các chỉ số hồ sơ và thao tác đều minh họa, không phải dữ liệu quân nhân thật.
+
+2
+00:00:10,000 --> 00:00:24,000
+Bộ cài chỉ dành cho Apple Silicon, chưa ký/notarize và chưa kiểm thử trên Mac vật lý. Không tắt Gatekeeper.
+
+3
+00:00:24,000 --> 00:00:39,000
+Cấu hình lưu trong SQLite. PH28 và PH30 tự điền tên đơn vị vào văn bản nháp mới; bản chốt cũ không đổi.
+
+4
+00:00:39,000 --> 00:00:54,000
+Chỉ số “Hiện tại” không phải trạng thái lịch sử của ngày chọn. Checklist hành chính không xác nhận tình trạng lâm sàng.
+
+5
+00:00:54,000 --> 00:01:08,000
+Không nhập họ tên, bệnh án thực. Kết quả bảng kiểm không kết luận an toàn; dấu hiệu nguy hiểm cần được xử lý theo quy trình chuyên môn.
+
+6
+00:01:08,000 --> 00:01:21,000
+Mỗi lượt chỉ thuộc một đợt và phải cùng mã hồ sơ. Chốt hành chính không đồng nghĩa khỏi bệnh.
+
+7
+00:01:21,000 --> 00:01:34,000
+Phần mềm không tự gửi hồ sơ tới tuyến trên và không thay thế quy trình liên lạc cấp cứu hoặc chuyển viện thực tế.
+
+8
+00:01:34,000 --> 00:01:49,000
+Kho có 13.337 dòng chứng cứ lịch sử. Kết quả tìm mẫu được lấy từ SQLite thật; không dùng làm chỉ định hoặc quyết định mua/cấp thuốc.
+
+9
+00:01:49,000 --> 00:02:02,000
+7.994 ứng viên chuỗi thành phần từ 6.636 dòng chứng cứ; 6.701 dòng còn cần rà soát thủ công.
+
+10
+00:02:02,000 --> 00:02:17,000
+Dữ liệu lô và số lượng là mô phỏng; kiểm đếm không tự sửa tồn hoặc xác nhận cấp phát.
+
+11
+00:02:17,000 --> 00:02:29,000
+Luồng giữ số lượng và giao dịch theo chứng cứ. Không tạo đơn thuốc hoặc cấp phát thật.
+
+12
+00:02:29,000 --> 00:02:44,000
+AI chẩn đoán bệnh da vẫn bị khóa. Camera giữ ảnh mẫu cục bộ và chỉ kiểm tra lỗi ảnh, không xác nhận bệnh hay mức độ tổn thương.
+
+13
+00:02:44,000 --> 00:02:59,000
+Bản chốt không sửa trực tiếp; PH30 lập sổ, PH31 đối soát kỳ. Mẫu DEMO chưa nghiệm thu thể thức văn bản ngành.
+
+14
+00:02:59,000 --> 00:03:13,000
+Không gửi bản sao lưu lên GitHub hoặc dịch vụ mạng. SQLite chưa mã hóa ở mức ứng dụng; bảo vệ thư mục dữ liệu trên máy.
+
+15
+00:03:13,000 --> 00:03:23,000
+Kết thúc hướng dẫn. Phiên bản này là bản kỹ thuật DEMO, chưa kiểm định lâm sàng và chưa chạy trên Mac M1 thật.

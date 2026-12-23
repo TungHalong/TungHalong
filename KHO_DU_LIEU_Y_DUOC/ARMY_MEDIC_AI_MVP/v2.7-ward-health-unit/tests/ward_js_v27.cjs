@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const src=fs.readFileSync(__dirname+'/../app.js','utf8'),ctx=vm.createContext({URL,crypto:require('node:crypto').webcrypto});
+vm.runInContext(src.slice(0,src.indexOf("async function render(id,q=''){")),ctx);
+const run=s=>vm.runInContext(s,ctx);
+assert.equal(run('modules.length'),39);
+assert.equal(run('new Set(group27.flatMap(g=>g[1])).size'),39);
+assert.equal(run('group27.flatMap(g=>g[1]).length'),39);
+assert.equal(run("navFold27('Đối soát')"),'doi soat');
+assert.equal(run("draftName27('Ban CHQS phường X')"),'DEMO Ban CHQS phường X');
+ctx.j={app_name:'<script>',unit:'Ban CHQS <img>',parent:'A',place:'X',recipient:'B',logo:'',revision:0};
+run("identity={role:'admin',modules:modules.map(m=>m[0])}");
+let s=run('brandView27(j)');assert.ok(s.includes('&lt;script&gt;')&&s.includes('&lt;img&gt;')&&!s.includes('<script>')&&s.includes('wsave'));
+run("identity={role:'medic',modules:['PH38','PH39','PH03']}");
+assert.ok(!run('brandView27(j)').includes('wsave'));
+ctx.d={day:'2026-12-23',tasks:[{key:'visit_log',domain:'clinical',label:'<script>',state:'done',actor:'DEMO-A',revision:1,module:'PH03'}],metrics:[{label:'<img>',count:1,module:'PH34',context:'Hiện tại'}],editable:true,notice:'DEMO'};
+s=run('dayView27(d)');assert.ok(s.includes('&lt;script&gt;')&&s.includes('&lt;img&gt;')&&!s.includes('<script>')&&!s.includes('data-go27="PH34"')&&s.includes('data-rev27="1"'));
+for(const s of ["ward_brand_save_v27","ward_task_v27","draftName27(brand27.unit)","navSearch","CameraV26.stop()"])assert.ok(src.includes(s));
+console.log('PASS grouped modules 39, brand/role, escape, search, progress, report metadata, stale guard binding (VM/static)');

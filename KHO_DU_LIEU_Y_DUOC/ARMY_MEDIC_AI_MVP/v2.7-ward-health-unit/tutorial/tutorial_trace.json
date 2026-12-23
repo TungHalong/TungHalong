@@ -1,0 +1,533 @@
+{
+  "scope": "DEMO synthetic records; real documentary lookup; screenshots not live browser",
+  "date": "2026-12-23",
+  "brand": {
+    "revision": 1,
+    "app_name": "Quân y số",
+    "unit": "Ban CHQS phường X",
+    "parent": "Cơ quan cấp trên",
+    "place": "Phường X",
+    "recipient": "Cơ quan cấp trên"
+  },
+  "visit": {
+    "id": 1,
+    "level": "incomplete",
+    "notice": "Không kết luận an toàn; cần nhân viên y tế đánh giá."
+  },
+  "episode": {
+    "id": 1,
+    "replay": false
+  },
+  "followup": {
+    "id": 1,
+    "followup": 1,
+    "replay": false
+  },
+  "followup_due": "2026-12-24",
+  "referral": {
+    "id": 1,
+    "state": "simulated_sent",
+    "replay": false
+  },
+  "lot": {
+    "id": 1,
+    "reg": "893200233626",
+    "lot": "DEMO-L01",
+    "expiry": "2027-02-21",
+    "qty": 20,
+    "unit": "hộp"
+  },
+  "request": {
+    "id": 1,
+    "state": "draft"
+  },
+  "count": {
+    "id": 1,
+    "digest": "082277f2eaf5a7c0e6ad78fac1b87c966868e0b07f724c30aa749211ea11e4ca",
+    "replay": false
+  },
+  "national": {
+    "total": 725,
+    "stats": {
+      "documentary_observations": 13337,
+      "grants": 4188,
+      "renewals": 9141,
+      "withdrawals": 8,
+      "distinct_registration_ids": 13331,
+      "previous_registration_ids": 9136,
+      "documents": 46,
+      "manufacturer_name_strings": 994,
+      "military_name_matches": 174,
+      "domestic": 11111,
+      "foreign": 2218,
+      "unspecified": 8,
+      "duplicated_registration_ids": 6,
+      "renewals_without_explicit_previous": 7,
+      "withdrawal_number_mentions": 94,
+      "current_verified": 0,
+      "supply_verified": 0
+    },
+    "rows": [
+      {
+        "appendix": "I",
+        "composition": "Paracetamol 500mg",
+        "document": "364/QĐ-QLD (2024)",
+        "dosage_form": "Viên nén sủi bọt",
+        "event": "RENEWAL",
+        "manufacturer": "Công ty cổ phần Euvipharm",
+        "manufacturer_line": 3778,
+        "packaging": "Hộp 4 vỉ x 4 viên",
+        "previous_registration_id": "VD-23528-15",
+        "registrant": "Công ty cổ phần Euvipharm",
+        "registrant_line": 3776,
+        "registration_id": "893100401724",
+        "scope": "DOMESTIC",
+        "shelf_life_months": "36",
+        "source_line_end": 3790,
+        "source_line_start": 3780,
+        "source_renewal_count": "1",
+        "source_url": "https://dav.gov.vn/upload_images/files/364_QD_QLD%202024_signed.pdf",
+        "standard": "DĐVN IV",
+        "stated_valid_until": "",
+        "stated_validity_years": 5,
+        "stt": 248,
+        "trade_name": "Acefalgan 500",
+        "evidence_id": "364/QĐ-QLD (2024)|I|248",
+        "row_sha256": "9e77fc247ca3097e9f21c07e8f480eddf30bd64941ba76678b713919ff211ed2",
+        "military_name_match": false,
+        "current_status": "NOT_VERIFIED",
+        "supply_status": "NOT_VERIFIED",
+        "trace": {
+          "aliases": [
+            "893100401724",
+            "VD-23528-15"
+          ],
+          "documentary_rows": 1,
+          "same_number_multiple_rows": false,
+          "textual_difference": false,
+          "branch": false,
+          "cycle": false,
+          "truncated": false,
+          "withdrawal_evidence": [],
+          "withdrawal_number_mentions": [],
+          "decision_gate": "REVIEW_REQUIRED",
+          "explicit_edges": [
+            {
+              "previous_registration_id": "VD-23528-15",
+              "registration_id": "893100401724"
+            }
+          ]
+        }
+      },
+      {
+        "appendix": "I",
+        "composition": "Paracetamol 325mg",
+        "document": "331/QĐ-QLD (2024)",
+        "dosage_form": "Viên nén",
+        "event": "RENEWAL",
+        "manufacturer": "Công ty cổ phần Dược phẩm 2/9",
+        "manufacturer_line": 569,
+        "packaging": "Hộp 5 vỉ x 10 viên, Hộp 10 vỉ x 10 viên",
+        "previous_registration_id": "VD-20645-14",
+        "registrant": "Công ty cổ phần Dược phẩm 2/9",
+        "registrant_line": 542,
+        "registration_id": "893100310124",
+        "scope": "DOMESTIC",
+        "shelf_life_months": "42",
+        "source_line_end": 582,
+        "source_line_start": 572,
+        "source_renewal_count": "1",
+        "source_url": "https://dav.gov.vn/upload_images/files/331_QD_QLD%202024_signed.pdf",
+        "standard": "NSX",
+        "stated_valid_until": "",
+        "stated_validity_years": 5,
+        "stt": 31,
+        "trade_name": "Acemol NDP 325",
+        "evidence_id": "331/QĐ-QLD (2024)|I|31",
+        "row_sha256": "676c24596c16d03813539200094c7eb375a753d9e55587d59ed8343fcb33286c",
+        "military_name_match": false,
+        "current_status": "NOT_VERIFIED",
+        "supply_status": "NOT_VERIFIED",
+        "trace": {
+          "aliases": [
+            "893100310124",
+            "VD-20645-14"
+          ],
+          "documentary_rows": 1,
+          "same_number_multiple_rows": false,
+          "textual_difference": false,
+          "branch": false,
+          "cycle": false,
+          "truncated": false,
+          "withdrawal_evidence": [],
+          "withdrawal_number_mentions": [],
+          "decision_gate": "REVIEW_REQUIRED",
+          "explicit_edges": [
+            {
+              "previous_registration_id": "VD-20645-14",
+              "registration_id": "893100310124"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ingredients": {
+    "total": 624,
+    "stats": {
+      "rows": 13337,
+      "simple_text_candidates": 6636,
+      "manual_review": 6701,
+      "component_candidates": 7994,
+      "distinct_name_strings": 1052,
+      "verified_components": 0
+    },
+    "rows": [
+      {
+        "evidence_id": "364/QĐ-QLD (2024)|I|248",
+        "registration_id": "893100401724",
+        "trade_name": "Acefalgan 500",
+        "composition": "Paracetamol 500mg",
+        "manufacturer": "Công ty cổ phần Euvipharm",
+        "document": "364/QĐ-QLD (2024)",
+        "source_url": "https://dav.gov.vn/upload_images/files/364_QD_QLD%202024_signed.pdf",
+        "source_line_start": 3780,
+        "method": "SIMPLE_TEXT_CANDIDATE",
+        "parts": [
+          {
+            "name_literal": "Paracetamol",
+            "strength_literal": "500mg",
+            "segment_literal": "Paracetamol 500mg"
+          }
+        ],
+        "clinical_status": "NOT_VERIFIED"
+      },
+      {
+        "evidence_id": "331/QĐ-QLD (2024)|I|31",
+        "registration_id": "893100310124",
+        "trade_name": "Acemol NDP 325",
+        "composition": "Paracetamol 325mg",
+        "manufacturer": "Công ty cổ phần Dược phẩm 2/9",
+        "document": "331/QĐ-QLD (2024)",
+        "source_url": "https://dav.gov.vn/upload_images/files/331_QD_QLD%202024_signed.pdf",
+        "source_line_start": 572,
+        "method": "SIMPLE_TEXT_CANDIDATE",
+        "parts": [
+          {
+            "name_literal": "Paracetamol",
+            "strength_literal": "325mg",
+            "segment_literal": "Paracetamol 325mg"
+          }
+        ],
+        "clinical_status": "NOT_VERIFIED"
+      }
+    ]
+  },
+  "report": {
+    "id": 1,
+    "digest": "81e74a1813896eaa06eea6296eb76e538091fe093030348d95a05c4ed365a1cc",
+    "state": "draft",
+    "sections": 6
+  },
+  "exports": [
+    {
+      "id": 1,
+      "filename": "AM22-000001-CASE.docx",
+      "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "sha256": "9d0060277309218243bcbd2e7395bff8ac7a83dbb6f18184b3f752a50fa7a672",
+      "snapshot_sha256": "81e74a1813896eaa06eea6296eb76e538091fe093030348d95a05c4ed365a1cc"
+    },
+    {
+      "id": 1,
+      "filename": "AM22-000001-CASE.xlsx",
+      "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "sha256": "9bede99f2ad1c16f82f6eca6f1da81eb97afccc32688beb949e90fa43c021b3f",
+      "snapshot_sha256": "81e74a1813896eaa06eea6296eb76e538091fe093030348d95a05c4ed365a1cc"
+    },
+    {
+      "id": 1,
+      "filename": "AM22-000001-CASE.html",
+      "mime": "text/html;charset=utf-8",
+      "sha256": "118e5b431f44e1a9820c0c95bc6d11508db31f77ed50956315c6cf096291e232",
+      "snapshot_sha256": "81e74a1813896eaa06eea6296eb76e538091fe093030348d95a05c4ed365a1cc"
+    }
+  ],
+  "board": {
+    "day": "2026-12-23",
+    "today": "2026-12-23",
+    "tasks": [
+      {
+        "key": "visit_log",
+        "domain": "clinical",
+        "label": "Đối chiếu sổ khám và mã hồ sơ",
+        "module": "PH03",
+        "revision": 1,
+        "state": "done",
+        "actor": "DEMO-MEDIC",
+        "created": "2026-12-23 03:25:07"
+      },
+      {
+        "key": "followup",
+        "domain": "clinical",
+        "label": "Rà soát lịch theo dõi đến hạn",
+        "module": "PH33",
+        "revision": 0,
+        "state": "pending",
+        "actor": "",
+        "created": ""
+      },
+      {
+        "key": "referral",
+        "domain": "clinical",
+        "label": "Đối chiếu phiếu chuyển tuyến chưa nhận",
+        "module": "PH35",
+        "revision": 1,
+        "state": "blocked",
+        "actor": "DEMO-MEDIC",
+        "created": "2026-12-23 03:25:07"
+      },
+      {
+        "key": "skin",
+        "domain": "clinical",
+        "label": "Kiểm tra giới hạn an toàn Camera / bảng kiểm",
+        "module": "PH09",
+        "revision": 0,
+        "state": "pending",
+        "actor": "",
+        "created": ""
+      },
+      {
+        "key": "expiry",
+        "domain": "stock",
+        "label": "Rà soát lô hết hạn và hạn gần",
+        "module": "PH34",
+        "revision": 0,
+        "state": "pending",
+        "actor": "",
+        "created": ""
+      },
+      {
+        "key": "count",
+        "domain": "stock",
+        "label": "Đối chiếu tồn sổ với kiểm đếm",
+        "module": "PH34",
+        "revision": 1,
+        "state": "done",
+        "actor": "DEMO-PHARM",
+        "created": "2026-12-23 03:25:07"
+      },
+      {
+        "key": "request",
+        "domain": "stock",
+        "label": "Rà soát yêu cầu kho chưa kết thúc",
+        "module": "PH29",
+        "revision": 0,
+        "state": "pending",
+        "actor": "",
+        "created": ""
+      },
+      {
+        "key": "document",
+        "domain": "records",
+        "label": "Rà soát bản nháp văn bản và sổ",
+        "module": "PH28",
+        "revision": 0,
+        "state": "pending",
+        "actor": "",
+        "created": ""
+      },
+      {
+        "key": "backup",
+        "domain": "admin",
+        "label": "Xác minh bản sao lưu cục bộ",
+        "module": "PH32",
+        "revision": 0,
+        "state": "pending",
+        "actor": "",
+        "created": ""
+      }
+    ],
+    "metrics": [
+      {
+        "label": "Lượt khám ghi trong ngày",
+        "count": 1,
+        "module": "PH03",
+        "context": "Ngày chọn"
+      },
+      {
+        "label": "Phiếu chuyển chưa nhận",
+        "count": 1,
+        "module": "PH35",
+        "context": "Hiện tại"
+      },
+      {
+        "label": "Lịch theo dõi đến hạn / quá hạn",
+        "count": 0,
+        "module": "PH33",
+        "context": "Hiện tại"
+      },
+      {
+        "label": "Lô tồn đã hết hạn / đến hạn",
+        "count": 0,
+        "module": "PH34",
+        "context": "Hiện tại"
+      },
+      {
+        "label": "Lô tồn hạn gần (30 ngày)",
+        "count": 0,
+        "module": "PH34",
+        "context": "Hiện tại"
+      },
+      {
+        "label": "Yêu cầu kho đang xử lý",
+        "count": 1,
+        "module": "PH29",
+        "context": "Hiện tại"
+      },
+      {
+        "label": "Văn bản chưa rà soát",
+        "count": 1,
+        "module": "PH28",
+        "context": "Hiện tại"
+      }
+    ],
+    "editable": true,
+    "notice": "Chỉ dữ liệu DEMO. Bảng công việc hành chính không phải lệnh điều trị, kết luận sức khỏe hay xác nhận nhiệm vụ thực tế."
+  },
+  "camera": {
+    "flags": [
+      "dark_clipping",
+      "low_detail"
+    ],
+    "model_flags": [
+      "dark_clipping",
+      "low_detail"
+    ],
+    "rule_flags": [
+      "dark_clipping",
+      "low_detail"
+    ],
+    "technical_state": "RETAKE_OR_REVIEW",
+    "model_abstain": false,
+    "tiles": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "clinical_clearance": false,
+    "diagnosis": null,
+    "notice": "Kết quả kỹ thuật trên ảnh mẫu; không đánh giá bệnh, màu da, mức độ tổn thương hoặc giá trị chẩn đoán."
+  },
+  "backup_verified": true,
+  "backup_counts": {
+    "book_reviews23": 0,
+    "books23": 0,
+    "case_supply22": 1,
+    "clinical_events15": 0,
+    "episode_close24": 0,
+    "episode_visits24": 1,
+    "episodes24": 1,
+    "followup_resolutions24": 0,
+    "followups24": 1,
+    "handover_events15": 0,
+    "handovers15": 0,
+    "local_users": 0,
+    "lots": 1,
+    "movements": 1,
+    "national_additions_v20": 951,
+    "national_additions_v25": 2021,
+    "national_additions_v26": 2148,
+    "national_dav_v19": 8217,
+    "operations24": 4,
+    "patients": 2,
+    "period_closes23": 0,
+    "recall_batches24": 2,
+    "referral_events24": 2,
+    "referrals": 1,
+    "report_reviews22": 0,
+    "reports22": 1,
+    "stock_count_reviews24": 0,
+    "stock_counts24": 1,
+    "supply_history22": 1,
+    "visits": 1,
+    "ward_brand27": 1,
+    "ward_tasks27": 3
+  }
+}
